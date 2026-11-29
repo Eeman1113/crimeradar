@@ -1,24 +1,24 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-10-25T09:38:59.074Z",
+  "scrapedAt": "2026-11-29T13:42:10.307Z",
   "wards": {
     "9991": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Channapora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "9992": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Excluded Area\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "9993": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Bagh-e-Mehtab Shankerpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10081": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Nishat\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -32,17 +32,11 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLWh3UmNmeEhSVVIwOUh0UmhpMHQ2VGJ5SVdFUll6Y2xoQXBTcXQ4OW4tWlpxSzRWTVJpOFBmYXBESHdERnl3Zk10Z2d3T1FkaE1pSm4xWEE4ZmhPeDYzQTBJUUR4cFdiT190VTZvUnZBN1I3WG91Wmo4NE1WMUFHTmhkTGIyRjhQU2JiODdyRkFHazhxR191SWFFSXNtMDZkMGFlNjFlMGlfVEFiNHF6VlR1YlE1MVRnMDI0Z2x4TlJlMERyT3RxVG9n?oc=5",
           "date": "2026-08-21T07:00:00.000Z",
           "source": "Kashmir News Observer"
-        },
-        {
-          "title": "Kashmir Cricketer Gets Relief as High Court Quashes Crime Branch FIR Over ‘Fake’ DOB",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWkVBM0h0V2RvZHc3RnNtU0NwaVlYVThIUV9FSkhmR2twMHRFMHM5UkV3UVVDU055Uld6NnQyblBJZmx0MDdOTWZDTXZqMl9KemVOU09TOUQ2cE92RFUwSXlzVmVkUGQ5RXVuOXVQejZ1aE5GcGVqSTg3YUhjcGpOWEtwWWJuWWROenU5UUZ1ZkZwMHhUbE93MzJoNTBTVHNx?oc=5",
-          "date": "2026-05-20T07:00:00.000Z",
-          "source": "Kashmir Life"
         }
       ]
     },
     "10082": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Dalgate\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -50,32 +44,45 @@
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNVRHODZydllGeThfYTlWSzMtbTFjcDNrdmR5bkp2bS1ldzJ1Xzl3bmFQTnV4LXRvSEgzeTdyWXp6MXc1Vmd5TE9LYWdwQmJMYzRJTzJwWGJaQjJ4UUFxdWdKNVBPWnFNN2lLbUkyUk9KRUtsZExlMHJNYjExeWpqdS1hQko4VUZURFNPQ0t3TWRmZXNSZS1lRGhJaVQ0dFIteE82S0s0cXhOUW85VGZxZEl3cFF1SmZpRld0VHJEdFpNV2o5MnlqM9IBzgFBVV95cUxOa1FGSlNoaWN1ZTE2YnN3YjhzYkgzUGgtQ0pNdkRYYWRoeWx6NDl5QXlZMVJNS3pPTzl5TWM4ZFFLNUdGbG5jWTdJRlZyYVp2Ujd0MFhXb045T25wWnEybHptR0hTYV9OM0ZFZVpLZVBlQzFZOHl0NnBjeFR5NU5MeUtKbkY4UTZQa2RHd3BXUFBKZGZpeVV0aDhmRlNGOTNad3hSY0s0Mld5R1FRSGQ2T1pkMlYwUlBybzVSSjlJb2lLckFKRHk2N3ZySVBJUQ?oc=5",
           "date": "2026-08-10T07:00:00.000Z",
           "source": "Greater Kashmir"
-        },
-        {
-          "title": "Kashmir Court Awards Life Sentence In 2020 Murder Of Former Terror Chief Abdullah Ghazali",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDYyQkFFSFFiSktaWU9jYmtJZXVoTV9XMzlubjRZVUxHSkxsR0tINjdZdDBMQnRPNWJxODluTnFKaEdIc2ZGaV83Zmxqb21nMzF2RGpvT1IyaUpuS0J6ZG0zVngxWkZiZXhhQ0tISXdKX0hNcnREaHRuODlNT19LV2lTVEl6OGpvRWJXZTNnRHVwak1rSXlYOVhISEctams2eGpyRnl5M3BoTnZ5M2VMVzRxLU9IMDhoejlrZVFNb0FibVI2LVA5WVBSNW5ieXdp0gHWAUFVX3lxTFBsejhYdXRVQTR1V3J3WWo3dnF2aHFudzBSbEJKdVpCZGNuOVZ5Q2tiT2Y5bGtIUkh4M2VzdFVwVE5EUWgtbjF2V01tOWRzV1lSR3Z5WEhLV1R0LXFoRFVMczRWNFdUN0dHQUtCQWwzX3NvQUJpbThrLXVXU3VxSFdlbnZwM2tFalVvOUVuS3FEUkt2clBDYnJDRGFldEh5eUFJUVRzRnNFUm9ERFhfS2ZmNHZENmx1b0xYa2Q2M0ppU3lFZ0NTaHlaRDc2TlFsdklqb0E1V3c?oc=5",
-          "date": "2026-08-07T07:00:00.000Z",
-          "source": "ETV Bharat"
         }
       ]
     },
     "10083": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Lal Chowk\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Mirwaiz Under House Arrest for Second Day",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuaXdCTDF0T0hQc0FlYmdHcG1ablNmSDZ5eGt6R0NIVUtMN1Z0MEZPenBieG5vVWRXakZHTkJWLUdxazBMUlhSVDhoNXNkLW9ZY2dva3JlM3l3S3VxY055cGtTeVpFdTIxZGtIQ1U3VHpaUlVxTHU5eTNKOA?oc=5",
+          "date": "2026-11-28T16:58:55.000Z",
+          "source": "Only Kashmir"
+        },
+        {
+          "title": "Indian forces arrest two youth in Kulgam under draconian AFSPA",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRW1EdktZOGpDazZLM0s3RWIxNVg3cmhyVlNFTVNLdHhydzVuMFh4cVJYWjBLZE9mVXpsMy1oMDNqZnFRTzd0WEJWaHNWVXV4NzNhcFN3VXpOUGpOVVMxRmxfSnI5YklrX290OXBscW5TUG5OWE9rS3pEcXd1elgxVXlHSVZ2WVh5YV80TDdpOWpDTHJNbTAtVHJidGliYVpSMHhRaA?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "Kashmir Media Service"
+        },
+        {
+          "title": "Police, CRPF intensify checks in Srinagar’s Lal Chowk, deploy sniffer dogs",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOVFkUDFISVpSU1JxNGxwZm0yNFEzWkNzcVFndUpvRUtuSHFuUFRMTW5QaHJCREt6WHZCMEJqZlEyLTB2UkZDb1lVa2lUcXVxZkM2ZTBKbkRWWGhfcUt6cnA2eFg2WTFrQUVrS1lPbHEzaHdmMUt1VGhmNG9NRFNrS3JMejVSWmtkRjgzNk9NcTB3NEM4OHhYVWhxSnVMcVBrajZaVjk2YlljUjNiUDlKbG0wa9IBuAFBVV95cUxQSGtHYnhCUGJyTVNkMHNZX09LalVmeEhramE1X3ZxUHFEX0F5TkliYlB6SUc1MllidDdBRGM5cDhYaTlYc1BmdEhhN3hBNUlFWHM5R0hxQVBZdUo2eEhsSWVFTXgtSHRreV9YSDd4ZEQ1ZGNWR1ctUG1MYktSQXd0clVES0J1UjZjdzVRRFUzZkJ5MDhic0FWQnZDdWlNcG9nZVJzTkpqN0NjRFE5N2xRMjFjd0JJQ0NN?oc=5",
+          "date": "2026-08-20T07:00:00.000Z",
+          "source": "Free Press Kashmir"
+        }
+      ]
     },
     "10084": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Raj Bagh\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10085": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Ikhrajpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10086": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Parimpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -93,59 +100,58 @@
       ]
     },
     "10087": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Sheikh Dawood Colony\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10088": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Solina\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Crime Branch SCW Conducts Searches in Srinagar–Budgam Land Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWEwNmhocV9sbnVTS0cyTzVyMnB5WVNpMWNHSnl5RDgzY3F3bWJ3THV1blQ3c3JkOVN2di1IdjJoZE01ZmNvem5MTFV0YnM2YnRpbVJZVGlhU1pPNmZRVHlxN29UdU9CQjdiUU5sRzAzWHRGYkRTY2NFa0NONlRkRC04QzJQRmUtY25jQjU1VmFJZmoyTnpQVjdnWlotUnBKbFB3?oc=5",
-          "date": "2026-05-14T07:00:00.000Z",
-          "source": "Kashmir Life"
-        }
-      ]
+      "items": []
     },
     "10089": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Allochi Bagh\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10090": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Ziyarat Batamaloo\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10091": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Shaheed Ganj\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10092": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Karan Nagar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Fire breaks out at blanket shop in Srinagar’s Karan Nagar, F&ES on job",
           "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3cxc1hwSzQ2X0NTZ1AyaTlZTGVKcjM0d1ZrWGpVbjNJRE5XTUQ1YmE5Q21meGVLbzYxZkd3NnZoOWxyb1lST3d6UVNVWENDUjZyRUJDVFNTSFhWdk41WUVvVmxKOENmcFZPMW1iQS1wbkY3VXlFTm9qS1ZsOFpXT1U3UFhqUGJZSjdOUmhMMm04QXpvSGluYTdtQjB5M0s4ZlVEeGtmNmxoU2lq?oc=5",
-          "date": "2026-10-24T19:21:44.000Z",
+          "date": "2026-10-25T07:00:00.000Z",
           "source": "thekashmirimages.com"
-        },
-        {
-          "title": "Jammu Kashmir High Court Refuses to Quash Crime Branch FIR Against Former Engineer in DoB Case",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV1Z0MFQ0c0JxX28tM0NQZk1BeTA5OWd6TTcxMnZnZ1NqTEFhWXdzYklqbVBlcDd0Y0lyUExpT1BpN25MNXY5bFI0R2V1YXB5d0dCXy1KZUlsLWlUOXEwNlNfS3hoaXlvbWxvVTZxYlhFOTg5MUdUdU9oNXdDVkI1TlU4WTNjdjVzYlNPbjdYbVVQODkzN1ZtRWo5eEFsSE1OaWVqbGxKMnRJM3prX0dmd2NtanRJU1dUNEtVWHl2NGN0UXlH?oc=5",
-          "date": "2026-05-10T07:00:00.000Z",
-          "source": "Kashmir Life"
         }
       ]
     },
     "10093": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Chattabal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Narcotics module busted in Srinagar, 8 arrested; cash, gold, pistol recovered",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS09vVUtRU2IyTlRpZGFSZGlzaFM4WC1JRG5fczRIN0NlS1NjVTBwaUxWdzRQNXQ4VFVtSTRTNkhORURYckJ1UGh1YmdLQ2ZOOUlCQnNIRXgtY1IzVjh1U0lsNDNjSFZGOU9RTVpRV3NfRmFfb1RRek8zYVRWMktnbkRUeVdxeGlxY19DQ2p0eE55MnBBMWZqZVJaZE5sOFR4YXdkS2tSQTXSAawBQVVfeXFMUHBkOU9JeFlCRnVCUkxVYXo2ZHNNMVV4QjNCZnNYMThrT21xbEoxZ3EzcXJBRXBZTEo1X0gySWRtLVZLa2E1TFpQc3BoWTV3cTc1MS1HM1lvVWM2azlxUFNlOXBna0hUSnl0OG9WODllbkQzSnYwbEZOSnpPSnRSX1R1U2pKUVFyengzVXdlVzYtT3BzbnByNk9kR1RHSVdlV0daNnc2TDJaQ0d0bg?oc=5",
+          "date": "2026-10-02T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        },
+        {
+          "title": "Srinagar police bust drug-arms syndicate",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZNGR3Q0RpU21wZTlmazBlZWp0Vjh4U1hDTWdjdXhkRElFNW1GYUh2QTNzSDV4OEE0ODFFQlZINGd6b0dkVzU0a0J4QVA2TktEbDRiYllVZ256ZkVEdC1xb0lkUXkxVGtrRTFHbEZqaW9iZW9KSExB?oc=5",
+          "date": "2026-10-02T07:00:00.000Z",
+          "source": "Brighter Kashmir"
+        },
         {
           "title": "Srinagar Police Bust Organised Drug Network, Arrests 8; Recovers Drugs, Cash, Gold Worth Crores",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTktMX2ZWNUdlNnllLWc5NHltUWQ0S1plTVcxanVldjZ4ZEZnTm5ldjF6QnRRSnlfbUdjTHg3UVlvWGpGUVlTTjRuQ2dTa3lEM1E3YmJXVXNzUjRLMTEwdHBuSnpSTVNfazg4aTNsd2Y1Y3pmYm1UZ3VFeGZBSTEzWDhpNEwtSTlpTTF0LVNmbS1ZQmpBVzFvMHZaRU9LcUo1RzVVak1UNG9Ddnc0ZGdSUkExWk5aU25ZYi1KX2p2MENzUQ?oc=5",
@@ -153,132 +159,125 @@
           "source": "IBTimes India"
         },
         {
-          "title": "Srinagar Police bust major interstate drug network, eight arrested; anti-national links under probe",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSmlLMnIzLXF2QlJ5YmJfdVExbEM5NnpwazljWVBaMGxncS0zWEcwT3h5SFBXbGlrd0VHeVpVdVVydUdsa0pFeHpHQlRzWDNlcW9LZ2ZPMDNzUWs1TzJoczZfWWREWl92SFFTTnlxb3JrRjhhcjlqdnlmeGxNcHdHQ2o3WnpLdC1uSV9vSXQ5WFBiai1GQ2hSX0FvUDBqLWd6ekpUWHBBU1dXWWJzN0xFUlZIbjJQdWJLcTJncGgwNVhEX1JzOHdwMk1sMWNORWNEaGFydy15WUZLWjk0akw00gHkAUFVX3lxTE9razdmYWVEbUFxdzFFcUF2RzBNS0hQbG5HazR6Nm1yeTNPcWhXcTZ0RkhuVFZ3WF9TbFZaSUpVbDhsZW5QOTQ4SnVHUGp1cTRzMjVKNE94Mmd5NXFPV2tBU3RGdnd4MzhURVRmM2xjSkcyV0k4OTQ4S2c1dGZzQzVOUkdteVZRYkJZWGNfUk45RmljSndrSzBiQVo1aklJa3R4MzA1a05sS0pZSDhtei1Wb3JZMHpSekNDbndxM0NLME9OOVVzN3AtWHA0ZW5feEVFQXJnSE91ZG9vQ1I1LUw5UnNRNQ?oc=5",
-          "date": "2026-10-01T07:00:00.000Z",
-          "source": "WION"
-        },
-        {
-          "title": "Inter-state narcotics network busted in Srinagar; 8 arrested, says police",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSkRNUENLZmk1cTA5cFRMSlRhc3g0MlNiNXhsU0FsQlpsMFl0UHctMGRRSHNZOEIybTBRbTZQZllMOWhldVAtY0F5SEJ2YXRsTkJod3FLeXliQ1VMYmlVdXVnZ1RWeXYyZ1pQd2o0ZnZiQ3dXQXdnbExMOEI2QnNMc0ZCcHYwSHpkM0ktd245RkFHQWxqeURyeW5RZURybmNfemd2aVpCVGdicDBRWE4xVXRqNNIBuAFBVV95cUxPWGJyaUwtUmlhaTM0ckg5U0lyTlMtcUQxdFNIRUR4bUlEVFAzY1NwSkwxZE8zMi1DeG9IeDdCQ0lma250LV8wLWcxczVhdE8yUVlnbWxWa0NfNlNhTnZ1djVXRzJWbHc2Y0Z2Q3ZNWU5UZjgybHpubUsybmVDbEVhWlVMcm5aMllWR2xXdVNtaWFxTmtJLUZMd0NWWWdhTkVWWmVPNy01SlgzVmFyX2VfbGdKXzNJaGpF?oc=5",
-          "date": "2026-10-01T07:00:00.000Z",
-          "source": "Free Press Kashmir"
+          "title": "J&K Police bust narcotics module, 8 arrested; 85.76 lakh cash, gold worth 1.05 crore recovered",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNy1ENWdFTF8yUlNuaDRZMGZkdGZuV2tlTThSdGEtR25WV29MTE55Y1JrZzE0UDhRUW9yNUhQWnF1VHluYVlRNnhEbEVqZ0M0QTdwRGFMM25yTGt0eHNpZ3Biakk5UGhBekJjRlA4VjJOb2JoWFkxMFlHUDduY0dNVDlrRXBLcUZ2TjZ6UE9uUmp5ekRCUUQ2R3Ewd2N5RlNOb0l1a19YUkF0OGhOcy14bFphN1NCMVF3d1VfZ1VDOEpZVnBhb3UxZw?oc=5",
+          "date": "2026-10-01T12:55:01.000Z",
+          "source": "Social News XYZ"
         }
       ]
     },
     "10094": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Bemina East\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10095": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Maharaj Ganj A\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10096": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Mujgund\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "J&K police attach properties worth Rs 7.11 crore linked to drug trade in Srinagar",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZzF0RTV1UUNFNkJNR3IyNThFSl9MUzVua3hQLU5BTGZKV2IxLTdWZjVkek1TbXJfajJVOWJNLXRLQTluS0VVVDVIWjRrT2pVX2tIczIzd3JNaE91enluaXkwNTVBTk9zLWJsNzl4ZWlVdU8wM2NKZVJpX05WTzlMYU1FMkpOUnRSNGh5STBoSlRYcDNLVHYzQnhXLXFmcWJpcU1aek8xRlc1OTZxd3VSTFF2S2xRNGxodjhB?oc=5",
-          "date": "2026-09-26T15:13:13.000Z",
-          "source": "Social News XYZ"
+          "title": "16-year absconder arrested in Bandipora",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVjUxOHhmU0VhM0VkbndaWWNqRFhSY1AtQkF5bUEyU1ZaUGM5ZFZkdjdsRmRxeEhNN0ZnbzFYS2doWWREeU5yQWdwTzNaQ0ZvVlZ4bmlkWTA0MGZBT0REcVNsTnU5aWdLR295Ty0zZGlOaUFQTlE?oc=5",
+          "date": "2026-10-31T07:00:00.000Z",
+          "source": "Brighter Kashmir"
         },
         {
-          "title": "Srinagar Police Attaches Properties Worth ₹7.11 Crore Linked To Drug Trafficking & Terror Activities",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdVJlZm0ybUJFdUFlWWNqRlA5YnBXaGFUWWFOam44WXVKaTBmUXFWM0Y5bDFtcTVQRW5kN0VoZG1LRGhiN1BxNFVFM1JkdG1tWFNpRTlBSENWdE5fdVJlMkVwd2RCcGhwM1duZXpsT09yaktHMVBnZjR3MVdOME5JOHBxWXR6MWl4blJLeTdBRGQyaTNlZTdyRjBkNWFrUzlNR1g3YWxuRndxN29waFVNT1pvYml6UjB1ZVZhXzB2aGQyeXFZeTVhTnBBTkd6YWtVOWE0Mg?oc=5",
-          "date": "2026-09-26T09:27:48.000Z",
-          "source": "Kashmir Patriot"
+          "title": "Absconder Evading Arrest For 16 Years Arrested In Bandipora: Police",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbFJnR0VBdWVhNmlvVDI0dFExanE0ajFWS3B6NWhnMXg3YldNdXFOMmhDRWtISU5CU3VvMzZFaVlqVEtvWkpuY2RJVTNLajE0ZlVfM2JQdVlPbUpONHY1bXc5TmJ4b3hRSVg3bGVaSllDUmUwNmZmbXdrYkFIVkZFMWVzeHlrTTVVY2FwVWlNNVEzVWhfSHIyXzN2V1FtMC1KT29rLTBfT1VxRmZT?oc=5",
+          "date": "2026-10-31T07:00:00.000Z",
+          "source": "The Kashmir Horizon"
         },
         {
-          "title": "Assets worth over Rs 6.22 crore attached in six NDPS cases : Srinagar Police",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkRmM2FBd2tCQ2ZRQktFaW1SY0R6Q3J0OEo3dEREZ2JEc2laR1hlc1FwSkVOTGppNEdTbm8zdE95WEMxdGdKMnk3UmlsMG5vTzI2czdudVRucTFERjlpYUdlM0RwNXgtTFpRdUdhN1pjZXo0U2hrd21VVmUwWVE3dWRwMGlWVWxvOGZja3RuVmJfbEdCcFBsb1I4NmtpMzBTX280?oc=5",
-          "date": "2026-09-10T11:41:15.000Z",
-          "source": "KashmirPEN"
+          "title": "Man Wanted in 2010 Case Arrested After 16 Years in North Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcUZFdy0yYW5XTURLODFnU1JsWkVMeDlKNkRWQnprT0d1UmQ1R2pxT3VCTVNXaFBPdzFFVXdoeHAwOFVVNk9hQUVzNzB3ckgxXzZYdGJOT2xtR244aUc5U3BuMlpaMER3NzZEXzBXZnUydlk0Slptc2tna3pic2hGVXJSbUEtVDA4X3UwY3duaTZzT0ExTGhTSG4xWGY?oc=5",
+          "date": "2026-10-30T07:00:00.000Z",
+          "source": "Kashmir Life"
+        },
+        {
+          "title": "Bandipora Police arrest absconder wanted in 2010 case after 16 Years",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmRpUEdidmc2ZFk3Y05WbDJYenVPNmMxY0dzWjc5aFd5a3RZcE1pWHBFZy1BUmU0Y2EtODRNbm56bmJ1eE1PYVFQZjNmSk1hR3BXdW1vNzNWNEZ5d2t0VVFpRkJrd0VXTTRYQVJtSXBfVTlBbURwQkZOMWZ4MEc3Ul9IY3AtUVFhMk9HYmtydFM3dy1JSGRFdnlJNHM4cUpNWlhJbmNzaC1iM3dlelQ2VA?oc=5",
+          "date": "2026-10-30T07:00:00.000Z",
+          "source": "Kashmir Indepth"
         }
       ]
     },
     "10097": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Tankipora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "EOW Kashmir Arrests Health Department Official in Forgery and Illegal Appointment Case",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOTdqcmdjLUdsSjR6bXU4RHpDRlZETGRhY3JVZi0tMTJBOE82SjREOW9CYXRZVGs5cGNCazY2QWlNTExHNGNKUzJQSzBzS2VGTW5QbDkyNmxIZ0pCUkNwOHhsTkJlUDdhUmxJd3phRFRITlpYcmhlZ0JQNk1uYURpdDhaZU8yNERZUkp2QmotTUhpclNzbERIbWlxV1RvUVMtcm5EbkNqVTBMbldodF9OQjN3YklWTzh3N1E?oc=5",
-          "date": "2026-05-05T07:00:00.000Z",
-          "source": "Kashmir Life"
-        }
-      ]
+      "items": []
     },
     "10098": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Jamia Masjid A\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10099": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Syed Ali Akabar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10100": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Basant Bagh\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10101": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Qammarwari\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10102": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Fateh Kadal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10103": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Munawar Abad\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10104": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Khankah-e-Moula A\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10105": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Makhdoom Sahib\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10106": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Khawaja Bazar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10107": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Aqilmir Khanyar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10108": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Rozabal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10109": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Daulatabad\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10110": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Islamyarbal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10111": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Nawabazar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -290,12 +289,12 @@
       ]
     },
     "10112": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Nawa Kadal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10113": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Safa Kadal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -307,60 +306,23 @@
       ]
     },
     "10114": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Eidgah\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "PC chief, Mirwaiz put under ‘house arrest’ on death anniversaries of fathers | Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNG5MX1pxNEZBTXE5YWdpTGFXNEtsaXNrck5GcURPSFZQcHlzUjRCSUVQbTByN2VoMzFwN18za0Y1NFZ6d1JjbU9tLTMtVHJ4S2tCcllKZDVuYmRVd25rRzQzQTZEeEtaNkJTR2lsTVFTa0xvY0xNRnNJSzZOWnUwVDVKVFJtcXA1NlVZb0tEUklBb1BJOTBDYllIenZHSkY2SmJnTnktUVIxYXdobGJWdEU0Ty03WDVKOW5lcXFHM0VfcEt1dFBKTXhRQlJwck5zOG1CVThEaE95anlYczVzUnpB0gHnAUFVX3lxTE5kU0tGQ3IwY0VYcjhpX05TWDNNSmJtUHQ5V1BmdnRhZmMydmNSZWJ5UHNpREJSbGZHOXVrS0FKbWhvdi03eUN3cWxlcXY5QlJ4aXZwbHp6OXFPOG83Wi1XR2RHRG5XUnBPNXdzYURVOEF4UU1HWVgyRTVUZ0I0VmhtaVFpekl0SWhsanluZm1HTHA0aElCemY4YlFHaWxfMkZDeGRUM1pUdVhQQ2l2NVNtZU1mTzNXYjdDMzNpVzFvekhlSlRFT2o4ZG1BSDdsc1RwUkotNGxhWlNNYlE3cGJOX0dkankzYw?oc=5",
-          "date": "2026-05-22T07:00:00.000Z",
-          "source": "Hindustan Times"
-        },
-        {
-          "title": "Mirwaiz, Sajad Lone placed under house arrest on fathers’ death anniversaries",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMWRheDBSS1NMbk1fdWJ4Y3Fvc3RTVlV1R3pTem9UOHMtZGJPdVBRbThzdVRZZDBuZVFka3dNYmlCNHlRc0xSN3cwUHpRLXlfOHhXN3hReTFDUjFNS0VkdGJTVmQ1QmlCb1pMYmJWLWJfblNLVy1icXBGd1ZFWTlCSVNtNTYwa1RDNGRaX0Rnb3UwajBoQzFQS0JjY1FyYlpCbWRySi1iUTFMMm5QVnhiRGZ1M0JNcTMtREd0QU5Sc1AzN0JWVWVmNW1rUXZlMF9pSHZiYzF3cEo1MjdvdEhyZG15LWJrWnFqRFV2TzlrUkxDN1FOcDcw0gH-AUFVX3lxTFBha0tpQU9RSkl5c0hibC01TGZFZkdNYlNSb2FBdXBXNTFSOUhFWlVndkU3ZVZXZHQ5Ti0taEJrOWlJVUU3cVE5SkRDSWZ1QWNmUVVfV0xJc1g5aVIzdVBDcUZrQTJ1cGdHdktLN2p3OG9leFJWZWdYSWZfYUcwTzRqVnhOSTNOWkJncEY0MDhYak5MbGZhSFhfaHpRbmlITURDOWFHZFdTaGpPTE44S2lpZ0x0ME1aZVk3MXNVYk1mb015T2ZHQUo0Zkg0TFVWTnlINTZoeGxmMU1QQXA3aGtaZ283cW9vRTVpZmdFWEsycEVSSE5kU2c5dVpXQjJB?oc=5",
-          "date": "2026-05-21T07:00:00.000Z",
-          "source": "The Hindu"
-        },
-        {
-          "title": "Sajad Lone put under house arrest in Srinagar on father’s death anniversary",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUDBaWURLSWpldmJPMXN5R3pkZDlwOTZONzN6NjRvRnRidVBhejRySnJXeVdSMnUxbG5fMFNETjlwdWdpNGlzWGdEYWhYNm1LU2lqNTZnMXRwUkdKNEh1UWYyalFKSzRlcUk4VlRvQ29oTkVrSkl2V1pIT19sZUJnZDhteXhJa19GLTNiWmNhaElVSUhIeTB1YTAta3ZWdFBiVkRJekNrWDN6czZLLURHVGNwTGR3dw?oc=5",
-          "date": "2026-05-21T07:00:00.000Z",
-          "source": "The Shillong Times"
-        },
-        {
-          "title": "JKPC Leader Sajad Lone Put Under House Arrest, Prevented From Visiting Father’s Grave",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObDduOXlZYzZreEd4dTRuc2pwNmdXVEVuT29VVnZodXY2R1J1aUlmUkRtYTJXY0xVOFM0MmdQOWVtemRhYjNTQUVwUzhBY25tSU1rRWdHS1llMTF0b1JTYTctQXh4eFBOTjdTcEZmakQ5eG84RHdieVQ0VUhvcXd1LXB1UmFaSkNqWGI3aXM4Tkh2NU1IbVhoTHJqTVBXbWdrSXN5QmhleERkZlBiZ1k4NU05M0p5c1hIRmN4UUhn0gHDAUFVX3lxTE5YRklZNFJDUU1FdldlMjRYU282WHhEVlY1N3Rub0ZYeVhuci1mWEFEWHctV0E4SDEyNWI1SnpfeW5hSVdKZ3dmdUNqUGl2UXg2MW15cjVfay1FcWd6RUFsSVhwbEp4OVFBZFZCTUQtdmtEUDlMNEVfZTNWTlhoMWlQRkZrdEFlZTBPVDExb1lzUlVCaW11R3JpaWpKdjZsZFRmRVhZZWZFd2FkYnRwd1V2ZE5RRk1zWGVEMWpnRjRtX2h3TQ?oc=5",
-          "date": "2026-05-20T07:00:00.000Z",
-          "source": "TheWire.in"
-        }
-      ]
+      "items": []
     },
     "10115": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Rathpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10116": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Palpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "2 absconders arrested",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uSHZuTEZEeXN6NEdpM0VRUXFreEpEMHUyUkwtMTRyZ2tLTlVVVlVCZXhxUnpqM0NMZ1VzTjFIYkNhcUtiYUNybGo5ZVRTXzhHS2phWFpMejJKa3pJakdDMHgxODJYcjDSAWdBVV95cUxPbkh2bkxGRHlzejRHaTNFUVFxa3hKRDB1MlJMLTE0cmdrS05VVVZVQmV4cVJ6ajNDTGdVc04xSGJDYXFLYmFDcmxqOWVUU184R0tqYVhaTHoySmt6SWpHQzB4MTgyWHIw?oc=5",
-          "date": "2026-10-24T22:36:39.000Z",
-          "source": "Daily Excelsior"
-        },
-        {
-          "title": "Police arrest six in alleged separatist propaganda module in Bandipora",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWVhRUjJmRjNsXzdtX3ZYUjN2RS1ZWGk3VnlOOThITVNtdDFVbi0xVklPZVBiOGJoS3huYTIwdHEwYS1KeHIxNDZ5dXRJaTVLcnJodTQ3cGlsMGJaY3Z6MzY2Rm9kV1NiWU9DbkFZV1luZGxONGZWd1lLNTN0cEs4M2QxR0hHN1hnRGtPNjNyY3UtTHlxNVg2WEFhU0FScmR3V1RTZUVaNlZmams3VmxFeg?oc=5",
-          "date": "2026-10-24T19:05:46.000Z",
-          "source": "thekashmirimages.com"
-        },
-        {
           "title": "Two absconders arrested after 16 years: Bandipora Police",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWNYdXpiVTkwMGt3aU03dU92YTNZRU9iMm1Sck1OdkdjV25pZU1nc1VUVHBoeUhwLXk1SWlfRDRUbmVzUlQ5b3pRR1l4aG85Sl9MZ3JBR2ZUckc1bloxamdyZU9MUG9jMHdjYkw4OXZMZlN6cjRka1UwNGs3ZE5ocDROZ2xQUm42b2cyOEFvamJRS1VxMmRCVk11RTBVQ1NtSzdpUW1B0gGrAUFVX3lxTFBpUmRpcXBLa2VEeGp2ZDBraGw3TkRFUVRDSUd4SnFZS2I1dEpkX2Nvb2t1dlpSbnd0T1QxanNlOXh6SFRVdnI3Rm9mcmxySnV6MGhmUDhNVV85dlZRdVByeXItQUdPc3JxQVpVbjFzUHVaWVZ3Rmx3SWFnNnYweUZWTmdNNHo1eG8wLTV6cEd0eGo1VFczTGt0cllxOF9ZLVJ4aXZ6cllUbzFxSQ?oc=5",
-          "date": "2026-10-24T09:36:53.000Z",
+          "date": "2026-10-24T07:00:00.000Z",
           "source": "Greater Kashmir"
         },
         {
@@ -368,29 +330,35 @@
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTktMX2ZWNUdlNnllLWc5NHltUWQ0S1plTVcxanVldjZ4ZEZnTm5ldjF6QnRRSnlfbUdjTHg3UVlvWGpGUVlTTjRuQ2dTa3lEM1E3YmJXVXNzUjRLMTEwdHBuSnpSTVNfazg4aTNsd2Y1Y3pmYm1UZ3VFeGZBSTEzWDhpNEwtSTlpTTF0LVNmbS1ZQmpBVzFvMHZaRU9LcUo1RzVVak1UNG9Ddnc0ZGdSUkExWk5aU25ZYi1KX2p2MENzUQ?oc=5",
           "date": "2026-10-02T07:00:00.000Z",
           "source": "IBTimes India"
+        },
+        {
+          "title": "Srinagar police attach ₹1.05 Cr drug assets",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wWHVXVF8tcHJIVUowVnUxMzNrbnZVZExBY2MyWnlKWmxDbWdxRVpSSDVUQ3JITG03cHJGUk4yQXk5TzlJT1Mwb0Z4bTUtWWs2a3NPT2xsWncwWjZKNkU2ZWF3R3V0TDlKTDFmRG9IN3ZraVhvcHJVUw?oc=5",
+          "date": "2026-07-31T07:00:00.000Z",
+          "source": "Brighter Kashmir"
+        },
+        {
+          "title": "Crime Branch Chargesheets Three in Rs 23 Lakh Fake Government Jobs Scam",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMXh2X2laaWdjU2JScU1QUG1HMmQ2VmZNWDdDa3czMVBZR2IwRl8tcWF0R3RrNnJLRFNSRkJUVDlCVUs2SFVVZndBWlNMLXhQRkR4WjA1QlMxSWE3Ujc3LVdZTkNjY09la1JmcDl1VXYzZGlTZGdiMk5NRnpDZWloTllBemdEQ1IzOEJmUERUMUVoVUxCZkRUOFV1eUw4Mjdqck51aDBR?oc=5",
+          "date": "2026-07-26T07:00:00.000Z",
+          "source": "Kashmir Life"
         }
       ]
     },
     "10117": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Tarabal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10118": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Kawdara\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10119": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Hawal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Jammu Kashmir Police Crack Murder Case In Six Hours, Mother-Son Duo Arrested",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2RLc25Id0k1N29SVkZXa0NuX2lLbGJ5SWNlTm1aODNrWVl3ZFRKVWs0VjE3TkNiVmlFM1duaDBibUU1SHRYNHdIRDZEa2M4NlQxN1dsVlBUcXpmeHhRNGJvanhkZ0xQaXNacmhQMFNOZzZURDlodFNHOGVUTWVXNngyMWNCS0g4bWhUTnJsaUZQaXZnT3FpU3Zsa3ZuUzN6MmowUnVkcEFQbnpTVG9Qd3JHTHNKeUlDTUVtT0ZhQ0twaU1UUHlBUUt3R2pLWnRNQlhHNlB6YznSAd4BQVVfeXFMTmk0U0UxYklXRTZ3NndLdGl1WmNnTmFUb2FDZ09XUXMxT0JtREVTSHJ3R0syOWxGSnozWE5OVDNIcmh5bkl3TU5FNzBsSWI4azNmYTJ6N0pEUEtIUVJYcEJyTXRBSlBxT25tUWg2TTJ5enVaVnpqcVBSdmpBeUVtSFduSlIzU09TRVRocWlaR0FlZ2ZZTElwR2RsUkJpbDMzbDhRUTFtQmZqSmtFZ2JUYzRwSnNsMG52NnFzeHdCcUZfZnF5TVJ2ZmlsQXY4Yi1oQjBLbXJvWVZTRnlLWm9B?oc=5",
-          "date": "2026-08-01T07:00:00.000Z",
-          "source": "ETV Bharat"
-        },
         {
           "title": "Srinagar Police crack blind murder case within 6 hours",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcDhCVExHb0Jsc1NUUjhYSXZLeGZJcmJmS0hWejROa1BQdEZ5WVhiN2JwdGVkcUlEckp6MTZVWGhHeFo5X2pPZGE4VEh6cWZHbkloaHpDNlA5aExWUmg5M0dQaXp1Vi1uRUJpWml1eXpGNTU2bDNtbVRHR1NYVDZSdTNWR3VnRElJZTFrdERPQW5oTXVFbVJqRzZVaXVPaFRGb0JsaTdSNHRHR29WVXZoMGh1RTBYb0hRYmFkbU5n0gHDAUFVX3lxTE15dzYyQV9NemxIaGRKQzM5WUZIQ3QzbnFPR3g3UkhvVG9lb25sYjFVZzBDa1pOV284dEJvWC1YN0d2X3VNeXM0dnhzQlVVNG56U0JCQktmbUdPN0hkOW9HTVNZR3ZWeFhDa3ZuOV9HS1oxeUREb3hmMkJlNVcxNXA0WjgzZkxHY3hlRmFtWVNfTHdKaXpMR2xmU1pUeFlPQ2NwLWtwY0VxMENEMzJnZ1Zud0wyMXBlckFKLTNjRGY5LWhKWQ?oc=5",
@@ -398,102 +366,108 @@
           "source": "Greater Kashmir"
         },
         {
-          "title": "Eminent Kashmiri Oncologist Dr Asim Rizvi Passes Away After Suspected Cardiac Arrest",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLURiYldMbnpEQWV0dnpLcnlJa003N3RuSVExbnNTZG4yc21EZUlVRFdqYlEyMjU4dXhZYkE5bEJodHZtSHJQOFRvcU52bTZqMFkzZWlhU3ZWVDdpMGZFRTItQ3pBRjMyMnlkLXcxV09MdEJramZWcEs5Z1kzQlFRWTVoNHJlTGxaVGlIeGc2b2lFRm1ONFo4bERjTDFNbEVBVldFZG9vUnoteS1TOS1XQ0ZhLVZGUkHSAbsBQVVfeXFMTUd1ZHJvalVzNjBNczdDTGJtX0x1U3RCdzA3M0lSVGxmb19KbWEwYjJhdHFTaVk4cG5hSTdQQW5fdERlaTktdzNSN1EtTVVzWXBPcFJUTEI0QU13QTRRWk9VX2FDbTczeElVNklVZTNUZk1wYklUd3k4NHJRTVlSVzFZSWZvelpMZGZMdDZGbFIwRk9MRHpzUWVpQmxBZ0pSdGZUR0ZtTlZPRDZ1cXZNdUhJNVRLOHFDVC1Daw?oc=5",
-          "date": "2026-05-20T07:00:00.000Z",
-          "source": "Daily Excelsior"
+          "title": "Srinagar: Blind murder case cracked in 6 hours",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY1hYQmp4ZE5hM3daRVJoWVZhNm1fa2wwQ0RMZHhzWktCazhBc0pOUS1YV3drU3hib0dEMTZGRzFhcnFXZWVrc01uMlVwU0c4MzN5QzFNOHZnWlFzclR0LUlHSHR3MzN2RWJVWEZrdkUyQmhpei1aZzBVcGQ4a3BIZlFSdw?oc=5",
+          "date": "2026-08-01T07:00:00.000Z",
+          "source": "Brighter Kashmir"
+        },
+        {
+          "title": "Jammu Kashmir Police Crack Murder Case In Six Hours, Mother-Son Duo Arrested",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd2RLc25Id0k1N29SVkZXa0NuX2lLbGJ5SWNlTm1aODNrWVl3ZFRKVWs0VjE3TkNiVmlFM1duaDBibUU1SHRYNHdIRDZEa2M4NlQxN1dsVlBUcXpmeHhRNGJvanhkZ0xQaXNacmhQMFNOZzZURDlodFNHOGVUTWVXNngyMWNCS0g4bWhUTnJsaUZQaXZnT3FpU3Zsa3ZuUzN6MmowUnVkcEFQbnpTVG9Qd3JHTHNKeUlDTUVtT0ZhQ0twaU1UUHlBUUt3R2pLWnRNQlhHNlB6YznSAd4BQVVfeXFMTmk0U0UxYklXRTZ3NndLdGl1WmNnTmFUb2FDZ09XUXMxT0JtREVTSHJ3R0syOWxGSnozWE5OVDNIcmh5bkl3TU5FNzBsSWI4azNmYTJ6N0pEUEtIUVJYcEJyTXRBSlBxT25tUWg2TTJ5enVaVnpqcVBSdmpBeUVtSFduSlIzU09TRVRocWlaR0FlZ2ZZTElwR2RsUkJpbDMzbDhRUTFtQmZqSmtFZ2JUYzRwSnNsMG52NnFzeHdCcUZfZnF5TVJ2ZmlsQXY4Yi1oQjBLbXJvWVZTRnlLWm9B?oc=5",
+          "date": "2026-08-01T07:00:00.000Z",
+          "source": "ETV Bharat"
         }
       ]
     },
     "10120": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Alamgari Bazar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10121": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Gilli Kadal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10122": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Nowshehra\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10123": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Lal Bazar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Muezzin attacked during azaan in Srinagar; accused arrested",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaHlvWnp5VEtBREJkWVdlamhXcFBGZEp3S1pnNjBFb3J6VUlzSWdJa2ExMXZwZTBhcTZmaC1tWUljRmxQOVM1MUZUNHJOc0tuRDUwY2xET1Nqa2JMRWtDQ3VwbW1QWWVpV3dUdUJaUFdTUUhWUThNcVZYWjNMblhUc1o2SmM1ODk4clhWTGRybEQxdHlWMm9lRFZBenk3MnJkRHfSAacBQVVfeXFMTzdwUTZ5MjVtbVBKYmVCeXJFcEM0clJ0S0U2cV9NQkdKc1ZkLWxlQUpjWTBuVDFXWGMtVkRPWkhHalptQ1JpbU45b251RkhGMHFGSVVxSldHd2hUQ2JzVXY5bm9BU3IzQnhGdzFnejY5SGw3akx3bU9jdVlyeU5EaFlkMHJMYTZ2U242RTBkWUc2Sy05SEhsX0Zmc1NYLUtiQTZkOTBsa1U?oc=5",
+          "date": "2026-11-20T08:00:00.000Z",
+          "source": "Free Press Kashmir"
+        },
+        {
+          "title": "Muezzin Attacked While Calling Azaan At Lal Bazar Mosque, Accused Arrested",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeF8wNlFwOVRhMkVLZ0t4SUFNMGdCZXlsX3BkYzRPazBCblV3ZUZiYm50d3I1eEhTaTFUMGI4ZlMydHRZamV6eGVmclpWUDFDVHZINGNvdXFXZnBXckI1SWpSWk5uZlU3VnByaXZyR3hlNHZMUG5MRGwzTXB0a0ZDbkxGM0dsN2RpT1E4dGpaT19CeVVfR0JYMF9xS0NVdDA3MjZDbklCWlQ?oc=5",
+          "date": "2026-11-20T08:00:00.000Z",
+          "source": "Kashmir Patriot"
+        },
         {
           "title": "Wanted fraudster with 11 cases arrested by EOW Kashmir, sent to Central Jail Srinagar",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYV9fU2taU25LbWZ3a3k1LVp1ZUdQV2duVEtpTGtqQnVnZDRjN1laUjZDY3FjWFNJWGo1V3llTUs4WHkyY2U5Tk9pWTZ0WnVLV3NmVHp3d0RHNUNfMXV4ODB1Z0NyYU1YcWNQTGtBb04ydjdnaDl1WWl5RnhpQUk3QzF3bnkwSWI2RnZJM1pIUnFZaDN6b2RGNXpYbWRCSkxKYWpGaTFaLWYxUWNpTXNZOVA3ZE1DWHlFRm9rOGpKaWFRUkJKMW9JLWNsWUPSAdIBQVVfeXFMUDFJeW4zeUFGRmxLR1BYNklnb1dqa0pvVjJCdUhtaEFCWnlhSk5SX2ktZ04zQ1p0OTI0NW1taF9rd2t6R1lTQURXNjBUZzd4Rl8xQXoxYU9MaWx3MGZPUVZJLV95c1NNVUhjQmxBTVhiZ29hd0w1Q2tzRlB4eHo2QTNKRGo0bjQtSVc0c19uUHRPSEtfVUpBTnptQWJRQzZnS2NfSm0xUHRuc3JXTjJCeGJVbUVjcXdqeml5MUFsSGliSDVtblZCSnNidGVqdUU5UmRB?oc=5",
           "date": "2026-07-13T07:00:00.000Z",
           "source": "Greater Kashmir"
-        },
-        {
-          "title": "Yasin Malik faces trial in Sarla Bhat rape-murder case 35 years after brutal crime instilled fear in Kashmiri Pandits",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSHEtTVU2UEMwc0FhTnh4bVI2ZFZOYUxWMm0xalNkNjJkNFk3cE95NGhCakZTdkpYenJpRmdjNGh2X1FrczdEYzZhNEo5bElSTjlGdnV1YUc4SUY5VjUyLVNXY2ZuTlAwQTJaRUZvTUpKQmVpWjBLSFBSZjBKdW5YU3ZGbGtQTW9VYks1V2pVejJIbHFKQ3pXRnRzM2hfWDIxdE1CSTY3SnBpbHZRcmVBVUNIb0lSVlZveFJVb2dkMzRHeDFzTThWMHpwSU5nZUNEUWdvQ01uTmZxQklXUkRNdTdlUlJZMG5DNWlwVUVnOTdFVURweWNyVVEwSnA1bE1HRHp3UXJwaGlDT21EamxMSNIBlgJBVV95cUxNVThuMnE1N1FKc3B0ZWdxMExGOFM5T3ZfN2VrVDBuSWpLMFNqT05CcW4zQThsYnhxMFI4a0kyWGFTZnVFOUR1azBPY0E4eV8xRndoNlFiZlVZSGpKaU9vUUZoVlkwaS1oWXNWWjk5ZVdQdUEtb3NTeklaZnJIOF8yZU5VNW5Kd2FtOXdSX29ydnJpVTAwU1JKRVpmTTlld2RrNzIzSGhCQ0ZjNDZHWDJoLUliNWtLTU9ZbjRiTl9JSlZfaTlOU0laYVNSZXlFRnJoN2hkanJ3UHM5ZUlkZW5PMTBxS3JuUUxNazVxRGZEVFVfMjJTWDlZbEZ3VUFSQzhqODVNcFkxYWNQUk9QbTVnMUdXWk1qQQ?oc=5",
-          "date": "2026-06-29T07:00:00.000Z",
-          "source": "WION"
-        },
-        {
-          "title": "NIA raids banned Darul Uloom, Sirajul Uloom in J&K; ex-Jamaat chief's house also under scanner",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPYmd3RHo3SDl4UE1yT1FLeEp1aEswaS1HRkJ6YmU3MDRRWnlWME9pTTM0Z2NNZkw0ZEV2SFFmdEFEbndqNkdfeWY4LWJIRVRsNkJFTkJCQmNJeXk3QmFUREowcEJCSU1SRWJyaFppWjVpSnhGaVQ0MlBiaGRZa28xWkIzenRhei01WjhlR1hHT281em16OGY2Vl85VHBfUXZFVGNFQVJoTGtpdG5kclpkejR5YTNnSUpFVDhETms0UVV6WUFobGJLQTRzZmxwX01Id2M0X1IzV0vSAeYBQVVfeXFMTm1OMjRDVGYzcE93WVJNaDUyMXRnZ1JwWk8wdVl1eDR1bE9LRHVzRGRLcFJPU1JYXzU0WDNfZFpsY0hnT0NhbFFmZEtiRHRFQm9aVGhaUHIxRW1zaElleFBCSlQ3Mkl2dXBZNkFhSjk2LTZId09nSzMyU3llU1lYUkFDUzBLY0J4SlRidEhwajZMLUFWRTFiWUpyaURmMDVFbXJhYWpEczYwZVhYN0xmRFBmTHZRWmZzSm1hdWNBREJMWUxIdlUzalI3SGJodjZKeVBHMi03alFJMDZXY3pCcHNtM3FBSHc?oc=5",
-          "date": "2026-05-25T07:00:00.000Z",
-          "source": "The New Indian Express"
-        },
-        {
-          "title": "Srinagar Police bust two terror modules, arrest five OGWs including doctor",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2JROElUeksyWDBrbEV5Y0hWZklLV3VRbl9KNEtGdk90d0w1c1hlVVNLN0VweUtjX0VpQ2RvYXpnaElBSS1IMTM1Y2sxc1ZmckViTDFzVG1YZ3NneEpzN2xDY2tqeUFOZGNzQld0MUY0UkFyUEZrM2lPenN5MHdEdU04ZWNCZ0huS3ZOd09VQktyTGtxeGFjcnJsYkpFdnZuR1dxZS1ZUENJMjFiWXFoZWxtMjFzQnA3RmNLUDA1NNIBxAFBVV95cUxPUG4ySTd5enZIbk1UMy1qMVp2RzFKdjJjeFBtR1BkQ2lxY1l2Z1psZFRXRHVxQlpWcVRUOXdvYkJYZ0NpMjE1VDhNLUo3Q2s5MHRFb1VPeEhlNEtXcC1oMTNJa2d6UlJEdTFEdlkxbTNITWNKRnFRUzdSQkp5WUplZTZBdjBpWVBHRC1YVno4Mk9zbEU0Y01VbFBzUEhxWHA3d3liYjk0Um1nb25zOEs5V3RYNjVHdlJrWXhYWWZ4TF9PMXg4?oc=5",
-          "date": "2026-04-29T07:00:00.000Z",
-          "source": "WION"
         }
       ]
     },
     "10124": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Botshah\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10125": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Umer Colony\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10126": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Jogi Lanker\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10127": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Kathi Darwaja\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10128": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Lakut Dal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10129": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Boud Dal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10130": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Hazaratbal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10131": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Soura\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Srinagar Police attach assets worth over Rs 13.43 crore in drug trafficking crackdown",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFJmeHU4R3B3YUF5SEJJVHNSSDhZLWJZRU42X3RQN3hVZzlTbmlNTXJLZEFIaWcxS1Jkd2Q4VVRJZW5ZekZGZ3RrUHNYN2ZIR2ZpWDRBcjlFQmw3YlJ0d2txcmRYSlExemQtbm8ySGFXM0t1c0tLOUVNSy1OMkJzelBXdGdiMjdrOFRBWHExa1l3amdFVEpuWGwzR2lEZF9wUDJrdEtEc1pUcHBNNDlIemVR?oc=5",
-          "date": "2026-10-15T09:09:52.000Z",
-          "source": "KashmirPEN"
+          "title": "Srinagar Police Arrest Three Drug Peddlers with Heroin and Ganja",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFa3k2NXpZWEItcEZyeFkyLVMzQy1rZE43TmQzS2dLWTlaRjhqYXBlTTl3SnozN2dyNnlnMndfdldHV0tLUVB0MTlUdnh5ZVlJVlRuUXpFN3pQdGJ3UEE?oc=5",
+          "date": "2026-11-26T01:02:19.000Z",
+          "source": "AIMA Media"
+        },
+        {
+          "title": "Srinagar Police Arrest Three Drug Peddlers, Recover Ganja and Heroin",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaF9ObHpMVVpWRmZ1QkdvcndqaTZDNk1Uc0xOZW5UbUR0bFNMbmFKMVRuQTVLUGthYndLSjNqOTBJTm1oMjk5dmlPVFFralIydXJhRkUyOWhwUS04R1JNNjlhVVNsZ1laS0pYZnB1LTg5ZE5pWUJoMlloZ1dKN0ZxNUpfWVZFLVlvZlRGYV9JRzFTS0FuUlZPTTBDLVl4Mlh3X0FpTg?oc=5",
+          "date": "2026-11-25T12:26:58.000Z",
+          "source": "The Kashmir Monitor"
         },
         {
           "title": "Srinagar Police Bust Organised Drug Network, Arrests 8; Recovers Drugs, Cash, Gold Worth Crores",
@@ -502,96 +476,91 @@
           "source": "IBTimes India"
         },
         {
-          "title": "Two Accused Arrested After Escaping Srinagar Central Jail",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTGNPVmM3bXlfRDgxZi1BY2doWTQ4THR0LXpnZ29peUFjbzJiRXQtVjBpWTRndEo0cktOY202c0hhdzN3RHRvVy1iSl9zT09aa0VVYWphOWxRTnBJTFRJbHB1dTZLQUo5eWs0NUgyejhRbmh5ZWhVdzVnSm8tWUNvTXlqZmgyYnUwZVRJVzBnejdSUW8?oc=5",
-          "date": "2026-08-26T07:00:00.000Z",
-          "source": "Kashmir Life"
-        },
-        {
-          "title": "POCSO Cases: Two Undertrials Flee Central Jail Srinagar, Police Launch Hunt",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEhQclZQTC12NzJMUzduUFpITnRGNHowMDhHSU5NYXI1c0VEMG1BS3p5ZHVfbGlJem5DbUZhU3lJbTgyaVVWWXVWVHVidDlYZXVNczRXZFRtb1l3V0RYV3poVXNRb3hjUWpVVlJ2WU5QMkRuLTlSamRDQTVOZzUwVjRtbEQyQWJkOGNKYjlrSE5ERjlQOGpJeERadkhRdVIydVVfV2dLZFk?oc=5",
+          "title": "Two undertrials arrested in POCSO cases escape from Srinagar’s central jail, say officials",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHk4OGRtOG54eVZHcXpxc2tIeVBOdDBLSk5Nc2syVUxmLWIxUy1ySWtFTUUyZnFBWkM5QkRiN2thMUlmSTVuZldBSzUzT0hlNWpSTE1wVnUzSXRtMFZSRHFZYW1DV2hKV2JBZ2l1Wm5fMkdhVHB3MGZqN0dIc2JjclgzWnJKRWo2Q1EyUjVTMnA4dXVZN3BOaThIWUU3Q3dnYnYyODRJOFExTTJzWDd0SEI2NTRQQjdRZjVhSHk4R21uRkJSMW1qVy1R0gHPAUFVX3lxTFBJNXNZYU9DcF9vbnZuZUhIMTVpZjhPNUJ4WW4zclZIbW5RcC1jT2RqS3d3S2E0eW5nY0l6VUE2NFl2aXlnX1dOcFpCaTdYNFhHYnBWbkZPNHNLaWRMdUtxSnA4VFFmUVBfQnBXa1hOWUJQU1Q1Y3MxMTFoYktMLURGNERmdE14RG55ZThTbmRhdWpsVTRkQ1c5WDg1RmloSDdRcnFNMmtlSEdYdXRoYk15Slg2eTBNRjRmZjZSNGFpNC1VZW1zcUFKaE9fMUJwUQ?oc=5",
           "date": "2026-08-23T07:00:00.000Z",
-          "source": "Kashmir Life"
+          "source": "Free Press Kashmir"
         }
       ]
     },
     "10132": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Buchpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10133": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Habbak\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10134": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Excluded Area\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12664": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Harwan\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12665": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Brane\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12666": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Mehjoor Nagar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12667": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Natipora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12668": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Pantha Chowk\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Sgr Police crack down on drug traffickers’ assets",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX2NzYWtCSG1WUUlCODI1Y19oblhGZ2ZUWThQRGlfTUxSbnoxQ0MtaGlYd2FfcFNmWVpzdUdqZWk2MGRfWGstWUlkWkE4ZUxQcXZaaXJtZDgtWE1DZFhjQmUxT0pWY1JhQWpUMzFsRTUtRVZBc3VPZURMQmlIV1g2YXJKM1MwT2JnTFNYUEZldzJ6a2labXJ5MlNyUQ?oc=5",
-          "date": "2026-10-15T22:19:37.000Z",
-          "source": "Rising Kashmir"
+          "title": "#FactCheck: False Claim of Ex-CDS Anil Chauhan’s Arrest Linked to Old 2021 Srinagar Police Bus Attack Video",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOckFDWDNmZVlLLWs1aktkWjBYT3lzdnJEbldEWUJaNUZrWGtSQXBobVhkdnlDYmxINTZtMTBiZXRLLXBfNUZlUXJfT1JTZTBpVXJ4cEdmQm40d1Fjak1HR19JeVRFdnZoMm0zQnM0cmh1UGo2czkyeDd1M0lua1BiejFtWUE5S3ZBenpRUnFmZW5zM0J0Y1YzRl90bnpkNE1TRFdVT2hfRjZiMzZwR3RjN1lFblMzM0l0N3UteGY5MGFiM3NjRUdHaEJHZGR0bWpJSldObVYtcVJOb3Y0Tld5OA?oc=5",
+          "date": "2026-09-18T07:00:00.000Z",
+          "source": "CyberPeace Foundation"
         },
         {
-          "title": "Srinagar Police attach assets worth over Rs 13.43 crore in drug trafficking crackdown",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMFJmeHU4R3B3YUF5SEJJVHNSSDhZLWJZRU42X3RQN3hVZzlTbmlNTXJLZEFIaWcxS1Jkd2Q4VVRJZW5ZekZGZ3RrUHNYN2ZIR2ZpWDRBcjlFQmw3YlJ0d2txcmRYSlExemQtbm8ySGFXM0t1c0tLOUVNSy1OMkJzelBXdGdiMjdrOFRBWHExa1l3amdFVEpuWGwzR2lEZF9wUDJrdEtEc1pUcHBNNDlIemVR?oc=5",
-          "date": "2026-10-15T09:09:52.000Z",
-          "source": "KashmirPEN"
+          "title": "Wanted fraudster with 11 cases arrested by EOW Kashmir, sent to Central Jail Srinagar",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYV9fU2taU25LbWZ3a3k1LVp1ZUdQV2duVEtpTGtqQnVnZDRjN1laUjZDY3FjWFNJWGo1V3llTUs4WHkyY2U5Tk9pWTZ0WnVLV3NmVHp3d0RHNUNfMXV4ODB1Z0NyYU1YcWNQTGtBb04ydjdnaDl1WWl5RnhpQUk3QzF3bnkwSWI2RnZJM1pIUnFZaDN6b2RGNXpYbWRCSkxKYWpGaTFaLWYxUWNpTXNZOVA3ZE1DWHlFRm9rOGpKaWFRUkJKMW9JLWNsWUPSAdIBQVVfeXFMUDFJeW4zeUFGRmxLR1BYNklnb1dqa0pvVjJCdUhtaEFCWnlhSk5SX2ktZ04zQ1p0OTI0NW1taF9rd2t6R1lTQURXNjBUZzd4Rl8xQXoxYU9MaWx3MGZPUVZJLV95c1NNVUhjQmxBTVhiZ29hd0w1Q2tzRlB4eHo2QTNKRGo0bjQtSVc0c19uUHRPSEtfVUpBTnptQWJRQzZnS2NfSm0xUHRuc3JXTjJCeGJVbUVjcXdqeml5MUFsSGliSDVtblZCSnNidGVqdUU5UmRB?oc=5",
+          "date": "2026-07-13T07:00:00.000Z",
+          "source": "Greater Kashmir"
         },
         {
-          "title": "War against narco-terrorism: Srinagar Police attach properties of drug traffickers in major crackdown",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzBsaGU0YXJMU0xlcU5STF9tMV9rNzdtWUpOMHBPNE95UWQ2cGI3UGF3YmZMalNBSExiTmpDVzhVenNvcFJhMVl4UklPcmRBQVo1SnByN1N4cUpKX0tBbVRFY19yTjQ5Wml2RkxzbHgxdHR6UmRGRU1aOF9RcG52OUdPZ1RVdVdEd2w5c1lhSlVpSTI2N0N1dUwxS1JIcW95blJuTTFwYXVyOVYwcGFOOHFDdHQwaDRuSS1xQjNUYXVIbUZLNGc?oc=5",
-          "date": "2026-10-15T07:00:00.000Z",
-          "source": "IBTimes India"
-        },
-        {
-          "title": "18 Bangladesh Nationals Arrested in Guwahati",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmROVVR1OVdkam1RbXZFb3BGYmc0OXJpRTA4N3NJdjNWZVA2S3EzXzZiVnFvY2Z3T0VlaUhuemwxZ1V6VmpFbTdRd3RqUm5pY0s5M0txbFFnZm80ZkNtY00taEZMd3NQclVpTXJjQS1ScDR1SW9uaE9sTm9HbjNRS3V0aUZZNV9sZ0hvVVRHbFBwQQ?oc=5",
-          "date": "2026-10-07T14:55:53.000Z",
-          "source": "Hindusthan Samachar English"
+          "title": "Man Accused in 11 Fraud Cases Arrested by EOW Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLW12VjdzU0otRDRtR19mOVkxZnczMzROMmNzY3k1OWRqYllGWG14Z0dKb1Jrem1sdFdiZF9nUVlrT3p1YlJEUzNIRTdIWExDM2FKUVBCbkhyOGJmWTUzQXlmM0kxR281LTFvSV85OTZzNmZUTzJfTmEwdmpoMTM4RnFySFo1SnUxR3FRRExB?oc=5",
+          "date": "2026-07-13T07:00:00.000Z",
+          "source": "Kashmir Life"
         }
       ]
     },
     "12669": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Budshah Mohalla\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12670": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Rawalpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Srinagar Police holds debate on drug abuse at Rawalpora",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUJpVU5uU0RiOE8wWk9rM0NSVFlpLXJ2bm53UUtnVnRZeDN0cVg5Wm9wX1F3RnRpNUoxcmxfM0t4RWdoUjBVS1Z4SVd4dlR3UzRYNk84SUdzX1RhTzQyUU52NUFRTHhxM25nOFhrQUhHVVhvMXVHV3NBdjFUM2dOQXlqeXZMRWZFaDBCR1doNG84cnM?oc=5",
+          "date": "2026-11-28T13:12:35.000Z",
+          "source": "Kashmir News Service"
+        }
+      ]
     },
     "12671": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Baghat\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -603,64 +572,57 @@
       ]
     },
     "12672": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Hyderpora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Srinagar Police attaches drug peddlers properties worth Rs 1.35 cr",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlcyb0E3MnNBSUdNUmlvMWNOWFpJUlItR3dzRmRYM2l6aGF5MmxSN1JuaXA1UlJfbG0xcm51SFRFSFZWTlBpbDU2c2FHc2Nfd2dXb04xLVFrel9RbnpfbXZPNUpSY2EyYUZ1NjdkelB0M1JOZkZNV0ozX01mMDUtWTdHNnpYTDNzRkptMDRLTHFEbHhaM2Q1WkxEY3E2M2JoREE?oc=5",
-          "date": "2026-07-25T07:00:00.000Z",
-          "source": "Kashmir News Service"
+          "title": "5 gamblers arrested in Shopian, Stake Money & Playing Cards seized: Police",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbHZQN0U0M1VVc1M4aXV5YWxaM1hLNWlmZUEyN1pkUWZ1N2p1eURDQUcySUZQNHhjTnI3c1FuNm9lTnpQNlE3M0NLTlY3M2VEMUl5TGhQZ19hMlE5OGRHT1lSLWF4LTc0S25IWTFEaEhDMF9NM3A2VWFZSkJBUXZXSG1wbkRGX01LWGFKQkx0LXpaRFk3N0xScU41RVhCMEhHT0w0VGRFYnQtVlFSakgyeU1R?oc=5",
+          "date": "2026-06-28T07:00:00.000Z",
+          "source": "The Kashmir Horizon"
         }
       ]
     },
     "12673": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Humhama\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Fake land deal busted: Crime Branch raids in Srinagar, Budgam in multi-lakh Narkara fraud case",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPa1BtVFRVcTdqdzFDTUl4ZTQ2RU1TWGF4M3NMcGlodHdJeVJvZ2RrZ3JJZUpyemd2b25ldlhGZ2ZCMjBJVnlaeWVGaHlQWmZfMW1fSVotWkI1Wl9VZE1STGs5U05uTEZQMElEX3hlZ0l2MXVybEtpeGVFMkNKMlRHUHBwdXBMRFU4eWM0T1d0a1VQMzg4UUtmczRXMVRWbFNJTEdWdkNVeUVTQkhPUFVFOS03VmZFR3V0T1ZrSDFmSGdRSmRWak4w?oc=5",
-          "date": "2026-05-14T07:00:00.000Z",
-          "source": "Kashmir News Service"
-        },
-        {
-          "title": "Crime Branch conducts raids in Srinagar, Budgam in land fraud case",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalFiVDc2NW9IeEZTRmVid1E3R0g2WGszX1dUR19vT09tNzNwMmtOTWtmT2VWTHpEQ3k1c3ZPaEJHbk9LOEtrZi15NXJib1hWZ2NrSl94WlVWM3JWOW05NWJ6Rm8xTU9fZFYzNTBPYURyZHJJRkMzelEySDljOE9hdHhDdndwSVZZY2t6aXVQYjluSlBWNnUzX09zSU15MGdEN2FOS0Job1g3bG94b2lMZkFuSDLSAboBQVVfeXFMT1h0NnotbW43TlpKR0JpaFdRdGQxOGJsZVUxUFRmLWQ3RUk3NUZPSDVlSTVBdXRjeGpGZXdfS2dwdFQ0aDc2VDZnbHJsMlM2SjJST1VTX3VsZUxKSlRodGRrVEh1bzJXUUZaa3VwbzdxeDJaNE1oNjU1Z0Jlb2NrREo2d21NZ1ZDVnJqRFI0dDhQZFBBNXdaTGxrVng4YkRGN1ItZ0hVVUhYN1ZRaUdFTWdvQUVLN2wtcjFR?oc=5",
-          "date": "2026-05-14T07:00:00.000Z",
-          "source": "Greater Kashmir"
-        },
-        {
-          "title": "Crime Branch SCW Conducts Searches in Srinagar–Budgam Land Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOWEwNmhocV9sbnVTS0cyTzVyMnB5WVNpMWNHSnl5RDgzY3F3bWJ3THV1blQ3c3JkOVN2di1IdjJoZE01ZmNvem5MTFV0YnM2YnRpbVJZVGlhU1pPNmZRVHlxN29UdU9CQjdiUU5sRzAzWHRGYkRTY2NFa0NONlRkRC04QzJQRmUtY25jQjU1VmFJZmoyTnpQVjdnWlotUnBKbFB3?oc=5",
-          "date": "2026-05-14T07:00:00.000Z",
-          "source": "Kashmir Life"
-        }
-      ]
+      "items": []
     },
     "12674": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Hmdaniya Colony\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12675": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Bemina West\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12676": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Nundreshi Colony\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12677": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Zainakote\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Cops Raid 6 Locations In Kashmir In Online Terror Recruitment Case",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdExJS0VVcFJvc3FZQWU4LVdBaGd0RHBmR1MtcFdseUVaUDFtR211alNQWXQ0Y2FrMEkyQXFXSWNrRFZsYlR4Y3Q1YVU5QnBQYkdyM3JsOGF4cWthS2ExaDNEQjREaW12dlFTbkN2Q1lZSXNNREVFelB2LTVpaVNRNzVLTjZWZG9TNGdnc1lhc0VOU0JSbm1XOExRSUo2WVIwLWlic0pUYUo1WW_SAbMBQVVfeXFMTWRtS3hmay16VlVLZmNvWGYtSDg2RGZPTG5ad3J5Z0RrQmQwQ0J4b0VpTDk0aENaN2w5cXF1YzBtWUhpdHEzaEZZaEZ1eWZnTlRCZ0k4SEE1MVRfZUx0eDJEaU04X3RnZnBieFFkLXFhUExyRmdqZVl4bURiSlloTVhqa2hldzVMRHA1YktHRkRDYlM1MjA1UmpJM0FBdHY0VldMYmpuVGZVQ2xLeWxzZGFCbFE?oc=5",
+          "date": "2026-11-06T08:00:00.000Z",
+          "source": "NDTV"
+        },
+        {
+          "title": "CRPF ASI Dies Of Cardiac Arrest In Srinagar",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnpheGJkTmFHMXZCaWh5RmlFYVpTWlRPckFkUEFYSk5YSGNtZGlTdVZka0NJTXEwUVlMWEJQbkRqZHpTa1lmMTZaYmFGb3UxMWlaM2tLTUQ4dlJRcHBiaWlHUEtXZzlEY2JIRVNFVTJnQS03dWhJQU53ZVh5ZTBfdjhSOHFGcDJzMnFzTDJ3?oc=5",
+          "date": "2026-10-30T07:00:00.000Z",
+          "source": "The Kashmir Horizon"
+        },
+        {
           "title": "CRPF Constable Found Dead With Bullet Injury At HMT Srinagar; Suicide Suspected",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTdLajdjRXBUM0Zpd1FPZVRxQ0FaS2ZTM3ZodXNUcUppcmRlazBTN010eEhpY3BvSjA0NndkNUdUUUhVd0FxdlZXTVNqTGVob1JaZE1naDFOaEpGYkpRdWtxdHBVbE9SamFsWVdWV0xFTXVzZE1iZGNaNjMzMGV0ZmlkOHFWcFhmV2F2bjJXLWJTR0t2QVFrb0hZREIteUlwRFhEUEtPQXA3a0Z4VFlGQkJuRnRteEYzb05KYQ?oc=5",
-          "date": "2026-10-24T13:51:28.000Z",
+          "date": "2026-10-24T07:00:00.000Z",
           "source": "The Kashmir Horizon"
         },
         {
@@ -672,38 +634,19 @@
       ]
     },
     "12678": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Lawaypora\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "EOW Kashmir arrests wanted fraudster facing 11 cases",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcUxPeXBFUFY0eEFOcU1sZHl0Z0N2djREQWE2MFZfV1ZnRkVxYUZPbl9QSUZnbHVFcGhHcFItYkRqVGV1UGU1TzVkcWZ1VXRfeDYxZkNXUU1raGpkX2ZQbk1EampNM3pHYy1kNl9aM3kyRHh1UEtLOHluSko0b2xzSFNBMFlDdw?oc=5",
-          "date": "2026-07-13T09:53:49.000Z",
-          "source": "The Global Kashmir"
-        },
-        {
-          "title": "Police nab 4 drug peddlers in north Kashmir, contraband substance recovered",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzRPbDhydE5wcHFBRHpxdkp4VW05LWlxWTVRelR6a0FHZ0dGcUFNQlJzejdZVl9KMDRaZDVodkE0cTNyWEJxTzdNYW55bUJFR0JWQndOY0N4bFhuejNuRE0tWTZsN2FNLWRYVklZUkJUQmdiVlVCRHVkR3JJVVlXM0o1aFlvOXVTMm02OGJ2R3lrazBpcWdYQjd1VTZkbEY2US1SX0VmZjRBLVQxbmt1cHM2T3lURmdlNGhMaUctdlTSAcYBQVVfeXFMT2NKUFRpOE9fSGw1cDVjaVhvUWthdEV2bmRxRzRJMk1QS01YVXNrS0IybGt0Yms4OXRBeXhWTHRRNHFjUlNFckcxVDlLMVFXYldvd0h1T1Vla2JEMTNWYjJ5VWlIWGpGRkVCVGg4YjF4MlM1WVBRZTF3bEZubFNNT3h3c21VaEtRN3prYzRjX0lBSmVkaU9vMmYwUEp4MTBydGdUeHJjSXNzZThIWWNjM21NcGZocjY1NzJpSlZYeDFmTFNiREV3?oc=5",
-          "date": "2026-05-04T07:00:00.000Z",
-          "source": "Greater Kashmir"
-        }
-      ]
+      "items": []
     },
     "12679": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Taibal\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12680": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Ahmad Nagar\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Assets worth over Rs 6.22 crore attached in six NDPS cases : Srinagar Police",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkRmM2FBd2tCQ2ZRQktFaW1SY0R6Q3J0OEo3dEREZ2JEc2laR1hlc1FwSkVOTGppNEdTbm8zdE95WEMxdGdKMnk3UmlsMG5vTzI2czdudVRucTFERjlpYUdlM0RwNXgtTFpRdUdhN1pjZXo0U2hrd21VVmUwWVE3dWRwMGlWVWxvOGZja3RuVmJfbEdCcFBsb1I4NmtpMzBTX280?oc=5",
-          "date": "2026-09-10T11:41:15.000Z",
-          "source": "KashmirPEN"
-        },
         {
           "title": "Srinagar Police Attaches Drug-Linked Properties Worth Over Rs 6.22 Crore In 6 NDPS Cases",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlppN0VZZHB4Zmd6NjNmb0w1c0VuMkFYUzdScWhVd0F2TkFTQkZ3T01VU0FuU0drb0MxWDJXTDRVZmpZTTkxVFNSMWU0TG5udmRuWHFhTVlIRm9xWmE0Uktxd2tiRjJZQjIwakttQmxGWlRsYzJOTnJfSlVSMm13Z3lYSUhOVlpMSmc5MHVsVTNDNGZlRjIzRExMQV9WN3owaTlZV2JmY0M1U2paMzFJWGFMZG1oRGZLNURTVw?oc=5",
@@ -713,19 +656,25 @@
       ]
     },
     "12681": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Zakura\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Terror conspiracy case: Special NIA court issues arrest warrant against Lashkar terrorist | Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOMHZnX0ZsUl9uWWF6NnRFVWVaby01c2xWM1pTMXlfMWhlOVhlM2t1MVFBVHJTemRVZHQyOGo4a3hkMHhiQ012NVVJTmhYbndDRzl6dEJuWUM1REJMRXZlM1JUZUNRNVVidFhGNWpVRnhDbzhLYkprczFDVHB0SFJGUW9Mdm5Sa3Bnd3Y1bi1wTUVfcWxQbzZCaUpMSlJSeWZma0N5aTdXQnE0VEVZeTFsZm1Ub2hOYm40ZnJ0Slk3MXVOYTFJMmJPRTlhWWhkeXRYcXpUQ0dkVDFkSGxPVVl3dHh1bkFrMFBEaU1LZnJLYW1sNGtkaFHSAfsBQVVfeXFMTUF4a0thRUpVSERVa2JrakpQVXZBUkhYVGVsSDZHakRrUEgzSFE0SEpzZmpwTVBVNm9zbkJQV1JYTk1YSWhEUkQ1NEtsZko3bnVoTDcxZHdSbERUSlFwWHgtaVFTQmpGTEQzNGdBLXV5bHdqWEZjS09WNHBqV1BtNXV3ZWk3SmVodEg0STRUekthUGFqSHZNVU02VFBWNnJuaEFQRXRrcHBfejhaUEJ3UFktUzkyaUZLUUdkWGhfNnVQSXBkWlNBc2tlZXp5bGhOM0YzNXR6b3lMQlpYS2lXZl9ZX2t3QkNTNW4xeGg5T1hBWF9ycU9YNnlLaUU?oc=5",
-          "date": "2026-08-19T07:00:00.000Z",
-          "source": "Hindustan Times"
+          "title": "DGP orders major police reshuffle across J&K, 136 DSPs transferred",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOU2JULUlQMWNlaVgtUDhqSFZ2ZEVxdXY3elZGWWdjeU5nWkptN3ZzUmI3aHNjNDJPVERnRTNfTmdBbXlrNE9DZ3ZZZDJpcHdvcm9TNDdCLXpwaDdDSzdjU2RTc29HWVduMUlEb0JlNkFhS01oeWxtQXJKcWJhdjQzc2hvNUo2cWtLSlUzRHVQemxxaGFZRDVQTERkSFczd1RVdW01N19zWWkwaUJoWXMzQk9MTTYtLTVoVVZyaE9fMkh5T1hz?oc=5",
+          "date": "2026-11-12T08:00:00.000Z",
+          "source": "Kashmir News Observer"
+        },
+        {
+          "title": "Massive fire engulfs textile manufacturing unit in Srinagar",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdTE4Um9XQjdfcC1PUGV2Mk80M0VUZjBKQ3QwcWd6OElUdGQ5YkxUZkdqdXBJQWgySXM2QkY5Ymg3SHFZR0ZIMjlxTnptSXVEYmRCV2t0WUI0V0l5UC1pLWNqYWItOW9LRl84Ti1vYmNHdTA3WDJQQlhoVTZmSVUxNk9NZHVqLUtfSHQwdlE0b3NtSlZQaUFfT08tcFd2LXVSWHZPdzZnM3dUOE1jbmpwUHFiQnhBcDZWd2NCdDJybVN1Q2JmZ2F6ZmhXTjJzQnBC0gHWAUFVX3lxTE1UazZRaGIyemhsa1ZCTTM0UTdEclljdmtzZlRLaUF3d3JIcTI5c1Z5dUFSeFpHVk9kcWFqSlZ4X1BZWHVzbEw3d1YtRC03RVhOdEtIQ29mZjI3V3ZVQlVpLVB0T1kxWDgzdUV2OWxDR0E3Qm9zdDQxdVNNWWxlbGVGcUVHU1g0emxlS3VYVW1iS0ZrUzZVZkFsR0YxejMwSDVpN1JjRUJmRWV1aUM3ZmR2eWRLZV91QW1mVkVNWU4wZ3VKeHhEZU9qdlRMdFBRU0JvUTd6UUE?oc=5",
+          "date": "2026-07-09T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "12682": {
-      "cachedAt": "2026-10-25T09:37:45.172Z",
+      "cachedAt": "2026-11-29T13:40:53.364Z",
       "query": "\"Chatterhama\" Srinagar (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

@@ -1,83 +1,69 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-10-25T09:23:16.794Z",
+  "scrapedAt": "2026-11-29T13:25:57.494Z",
   "wards": {
     "1": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Fort Kochi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Kochi synagogue fire: Who is the accused, probe into 'extremist links' and history of over 800-year-old structure",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd0tyaVE5QjE1ckJ5U0lqZzBxRG9jMU51M1ltakxySHdMSThVOUZMNWVuQmpJYkFFdVBvbFBoU1kxS2xNc0lHdVpQMkpXcERsa3d4dXQwSURLa0VYTU1aUXFnZFEzN1JEeWlnMHBuT1pMa2JmYVhXS0owcHoyUTZrbFktSVdkeHQ3S2x5NHNMU2FHVHVIU05CT0VReElPTUFFc0RQUy1DN0tlY3ZvY2NfWWhBYzZxenI1enFzWkM1dG5PWHlCYk5iTXpwUk9IbXV5RkhoOVNn0gHcAUFVX3lxTE9MaXVjY1lvM0ZBc2o4cDBvMU96X3VvRkRHX1l3eHRZUkNla21sU05welA1OFVVQUtQZ1lHcmt5dTBjVHFwV3NIU05peW1CLWRYMndESE1OQzlOTzdlZ3NzR040QmVrTmFiZDAwWEJkZ2JWci1pX1M4emxnZlZoZjhKeWtzMnpqVzhtTEZZT0RyTlR6bDZUalQxaDlYY3I1N21kR2xmdGp6ZkVUWVJGblJGckgtWWZUeklQdFFKZWF5dU1ROERpclBvMFdGNDhTeDJkUC0yV0xUZmp3bDA?oc=5",
-          "date": "2026-10-15T07:00:00.000Z",
-          "source": "The Hindu"
-        },
-        {
-          "title": "Kochi Police to intensify probe into Koder House fire after terror links suspected in synagogue arson",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSGRkNldlaHVSc0k1RUNVcXJ4WUx0UVA3OUJ0cTJ2VG9FaVVENUwwVEJkcnpEX0VSc2paN2Q2SndLcmx4ZVA0SWFRbG1RV01STFNhMXh3TjRlN2FrWTltVXRsd05VckNZX25xWlc0dF9Kd2ZTNjZsN3hieGF5M0ptMWUxZ19BX2Y5U01VNFpjSGhHXzl6ejE4MVhuYms2NmdLQWM1dnZjc1IxNE5wd1BmVzhFNWdIa2dkR2k5eEtMOGlxdDl4aEFZMTUxSkVNNVNidEF6b2hyX2lBcnlZSXc?oc=5",
-          "date": "2026-10-14T07:00:00.000Z",
+          "title": "29-year-old man arrested for rape attempt on 70-year-old Haritha Karma Sena worker in Kochi",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXBGRmQyNmZEZmpZMmNlYUUtcUhXUlhyVmtZV2hGbkFRZ1liOHhYeFhfcHppX2wtN3VHWE0zSGJEYjRUQk9rbU5DX1RRRFZTUFowV1FlSmpTX1BiWjVwbkNrLXBlRnpxMTNOUzdtWVJlX21fWlJpOFVVYTE5MlozRTVnTE1XeHpTQzdiRDd6MEFUa3JzdFQ1S3lYRG9LNFpCZUZfLXRwMWpndThLN1hwdlpYRElVR1dxYTIxUDd0a1lFa1E0M3hJNHREaGs2WWlweHFmWlJhc0xmSHBsaUEw?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
           "source": "Onmanorama"
         },
         {
-          "title": "Fort Kochi Theft: Man Arrested For Stealing AC Units From Flats! Read Details",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGFrUVg2U3RkZ0ZuRXlPd0t6WEFwZnU1cU5RYmVFYl9mQ0NVbW93NXpNTXdTSUM0YnBJVlVnM0xraXVfakdMTUI4ZmlTX1VoZ1ZCQTkwYUYwQVJPdzY2VGtacVFYaEdkYjZVa0c1RnZoRUhENVZVZzdCU3ZBd01henlndE4yVFVFbnB2eWpqaVZrT3Y1QW5jaFR2dWFOWlJfc2ZFdlE2eGZaeW9xOW4wcmg2X3FTQTlnMFVWMUU3elkxX245aTBDUTlEMk1mY1cxdmJISGt2TdIB3AFBVV95cUxNMXBYMFZ5cE92Wi1JNXZwSGl2ckthQjhQNDR5NU5pMTNYd3NOck5FUWJqYVhySm51d1M4Q1VTWXB3T1J2OHJ5T2lYUi1OaEpjVWxQdEVCYzRuVG9vSVhFMEJ5XzhZVkk3S0JucTBCaHpCb05OODJYX1dMRkN1Y05lRWUzVE41N3hzTnl0UjlXcGhFdjE0OW0zb2tjTjczNWczU09CODBpbjQwckhOVjMyUDRaYkx2eTgyOWdUTlExUmEyTXpURUxwY3g3OGtCSUlBNlRlYVRJOU5nanZZ?oc=5",
-          "date": "2026-10-13T16:25:20.000Z",
-          "source": "Asianet Newsable"
+          "title": "Excise team tries to raid wrong house, creates panic",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPay1mZGlfeE5JUVJVVGhTYkxlY3hxcVdfWEk3dkxMWU5BaUVicU9wU08tT1V6SDBpLUZuQW91NU9Xc0dGeFhzcGlIQW5pS0dqRk1FS19qZ2tIQ25ZSmxxamwyNXZvN3Y2bmRYcXU5RkdLMG9ZV2VOM0ZsZF9IcnhMcE0xTTJmcEJhdUQ1aDZUV1Bpd3pxZFpvNnVwUWpOSWc2STFsb19pOFZ4S0dtdXFQNmxaS01hQ1lyYW5YS0Y0aXN1QdIBxwFBVV95cUxOcjVnaFBUcGU4eWdIeGpUT1dsaTRadzk4UjlEemVRSHdTMEVVOWFEekFkUC1FRVB2VUhSRWgxUlNveFNYb2NXek1nOEdSVjRXSHRMQ2xrM1FSSDZLajVUU1BmZ0Q0bU1fZmwwOUZINVp0VHNOd1g4VGFrZ3FyYVZZdnZMQnhCYjlDdDV3MWR6bWltUy1wTDVfT3lwSEFKbHM2bjBvYVBqNXl6Wm5WQl9mbnQ4THA1TWthZ3dsYXY5SVpLWGRsMmJr?oc=5",
+          "date": "2026-10-29T07:00:00.000Z",
+          "source": "The Times of India"
         },
         {
-          "title": "Operation Parpidam Raid — Local bodies awash with bribe-takers",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa0phVEJZOFdyVnlKc2lqdm1zSlRqZEZVb2otODZYTWNqNU5FVmJrbDhOQ1ltMFZzVmQtMGpfVF90ZmZMd3NUT1hrZlEwOEtleUdNMTBZOEx2ZHFUYWYzalNYck9pX20xSW1nUWt0Z1FuQWw1SWNNVDJxcl84YjBPMl91YTBLSVRLT0UxbzBRTFdFdHhKeUtrN3piOW1xb0J2b29hX1NWSQ?oc=5",
-          "date": "2026-07-24T07:00:00.000Z",
-          "source": "Kerala Kaumudi"
+          "title": "Excise squad raids wrong house in Kochi in pre-dawn operation, terrifies woman",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNGJMa2pxRkUxN2J5RkJkZUMyQURrdEc1SjN1OWZkWUJyd0JkLXZuQVJ0dEY2ZDhuUlNwWDJndWJWeVFERmNJVmZoMWtlLThxbmV5c1NYNFM4YWc0eWFPUzItM3Z1b0JLY3dLYUJ0T1U0eks0T3JOT0dwVGNVMzNJb2FyYXVLdWVTNUEtNmdGWkxlRVhKbGdfN2dQYmZwcDBpRFA0aDFlb0t6WTRhRVBfOV9VTzdXNC1BWUFxZFBacXdUZmxCeXhBOW1zYmg?oc=5",
+          "date": "2026-10-29T07:00:00.000Z",
+          "source": "Onmanorama"
+        },
+        {
+          "title": "Fort Kochi row: Rajeev Chandrasekhar accuses VD Satheesan, CPI(M) of ‘selective secularism’; Influencer’s arrest likely",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSjgtLTdOT01Jd210WmhNcVBiRnpBdzZMNmVrcUxHazA3OEdzRHVXcURaZWtCcnBhcVNKdEp5T0F1Slk4RDFpU283QjdXdWtzaWRZT3Z0blZVdzBnMzRkNWE5OEV6dk1UaWV2Z2xiX2dpTmtzU1BtdDU0ZUZWSmFmRGRSVlRxNk1zRDM1TEVLVWlFU1plX3Z5Y3ZlQTlpNkZGMVl5NGNjcUkzaWpOS3dXcXBFajhjSElyUERnVmpIWDhMeVFlbFRLZ2tFenZpYURyVkM0TURlRTlNeTNYTjI0?oc=5",
+          "date": "2026-10-25T07:00:00.000Z",
+          "source": "The South First"
         }
       ]
     },
     "2": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kalvathi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Fort Kochi Theft: Man Arrested For Stealing AC Units From Flats! Read Details",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOGFrUVg2U3RkZ0ZuRXlPd0t6WEFwZnU1cU5RYmVFYl9mQ0NVbW93NXpNTXdTSUM0YnBJVlVnM0xraXVfakdMTUI4ZmlTX1VoZ1ZCQTkwYUYwQVJPdzY2VGtacVFYaEdkYjZVa0c1RnZoRUhENVZVZzdCU3ZBd01henlndE4yVFVFbnB2eWpqaVZrT3Y1QW5jaFR2dWFOWlJfc2ZFdlE2eGZaeW9xOW4wcmg2X3FTQTlnMFVWMUU3elkxX245aTBDUTlEMk1mY1cxdmJISGt2TdIB3AFBVV95cUxNMXBYMFZ5cE92Wi1JNXZwSGl2ckthQjhQNDR5NU5pMTNYd3NOck5FUWJqYVhySm51d1M4Q1VTWXB3T1J2OHJ5T2lYUi1OaEpjVWxQdEVCYzRuVG9vSVhFMEJ5XzhZVkk3S0JucTBCaHpCb05OODJYX1dMRkN1Y05lRWUzVE41N3hzTnl0UjlXcGhFdjE0OW0zb2tjTjczNWczU09CODBpbjQwckhOVjMyUDRaYkx2eTgyOWdUTlExUmEyTXpURUxwY3g3OGtCSUlBNlRlYVRJOU5nanZZ?oc=5",
-          "date": "2026-10-13T16:25:20.000Z",
-          "source": "Asianet Newsable"
-        }
-      ]
+      "items": []
     },
     "3": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Iraveli\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Karippalam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "5": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Mattanchery\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "6": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kochangadi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "7": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Cheralai\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Derogatory remarks against protests in Delhi: Arrest of T G Mohandas registered, to be produced in court",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOdF9sQTFaUk1oNW1WTVBFY2ttUjdWWVVwNGktWnhqRnNXZDl1bUcta0RFTUNaX0EtOVo3ejc3WHNCYmV0ajZxQjVZRkpfbjhlRGJzS3REb3JsaW01UnRfU3psNTh0RzZlTUdxZnNmalF1a19wQVIybGZ5NEpiMGZsTExGZ0xHczlZeWM5UUJhZl9GWVpFdG90NmFRZk9mM3Uza3JfQjd5aFpRLU1kSjZ4dGZpTHBHRTl5d2U3VENPOXlWVTFpa1NubGxKLUZBUmRPQ3dUYlRtbFY0R19wcmlNMjhlOGE2MGg0?oc=5",
-          "date": "2026-08-10T07:00:00.000Z",
-          "source": "Kerala Kaumudi"
-        }
-      ]
+      "items": []
     },
     "8": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Panayappilly\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -87,7 +73,7 @@
           "source": "The Hindu"
         },
         {
-          "title": "Online food delivery used as cover for liquor sales, Kochi delivery boy arrested",
+          "title": "Kochi delivery boy arrested for alleged liquor sales",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzg1S2I3Mm12NFFvTEppTUZZeThCMFdwNFZ6akxuVVlpaWhqNEJLb0FNRmhNNFg4aXhQWXdoY0daRUxwQ2lZeXFPbE9YRDNjRmxiU25NNGF0LXZIOE5WSWxsS19GMDhKVWpqUXBlektfT3ZDSkZsVjQ5cTQ5ZDVjcWx5aDJMcnlzYWR6Z29WMnVHVVdnZWx0YWJiNThIMm02cnZwWnJxVUfSAa4BQVVfeXFMTk9RT21NM0lzNHJIa2RNQTJfSTFrV2p3dy16dGRONHJiajkxbDZhd3pkT1BSOEV5N3lqQ3RTYnNhZGtUMFFjaWk4M2NRcGRVeDFQaXJtMEs4Nktxb0ctLVh3Zk9ueUhlQ3RxRXh6RS1XaVZGUmVCREhjOEs0a21TWUJxVnljaHVISTV6Q1lrTDhKdEdSQjgxV19VQjFyYVdBWm1BZnVSYnhBcHRrTUtn?oc=5",
           "date": "2026-09-01T07:00:00.000Z",
           "source": "Mathrubhumi English"
@@ -95,7 +81,7 @@
       ]
     },
     "9": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Chakkamadam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -107,189 +93,215 @@
       ]
     },
     "10": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Karuvelippady\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "11": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thoppumpadi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Tharebhagam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "13": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kadebhagam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "14": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thazhuppu\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "15": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Edakochi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "16": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Edakochi South\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "17": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Perumpadappu\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "18": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Konam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "19": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Palluruthy - Kacherippady\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "20": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Nambyapuram\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "21": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Pullardesham\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "22": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Mundamveli\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "23": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Manassery\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "24": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Moolamkuzhi\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "25": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Chullikkal\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "29-year-old man arrested for rape attempt on 70-year-old Haritha Karma Sena worker in Kochi",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXBGRmQyNmZEZmpZMmNlYUUtcUhXUlhyVmtZV2hGbkFRZ1liOHhYeFhfcHppX2wtN3VHWE0zSGJEYjRUQk9rbU5DX1RRRFZTUFowV1FlSmpTX1BiWjVwbkNrLXBlRnpxMTNOUzdtWVJlX21fWlJpOFVVYTE5MlozRTVnTE1XeHpTQzdiRDd6MEFUa3JzdFQ1S3lYRG9LNFpCZUZfLXRwMWpndThLN1hwdlpYRElVR1dxYTIxUDd0a1lFa1E0M3hJNHREaGs2WWlweHFmWlJhc0xmSHBsaUEw?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "source": "Onmanorama"
+        },
+        {
+          "title": "29-yr-old held for sexual assault on Haritha Karma Sena worker in Kochi",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOajZNdUNFLVczYWUtZ00zXzhuNnpqLW52S3FLb013STFKY1ZRWUY5MHI0TDlKd1U3S19LTHBSYUpZQXJVTy03bWNobmN2RzNsSW1wMUNVSHdHcExBdFRPOWEzSzVzUEtxd3ZCM2M2S3QyZ3NCbkZyaGMtSkcxWVIxZ0Fmc056MUdpdTVROHlZTm9YemJqOFlnaVg0MHBVVkM2a3NQY0d2ajVxVEJvRHZrWXoxQUV3WndIZFJmdDVIOWlmRUFrbUdhMjlaRDUwYUdkUXNmX0IwMGE0cnpt0gHiAUFVX3lxTE15cXdiaFhmNmZIQXl2X0JHeGxrTHNRTXNvV25Vb0lzMmM1S0l1QTdZR2NxS003d0FIWjhOWVJsQ1RwVU5XcHZZeld3ZXJ5WXJkOVQ0a1p2QzZwSjNkRHV2TTdWQ2k1TVc1cWhvQkxzWXNBUnlhRlpBZF9Hd0k5U1FyYnBUMFBPNWkyTkpMdGRCeTd4N2phVXcwbFVTbmZ5OXJmQjAwS05oT2ZqVEFqWW1QWlNoRDBxOTVUbGdjLWNQYWttTWpQRTJtZVlobzVrODlRWmlGMXlrQ1lGTURiUlJhS2c?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Kochi Sexual Assault Case: Man Held After CCTV Probe",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGlObFp2bUVTWWwySTVIb0RNeERteGZlZkJLd3ZfeU81WXVEekg3aVN2R045cmVxdXRBSkxmMzRLVUw1ODZUVXJwVmVPR0FIVzdheWw1SnduZ25jakZ0QVpYeWt1Szh3T0JuZFhqa1JaZFp5blJUODR6aUJsbHJMcVJUTk4wdmRKdmJZ?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "source": "urbanacres.in"
+        }
+      ]
     },
     "26": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Nazarath\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "27": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Fort Cochin Veli\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "28": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Amaravathy\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Man Arrested for Murdering Mother in Kochi",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTWdlWUlUUElYQ2FOQXBzSDhCcUFYa1ZLWkQ1UmM5dV82Mk5LUW9LcURQTnlOVFdhN1BNOFV5ZFEyUVN0Tk1aOVN5U3lLMjRlcllYczBwY3VPVF90UjJ6d21iX2d1UWhlcUJPLUZzb0lwanJCR29fU3hKeHp1VWZRSEZIYlRKMF9nTzg2MGFyQURkLUxrbHBsWUFPMzE1MVVDV1N5MnNzTWHSAa4BQVVfeXFMTUxRU0lOckUzdHBtT2xxcHhOVjhkaHhfdWpWb0s1d2d6ZmRjYzliTmVvYVJGME5kUFppdS1kUGZMWGJXbnJmTHQtUjFudFIxLWlTRmZqVEU4aEhUcjVxcVlJMzlGdWthNXdraDdldXFYYnRwVE94WmdZWG5XT0djaWIyXzhlSy0wVUExNjA1OVd6bEV1RmFaYXBKaVNuMG45YS1MMkhSaG5vUllnWmVn?oc=5",
+          "date": "2026-11-01T07:00:00.000Z",
+          "source": "Deccan Chronicle"
+        }
+      ]
     },
     "29": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Wellinton Island South\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "30": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Wellinton Island North\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "31": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Vaduthala West\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "32": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Vaduthala East\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "33": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Elamakkara North\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "34": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Puthukkalavattom\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "35": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ponekkara\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "36": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kunnumpuarm\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "37": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Edappally\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Kochi: 18-Year-Old Arrested After Stabbing At Edappally Bar Parking Lot!",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQVJIQV9TSkduNU1PaEVXMngtaEhyWVR4ZHZuc1lvY3lLd3NjbGRaaW5Ib1k4RXEtX3VaeENlMXVtd1FLc2dsN0x6c083Sk5lZ3VWbzdYMkplU3Nrb1ZUMDlLbU5Ha2wtbVNrajE4V3E0UWtCQzNGTjZudjZvODMzNnRrckRFVDB6V2d6dzBiWlN6ZW9WNmNyZEZna3lPR19TbFZSNDJEMzk2aTlfRTNfNmx2TzNnVmRHWWZDOHZBQUw4WmZDblhWVXpxaE1zRkJXd2N5Q0Nn0gHbAUFVX3lxTFByeVpuXzJ5OTBuaXB1NmJ6cm1PckVfUTdMejRhZDBYSFlaYU9iZGVocldGSTNIYUVoOGo5ci1GT0tYT1IxZHk0Y0VfLTY1NUtkRl9Vd2xINXdDdGU4Y0MzWmtWNTh1UVlPbjdaVG00NVNkUjg1YzZrSDdndzFmTGt3cEZ0RU9ESU9ZTDNkYmNjeHJlUkJQZXY0WllZN3RaRF9VR0tmTldzbDg0Vzd6eVY4UEE4VGVyMnAtYl94bk5od0hkRndJd1lKVHpJc1NPam5tWFl2aGVESWd4Yw?oc=5",
-          "date": "2026-10-13T16:57:44.000Z",
-          "source": "Asianet Newsable"
+          "title": "Kochi Police Apprehend Minors In Edappally Motorcycle Theft",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbHdUNkZ5ZTZaMGQ1b1J5azNEa3BxeEtpaFk2b0pwZ0hqdjBPMmpibjVGVkkyVjRxaUxLLW1pSkh2NkwzdGxieGYyT181Z0ZNd1BKN0ZZYTB2MnI3SU05ampYcUJHUUlGai1oYmV6Z3FnRDZMVFlZMjFvNkZQYkFIejc5VFdXMmN2U1l1dUtsUFd3b3ZCQ3cta3JMONIBngFBVV95cUxPS25yRWQ3c1RfU2RUNW9XVjA3RG1qR3prdHNqeFFFUm9kdmxqVlV5REUxd1FTNEw4NFhjZExyUUdWWnFSdVMtUGRSRlVBaHFqbVhwZEs2WjJLOGUxRkREQmRxOGVLSUVlcFpJTmZsazRwMTJGNHlpZVlGSUppWGgtcDM3ZGsxMjNLZnF2bkREdzVLcVlPaE53a0NfbDFZdw?oc=5",
+          "date": "2026-11-15T08:00:00.000Z",
+          "source": "Rediff.com"
         },
         {
-          "title": "Previous cases against Keralam's Edappally gang-rape main accused point to similar modus operandi",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUF9WWTIwbWpFWkpPZUFJOWN1NDhfVmdjRWVYYWVPb19tem1EMHdMbnBxTzJJQWpOMmZvVkJnaE9sV3RSdkpGRTNzdnNUeFEzWFUzRTBldVRLS3BIVnFjMVpkV0w5UzVzRXVYWW5YX1JteXBtNGlvSmRkVm5lX0JRemJpclVWRjJYMDJRSlA3akpsN0FNRXRERWpkeWNVbW9TTksyeTJveGFENTdLbmRyVHVabkEtVnN1UnlxNFh1aEVLOFBvU1NTR3NBY0hQbXUxalR3YV94MzZubFJOS0UwYWMwV3kyanZNSmJj0gH4AUFVX3lxTFBhRXhHZXFSX1lJUHQ5cElSWXJUYWYxcDhqNExqb1VpZnAweFgxaXRYNHFUcko1YXdTS0ltYnBudDZ5bDh3cXhENUFsZGVzQ05UUmZiZU5BT3hUaE1EbFJRU3I4LTUyUTBGcjNPcUo4UzE2dmpTUnJ0LUQtd0ZMcjZYNFlmUktwQm9UYUJmaEZFbk1pdVprN1lZY3dod3BUVWh0S1dWVnU3dEF1WFB0cGJROWVpaVhZbkE1MHJCQThTb0ZiV3MxYTNFUTBaTVQ0S05fa1l2elZlbmlPWWhzUVpjRXBNVzZnNFZIaVdWZXhKbWhHeFd0ekY4?oc=5",
-          "date": "2026-10-09T07:00:00.000Z",
+          "title": "Mother Arrested For Allegedly Joining Son In Teen Assault Over Instagram Dispute",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZFpzSkpOZzBYNVoxMWJIVlprNTJkczlHVkcyOGpvVUNaSGoxbzZ4UzFhbjN5U1pyS2xMcFYzNzV0SlJFZmd6UXVDMVY1d2IwRGh2Z2NnT09HLVZ5X0dYZEhKeWdYWHBtbHJxd2VDMldRcG5ycnhlMkdtNHJ6ZWFfZVl4VEZYNS1WMWhlUmlGN2VMOWFXUUF6RnBERHBrMnRYZC12LWZLcjFwYVk1aDVpSzVFSTctQdIBuAFBVV95cUxPWmhCSDdvd2FGMVNNXzdTTkZUd0tTVFdSMGM2ZEJHQ19iU2dlZHFWQldHYks0Wmkyc0VNX3lWSTZVemhKQlBYVGV1TkxJYXJ0cm9JUzBjNk1kemhpUncwN3BQMjFwYjQxQmpvSXlqQURtMjNjY0RTV1hLTmxUYUEwenlUVW5yVzIyMnFNYVFPZkVzU0RfM0tYVzRiVHVscEtyNVdhd1FVclhZT29sNGJpWHUxT2NleGg1?oc=5",
+          "date": "2026-11-08T08:00:00.000Z",
+          "source": "Rediff.com"
+        },
+        {
+          "title": "Kochi woman arrested for assaulting teen with son, seven juveniles",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTdNcDRjeXdrNWhBUXFYQVVOcGc0cDFGZm5uUVlXU3pyc0k3bFBOamxWZ2NyY2ZMb3F6c3IyZWZROVFlSUt1Ql9sOXpPdjV2REdHQVNOQlRQRHVQQUFMSFFsQ0pRc1lmWTZUTU5NMl9CeExnRXgzNGlhUDBUMWFKRWJBQXFBU0FjNWVUdS1OLXc3a3FOSExSZUlBakpaTzdjdjJrWUpLNzFqVTRYUmfSAbMBQVVfeXFMT3lOWVFvcm9HX3VLRGZtSlVsN3h5ZGR4VkVBUWRQQWlsLUhRODV1ZFk4amZYbnRSanNpNHd6QS1ReG96dFdQVTBhZjQ3TlJLRUFVYXFKNEdSR1RtTU1INWZZSTdCMXQwSFlXcXdVbHhSQmR4STZ0ekhjUlU4X2VXclVPWU42ZGxTNHpvSzNUejVIWXF1U2diODg1bWZUNUktbFNmYXlfZjlXU094X1p5V0MtRlk?oc=5",
+          "date": "2026-11-08T08:00:00.000Z",
+          "source": "Mathrubhumi English"
+        },
+        {
+          "title": "Police to slap KAAPA on repeat offenders running illegal spas",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNemw4Q01mZ2ZiRHVMYzlTTHZwWi1fLUFtWEVDVEdPTlZNTXAyWklmWnc2cGQ4RHh3dGxIdTF4Q1dUbEF4RkRydmJYMi1xX0FwaVJxLUZqdDFwMkVsQlgxM1RuOENDQmh6VjY2OVFVekVQUWNsbjdpMTdTdmR4OXpMOXY5ajhJQ2JDRGZ5QXhVelZ4WEJfQzJRblNkT2tFamlPdkVYN1NPV1RDY0pxX1FWZFVWeEpfQTBVUDlEadIBygFBVV95cUxNNXB2QWFWdVBuSjNTeWd5MEVubmU5Wno2bmhGWGJyZkg2N3RoWWV0bjFJYm9PNENsWFpFR1d1V1ByZmxNNnk5QVBUdktlRGR1VGVBMEliVEJhMldfSm5zQVNCZ19FVXhuLVNhUHBkR2tNSXIzX3pkWUg4NHF5NzZodjF6TEd4RjF2STN3V3YzRGNMQVVVaVNiWmdYbFpISm5KOFZkWC13VlVLRjdaRlpLYkNpM2s5a3FHNDVFY09raW1tbm16NTR4OFln?oc=5",
+          "date": "2026-10-20T07:00:00.000Z",
           "source": "The New Indian Express"
-        },
-        {
-          "title": "Women’s commission to ensure support to Edappally sexual assault survivor",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQV9tcDdwRnUzTzJRYW5ERS1CVUxwWlhFX0lZT01maUQ3VXdGVHJub0FndkRfbjNoU05tdk9CQi11WVFUbGlldk5iZU1ja1FqUnY3ZXFoWERnQ1d2SmdFTkF4V0tEdlhpWnI1bDM4eEo4a1JUMmNKcHBpVTJzWDZobW1CazhUTlNDNzhOdnBEaW5vMklTbzVrZ0xkeXl5TnVpNU9IbTR2cV85NmdrNGE4YVdFNWVTWlp3ZXdFQ21iQ3Y0UlM3b1NtNTk5XzdLbHgweUJDUDdrMGRfZm05dGfSAeMBQVVfeXFMUGJDUTVRSURBUXpUNkxlZFQ1cXhQYy1fczFNTUlDa3p3YnlsX0Nsb2VIQW83ODdZd1RpOWlxV2V3blktVDU1SUtJNDZRNmZQOTRqSU5GX2tyczlsX0lnd05nWWk4T3RldGZnWUpvTXBJWnpfN2RhMjlOa0NXR0dSLUVOYmxxMWFyQWZvSzNOeXl1QlFjTUVjaWRuZE9xRVdSWUg3aHVRcXVTcXRTRHVldEl5OWVsUUVuTFUwU3R4UlZrNjZvY2dTdTJMWEU1QXdnNXZMT2UxYlZhUDhsT25MYzNrX1U?oc=5",
-          "date": "2026-10-08T16:03:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Edappally gang rape case: Police conduct evidence collection at lodge and spas",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRUdOWjRMcnA5RVJadjMwRlZWb2hYRFN2UGpSYURWRGtrcHh5MEt3WGU4aHlHQXZOMVBWckV0MVg2VWdaNG41b1Z6aVVfZkljQkJEeFFGcm9URzJKbElzOUlZTVFHdVJNNnhWNjIzdXUxMU1JME9EamxycUc5RmUzYm1kWEJjTzd5dlBZcjhxcm1FSlU2TW93SkJFVl9TejBHM0JpRHg3TWtuZEZNR2FkMkIzdk90eGJjajFyOW5wVXZkM3pEMTE3NVUzbWVKTlVkNzdFM1poRkdVR2E3YlYzY09OQm7SAeoBQVVfeXFMTVZ1YkJWSVJmQ1pGU014SjlybVhlZnVOTjJ2SnJaQTM1UjFncE9va3BxOTdWOURiWi1EN2dqWDNRV2Y0SlRzVWk4V1FZYXptVlYyN2d5VjdIOHNVTjBqWUozSXkzRnJYUkZveVdKOEh2Xy1QWUFLSlB0VUdBTXJ1REd6alNBc0pXV3FsTFBjQkNLWDhVbTZjVkpzd2t1cVlKcVBHYUZ3b0dIVkpJWnJaeExuX3pxMWN0Ymx1M3RVTjdCNS1NWEJyNklEVXI2LU9mMjNvS0ljTzcyRXRmblpYZ1E1STFKM2RRd3Jn?oc=5",
-          "date": "2026-10-08T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "38": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Devankulangara\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "39": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Karukappilly\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Canada job scam: Raids held to track down accused | Kochi News",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEFmYmo5cmItRGs5VDJ2cDhJdDgzbngxU0V1ck84SGMydHliR19iN1NCSmJKM3FUVlFuc2dUbVdlNkI2MFdwcWVEME1mSE9TeXNwaDJlWnYyMEN4N2hNYlJIaG9fVXVPbmZKOW9VSTBOSkczMEV4c2drSjY4MUJiWE1BTmhQallhbGotRmROZEtjV3N6QkszUFJlNkJVTUV2eUxrS1pQQTdLT1NwbHdYdkdoU2paOC1mMFJHNVp3?oc=5",
+          "title": "Canada job scam: Raids held to track down accused",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeEFmYmo5cmItRGs5VDJ2cDhJdDgzbngxU0V1ck84SGMydHliR19iN1NCSmJKM3FUVlFuc2dUbVdlNkI2MFdwcWVEME1mSE9TeXNwaDJlWnYyMEN4N2hNYlJIaG9fVXVPbmZKOW9VSTBOSkczMEV4c2drSjY4MUJiWE1BTmhQallhbGotRmROZEtjV3N6QkszUFJlNkJVTUV2eUxrS1pQQTdLT1NwbHdYdkdoU2paOC1mMFJHNVp30gHDAUFVX3lxTE1LUlhnQllMTXhZNUI3SVYzc3RjR1lsX0x2YWFVUlZTUl9uSnVBSFVfZ05SZGgzWDRiSlZKc01WRkpkOVc4VUVXOWpPVlRScDJKTVBKSWsteWtRczRGU3ludlNHOGFQS0dhWFd4Q1hwVmlGR1p1eDV6cTRCRFhickxrSGZORG1JaUVtS2FSQ1lmUldWRmEyMmZLbUJ4NFJiejgzZUtWTS10Nm9YZi1DMF9vYzNKM2pHZC1JaXJNeUp6a096RQ?oc=5",
           "date": "2026-06-14T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "40": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Mamangalam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -301,21 +313,26 @@
       ]
     },
     "41": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Vennala\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Two men arrested with 6kg of ganja",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVHl0UUN1OFBJNjNlVE9NQ1NEd0d1c3NlNEstanNiQ0d3YkZTb2ZRVzVHQ0ZEaUJ5RmdCbGRTWjRLbzBxRFd4NVlQS18yX0dNbzMydzJhLUhFVDFlZm15NDFndm01c1RpT3hmdGVZM0FzdV8wTVZvVFlINUFZSGNqRDI2OXZ0dnNONjF2NTdfZ0UyR0JoWGNDb1BPbldfZzljcGQ1WEFzcHRCWjTSAbABQVVfeXFMT21xZDVudUk2VUNRMF9kTkxTVEg5c3BaeFVlc3g2a1FwN054VGFXSVBXeHYydEtKSUk2emM0czhkUDBreEZUUU5IQm9RR3R4Y0ZLV3NwMldxYnJHcktQRjNnQzloWDE1TmNwQzBHS3dxMDhFR2tsVEpndjhoU1RoZnAzZkd2cFU2M2FRWnVGOGN1RWpuN3c0bld1eHUxT0gyZGlrLUswNm1CX2NaQlM0Y2c?oc=5",
-          "date": "2026-05-24T07:00:00.000Z",
-          "source": "The Times of India"
-        }
-      ]
+      "items": []
     },
     "42": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Palarivattom\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Kochi: Police officer suspended for leaking probe details to accused in forgery case",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYVgzcHEtWDU3eW5TYzRBbTJvT0RBVXVabjBQdTN2YmxMNUoxamZuem5rV2liTjgyWGtYVVJGUzZKR0lhT201aXhUUEUweEsyTUdHLW9PRElVLTQtcE5SRkc1LWZUXzZSMlVKRnpiSWN0UHNTYVdQNmc3LXRyTE1Ccm9YRXpyNUg1dkk4Skh6cXFtZ2dIYm5UMXNMR1Bja2R1LTUxZmdJTTl6VVA3VkFnY3NLeks0VnAtVkliTHlWbVZxOUpPcXIybkNSdENFTUdhQXQ4WkRQeVrSAeYBQVVfeXFMUEQ3ZktyMmxUc1Z0MXJPaDVhM1l4bVlzMHpwX3NET2ZNbTVLWDI4cVdvVUdScWFWRlhuZGIwb2JQLXd0Tkx4RzNGNC1raEcxMS1pSGV1V3MxWHhiU2g5RWlJSzlPUDJ2ZnNCcnplWmxkZVE4SW5tNGNzbUx2UnZ5czM5eFpvOHZYR0RNM3lNMlVEcWJiaG9ZcVpkaVk4cU9uaTFVeVE5V0JqZW9Nb3VMT3FSLWV2YllsUFFjckUtTlpIX1VHblQxTUFTSGlydFpkTFFSMHRjT3hSYXVNdURIZEt5NFVDN0E?oc=5",
+          "date": "2026-11-23T02:36:52.000Z",
+          "source": "The New Indian Express"
+        },
+        {
+          "title": "Palarivattom SHO suspended for aiding extortion using forged ED documents",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWTVxdHBHRDg5aWEyU1hzR2FNUU12MmJGSkNsQ2NONHN1X0dZLUVaYzVocmotZzdvOTNRMmM0MVcwNjVpbnNSQ0dPbDZlMUFhM3gycng2eTk1WU5kMmc5bEtOVFNnMDNXQUVhZk1lVmZTOGVrazBDT1BzbVF5RHBubE1qZjZVdG1qYlRFanZiMWpaaVVjZzhQZmNFd0xJX3h3TFhsOGVzMmNjQTdFZ2Q3alY2eE5ucWFtTGJaaXlDYV9WLXNMLXYwVEJlMUdVU3VKcUY2YXpOeFNldndIczNn0gHkAUFVX3lxTE4wVW9QQkhQQzdmV3hzb0l6b0tDWEJRakNsOHRWZUxFRXpmWVg4X3VNOVc3X1I0SXMycy1MMXRjQXhVb0ZNZEpPMlVybVlaUTB6cVlTM2tzZHFWa1VEc0FPRnhfNEFMVlNkanM4SnJDNVo5Mll5bjRuOVQ5a0R3NlVKV3Y2S0JncXJIdHBId3BJLWgwNFBHRDJ6dkpBZlNvSno3ZkVtaFBFLW5wdWxsSThYN1dOSkRKZUo1N0xLYU9PRXhtZVdjdGFvMEN1WG93OXhfa25GWmsta3hwaXhoQlNTdGhSXw?oc=5",
+          "date": "2026-11-22T20:26:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Crime Branch finds pattern in alleged loan fraud in multiple banks in Kochi, suspects multi-crore scam",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQnlwbGFONVNlZjh1cngzNG9lUlNDOXpWNHNMZ1RHME1Wck00RTJTemtUYm1IQm1adW03Z0lnQ3RObHliaDF1QkJUeHRJZDJEaERVUlVKMGYwMUVWY202S2NtbEo1c1BObUpxWGVDNkxIWF8ySUNaNHpQQVcwdXlldlEyZERfTlZqTzZQakVRNHY5cnN3QWtFY00ySEx0M0hfS2JoNTQwNGtjTlFkZTcwMUN0UzI2R2JLT3ZGaXh1TlJNUUE2M1VTMTRtYWt5X0pUMWxrbmRMR2E5bHRraUJSbHByTzVQR2p0ZlY4cw?oc=5",
@@ -327,36 +344,18 @@
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSFptV0QyeGZ5RmowbVJsTGVXZ0oyNkFlWXdRT25zc2lGTHBVN2ZFOGtEQzFxQ1VfRkRkcjFJODM4aVZWVTYwcHpjak5pWmp6YXFxd25xN1oyRmJQNTBZZTljeDJNWm45TUhiUnRuQXhnNWhmd0dWc2VBV3ZxYzBJeDI2VUdqOWJ0VkhCRHliX2NWTm0zQ3FkTFVFbFo0SUZrN0NTX0FJS3Z4Y0U2Xy1xNE1wb2tCcW96bG1Ud29KM2dYaFVXYm0wSXppeHV0MWh6Wjd4TmdRRURuUU0xY3V1a9IB5wFBVV95cUxPTkdFV1FOQmlZdkxSMUdyVGJSWTdnV2ZKS0hkbFJTWHhabUNGZmljVFR3Nm9hMjFLaXgteWg3VkZhUzhyOG56RENEaDY0dzIwWFNlUnBvTUc3WTVLUnVSUE9fVnZLVThyaWI2RGdtZXVUODJ1NjZvX0UzcVRYT2ZlZlA3bHM0Y1I5MUQxdTlncGZ5b0dpSWljOWV5R3FVbFJJSkJfZlp4ZU9IeEtQOFNsTVlTMDluYldCdDBaWEdFOWRGOElOR0dIaVFiTDliMDBQMmVnR0h0QkFvVl9kQ2pVeGlnZXV0OFU?oc=5",
           "date": "2026-09-28T07:00:00.000Z",
           "source": "The Hindu"
-        },
-        {
-          "title": "Two weeks on, search for absconding Bangladeshi national continues in Kochi",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNVp4d3c1c1VOdkJHVHM2NElweTNDb2QzZllNcWU3aGotbFdVR1dkNTlGS2VhLXlYQTJQMnVETlZOdmU1aWRCclVYWXllOGRXbl9BT25Cbl93ZVFLbjFKTHZ1a3EyTzRWMjJMSUFKS0hKa3dZSzVHaEdpanlFM0lrNThBSDQ2MlpFQ0VVNnhLcjE2RWNxbm45RVY0QU9OT3N3S2R4dG84YTZtTHpEeHA3OTVEMFJ2TnpRcHhRcmhWeWh0ZEU0bzNTdGFSUWtyUdIB2wFBVV95cUxONWNOajR2QmxkT0UwMXNpYVRINGFjNkNSR1QxbDFkYjRqeXJOV1g5akNqcXFOUEZEa081MGtQeVdOV0ZUZU0xZFIxaHluajVPWHdHRU9ieldvd1NPNjRUZUZBMVBsV0xWcEp1YmNJYXRLSmhYRFZxZkRuZzNSSEhUTENmMnpQblc1Q0Njb09QQUlpNUliUmNSWEZQWUs4N1pkS0JUS2ZZNWw0ekhqY2hfdnYxRWlqd0lyVnhwSjJHWVE4YllBNU05RUtaZEJ6WnBtbU9vbWprZWt3YWs?oc=5",
-          "date": "2026-09-27T07:00:00.000Z",
-          "source": "The New Indian Express"
-        },
-        {
-          "title": "More complaints emerge after arrest of CEO of Kochi-based immigration firm, say police",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc0tERXFfU19sUXJwdkduNllEVk9Qa0xsSTE0cVczWEZZUGdfUExkR3lRMGpxVk51X0c4eFJxaVA3VFZVSkFTS2NXTEF0NV9CYW5BdmxFS0Z6cXdDNFZ2VGJuVDc4WWFsZXNOU1VWTm9SSXJPWW1oVERqSGE2VGEtbjFOYkJlVWNueWtjM1dkS2hLQWVSODFSOVNTRFF0azNlZUxLX0dxV2Q5N01raGVPQnd5cnQwOXpnLVYzdURwX1AzT2VicDJ3SFo5elVFM0dzZVhQR3k1blZZMFZGVFFxU2w2Z1lUQdIB7AFBVV95cUxOU3p2VlpWQTdVQ2RiRlVld2VzTl9XTUQ0b2MtSFJZcDlybUhfLVJVMzdhNS1DMXVrZVB5NE1oX3Z1cjJWRFd4eGhPZ241LS1naVRkcWRYTl9tZW85RV9KZEtKdXo0ODZnM1p0R1NRRlBKVXFOQmE2TU1tQlU1QXI2ejJmRW85ckNPc3RmVmhEcm1nZkN1dTRKQlRSeTR4YlBRTlRsTGphWXljM2xFdGJSQl9CYUdrRExndEU5VWhsdTZDUGI3d3NCSTZHMlJBSC1VOUQ5Zk1KQnU3eldPMVdUOGlfLUZCTjFQc3NlQw?oc=5",
-          "date": "2026-09-25T07:00:00.000Z",
-          "source": "The Hindu"
         }
       ]
     },
     "43": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Karanakodam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "44": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thammanam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Drug raid turns violent in Kochi as excise team comes under attack",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZU9aaXpleDlXUFhsNEQ3V2hqMkItVGx5d2xlN1JFeFhROC1WdDBvb0tBYmNTVDQxbXlPOFVZX1Q1c21Td3VzN2twcFh0Y2lVSy10cHl0TG1BZmp3bjJEeEZTZW9vTnktdzZzZ3c3X3NOTmZaRGEtT3R6ZVcyZ2Q0NEdyZXNoekozZzY5Vnd3dw?oc=5",
-          "date": "2026-08-17T07:00:00.000Z",
-          "source": "Kerala Kaumudi"
-        },
         {
           "title": "Man arrested for stealing laptop from hostel in Thammanam",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaUtfOGVUUzROQUhwM2NUVWg4a2J1MVdPa3M2NWdZYnduZndUZ1ZFaWQtbjhnU3lVT2tVdmRFVjdEME5fSFZXSXlEaE9TUHN1U3dsUjFTLTh5a2M3c2pxenlXZTdCSUVBX0I5ZDJ4d1M0UWlGal91Z0NYb2pzMWhVRHJ6d0dTbEVndllRV1dONWZNQzFrM09CUjdaNW5YOG5reVFEYmlKUm02elFFdHJlYS0xY0s3UEhVQnBkakk4VUN3RUJuVU9HQ3F30gHPAUFVX3lxTE9JNUprWDBZc0lUS1RxRFRVSy1jRm1USG1kVjVzQlZNZnd1VTNGZmlxbXpzR2JUVUJlN2dkV3EzQmhrblBoQXBVTDhOSHhSbndCT0JOQjhfWVdsampXY0J1OENBV2RwUWt5bGYzczhQX2JkQWUyZllHYnZLTkxxMVR4RHJ3S1ZuMFM0eFkzbENMbjJLLXNZVjZjTG9EZEJWMG10enhWSHp5MThOOXdhVmVJS1RTMnk1cDVtTFVUQ0RONlNsU3BpdlhmWVVabko1bw?oc=5",
@@ -366,12 +365,12 @@
       ]
     },
     "45": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Chakkraparambu\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "46": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Chalikkavattom\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -389,30 +388,24 @@
       ]
     },
     "47": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ponnurunny East\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "48": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Vyttila\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Kochi MDMA Seizure: Man Arrested in Vyttila",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3ZEQmNvMUplbmlEa0drWjRFRndNdmdaUWlmVlh3MEVfV1ZaekRUSGF6eFVITEstTUd1YTlUbFl6TXRwS0lTRldiem12cGRoU2FxbW5haGZWVXFFVWVwczBTWVBzR3R4TWY5T1dLLTlQRElubVpCYi1IV3hka283enJWWG4?oc=5",
+          "date": "2026-11-06T10:44:06.000Z",
+          "source": "Urban Acres"
+        },
         {
           "title": "Crime Branch defends pace of probe into Chander Kunj Army towers in Kochi amid owners’ concerns",
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPU1pVX2VfOC1wUkV0Ylc1NVc4VGVaNFNXSFpxWGpvU1ZGWEFXTmpHVnpQZ2FHczlPdnlPc2MwYW1XbVB6bUFlSWx4eFZMbWI0UVlEZjVMdF8ybm9Na1hxRHc1Uml4ajBRb2NGTEltQ3FELWxMMWVoLXBSeFBrQ3RadFJLQTdrOG9FNlJFZVU5U3c3VE1DTGxYUXN1U2k0UjBFZGFIYVFub2lPWUZUeFFxUW15THdhQXpZWEdCYkhDcTFiak5Cck1teXVKdWd0bmIwTDU3R3loSGczVkd2dHV1aXJlLVhnYngzdE5PakpoSFV2d9IB-AFBVV95cUxQSk5fTDk1WmNYUktaNlpZMXNOeG5TTmdTQnRFdEM2ZmJKTTE1dE5sa0J4cEVSNXBxbHdhU3lSbm5nZjJoXzVDVjRhNkthMDNkU3hIYzVJamcyVlJMRFljUElEVXRrOEtnUG9Dc1F0WlduNzljMFBpOTRzUFlkcGM2T3hEQU9lU3JEU2ctaHFqWjRyTXR3TThUMVE3c0w5RFFHMlBfN1BLTng5OVByeTdENUJ5N3F5UFZLVmVFOHd5Nk51YkdaMUZncGdRRXFJc2NvNnpILXpOUmtwYWRnMkNiN1NEUjdhZWo0UzZlNWRRdG1wNGwwZGowRQ?oc=5",
           "date": "2026-10-08T07:00:00.000Z",
-          "source": "The Hindu"
-        },
-        {
-          "title": "Dansaf team arrests man with 38g MDMA",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlRGTWo3V0lOY1NFSGFRSDFCOVkzSXg0V2NjeGpHTzYzQ2NnakZnaXVfWWMzQzJmbEI0eWZRbG54bWMtNXFCTXJZQms1dkt1ZjZLRmJYTnRnNDgwOGl1amxuWmZObkJSUEdXclR2MGRmSHRrUlNFZmpVams5OTBuend3YXlfczItZG1vZU9SclZGRGtjTTZ1SjloNHR0enY1bGVNZ2NraS1EeVZuaXM40gG0AUFVX3lxTFBONy1RWGpKcjNIOFVCME5VZHBQOG90dW5xcnBZT0t5NmgyVGNqQ0ZRRFRaN3FvZU1HZExuUElOM3VLTTVCNHVWV1RiRm9PV2lPMTVSLW5zOXVGNTFrVzhMOXhZRTJKc0FGMVVjTzZ5N0xJVDJPS0staTJFMjdSVkRYZzdqWHpEbWhURlYyX2c3Wi15R1V2cmFTVG5HNmk5aDZHMll5SjJ1UXp4S1B1VEt6dlRwLQ?oc=5",
-          "date": "2026-08-28T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Excise dept. arrest four youths with 281 gm of suspected MDMA in two related cases in Kochi",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcDA3VkdTSzVtSkZTX1NyeW9oQ29EWEFLUnpSQzItbVlGUlI4bkFPejU2elpzUjNJWGpGQ19RMjRWVmE5b3NJN3BLZTRZcDF4MFBTS0lUMFFGSkN1bS1ac3NDejBsaTQwbmxrcGUxQ2NMQkJhXzVEVi1HSjRPOGNXaFVaeFRmWlJUeEJYOXZsSjJBQUpNUnpQWXhnN013TWNTZHYzSS1kbWM3dGZJQzFnT0x6Qjd0c1A3ODVpbGFvTDJleG1YbVRkUklFWlR0ZEEtRWhuTUQxWHc0YmE3ZlotUnZnRkVRY0xI0gHvAUFVX3lxTE5fOXNWSFZjS0dHWFpEUWhTQ1Jlc3lrMk82Mm5GLVNLZFNYZk82WWFQZ0d2dlFfMzVNLU50QWQ3N2dsVUZ0X0lBcnhtUURXcVVGcTE4M19IQjEwWXBrUTJuNVpVY0gxdnd2WXFYcndaemNiN2dPYk1xZ2NlT3IzbFp1bWhKSWRPS2NoRUc1NVNHWUlOS3NWc3FieHZtMWlSWk9nYWcwc0xZS0JLNFZiVkFtelFVVTg5UDQ2Ml9SSV9oMXVFaEFjLWt5SmNhMUxzWVZpazRrZUZNclQ4YXJNVFNmeWZhN0txTGthMVdjNUs0?oc=5",
-          "date": "2026-08-23T07:00:00.000Z",
           "source": "The Hindu"
         },
         {
@@ -424,79 +417,72 @@
       ]
     },
     "49": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Poonithura\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "50": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Vyttila Janatha\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "51": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ponnurnny\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "52": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Elamkulam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "₹24.7 cr trading scam: Kochi police arrest two persons in Hyderabad as probe uncovers international links",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQVAyaGNXNXBYTDFNcWlJUnpJVmtOQ0JLcktWRk5xY2QzWHV4MU5qODdBZnZVcFQ4TEpsMklMOEdSOHZWOThXS202X19RQTFINXRSNld1c1JoWjV2ZHNnYkZ6dk1DTHNfdlQ5OFAwNHlBSmlsX19aRGtyLXBrNTFDZjZVZ2lwQm92Wlo3elp0NFJBeTBBdkFfakN5eFJKYm5sNWhEU0VjRE5VcmfSAbABQVVfeXFMUGZqTi0yQU5vVWptZDFXVTVKLXJORVRWUk13Rk5BNGdRb0xmT1ZRVGVVbnVpQkZ5NzdUTVZlMnRWZFBuRm9ERHE4LXh4Nml0aUVOaGFPWWtUaEFPT2drVVV2V3hVSkg2ZUs0S3Z4SlZyeXFmZFVlWV84aHZNcS16OTBuT3lUZm5vSHhpWnA1eU9CX2VzVFlPS1BKUVBWbER5ZzhjSHlRTkRnMGJQS1JJV18?oc=5",
-          "date": "2026-05-03T07:00:00.000Z",
-          "source": "Onmanorama"
-        }
-      ]
+      "items": []
     },
     "53": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Giri Nagar\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "54": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Panampally Nagar\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "55": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kadavanthra\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Former deputy collector arrested in Rs 10L bribe case over land conversion in Kerala",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWlobUIwOEo1OWdNRTBpdjNEVVdjLTJXLU1ERE5uX0IxaFZQTWU3QU4wWnBFSFJ2cEFrOHhUN0kzOEdnSWNJYTdoaTBxcUFMdDJpV3J5X09RNEpSWFJVeVhWXzR0Z0FZeWtSWWdxZzlaOEdxQVY5QXJUWjRhZ1oxYmRvLTZHQWhpZEZKQlREWGN0QkVOZUJGUVdRQnZaSVExdXRiaHdoQzQ5ZFNDZzI5NFhlT2JsNTQ5aVNITnN5M0RITklsVHU0dXdQM093NXdZaVU2eTF1UEZ5d9IB5wFBVV95cUxOTEc5RHNVSUROdDZCSDE5Y293V0swYkp0RlZLNGQxZG54MTV2X0RtX0FKMVVuUThJNVlXZ2FnWTZsckcwN2lhRUdfcnFkUjZMQTVNU0g1aktBcjF0cUc4eWRMa3dBSkZRVURGU2ZGOXdDY1lrVVB6aHY4UEU3N2pxV1JMR2RFSWtTdVFFUkJNYmlhME1XWDlqTFRGemVRVUZ5TTFRaVVGSWV3X0NYQ0tUV3VhakhhTGFWTmJibG9FY2lsbGVEcnhDOWhRYjB6WldjWUlfb01YMm9ZYnBWNXhWTTdBTDdqRjQ?oc=5",
-          "date": "2026-09-05T07:00:00.000Z",
-          "source": "The New Indian Express"
+          "title": "Excise Officials Pepper-Sprayed During Liquor Raid In Kochi",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM2tMZEFVTlBtSXpDYUhRZVdSZ2JkaUpCMHBZenBwdWlDdV8tc1FDYWZJSkYyV25KNTRXMzBYRWg0b05IMS1lVTBnQ19hUXhWdEZlNVBMenVQSnNmUDFvaHVkRDlGQWREOXlpTjZhS3BTYVBrSm9LaTk5ODNOWHVZZERYMXlXd3h4Qm5zRF9kcVduVW1QRnBvTDFDR19Ub0JFRF9FRU95bFLSAasBQVVfeXFMUEFMY1drUkw3ckYtdlFyRk1PTEdMd3RWZjk5N3Q2Skk2UGhGeFVid2FNM2pZajZielZQOHZuNllGTnQ3cnZsLTVCNTFkQ0doSXNtSkthUzJlWGlQVUlONUNNaFRUUWM4cmJsYS02dW5Da20xMVJQenRSeE1tbkVrYmV0S191d0hpWjlTV0R2MHRybGxzdDZTZjJSQ1liajVvU2c2WTI5WmlmODln?oc=5",
+          "date": "2026-11-21T05:20:24.000Z",
+          "source": "Rediff.com"
         },
         {
-          "title": "Retired deputy collector arrested in ₹10-lakh bribery case in Kochi",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTDVqR3FoS2JEX2VkY0JwNlk2OXhmNHdrUGpDT1p1c3Z3Zy1aQ0hlamhuMEJhVEhmb19Jd3BsTFlPb0tlVlB1LXduYV9objlmaGwxQnQ1a01TODZlMlQ0dVdkUGFRT2FqdXpXSDE0TnRYMmNDZlNxczlVOFJDeE1nLXpjNDZzMkdvR3U1Uzgwd1Q5Umd0VmpiZ2JOaXkzdnZOYUR6dmJFR0Rvc2RfTHVjc2VHbkVpMWVwYUVKeDNB0gHDAUFVX3lxTE1TNHUxUGF0UTM4Y055VDJUeDQ2SVpMc2M4bXNNZUEyc250R3BfMlhEWFJyaFU3OV9EZFZUUU4xcEJJMWdEa0JlWW42Zl9IQTdhcXRBVi1EaWNyTzdsRXJJanU1MjZnQklxcFE3ckg5UE5wTEhOZTc3Uy0wTmh0ZDNET0I2NDg1dlpNRmRJZjhfbE8xNnUwQ2FDM19NT1AzczFHbUJWdHAxZGpjdE1fRERPc3czcnJLemZwbUVHU19iTHZ5WQ?oc=5",
-          "date": "2026-09-04T07:00:00.000Z",
+          "title": "29-year-old man arrested for rape attempt on 70-year-old Haritha Karma Sena worker in Kochi",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXBGRmQyNmZEZmpZMmNlYUUtcUhXUlhyVmtZV2hGbkFRZ1liOHhYeFhfcHppX2wtN3VHWE0zSGJEYjRUQk9rbU5DX1RRRFZTUFowV1FlSmpTX1BiWjVwbkNrLXBlRnpxMTNOUzdtWVJlX21fWlJpOFVVYTE5MlozRTVnTE1XeHpTQzdiRDd6MEFUa3JzdFQ1S3lYRG9LNFpCZUZfLXRwMWpndThLN1hwdlpYRElVR1dxYTIxUDd0a1lFa1E0M3hJNHREaGs2WWlweHFmWlJhc0xmSHBsaUEw?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
           "source": "Onmanorama"
         },
         {
-          "title": "Midnight intruder breaks into Kochi apartment, attempts to molest woman; police launch probe",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaVlLa1RJcE1Dcl9yWDl1bzkzS0o4UVFKREFVNTlKU3dRT1pMVDVOQTZIV0xybzdTWDV4MlAxSkVZRnpaNDdLMGRCWlA1ZDFWbTUtVm80Z3R1UFB6X01TTnlHN0tXNjJRVVFJQWozMTc3QXduczFscVlsNG5CaHBMRmNZdXpWNElmS1VFZDVYa09OUXVHaE5RSjd30gGaAUFVX3lxTFBpWUtrVElwTUNyX3JYOXVvOTNLSjhRUUpEQVU1OUpTd1FPWkxUNU5BNkhXTHJvN1NYNXgyUDFKRVlGelo0N0swZEJaUDVkMVZtNS1WbzRndHVQUHpfTVNOeUc3S1c2MlFVUUlBajMxNzdBd25zMWxxWWw0bkJocExGY1l1elY0SWZLVUVkNVhrT05RdUdoTlFKN3c?oc=5",
-          "date": "2026-08-03T07:00:00.000Z",
+          "title": "Kochi assault case: Doctor's phone contains intimate videos of 12 women; actress denied bail",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYlV3S1NnWGZKM01ZUFp0dTlwb29GQzJsLU5ocjhDNm5QaERzTG43RHVkanNoTlNzeEYwRDc1ZTJPeXlnZDRVU2RPOUxLZXpLUjRjVEZvTGpUdEhVZDhrRnhSM0RFV1Z2S0o5R3pWbjZYaGM4UkRiVFlyWndmVGFxNzZoOEY4bFdmSENud3NUcVVfOUZkRmdKT2FJckF6MGZrVGlGUGxVWFZxNFNzeE5uY0hxWkpUcDY5cTd4TUpFZHUwS1E4RXFZR1ZLVzhUaGxCdkpJSElrWEFCcW9wZXc?oc=5",
+          "date": "2026-11-07T08:00:00.000Z",
           "source": "Onmanorama"
         },
         {
-          "title": "Cloud renewal delay cripples Kochi's CCTV network, hinders crime probe",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOU52d1g5ZU1hVEZDZ3F6VHFYcTMtbzJlMG9HRnpCOGFvd0FfMlJPS3NmNzdpMTRwVmZ6UDBQSW5WRjY0VkpvVVdjbGllLWN4YjdJZFVtc0pQXzlkWkxid2t4S2ZIT0g0MVNhUlkwNHhiUGFCME1kMk9tNF90NDRweE5UdEtUWm1zdGZCZmF2SkJIYjlzUkhmZzBfMTctYnoyMzhmM3pBMHdEX1BIOVFPelB6d0JPVU9rMWw1ejJGX1h0OWR20gHSAUFVX3lxTE9XWVlkU01xQmZjNm00QjRabjVQeHl0NVU0SU02VUliVU45WnlsYTJPZUJYbkpwSms1MDBTSmpiR01aaktaWjhiaHZaRDZtSHBOWUhkODVaV1l3VTVUdG9WLVFaMnoyR2tON1ZWNmlQWFRRSDd4YU0wNnYwdDRUVTRfUUliSlVIUUhwTnFyLVVKY2tidnZCZEYxSnpQLUVoMUdfNGs2VF9lbWxrNUNVd3c3SmpiVUZieHZBSEJMNURIMVpQeGVtajR0UFNSQjdQVmtoZw?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
-          "source": "The New Indian Express"
+          "title": "Kochi police arrest actors Bibin Perumpally and Athulya Chandra in doctor assault case; 12 people named i",
+          "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQRHg0MUluSzc1ak5uWTlQTjVCQ2dyMVQ1UnAwR25xUnMtRVdSTjZ3cnpnemhlLWFEVE5kMnpQSXVmb3NoYXdsUElteUxXa2J2Z3UxNFFvZDVOLVI1akUxb2RiMGhfSk51cHA0ZHp2Q05vcnF3T0g5c280TFBGa3JnWFU2ZXBvaXdGQ3VHbTB4NFVXRHdScTFqd3RhWGtXSGs2ZkdVWHhWdDdtZnAwRGUxd3ZFMFR0eHVvaHpWYVBfd3hKdHU1T01ULW1WWU5VRmZ6eXhFaVUwM3paQVRRbW8tQW43WlQ3ZVFtdTNRUWZzcmV6Vkxxanp0d3VOcVk4QXppREhEcUszbUNJUzFMVnBnMXBUV2tGdzloakhDTXBwU2k1YUhPQ3ZSWkM0dFJEREpvVG9CNEpnZWhiM1Z5V0lIN1BXb3duSWFoT2llRWZyLXo0bW1jeTVQVUZkd0Y2azFIZnBjRHI5Vm1qUdIB7wJBVV95cUxNNkFyMmpadTZ6azJiMEFiQ2w5aHZRLXZhVTVMblBBXy1mNzBsV1BXcUd4MFE0eTlZOFVlT0J2TXpHbXN5Uld6UU1qSEEzdVNUaEk2TEg2bWNqakRrNnBKUjhlWTQ2eVpmTExRVlF4MGo0SEFaSWJ3SHV1aDFaT01LSG96RGs4ZVJMTXA4T2pmYjNzdzRVNlA2dWd5dnpuNi1rVktSaTNoUWJjWVdmRHRqQ01vdFpsemhEX1hxc2FQR3czWnJyNFpBMFlQbEdBa01UV1RaTlptRzZ2VVRXUkRXdm1tQzlHOE1hdktCVk9UQldRazhWZFJsc19CT0pVRTl4V3AxNXlMbFktSGtHLTlibXRRZnh0SThFQTFVVVZocnBPb3psZUVCT0ZQbXFuTk5vRG9CLWZvUlJfVTdmb1ZIZWtmWDZ1UjJZNV9JYkFjejI2alRpODVqV3NtUVpoSlNWQWp6X1U2MUIwallDdFkw?oc=5",
+          "date": "2026-11-06T08:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "56": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Konthuruthy\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "57": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thevara\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -510,23 +496,41 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNm5ycnJtaG1vU01NS3lONUNubjNObXY2dTItalp2eHJqcDJzdlRFaHh5TGpiekpLSXJtVzJMbmZyWl9QNlV0YTdBcThxX3BSR2lhUGhITEZCeklseHU5cVFQZ2lRRjlyMnVPaEFlWEVuYUR5TlFsRWhtcEd0dDBjSmozOWxtNElXc3hhNEdoOXRTejRoLW54TU5KMGZ2THdtS2xxVWo3NXQzSHFmQlVFdWNtXzE2cHdyMmticGctQVNGazRCc3FWekNqV1o?oc=5",
           "date": "2026-09-27T07:00:00.000Z",
           "source": "The South First"
+        },
+        {
+          "title": "Vigilance raids GST Joint Commissioner’s office, homes in Kochi; Rs 14 lakh, US dollars seized",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOWxrQnlXaVhzUnBUR05LSlZhLVI1SzdoclYwbFowQTZjQjRUN2M4NnBvejNDMWtyMjcxX1BTQk1ZUWY3QkxQaVp1UFJvZXpURXBZaXFnTTA3NVloSmFhSVRGSk5RRElkNGEyQTdLUEd4bUtZN2dOc1dnSXRFR1dobXBHdHNiXzVQWExpeXc4VWY4THJqVHA4SVRUcmRYdHh3QXNISmtWcHNMWWRJc2hLcGQtbGFqNWdoX0VOVVlEa3M5ZVF3QzVLMW9OUFJ2ampDTDItTFlLR3lNVFHSAeABQVVfeXFMUHk4cHJ1VmlsZF9LWGs3MW00empsdDJOd1BJYXNfNkVEUTRoTXhONzFFXzlFUEtfLUpRR2RGOEpnQnZsZ3J2ZDlIM05mQ1cxWTNDM1VRWG9UVmt4NWpxTDd5T0NuRWExWlhSOFNqYkFucHRBUkF0Q204SlUxM2xEYlViU2RqLUhMTkRGREh0czhmZGNnTnZ5Rlo4NEp4WVpMUWF1QThBQUIzUmRwVkNEdHNULTR4RF93Z1I4ZVZ4WnYzWWNEYXI3MVlISlRfT3Q4cWM5SUdVTkpsb1RmQ3RwcW0?oc=5",
+          "date": "2026-09-27T07:00:00.000Z",
+          "source": "Mathrubhumi English"
         }
       ]
     },
     "58": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Perumanoor\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "59": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ravipuram\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "60": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ernakulam South\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Jasna and Afsal held at Kochi lodge, police seize over 306 grams of MDMA",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeVQ4N2tzSlhidGpJc0VOS3dPX0s5U1hvaDM0UnZLVmIxVlpMRGNfT3hIeXhJOWNiT1U5dkNBMkJGcTkweWNVbWNleXVrdy15V3VKYTVSTWl6ZlJSd3B6VlRlVno5WFltMFRuUTZOZ0prSnp0ZTZ6YjVVSmRucmxnck16QkU3LUNkczdjRklHYnpndk51V3BtMFBfQXdPWGdwaTY0WU5CSGEzQUF1?oc=5",
+          "date": "2026-09-25T07:00:00.000Z",
+          "source": "Kerala Kaumudi"
+        },
+        {
+          "title": "Gang used minor to pull off thefts on trains: RPF",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcnFIUjgyREVWamRadU94c3dmTzF6eG5pRzZXWURCWVRfd3ZWN28wMXNOSm93ekx1WFFLZjNwUkotYk9WOS1Zbng5VG45cFpMRVRkZS00S2ZSRm9hWUY5UEZmaWFRbHU1ZC1GTTFQUENSNHJpMFo1ZGN1MXRzN0ZrSjlPN1NlZVZ2U1dyYU9LSTdKNHNSekw0SWlVRGRLeGlCUW9QX0ZEbUFrRWx5ems2QVBvbFNSVlFwV1RSaHRB0gHDAUFVX3lxTE1BdWxTcXpUeldVWWVLR2ZZeWw4TkpldWwtRHdSX2RfWjd5WEpwS1dBS1BSYWdWQnpZbGZPZjlLM1FfNUFoWDF1WklaX05KSFp2QUdzcjNqcXhJbElncXkzRnJSV01VNDhpanVjWmhPSUVRek83YU5teUNDaUFJRnBrSWtlVWphVUlsLVdkc0hiVGtLY0NhOHEzaHR3UnN1X1BnRnFLQU9NYnpUV2hHaUY1QU1DQkNxTnlERUNuSENFRUhnbw?oc=5",
+          "date": "2026-08-02T07:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Ernakulam excise arrests two, seizes 94g MDMA in Op Thunder",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZDBNV0x3UGhDYzN3cXdSX3NGQ0pNYkNuS3JTRWlwUGhtTWRVdUEzQ2JsVmpsamlGU0d5eGt4WE5RSThJY1FPM3FNMW01b2ZOaGlkR1RLV1k4UkNFeUF5cF9TN1FvWWN4WTZTRUVmajUxWVgxejZ6STd1Y3pxZlpTYlp2RDg1aGVqdXpNUVBMeTZnZXdZQ2NETnVHQnFlNXNIQXpEazYzOFRrVVBLUkFLRm5zbFBXR202dzdkc3FSQzdlOFducUVVRXVhWdIB0AFBVV95cUxQVkpVWUZqM3RoLU1TbzlVLUlmYUprR3c5MnVhdHZ1S0hkTi1tVHBvUFRyWl9XZFFHbUNXRkRselJOemc4ZEgyc0hLa1hVTG03eTVpTWFMSXF6NnhpMFFYcUdod1JiemdGVTA3MkdPanYzTUo3U01UaWh1eHluX3p2ZERvMFMxM0lsNnNoSGdsT2ZybEotNUE2OEpaek12WnRPWTBGOXFHemVnNUVqd0ctWlcxYjRxQVIwYnpvRXdleWMwSHBwLTVLQVh6ODR4U2hR?oc=5",
@@ -538,68 +542,56 @@
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmdncFVPbG56WmdINTFUQ2lCQTVncUR2TE54UFBBZkdkcHlvZzJrcUtGTFZ5TDVSa01iYzZ4LURGeGhMNXNzWmJfRDRoYk4zdTIwZW8yNTk3ZVJ1WUZsdzRBcTNteDJsa0c2LUN1X1V6VDV2NXN6MEVwbE1qUjBDdGtST0JWc05QUExKYldnVzQwa25LQlhuRzZMc1RKZWpBYlM4UmRZRmlSeHV2Ymh2QlphcmZOYW1xWUhzWEJ6QV9xS0IzZjFv0gHMAUFVX3lxTE5FZVBETlhScXFyLS1HQklGN1Y3YUVpOFVpSVRvblc1czBkdTNNMC15RWZhRTNHLUdrcExUNzZ5Q2JKWk5WcGtvdFhHcmVIaFJGZUcwNDVwVUFJZzlBX0t6WE8ybk85N0J6QzJ5cE5QUWRWbDIyYS1rYjE2elJ0VFlMRkF5MVAzbS1rRmIwR2ozZ0dtLUdOUlZSU01Fclh4Xy1FMUUxMGFRQTRKVU9lazltN3lTTFo3bkNUYkoxWUR3YUttVEhXZmdXbDl0OA?oc=5",
           "date": "2026-07-20T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Hotels, lodges under scanner as Kochi police widen drug supply probe",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSEJ2NXhaekpGc0hCcllkNzdrYjhZbnBqaWx3YjQyMlFBOC1ZbGZkV2tydDNRUG42eDBqeC1VRm9JS3p3cHI0QzI2NkJDX25KSklHUnhSQXVrWV9reGNWTm9QWjRMTUFKT2NoM2FOaVZRcDl2TG91WDEtZXVpQmJMVTg2WFZDYW9aMXhvMWpxNUNQYWswVjRlT3Y0bGszaHVMWmhtalhISjNtekxqQmFhSG1sZ05NM0swWVA4OWg1eVJselpaOFHSAdMBQVVfeXFMUHdPYVV6ZHdLeW4tcWM5My00V19Ya0VXYnZVWG9HWVJkTkNsaHZ3Si1EdTI1dkVBc3lod1p2a19EdThiNnVfYmJCZDJJd0RSYl9PRUk1YjZtamNwQkx1cVRMbXhYTFNtQmNHRFZRSUFGWTZYbG9tdEhuYndZQVdURHM5cm1TTWtCY243cGwxUEJ3cXhXc2JfSG8yXzJCVDJldkxSekx0MU1JZ3phUmVkM05Ha0J2d3VNTDE3UFpTaHVHaFM5enpva0JhRXprcFVfM0ZmQQ?oc=5",
-          "date": "2026-06-27T07:00:00.000Z",
-          "source": "The New Indian Express"
-        },
-        {
-          "title": "Drug peddlers operating from Kochi lodges arrested",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdkgwU2I0ZWo5N3ZRRzAyS1RmYVRHNUNPT0p4ajlnU3BtaFZPejFOei04c0ZRX0d5T00yakZtMVRiMzRZV251cjVZajlNbXVQT2xMRjFFaWZKdVcxMXVCZHpUeFE3Ym5TejJVU29Oc21KZ2ozTDVlRFpvNlNsZml1VW1PTnZqZjdNN09TaGV4b0J4UXlVbVJMeXk3bXZkbzRaTDVhWXF3MjgzbXBX0gG6AUFVX3lxTE9fRHI0Y2RMNlhGR1N2ZlNqOEI2UkhlMzZzTW9DOWFjbHZHOHQ0VlVuemN1aFBMdjBtUVdrbzZUUnlHWFNDbGdvR1UxeFhfZEtySUV3Si1QdmNSd0ZPb25EM3ZNWWdmal91b3hRMmZ6enNUbTAwZ0xhSUdvNi1MZV9JY3V6SGhzQWNCX0xnWTAyRjhMLTZoQUNqOXFUTkYtaERwN2d6NUN5aWxfakQ2VnFBdmt0TXdFMDRyZw?oc=5",
-          "date": "2026-06-13T07:00:00.000Z",
-          "source": "The New Indian Express"
         }
       ]
     },
     "61": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Gandinagar\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "62": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kathrukadavu\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "63": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"kaloor South\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "64": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ernakulam Central\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "SI arrested for stealing MDMA seized in narcotics case from station",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORks2ZE9iWm9mOUZYY1h4SHFTTVllbUNRX0dYeG9lSWJFTk9Bcjc3Xy1ERUVxbVoyUUk4cldUWk9nV25EN1A0TjdrQlJ4X21kSkpqek82a2NDY1lMQ2RHUVNJUVR6Y25hZ3BvckMxeDY3M19TQkZJcm1lVG5WbGo3QlE1OFNPRW5RUGN3eG9QYzVjdlhfeWtYNkZST0dPb1g5UFdteWdjcW9GakFmd1NlNk1iLVgxQmRteENXa0N4Q0dMZzhlNWlOUUZrbkFUaFVRR2stOVdFY9IB3AFBVV95cUxOelhCZDA2N2xOdWJIRFBhY1hGODAtVGdCOUJJTTRXb2ZRa0xYMzlBY1ZzQWtGUkJ4TlRuS2pLblhLcHBqZkdvVkhud0RzLWZIRzhvVmdWQk0zT0pvak9ZNENpTkdzYTVodUt2cHV3ci1HcE5GV2p1dlZkV0UyaHI1OERfc0ZHSW1Vb2U3cmczVUY4ZjJ3S01GWmJ0ZndCa2RJeVNrQnBFTHVxamdtMXpfSjBEZjNPZWgyTnhKczZQQ0RLaDRvSVp6NEJvckMwQ3hIUWFNWjV4WVQ2OGQw?oc=5",
+          "date": "2026-10-29T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
           "title": "Retired judge duped of Rs 2.5 cr in ‘digital arrest’ scam; accused held in Kerala",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPa1Jvcnh5OXlKWGZsWDlqMHdrLVprN0o4RS0yX0w3WVA2UHlhbWJrbGJJbnhJVFg3SDZWdVhyeEtGWlZVNTdyLW1wQUZsWUR6UU5LU203UlFFc1VoS09IakZiYUNJYXRDTktzbDlQMXdkSnZGRWhsOTBFY3E2V0pzQm5HVm5sRW1Cc0hDQ20xUEdZMl9meG9CdXZoNW9MSHhNZEpDdkpqdHg4WkZuZWtjNS1pZkVCRjlTd1lNbDZMeTJ2cW5ZM2VMVjNrUkF0VlNs0gHeAUFVX3lxTE1ZTjVqRkl5Mk9EdWNVbXBNSjE0dEdtcXN6dmFjaWxnVGU0YmhUdXhxMVBFd3ZwMHNjVjFGaXJGN0FSMjVwZ1lwNzlZSjZKbEZpZVh4RDJaSV9mdlJfX2ZoSzk5VFA3dWcwZVpFOWFFczB6S0VYeXY2VTJhWTlUbmMtWWZacGJaVjFqeVhyY0VXMVpwVWJkcVpGWjJnSkpMNnloaUcxekoxV0xyX3h1T0lSYWktMjR5MTZqZ0pBNHJDTDNaN3NCMjFES19ISnZOYWNWSXRJbDljOUVKbVM1Zw?oc=5",
-          "date": "2026-10-20T02:38:32.000Z",
+          "date": "2026-10-20T07:00:00.000Z",
           "source": "The New Indian Express"
-        },
-        {
-          "title": "Key Arrest Made In Rs 2.5 Crore Digital Arrest Scam Targeting Retired Judge",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTDZ1NG96Y1hBZ05rMWNPVzgwMlNlbkFVc1FQbUhrSWwzVGVnSTlRWDlWRTBnbUc4eDBvY3ZTWmV0aHZxbDV2SnJ6eWh6QVp1R3B4RUcxcGpFZWhkcDI3OXJCMjB2Zmc4Ujk3WFFqX1dWNGtUSnpoWlBFVnBlTDlpZG13bXI0cDZ6ZmVPLTYzaGlFWmxZSHNfdlVUZDVsYllBUjAtQ2dGWkdZQzcya0Zz0gGyAUFVX3lxTE5sU3loRUQ4MFk1YlJsVkxhTEVGbFJ0ZVJpRXRPX2t5bk8wRHpHN05jZFZ2N1g5cE5Hc2xieURCWVd3MUxNX0o3Z1RDTXZHVzg5OXZoN19Xc01td2MyMDV1SmdLUXE5YUNoUmZQT2tyNjE1aVE5bzRvY0Zfbm9TSkxkZVo3RWZaVmRKQTJldEZtS0hjMkl2bUlucWJnSnF3azQ2MGxPOEdxTFloT200anlzd0E?oc=5",
-          "date": "2026-10-19T15:40:40.000Z",
-          "source": "Rediff"
-        },
-        {
-          "title": "Arson Near Kochi Synagogue: Police Arrest Man Within Hours, Examine Suspected Foreign Links",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdDF6Qi1hMkZBX21jQnBVN0NQTDZCZWhoSDFuV1NjQ3otaGFyWU1MbldULW9MMi1BYjBTX2c1dTBFa3RvUXNmRE9DSUJTMUlEUWxYNmlmY2xDbTZPNHMzYjF4dGRHYWNjZlh0bmY2UHVNZ2UyNmVLS09CWjIxbXluN0QtdFZqUkVYc2F1M0dmTkhSSy1fV0NkMk1aV0duSjM3TzNlTF9FaTh2TGMtNzZ1S0x4N27SAboBQVVfeXFMTUpoZXQ2Mnpodjk3cENWTkRpMVQzTDNEMlZHbmFNSmZpNnBHTm9DLVBfRkJFWlp2M1BUUV9OOGY1ampoV2c2a0lhZHY4SERnOXptOHVXTHNzWmNoQVJPSGQ4bFhLT1hUN1dxYzdyZXZfOEhtbXNhd1cyNGlzRXhKSXhxc1owUkpqaVN1U2dzSzh0LVRGTjUtM2U3OTZjT0RVM1JPbndIUmhseHJneE80VHhXZUJmVFVLV2hB?oc=5",
-          "date": "2026-10-14T08:29:05.000Z",
-          "source": "OdishaBytes"
         },
         {
           "title": "Kerala Police, Central Agencies Probe Terror Angle In Arson Attack Near Ernakulam Synagogue",
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSy1ONEJDaThJblpaS1N6QWJwMV9ZSGZQYWpzZExrWHNrbE1jT09sNTl5bzBvb0JJLTN2X1NoV2paWjVyYVQ2aUVDbVJ3UG93T1F3akc1VGt2dmdPNTdpc2xjbDhaSENmMGk3TjQ0X0F0SzhudEJySU8yWDBxTS1PTHNEUlhEWVc2dGtQV0N6SXFWdzNJYXNsTVBPZXZ3MUdPdjBZN3U5Rm9RZFhpNGdqTzdsRzdLU0gzd3Z2RWthaHNmN0VmcmfSAcsBQVVfeXFMT19saENkV3VoYUhlcUN2OTlGellaZjdyYnlXZndTOTJSZnVvUmtkM3hWMjNiQkw5TURsOWdNM3ROMG5CbVJsaFhFZDUzVUVuT29kcHA3TXF5YUphQVF5M0NaUFp3YW9UcVdNUTVWYlp6aDEzQTJqaVJnRGt1c3dfZmlBb3dIY1B5WjlxSVFBMUJnRzFia1FxdWJtUWd6YkNQRUNKZV90WkJqS2kwYTBQMjFEQ1h2bkFvblYtTEpXY292c1BkMzhaRmhBbTQ?oc=5",
           "date": "2026-10-14T07:00:00.000Z",
           "source": "ETV Bharat"
+        },
+        {
+          "title": "Rogue buses: Can Kochi flag repeat offenders before the next ‘crime’?",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdUZZYzdDWUZHX2xYYTJHM2tvdzRjUzE5T3M5UmlhbXR1SEhvQXNhVE9zeFYxVE5rVm9lUVQwN2hidnYtU2h5bFF0anN2VW14c1BNSkZhTDE0U2N2VjBnUVg3NU5fRkp3cmRYYm5nV091c1dxWXZpQjFURGxXQ2hFZGg1VzFKMy1iZUNHVGVZSFVXaXlubkVzYmJsNHVLc0dmYk5wRXlRQzg0Vnk1cUJ1VXMzakFKVTJkdG82NHNJYXNpLWvSAdABQVVfeXFMTVlhaEVLQm5udjc3QUdSd0QwemRWZDBET3R0VlRoZC14U2xUM3V5TVNKbG8yQi14RUttX3pySkhidllWZllQMVBtMVY0dmVtNENna2ZOR24ybWFyeVN0VzZXX0d0NlJ3ZFF3WFNtcmcyMzRrWDJMVUU2dUFMZ0xNdEk1eUUyc1RLMEFLUGRYaEt1aHZDcG9GN05SalhrV1Nfd1BzdWphNFB6YnViTUJmZEZXcnpIaWlsUFMtWWdOV05MOXNldTVKX1JpQjBJS2pyag?oc=5",
+          "date": "2026-09-29T07:00:00.000Z",
+          "source": "The New Indian Express"
         }
       ]
     },
     "65": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ernakulam North\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -609,42 +601,30 @@
           "source": "The New Indian Express"
         },
         {
-          "title": "Two kg MDMA seized in Kochi was brought on Kerala Express in luggage wagon: Police",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYl8ydjFZdk1JbnltVjN6dmJ3bkVRR04wX3hmSkswSnN1YV9mTGFuUTBnTXQ4NXB3S01uNmw0SzJEMS1Wd2tsZzY2MzU5SFlaWVVHNkNld0ZFNGt5QWNqeXhrNndUZHJINjdjWERKNHJtVGVGejhHdUdfeS1EdXdVeEFiNjhkUjZqYTQ3WnN4RHdSOVV6TkllNXdWaV9TYkhTSWJkdWc4X2M?oc=5",
-          "date": "2026-09-06T07:00:00.000Z",
-          "source": "Kerala Kaumudi"
-        },
-        {
           "title": "When an Insta snap helped crack a sportsbike theft in Kochi",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONVhsOGJqS3ZmUF9FeXdlaEtaelZ5LXlyc0pLbG1adWduSHJJY1llOUJHNkxnQXI5TV85SFJfMVJCNE9URUVXYUtmTDYxTmI1MEM3cXhiOWN1QkpEV0s5MkdwTzVtai0yczYxdFB5alIyWUNGR25MY0ZyUGxzSjBHNGR1eWZSMlhubWljX2ZjUGFMMHNaVWRiR2p5Tnd1cGk1NUFzWGhURjNHUVhNS1BKUnI0c1RkSHhq0gHGAUFVX3lxTE01cEtmOE5XNEY0Nld3MEVCMUtrdy11U0lvUzRtRmV6MEFWRUJxUmtQWGEyVkJ0X0tGTTI5bld4N25OdmxpSFNuRmRmM1pnM3FJSXBPYWQ2Z3RLMmdseE1BMkhxaUJvUUVmbmhRZUUxdXl4eUJZMnY1bmpzaTdIZEFsNHRjUGhaZXl5TjBwZmRHeFhIRVdsRi1Ea3RpZFpWcFRQUmZqUzJwV1RUTWo5dnVGcDdOOWJEVk05SjVDclhYZ00xMzdoZw?oc=5",
           "date": "2026-07-30T07:00:00.000Z",
           "source": "The New Indian Express"
-        },
-        {
-          "title": "Kochi drug-and-assault case: Firoz Khan and Attani Aneesh remanded",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeElsOGZDT1VlaVBvcHlEYUl3ODJzZHo5eU1nUml5QWMwalJGSnpKWXFBTVdfaVdObXFHUzdjM0o2aklndHo1aElhNnFwcTViYlZjZ1FNTFVSUGVnZ185SXhtekZRQU5QSUpVSEp1UC1Ka0p1dGRwVDBtUlpnN21vbENOdDNrNlRVMXhRVEFINmp3b2RZRk5kN2FpeldSUFRLeFNqZ1ZvQk91WWJpV3RyODNLRlplTXh0MTI3WHFPQllwV3lkcnBNczJHYjVjY3pneGFZYXdybnpUQzhUWDZYUjlScm1xb051T1lQTlVZV0I?oc=5",
-          "date": "2026-06-24T07:00:00.000Z",
-          "source": "Kerala Kaumudi"
         }
       ]
     },
     "66": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Ayyappankavu\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "67": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thrikkanar Vattom\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "68": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Kaloor North\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "69": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Elamakkara South\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -656,7 +636,7 @@
       ]
     },
     "70": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Pachalam\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -670,11 +650,17 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNm5ycnJtaG1vU01NS3lONUNubjNObXY2dTItalp2eHJqcDJzdlRFaHh5TGpiekpLSXJtVzJMbmZyWl9QNlV0YTdBcThxX3BSR2lhUGhITEZCeklseHU5cVFQZ2lRRjlyMnVPaEFlWEVuYUR5TlFsRWhtcEd0dDBjSmozOWxtNElXc3hhNEdoOXRTejRoLW54TU5KMGZ2THdtS2xxVWo3NXQzSHFmQlVFdWNtXzE2cHdyMmticGctQVNGazRCc3FWekNqV1o?oc=5",
           "date": "2026-09-27T07:00:00.000Z",
           "source": "The South First"
+        },
+        {
+          "title": "Vigilance raids GST Joint Commissioner’s office, homes in Kochi; Rs 14 lakh, US dollars seized",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOWxrQnlXaVhzUnBUR05LSlZhLVI1SzdoclYwbFowQTZjQjRUN2M4NnBvejNDMWtyMjcxX1BTQk1ZUWY3QkxQaVp1UFJvZXpURXBZaXFnTTA3NVloSmFhSVRGSk5RRElkNGEyQTdLUEd4bUtZN2dOc1dnSXRFR1dobXBHdHNiXzVQWExpeXc4VWY4THJqVHA4SVRUcmRYdHh3QXNISmtWcHNMWWRJc2hLcGQtbGFqNWdoX0VOVVlEa3M5ZVF3QzVLMW9OUFJ2ampDTDItTFlLR3lNVFHSAeABQVVfeXFMUHk4cHJ1VmlsZF9LWGs3MW00empsdDJOd1BJYXNfNkVEUTRoTXhONzFFXzlFUEtfLUpRR2RGOEpnQnZsZ3J2ZDlIM05mQ1cxWTNDM1VRWG9UVmt4NWpxTDd5T0NuRWExWlhSOFNqYkFucHRBUkF0Q204SlUxM2xEYlViU2RqLUhMTkRGREh0czhmZGNnTnZ5Rlo4NEp4WVpMUWF1QThBQUIzUmRwVkNEdHNULTR4RF93Z1I4ZVZ4WnYzWWNEYXI3MVlISlRfT3Q4cWM5SUdVTkpsb1RmQ3RwcW0?oc=5",
+          "date": "2026-09-27T07:00:00.000Z",
+          "source": "Mathrubhumi English"
         }
       ]
     },
     "71": {
-      "cachedAt": "2026-10-25T09:22:07.256Z",
+      "cachedAt": "2026-11-29T13:24:45.907Z",
       "query": "\"Thattazham\" Kochi (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }
