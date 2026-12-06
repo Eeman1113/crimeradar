@@ -1,11 +1,17 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-11-29T13:38:10.123Z",
+  "scrapedAt": "2026-12-06T13:34:14.426Z",
   "wards": {
     "245": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 2\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-29.11.2026",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTXJNUnRLdnF0WGZMQzdLRlJDX3BhWEs2RWR4WVJaYUx0dkgzRFpza3RNa3JxMGdEU0FEYVAySVVLRXNoaXVJM0hOY0Y1VUlfaTdNb3E2Y21VRWpENEZNTGkyb1IxREI1bXNlTmE4M3Z2THlDUlNtS0R4VWthX0RBa3VkcDhqRUNDZ1ZtS2pXemJfUmdsX0tjV3ZhV3ZLNjRjLXZPWE5fdXU?oc=5",
+          "date": "2026-11-29T08:00:00.000Z",
+          "source": ":: India News Calling ::"
+        },
         {
           "title": "CIA team attacked during checking in Jind, police arrest 5",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTVV4N1dmd1RURHc5VlRsZWwycUFRQlV2VHFseXpEbXpubDhPMENnSE5UaTNkWUhJQ2dGVU1PTDBXemlmbDNDWWxuRE9JSG02WUI5REkyYVdxY2dRNnF2UG9yR0NLQ2dfV20zOEplR0FOWlZscjZ0d0l0MTdrVWk2ZDBYZjVFQlRBTlJXRjVqaDdrMlBuaXhhS1FwUXZmcWllS0x3dkJIbWpEOHpCcjlZbnhzbENSQXNWdGhfTEM0LXYzeExLTXlHbWhDX1hvRWZO0gHWAUFVX3lxTE9VNjRqRTVoamtkQWhiRi1XUGJvanZfMG5kbFVHQXlvRzl4dVZmbUVhZzR3RnJlTVdqRE9HdVQzeVphbEZoNVhxSUFaS0RPUlVtWGdSQ25POTZseFV2dXRsVzRiV3o5OFNiMVNBdzBZZFJWaVVmTlFDUDVmOGwyMGp1am01Y2VkWkR2MWN1ZTlxN2kzYzNNSjZCRERlSHBKaWVoLU11RWN0bGpBR2xoUmE3b0lxR1dyUUdPVFFqZ2k5MGJ6T2FHdG1fLWM2UHhSYjhzNW8takE?oc=5",
@@ -13,15 +19,21 @@
           "source": "The Times of India"
         },
         {
-          "title": "Punjab Police arrest five in LPU campus violence case; name 20 people in FIR",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVGdPTzRFMmtHOWFMVFYzTFA4emR4R0RLaHRZX0ZnX1QtNkdRd05ad0FrMUdycEZkVndOZk9XaXFIblVPdWhiNjhjYVdjUHpiN3Jja3dYWlhFaGdJaE9nay01SFN2T2dhSE1XcTcyd1kzcTZ3SFgxaXBwaHo0UE9DSFFkQ3lQTktJazNxb2hLVV9UV0JJWVFBSmlnZE14RzdmVjhremMwSjRLNjYyNi10aTFwMTNqSTRJVU81bEZITTg0SnVo0gHSAUFVX3lxTE9lSW5jS1p4YVNkQXFjM2w2NzR1a2hBNVNCc2pqY0ZuLXBwVk9TWXdDUEtMM0hwa1NiZTA5d2czQS1WQXRaQTVGRnNBd1NjTG1MaU1oaDEyYWtNZEp1OUZXc2hRTU8xYmF2WkFkSTZRcFJ6RDhhcXBXNXJncF9vbVR1OU9uRWNTOENhM2dSZHd6U25pYXk3RzV5eE9EQXZQWlVvNFByNHJlck1XQnUycWJ3eXltcXZxTWRyLXU2bnZmb0ZtSHFtaklPeF80cFAwbjBUUQ?oc=5",
-          "date": "2026-10-01T07:00:00.000Z",
-          "source": "The New Indian Express"
+          "title": "Diljit Dosanjh Concert: Delhi Police Arrest 3, Including Woman, Over Pro-Khalistan Graffiti Targeting Singer",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPOFFjaTRfN2ZmY05IZE1vUm40cW1tNUVCbDNMVm12eHNXbTRHam0wTG54TXZGbjhXNDU4b1VaWHlRN3hPZE52UWJDMFJWbzAzZlNTa2tEMGtlM1NxMkx6aUk1dTNPQ1AyejdIcDJSTkRzNlF4U2o0V2pCVE1uMGRQMGRQQUduclVBZFlwVHNrOGxibGVid1Vlc3ljb3VOMmFHS2Z2Vk1jSlFkaWRPZkduQXNHaGxOdlkxS3F0UjRXVDVuQllYemNkZmpWOEJfby1nRVVpQWotRW1Hd3FMZnR3bUJtd1F3T01SMkZKR2p5SjQ5NlBiY3BJTnlMUm9GODFrM0RnRkNrclhrRXPSAZACQVVfeXFMT3ZMSXZVS2pHXzRLRmN2Zl9EajE3LV9odGp0S0VfZ0JYS2FsbW1KNXhFRk1xeFZoWllER3M3Q0dTRTRETTRmV25JdGYtSV9mRUtXTU1teWE2bE1wYnJ5SXEzamtOLVl5UlVvZ2E0NS1aUTg5YnZfSVJYWkRTX2gyWE9GYVE1ZG14TUhnLS15SHpUOGtwdUU2RTJkeEI0SGRWeW5Dc25rQ01XcUJ5V3pvaVl4M0Uzdlo0VVlReFYxcEF3MUFFaXlfR0RkVjUxa3FFazRjQ1p5Mmk4amlsb2lBMzFsRUY4OWVYWUJUNjIxQXRJVmY1UkRaOE5sNnR0aUlSeDJVR1Y1Rkp1NmpYbFJMU1c?oc=5",
+          "date": "2026-11-02T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Diljit Dosanjh concert: Delhi Police arrest 3 over pro-Khalistan graffiti at metro stations",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamVjeVJQWll2ZUl0WVRxYU1iM1U5VjV1a3d5T0xLVFhWbzJ0VFd5MVFyUkZVT2xfY2VFWkRFOUN5eXFVTXNHeTZ0bUpiVHZZUFhjNl9HcFBDNU1kN2RMdGJoTnlQc1VfNnFfUGExWHJDaWZqN0F1RGZRVjBKbnhPeGlUdXdiU1FCX2puWUktNWhVVFg5eFR3Z1N0QklzZHdXWWpxUS1SWU9ScGNBRmQwN19IRDd6YlB6MTNZcW5HZzNMdThBREJPUXhNc3Vhb1ktTWc?oc=5",
+          "date": "2026-11-02T08:00:00.000Z",
+          "source": "Big News Network.com"
         }
       ]
     },
     "246": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 3\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -31,9 +43,9 @@
           "source": "The New Indian Express"
         },
         {
-          "title": "Newly hired help drugs family, loots gold, cash in Sirsa",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS3VyVURVYkZwVC1Fdi04NDJGVzhrZjJBZVZLa1pRc3ZfMXE2b2tHOGRrajk4MnZENmxRX0FKMjZFTlJkNlR2aVFtMEFuYXp5WHpYZEJHeThlNmZmYzhTR3dRMGdMWnhPUElHSDE3U2VhRm1vV1ZxNW1vX1U1S0hSQ2R6VzBqSWRKUU1DOURXZ0RzTm1icEM0eUdZUlV1Q3Y4Q2E4OWVqOHVPOWE1QkxMN042UHlLRkJsQUdiUW9JYjBhbVpXT01uWkVpOXfSAdIBQVVfeXFMTW5aRzdTV3hNeGp3aEVZSGtMUWgyOUZtNml4VnlMaEo3dGZ0MUozRHhwel9xZy1OOHpRU3R4ZGtwNW5GSWZXUGxta2FZTm1xRjJOOGw1d01BS2diVnBIR2o1ZUw2ejNnOURjXzBhTGVzbTVJMVM0dmFZOHZpMDZ4aEtrS25jaTZ5X1M5MGZXX2EtOFBqOWp5a1FZZHFyaVBXNFZOV0VvNU51Ulk4OHJiejU0c1M4bXdTcFEtOXBQOFpUUEtrdFpFRndNUE03VkdUQTdn?oc=5",
-          "date": "2026-10-19T07:00:00.000Z",
+          "title": "FIR against AAP functionary, 2 others for selling banned capsules",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS2szeVhRUWlLbXYzOXIxSUdzRDlfcnJfVWViRy1RRTBkNXd5dGhtVUl1RktSbHhHMjRadXhPTjZqd0QxZWJpWW5XZm5PQ2tHczVSWG93bUE5a3ZVMnJ6VU9TUEpVazhrMjViYlluRWw0c1pBcGl3czRtWkdyMmhBcTVMcUFoWDlzcUhHN1doWndWY1ZXZEU2YXVsQ1kxXzMwcDEzMjEzcm5XaEJqTUxiYnNFYVFjZVJnNk9rNFFfeUhxS2hMS2k0b0pIUTVWdWRuVm5iVmZROF9Wd9IB3wFBVV95cUxNMzM5UHJ0bzdOSmdqSGwxVmNVS05fbzROcks3WmZoRkJHSXR5N1phSHU5dElHOHBkMFEwZzRMMFl2cGQzcFhGV3hoZ1hvR0t4YUN2MGJ3YW9BeEhMZjFDTGNCMlR5LUpYR2FPczJQeWxGdHZIUlBoQnVOUmU1TGV4SWJSM08tNjRGbTc4OWFKMHRhd0ZVMlVHRzJFeGRrQ2xDSVM2Y1FHc0Q0S0gyMGVLWE93VnpYQTgtbEM0UHBqdmxVelpYaWZaRUZlQzNBeGJXbjFDTTVoWGdsd3VCOVFF?oc=5",
+          "date": "2026-10-20T07:00:00.000Z",
           "source": "The Times of India"
         },
         {
@@ -43,23 +55,17 @@
           "source": ":: India News Calling ::"
         },
         {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-03.10.2026",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODNaOFhGRnNReTFBdmZHS2dQaGRwNFpSdVhyMzBrRjg5Y05EQVprWXlwVXZ3WkpnWHlYWUJNZzNOTW9XT19md0pjZnhhXzFzWlR3NmJLazFKTjlFc0Z0bkJYVGFLVXFRU1BET2JTSnJibXZiOUFtX182V05GQ3VsSzZnY2NzQ29LbThORzN3RjJZamw3ajB3dnd6SUJ5cXFVc1pwNVFyWFRHUUpDM2Y1Zmw0S2xRQQ?oc=5",
+          "title": "LPU violence: Most of vandals varsity students, finds police probe; 9 held so far | Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZWFXRWRxZGE1UUF4R2sxQmw4bmxTOUVQT1Y4WmhvSGtCVmtiOEdBakc4NVU0UVhyQ2xBc1NYV3FWTGdMUXc1NjFUWV80VThxR04xdnpsTm9MWHU4NVpBTVQ4ZDVhZ1d5TDBidVFSYWpHOTdyMWlpVUNmZFNRMUcyYVE2blVaN0lmdkZGM3BsWWRaOTFkQzFWT1pLZDZkMlNLR3ZJSHhhTGZHdGsxZk83SjlDREV5Wk45M2duYmM0SWNya3NYTmpGaUtpNUpFUnZDa0hIcWZJYXdqa1ItME9aWUFRRUN0czDSAewBQVVfeXFMTkhNMEpoTHRWYnhFUXUzOG1WZzI3TDZQdFFROTVNRDdOYzlmbExMNF90V3g5TTZhbThaYlRxMUc3NllwaDJjR2RhVER5LVh1Z1JMZ2NmYjEtTi0wUjlzQVJSbFpJUndseWZsY3BMREhpdTFlTVg3UjVKaGEzN1NEamx1UHFodzJUbENhNk9xMHk5VlpPRUxLblNwSVB6ODBrUk54N3NQTHZ0Qm53eGl0TzJEalVJZ2lXcHIwUHh5UERkQi1sZGtERU5KSi1COGJDbjF2UnBUUF9zc1RHdEUwLVYtT1N0dEVFMmdjeFY?oc=5",
           "date": "2026-10-03T07:00:00.000Z",
-          "source": ":: India News Calling ::"
+          "source": "Hindustan Times"
         }
       ]
     },
     "247": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 4\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Pune Court Attack Linked To Katraj Murder, Says Union Minister Murlidhar Mohol; Victim Was Released On Bail 4",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZkxuNkJHVGtkM2pfSTVsckh0THhHRmVlS2M1cFhCTzJyeWw4R053eFVCejlLbEJIcWxVOVA1SWN5VDIxYkdZb3ZJUXNtTkxQZnRoUEo0MXBxcnFmNlBlTWxLMm85c3dJeTF4TExfSGJHelkxdDhsSWFpcS1PR3RTU3p2WGZicW5sX2ZqNHYtUHY3ZVg5LWtETHNnMDhYaXNBYXMyUTRRUjEyRFEzcl9LN19ZTmY0NmdUVkp3RXlmWEtFYXdxQ2s4RTk2Q1E4NjNzcWIyNUpJeFVMYkVLTm1nak5nZGZyY2ZV0gHuAUFVX3lxTE5tR2xnRElMWFlvcGJJM3VGX2xSOGQxN1J3N0JKeGdaU3dDekpsN3dGRUdwNExSYmduQ0Q1bEt2S3pQaEgwTkJCbmhjeEZBMXQ3R2U0VkNKdFlCZWIyNXNiU19vS05XVllVNmdZZnBSMFBJZWRtYU1aSl9YSkowdVl0V0ctSUVJTy1lOXpGR0VuNTU5SWI4QWRwTFNDTjF0SVhlUU1SVDltQ1ppSkV5dFVUV2lhWnZxcGRkU3B0d1owVUNUc1hFTk40Z3I0ZjV3bXJqQlRQamhZVXdYaDNBQklQMTkxc01LN3lLQ3pFY2c?oc=5",
-          "date": "2026-11-25T11:48:18.000Z",
-          "source": "Free Press Journal"
-        },
         {
           "title": "GST Arrest Despite Court-Directed Appearance Was 'Brazen Act Of Highhandedness': Punjab & Haryana HC...",
           "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOaldhYjZaZlhsMjNNNFF3a2xQOG52cWhTbThtMk5UdFhwbVVoUWNpSGRtbjB0VU8tM1ppYnBnbTdndVZkS3FaWWR1elFBT0xTRXMwSFpTQnoxRzlqZXlxeWpHU0dIcUlJTHNlT1R0WlhZbDh1RjU2cm04N3hmSmYxLVNKSnI5SzhuYnpzUndFYW5pYURDNFBXUUR6Z2h6eWtqRlJBVU4xZXBrc25UR3luenBRS0xfNjBjQXZaSTNsQzNVVC1NeC0taUFtMmJ1LU50TXg0N3Rpc29YUDhrYUxzZTZTQV9fY19OSTB6MmwxUlBKYWtoSk9iYjYzdm9pNlR4cHZrT3ZSX1lOUWx5bUpHR19NYjJ4YkVQbGZZRGlZWmRMcWgwTV9KRNIBrgJBVV95cUxObEJhUHprb3h2YVg0aXJFZGlFNF83OEVOYXlqaTllRzQ0Vm96Sl9Xb3JOc09xMUJneFhabG5HYWpOVTNLQ2J6TFo2b2F6azVZMm43WGplbVc2aHNINzB2N2RKUWZxRFpER0hLWFpUclBMZ3J0b0tma3hGSmxudU42WFRuRUtIRzJoSk0yZmJzUnJ4enZueUt1MmQ4c0h0NXlTcktjcHlyUzZtdVAweUpzTnp2eWx0aFFaQ0k0Z21DczZZeGZiRWR2WXJvYVZMbUpOT1pCU3JlVDN4alZpQVAzY19Sb29Lc3lMNWNqYUMzWkdlYWdfLU9Ecl93TjB3UGNock05MkJXdW1yVVdFTVUzNDNoblRwYjE3RUZRS2NVTmd5R2xkMDl1d09kOUhoUQ?oc=5",
@@ -73,41 +79,59 @@
           "source": "The Times of India"
         },
         {
-          "title": "MAJOR BREAK THROUGH BY ARRESTING ACCUSED INVOLVED IN A ROBBERY CASE",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUNldjdBTm1zay03TE0wUi1kWm1jM2FoZ1Bja3pObkJPZ2JaUnF2UDQ2MTRjWUtkMXFUbjlGbWRQNU5aM0J6TW1CUy1VaTJkd0JYcXdvTUU4UjlLTHVfbnpKN2hXcW9sSkhON29aOFNkVkVuM2VndE9xT0Q5azU2ODVFeFM0XzEtRHNLLUpnN2hWYVVw?oc=5",
-          "date": "2026-09-11T07:00:00.000Z",
+          "title": "CHANDIGARH POLICE P.O. CELL NABS PROCLAIMED OFFENDER VIKAS FROM DELHI",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjFHc2wtVTRmeDQxbHVnZzRtdjRjbGZ4UXhEUVVtUHVyci10Zi1CNjJEQ19ZLW11ZVh3bkhiSk94bXpXaFBTRVNWY3pwVUJDMU9GUmhoSE9LZ2Q4Z05Ma2JhTUl1UWxheTR6MHBQemE5dkFEbGtCX1hocnRrRXVuNU5YMExmaGIwMDU4aEVnOVREVXV6U1E?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
           "source": "Face2News"
         }
       ]
     },
     "248": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 5\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Ludhiana: Armed men snatch bizman’s purse, rob passerby of scooter to flee | Hindustan Times",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSEZQcm50b2pMdWFyM3hxQUx0VW8wdkRrWDVndXZwYVFwSWZrcjlnNURUSzhhOTE3VmhOUzVER3h2V0o0UkNXX1FqX2ZxaWFwazItUXY2Z21wbkdqTW1wbXREY0kyS2tzWnBlel9wTl80eVcwckFJeG1qRTFwQkpCNEFRUXA3QkI1eHR3TS1iSFpxS293NHhfSEdXMG1FY2lJblFOSWExZVM5UFNLTmQyU1FXZG5Yd0YzVE1aeDlpZl9fSndXbjVuWFNBZ0xuUFIzVkhlYXRTZjIzUlFsYnhWWtIB5gFBVV95cUxNYm5JQVY2SU1OYzQwU1ZUNzZ3S3lpbVlQaEp2ajE5U0VQd1UzVXNSTjQ3c083d29zU1FtX01oTDhVcEgxN1N5YmJlNloxaGpYXzJlaGhYVVpfVlVUV05RNTlsdHFNNDlQempPLV9OaFliWE53X1V1VGFKSzA2Z3RJTlRTU3kyMV9zWU12QWw0UmpROFVkX0cwQUlLRDdsd0x1SGh4RldDaTl1WDhlMkF6Y09mWkY4QXg3OWxyelB4OE1URGZUamNFaU1sd004THdiZlNSMXJXOHQyNEJmcUlIbXZ3NWZkQQ?oc=5",
-          "date": "2026-09-02T07:00:00.000Z",
-          "source": "Hindustan Times"
+          "title": "‘Chandigarh cops acted to support colleagues’ sons’: HC hands over assault case probe to CBI",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnlQcDl3SC1JQ25fLXZJcHRybXhHN3V3ajlhRWpCY3Nkb2pfc0szVjlDZDg3YUQtekJIUFd0ZEgyY3U0U01uak83STNJOUpuUDF1WXplQ0tfZGtmX1dDWXk4VmQyTzNQMGZTcHNCU3I4Nk9NVDhZaGZfQWVmTS1aeG9ETFBZdXRPQ1pYVjIyUENmU2kzVC1sT3Z2OWpJVzhYX3VaUm5nbm44QzcxMDRqbVV0MHduOThBTGtHeURTN0tyWC1fWE9yaGdnbW1aLVloQWtjWFFTU3VOMmJEcUpFT2R2Zm5ZOVRZOWJnYTNROHd6MW16RFJQNHNB0gH_AUFVX3lxTFBhWmlKME9FRGFoemNUT044YzdUVnNKc0xtYk8yZEdlQXRUX1hER0dud3VGUFFoU3BhOXFsRG9yVTZHb1BaVVBnVU56MUV4eHdKWDBoUmVkZHZZWHF6RlNEbzVKLUtGSUV1Zkl0SUI3dUhsMzktVWNHWjFyOWNENUtHLVpKZ2RBelRFaF9iNVN1ZjVFOHhWVUw4cDV4OWc3c3dpLUVHejQ3MjNrNFo3a1NoamFVSU8yYzhQU21aY1pqNHpoRGc4OFI4Wjl6YXZubXVXdGk1MnJ3UHNaOHBQWm1DbVY1SVY5OTN4WG8xWFFnZ2YxTVNkaHBJdUdQVzh0Yw?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "source": "The Times of India"
         },
         {
-          "title": "A Rs 5 cr claim, CM’s wife & NHRC: The Punjab ‘rape’ case that has triggered a political storm",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnpVczlrY3kyMlFuRkhLaFEyTGVrSGxSWmpLYWxfMjlZUUR2Q1NlaW9LTFVibDdac3lDYXh0eE54b3pyWXgzVHdHcFVMbUl6V3VCcXZUUVRxVVZhV2tnVjkwQk5Ub0t0SkJfa2ZuLVVjdnQ5VFc1bmN2MHhTVkhMbWFVbXlfZjdUT2VoU2NSZFlpVDV2MTNkc3RSUU9NVEUtYU1sWWkxS3k5NlJaa09scjBzU3VjVHJCZ3pSX0tWNNIBxAFBVV95cUxPNDFwNFRpX2VEN0FhcEZBdXU3cXl5R0R2Z3FRSGdDak5VdVpUNWpVdGd0Tnl6WklpY2Y1aFl2aVJJRnRFYnNfYmFOZk9lTHJhOFJjZWpNd3FFaHZCV25YcFR4LWNYeUxqZWk2Y28tWGFZVWtWZXN5bzBxc29ITEh1UnNDMDFWb1JiY0FpQXRhbktoNnBXdEh5UVJ0dkFmdmRIZXdzUmplVlhLTHZtZVBBUlVyZVlPY0FwLVVDRWJFZ0ZCOU5t?oc=5",
-          "date": "2026-08-23T07:00:00.000Z",
-          "source": "ThePrint"
+          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-03.10.2026",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDBiajg1Q0xEMmtoZ3FBX1lBSlJEQmVrZUtwb3pObXRiSlBlb0lfeUpLelJoQzUtem5pSnNsMFdJNnZDUkdjaW1OSk4wU1FpY19lSHFpRjlzLUd0aHNoWUxNbTZrTXROTC15OEFWcFRpRlhPaFR4d2t1TEtNTTdhS0lpZ0lhbS05NXBHXzgtOEhoOWhGeThJbElUUEJlQQ?oc=5",
+          "date": "2026-10-03T07:00:00.000Z",
+          "source": ":: India News Calling ::"
         },
         {
-          "title": "Hisar toll plaza murder: Accused who rented SUV arrested",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOckFvZTdSOElyZTB1c0ZveDhfX0Zwck1xeEl0cUdidC1SR3lFN1pRb2Nla3V6OGN4LTRCSHpEMXlmZXJXMVdwbko4b0dSdFRJdVBnWUNtT1JnaVc4TjRkNmUwU1NvOVV1X3ZQVk43ME5jX1JXVmNIZmdQMktIV1F3S1VFRmNEVzdtSTJJYlNmLWZLZVYxVWczSHZxdDdfT2xNS2lkT1pRQTBMV1lwRFg3b2NWc1JkbkJjOHZUVWpuUEdGcEhKUWZUQlN2dDlEUdIB0wFBVV95cUxQU0JqSnliVEJDbDduVmxMNEF3UDNSQ09XSW5oQjB0UkIzMUZTamxaZDREMzRDbHJsYXBsVS1OekszankySDd2UFRialFuSmRJUzhIRUlyNWNQTVhDRURtRy1UZEl0U1hfcmdZbjJ0aVlUcW5QREUxcTdUX21VTXBPd2J2MWU4eFpKX2k1MGF1Y3kzR0xJX2FNQ3dzbVZsUnNWeHNwUlVOcWJGVHFsbUs5bkRQYl92TF9BQlBlTVhWR19kZGZzLVRmS1VXQzZwWXM2d1Bn?oc=5",
-          "date": "2026-07-04T07:00:00.000Z",
+          "title": "GST Arrest Despite Court-Directed Appearance Was 'Brazen Act Of Highhandedness': Punjab & Haryana HC...",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOaldhYjZaZlhsMjNNNFF3a2xQOG52cWhTbThtMk5UdFhwbVVoUWNpSGRtbjB0VU8tM1ppYnBnbTdndVZkS3FaWWR1elFBT0xTRXMwSFpTQnoxRzlqZXlxeWpHU0dIcUlJTHNlT1R0WlhZbDh1RjU2cm04N3hmSmYxLVNKSnI5SzhuYnpzUndFYW5pYURDNFBXUUR6Z2h6eWtqRlJBVU4xZXBrc25UR3luenBRS0xfNjBjQXZaSTNsQzNVVC1NeC0taUFtMmJ1LU50TXg0N3Rpc29YUDhrYUxzZTZTQV9fY19OSTB6MmwxUlBKYWtoSk9iYjYzdm9pNlR4cHZrT3ZSX1lOUWx5bUpHR19NYjJ4YkVQbGZZRGlZWmRMcWgwTV9KRNIBrgJBVV95cUxObEJhUHprb3h2YVg0aXJFZGlFNF83OEVOYXlqaTllRzQ0Vm96Sl9Xb3JOc09xMUJneFhabG5HYWpOVTNLQ2J6TFo2b2F6azVZMm43WGplbVc2aHNINzB2N2RKUWZxRFpER0hLWFpUclBMZ3J0b0tma3hGSmxudU42WFRuRUtIRzJoSk0yZmJzUnJ4enZueUt1MmQ4c0h0NXlTcktjcHlyUzZtdVAweUpzTnp2eWx0aFFaQ0k0Z21DczZZeGZiRWR2WXJvYVZMbUpOT1pCU3JlVDN4alZpQVAzY19Sb29Lc3lMNWNqYUMzWkdlYWdfLU9Ecl93TjB3UGNock05MkJXdW1yVVdFTVUzNDNoblRwYjE3RUZRS2NVTmd5R2xkMDl1d09kOUhoUQ?oc=5",
+          "date": "2026-09-25T07:00:00.000Z",
+          "source": "Live Law"
+        },
+        {
+          "title": "Gunmen chase bike, kill AAP man in Punjab; police suspect poll rivalry",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQd1pVWmJWWTJab0l6MndMSU56eU15ejhhaGtwZnc0U01lck9MbTYtY2J4VUFpQlpaTXAtRHVsMDR1NWNzbmNudWhNQnNmal9OQ2tDcUhnSHhzZTJKYzMzd1RFSjVMYlkzUXA5ZDNjUXIxdnlwNkx3Z0ZXOUJmeHFzT182YVZlUkRDVkdMYTlHR3hCTkNjQzg3Q0FRbGd6dTEyQm91N0dYX2lnTmhaX1VLV29vYXJtN1RZX09vZVVhbUlLaHRoWGZtd2Qwb3ZVMldMZ3hrU3Mycy15eEVjMUZ2eEZOVnFQeldJQVlFNGVfSDV4U1J4VDlpUElQRGfSAYICQVVfeXFMTXN3X0ZYMGxjRk0tSkpqS0thTENQa2kzYVNvVE9PRGJqclM0XzdvakVWeGVVYm91bnVDSnRfR1FyeTRDQzJXTElaY240a3h1a2o3QkZwWGdpQXZpUjBnWVJKRkxGQVJuUm5sSXE4YmYzdUJPZVRTbUs2bXpNMzhoY0RmWEJmVm1uTGRTeFY5bjlxX2JyaVVocndueHJYNThsUmhoclJtMkhvWXl5dmo2ZWhzM011YXc5ZXJMcEZzNmY0Mk11V0N2UEtRanp4enpHb3MtNGFOUkk5R1pMNG15RGMxdlZmOFV5Q2V1MEktS3hWam5oY2dGYnRXeS1Kbmc5OTRR?oc=5",
+          "date": "2026-08-31T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "249": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 1\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "‘3 murders in a day, criminals no longer fear law’: Dhillon slams AAP over law and order",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSjQwMmo3UEtDSVlQVElqUWNKcEwwVE5DV0pTdnNxNHBFTHU4cGRZZ0xpQWV0QkFfNnVESkNyLVhTTTJwYW14ekFqbjZ6Q0J2NnFhT0h5cDhxRmd0VjRyWGVxNEZWYjRZWFYybktyc0dKa0JOQm9SZThWaS05dzkzYkQ1TXdHWDNkcVRhMDUyTG1uOFdTYmt4bEpocmhDZmRfR0dNZjFtOTRpOEhtMDRzOE9FZ3dBOFR2MGh4SzRHcVk0TnY5RkRUZTNNYU5XZFgwYXNfU0VyMkw3SWh5T19qdkZwb3h3RXpoQ1FDYzM0bHJkYUxF0gH6AUFVX3lxTE9GTFpOZk9SZDVha1JFaV9qNGo2QnpFdUJaQkF3V0NlSGRHS2U3WHRDYmxQWmdQMDhWRXVmcmNIQU5xcjZRNk5wNGhNVlhkY2psVEllQ2lxSVMyVFl6QkZ6eU81QzROLTdCZXgwYzZWY1FsMlg5SE5leXVrSnpsUy1BU0xTY01ndTBKamJuN1NIS1M5UmJVd25La2tDVHJBUXZYZVhNMmtHQ29yNEZSdy1JQi1qdzh0ZXpDSGFncmxjcExnMXFlOXBseTgycGd6YUExY0ZlVEs2WjRhQ0FiSnEzWDZPQklsZVIxanBBSUNjQ3NwdUFfVjlDbmc?oc=5",
+          "date": "2026-10-04T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "In LPU violence case, police make first arrests: three students, a pizza delivery worker",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZXZqa21RTTBya2lMUVdCNU8zVnZOZU9VWUt3NkpGWGlhQXI5aEwzdTRBNUlCVXNlTEJCT3FCaVQ5b2dMYlBVeUdJNnJFQ1A1cS05MmNtZVgxVXQxdlMzaGxBUURVWm1GRHFGamhleTdoZWRDNEREaFVNeHVtTjRIaHpuaURaRjVJZ2NNa2F5NWN5WjhJRUxmTmZteFFJYUxkRl9Fdi1EQWZkMFNBU1F4NkdLNDZta2swbzVMbDZZTWpmZ9IByAFBVV95cUxNaFZuRlhSTlpWTUJycVNmdVN1MlZZZjBGczM2TlNUbHZ5RHJCejlrWl9GSi1RWVVRZTB1cmpCQkRYMHVWdFBmV09abWY0Ni1NRHJ3MG55eVNVdmJwdkNrdEx5d05udDhISEJvMkk3UDN5MjJlTjNZMTA2UEV3bVBSbUFOTkVYNFdrOUdKQy1hTzloc3BpN2JvYi05c2gxVUZQMU9KaTY4ekxvVE1XTGJyRjdXakF4Vk15OHprTFBCSTBrTUhzd1pVXw?oc=5",
+          "date": "2026-10-01T07:00:00.000Z",
+          "source": "The Indian Express"
+        },
         {
           "title": "Chandigarh police No. 1 in cyber fraud money restoration",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWnYzT1hRakVXVkpCS3BGdE9YX0xkT1M4MWQ5QzA5MkhIcF9NelhHQzdHV1RwOEpjTVdVd2MtWkNySEt6azdHMFItdldrUkg0TFRHQTNuREd5YVowOTdHR2xtX2FJS05CVk1BQTkzY1NMRW1Odl9PLVQzVGxubWtFTnlrVXpIenRVeVo3cFlGTGhpM2N3Uk1uUXdmY3FhejAtdTRrVFZGSFVDakxKQ2VZSG51b0tQTHhtVUV3eHo1ZWVhZ0x6OUN0TVVLYTdYd9IB0wFBVV95cUxOb21OeGVjRlFfeUxwdy11d1ZFak90ejNOUjBlMnJrRV9icFhueVVxdU1jaUhSNjRQWHJuRlpmWUJQWFpaQ2NRY3RVRmZrY1UydW5TVUlKclkwVUpRZ3dhbmRkRUxzSlJLWGozaDZDV2NDU0ZuOE5zZVI1OE1WMHZtRGxLc0tvSFBaMkRJZmVqZ1l3bGNDZ3hkSjI0NWcxSXZFNnRja25ob0NUbVM1NEp6ZkVMZXBFUFBQRGtmRzVVdjhQbjl3c0JnUmFzck9HXzFSS0Nv?oc=5",
@@ -119,23 +143,11 @@
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOdF9tc29WeTNYZVNUTHBJaHQyYVdYMUdpZzdoVG5hZzIwazNXOEJDLTZqUDdzU3NUWVMxUXZpdm5iM2Q5NzUzVXhXQ3R4cmVDQTRiRHdsQU1HMllxdVFPWDQyczdPcFBTLUlnOTNSQURQRWdGU0x3a3FsMkRpSEZjZzY3VnM3bjBsanRiSTFLUnNYN0JPM3JyRGdyQUVyN1BiaWI4ZE5SdThZS3E5S0Y2d3RVTkNHX29xZnhPS0xRVDVDY29KaVlYc1JCcjU2eHF2eFBQRUVlUlhncnNMZ3VYVGxRSExfNjNnbXZXQmVmRm55cWlCa2p4Skd5bzduT2pjVEV2OFFRRTR6c2vSAZACQVVfeXFMTVoyWE1yeG9oZHRpZEpQYURXVkxhWkNkVlR2bG44dG44SExXajVCTWp6UHNoMlEzX0VhME5NRzRGbkhIY1dpeWcyYmNCUHVhRnhQTzA5bGhUb0ZSdjRWS0hqVVRRYWhMQmZnb21TaW50SklTME9QX3EtRHJKcmRIRHF4NE4yNHdkWE9haFBaY3F5QnBweklwWGNILWwwQkduYnh3c3p4c2hnMGhyZEVMX3h4aU9WQV9QNktGblYyY19kVHkxUl9yeTBLVkpfMVhscUtiS0dObGx4SDMzbGIwQWhia0N4dFRPNkVJeTgzSW1KMWE1LVVXRkNQeng0TkRZV1ZyN2c1bFA1S1diUlAtOEc?oc=5",
           "date": "2026-09-30T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "ED raids 14 locations in Chandigarh-Mohali in probe into bank fraud funds",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMXBRM0ZOQ0ZhSXhuVklTWFVHWkVVSFRFbkJrMkxfWl9WbGkxSHpzaHJvMVQtOHUzMGt0RlVpbktTTXNlYVppZGRyNHg5emZNdHlObzJwZDdjSlZLczBMR1N4ZzR6VU1OdGZWaVJNNm5aRTdDQUR4VGlHelZac1lxSDBRZlVBQWRxR0dGVVhjRmZjQ1U4NUZmZGp1SVprY1BhZnF6UUt3X3JUS25yYk1qN3F2Z3FVMGM3Z1hvaUxlLWRqakZlZFNXSzh5UkYteERSQ1hrNS1aenl4NHgzQW52ODY5RmRqd9IB6wFBVV95cUxPUDNrS1ZUVkMxVFJ5M1Z5clp1ZXJMTTJmUzBHdTM2ZURKejdHXzFBMXQ0anM3VzRNa2xFWVpoM21MX2JwNVhac0kxbW9KLWZHdGQxa2s0TEZJN2RqejN2c0NWaUNuaC10VHdBNlVUQWt1d1IwM25fSWZuWDUwZDctc0h2UEhPSnRubHNmblJRMl85SlA2U1dqV1JRQ0N5S3hHYkgyNFFiYWpLcFk2WGw1MHVvS2VSUUlzYThyQTBPRUtoSjIwSDlfUGtVdTBUWDNNaDlLdHpEZEt1aGtvanlzMG04aC1jcVBoUzdz?oc=5",
-          "date": "2026-09-30T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "LPU suspends classes for 10 days, postpones mid-term exams amid protests over 'rape-murder' claims",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPdFFiSEJkeHZtX1pWTG9JYjdsd19rYU1xb2tON3RyRXd3SjloODFZZkltM3JOZ2xVOEpjOUdpYmRtWWt0dTZVOUJzaE5MVWZyS2QtUnU0dF8yUy1WeHJ5cVk3cURmTVhuRTloWlVoUjRKLUp6T2ZBNUtUeGJ0bFJEc2RXYmE5T0FYdW40S2NHTkRHZ1QxcC1ueWJqZHpMQ3ZLYWVLVlpzaVk0UUFucVFoVEd3b2s1SVdLcUh6b2I2MHRibFUxQ1VzZF9pVEx2b0RhR2E1YnJ2OHJYT3hHeGFWdDhVLW8zaWhPeXVGTW1tZkxlMkg0b1ZBVnpnOXNOcFd1Q3RV0gGIAkFVX3lxTE5vYTZMZEZRYlJMQUV5cUt1TmxkRE9qU2czRHdHLU15cjNQZFhxV1d5M3NIX1dVLXE0TE8yb0JXUXUyMWlWSzJiTHNOWVpwX1Uzb3RPUGlVd0tOVV81YVU4MmZsMGlQN2d4RHZCdzd5WDh0UjZ5UzJsR0g5eVpXNG5LT0JHUUljV3VJNmU3TF9CZF9DWk8zVlRPTzYtaUZiMTJYV2phcEdFUmUzSF9DdzBqNlZuNG82Zmc0TWVlbXVoMWoyRFJPcEhiUExnbFRTRF9qTnJpT3BaTmZXbnlYa0x3QTRpenNqNWJxZnM3RHdqQ1ZaWDlUcWw3cTZoNnktVDVYOFlDUFBIOA?oc=5",
-          "date": "2026-09-28T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "250": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 7\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -143,12 +155,6 @@
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbUpuQUVYOEhBWHhGT1hYNXVjeUxSNEN5ZHE0OW1wa3BUV0tKVlhPNF9NcWVDVXluZVp3ZlRmWnpTRURZUktSNUUtdTJkWEVCbTFQWFZGcTJJS0xLa1o2QTNNNElWV0doSnl5dDhRa0VBcDV4eXpaT3JjYWdPekVoX1NxNW5BMUM4VGFLbjR2NVp6d2huc2JCbEk4dV9RUS0tN2FONC1WZVBXTW1FNlkyS0RLbGRXdWFTRkxtUE9kN2prcHo1T3B2Q1MweXFibmx6eWdqREpGOU9LcVhjbC1R0gHkAUFVX3lxTE9lSTg5X0RnZXBrNFFhbjBDT25WRjVvbi1rV3NVa0tBeEs5amRlZGk3VjVrTmN1eEY3YWk2N2JFS2VZQUlQS1Jhb3M4X0VPN0hHYWpHV1J2ZE1YeGtjTU9DSFJ2TGpQd1ZSZWdfQ1dzNnpNdW1LUjBLZnpaZXN3a2NEUjhzNzZ2YUpGVlNwNWd4RUd4TGt6MDZhLUE5UDEyM0x6T2VlZTNRcDhoMVdpTXlMa3VBOXdEZW5hbjAweHlDRGlvMDBWMnBldXEzUkl1cjBpTW1BTXZOUi10SE51WjJ1S3lXdA?oc=5",
           "date": "2026-11-12T08:00:00.000Z",
           "source": "Hindustan Times"
-        },
-        {
-          "title": "MAJOR BREAK THROUGH BY ARRESTING ACCUSED INVOLVED IN A ROBBERY CASE",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTUNldjdBTm1zay03TE0wUi1kWm1jM2FoZ1Bja3pObkJPZ2JaUnF2UDQ2MTRjWUtkMXFUbjlGbWRQNU5aM0J6TW1CUy1VaTJkd0JYcXdvTUU4UjlLTHVfbnpKN2hXcW9sSkhON29aOFNkVkVuM2VndE9xT0Q5azU2ODVFeFM0XzEtRHNLLUpnN2hWYVVw?oc=5",
-          "date": "2026-09-11T07:00:00.000Z",
-          "source": "Face2News"
         },
         {
           "title": "Amritpal Mehron, accused in influencer’s murder case, diagnosed with kidney stones",
@@ -161,21 +167,53 @@
           "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSWhUNWF5VU0tUXIzN1JaRml3SlBmLW50YzZZTzhxNEpOQXh3R2pscGw4MzVhZjRLMTQxVG5HeG9JRlN4M3F0ZjlENFJKdlA2Z21Bd3I1NVBBRjFBWWY5YkJBTm12eXBLY0Z1WF91TG1VaHIwMm9meHJIaDBNR3hjdGFRWWY0NUV2c2UzWk5vQ05iSVFoYWc5OHhOXzVxN3JRSi12YWtMUUhwVFRzNTZpeE9TUVdRaVZXa24tQXczZTVQRGtSajd5dmtSRFByYVhEcElfaXRwdEhjWmZrOUliTlRhS1NwTUFkX1hOM0VfM09ySF9uU0JXRjFDRGQ3RjVo0gGGAkFVX3lxTE9uWE9NNXpFMGFIWk9pTUNBZFIxNHUyejZKZlUxZ3dNS0V3LWEyTXdKaVVQV1ZVclJLSGdUUVhOaWJobHFWZk55Q3J0YXZ0YnF3TkhKdFl1T0QxYlY4TGh5S2ZQTlhmR0U3Wjc0dGJVaGV5RlZMVWlEZzRSSnpFRWxIQmJoS3dCUG1FUTdJbzVKYVAwWlVSbl9JY0Vzb2FFbVkzeURiczN4X1o2MHkzakVfcEV6TFBEVTRxUVhnajl6aUwyb1FwSVhQV0VTTHpISm1MWTlhZmFXM1ByYVVDR2lkUVFoaXZSWElScEcteW9QdE9UQUt6YlBqNVM3N3JVSWFrMExVZVE?oc=5",
           "date": "2026-08-12T07:00:00.000Z",
           "source": "Hindustan Times"
+        },
+        {
+          "title": "Man out on bail in murder case gunned down before mom",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzdadmhzdFpCYl9zTzlydVh2UjdhMUd4VnhlU3Z2MXVjakNTbmFlVk5XdFZMdnZHWG1uem84MGxvNU9IUUtPN0FYb0YtaWZsQ2RSQnVxSjZwbnBkalZQUVpjd3VMLUt1UGZfMGFmdXBwR1E0elBXeE9nRDlJVktqWi1Zd204VmxTS1Z0aGVRU0VfaEdEZFE3LUZYckVxc1FKekY4eFNOVUp3b0syMUs3Y1diZnJsaEhIdk9EWUdaaDdPZlpfSmRTYW9kWdIB0AFBVV95cUxQLWpQWkRCWnFEM09FaE1DU0IxTnllcnBoSVNvZzBUWXRaZkplamxiODllLWRTVHRNUjBGU1duQmpnY0REYUIwMWJNSFZaVURtRVcxTld5dDcxTjFSckhJVlA5WElpa05vVXpyN0h3LWtzX1dlMUQ5aWgwNi1YSTdneWpXaHo0cGVUYmhSZndhaXdocFZ2Zkowa0FCaFhQbGZXaVZjYVNtWmo2bXZyRDkwQlV4aWZwVmtSWEhSUzhCMmFreGQ5d0owNl9zRFZyY3B4?oc=5",
+          "date": "2026-07-25T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "251": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 8\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Gargaj seeks dialogue to resolve Ambala row, wants release of arrested youth",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT25jQldxc0ViZGZ3azRjY1hEWnVVOTJNYUNjaXExRzR1VEhlbFlfb01VSE1Hc0lBTDcwdEMxbUlCSkViOVZ5QkkwRVdLUDl3S0x1RE9hS0t6WFVwWHdWdTBfZHQ3UTBGYVZrakFiZkVDY0FqVk5vZ3N6RlU0OUxwdGZsTDFOZnNNVTB0MHZWMjJvbTFqLU04NnhYemtsNHA3YjBlVnVUR1NvRHhFalFqNUhXV1RXcFJpeG04ZURnb0tPNnR5LXg1Ny1OWl9kZmlDdnQxUkltUXhLMi11T05UM1RWWWU5MGpV0gHuAUFVX3lxTE9wUHAxRW5tLVNHVG5HN2IxWlQwY29Kd1dhYzk3NTlYS1ZJN0xGRlRWLVZzR3l5UGloUXZTOUNITXIxa1AwQVFVSEFIUWRIMzI3UzBrTVhvZk5vYXhxMzJidlZ3WmlTRWtsTDJvc2JWd0VVendSUllDT0NZeTRuS3kzQWZYOUlWUVc4T3EzVV9UdVdaQThoR2RQWDdWa0V2ZUtIaXkyOVYwVWt5U01IV0hUdnppU2g1NWhVS3lZRDc0emRUaWFmV2xSUWQ1MjFxa3NtUlE1aVZsU3JjM092bDhGdDJxLUdEWHBma2tFX3c?oc=5",
+          "date": "2026-08-14T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Man goes out for walk after dinner, gets stabbed",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdFdmX1lLdXFLeXVoWUVEWkpxMlE2UFdUYjBJVnZkV2hfaWFvMVA3UGNrX1B3T1dUUTU3eFNHOXp2dVo0UEEweFIxUnJObnlSc19yZU9YbU1jbE9NY3VFUDZwRzdpUk9EVmFLendYY05neDRyd2JheEt6dlFrS1kwOWpVZ3dFMWNLYXdpZXdoZmVGUk1wa1lLTUF6dEVBWmhfbzFkeEpNMG5NT0VyZUhRVF9DZjVEV1BLd2hVRHY4bWRRY2vSAcgBQVVfeXFMUFMxSDV2WHlHa01KQ0JVZVVfYlhJRHpCMGVKRTQzdV8xbTFhRjRrdDhoY1hVMGZDWEF6RmViTkFaYjJxV29wSzIzamtzV2VEUldTdjZjcHk1ZnlUM0NVS25QUWpUOURIOEFyaHBldUFrbzQ1YTMwLWg5cklZWVQ1QW4zTGhSQ3dWRXJVOWlXdjBNbWJaN3VjbTFEWU5yeU1MZXZ0QWM0UmFPWk1NQkpDUlRfWTF6anJ0WnZRVFNlSEM1TVc1eDl4aEY?oc=5",
+          "date": "2026-08-14T07:00:00.000Z",
+          "source": "The Times of India"
+        }
+      ]
     },
     "252": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 10\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Delhi Crime Branch arrests three drug traffickers, recovers 1.279 kg charas",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTWhaNnU3dDJCTTZ0d01OWHE3dmdOVnJ2bmdWd29lR1RwMlJFSWdWNjNCd2RjOHpEcDFBOEh2NjJWYVlqV1E3TGFaTS1VRUstdXdkV01pT0JoMmg5eEZpTnpiQjJOaGZyRklzMTJ4YWpTWmtxSGlCY2tWZXA0TXJmUGc3cWcxdnRPeHA1VHoxN1FGMEh2d09XMVpB?oc=5",
+          "date": "2026-10-29T11:27:27.000Z",
+          "source": "tennews.in"
+        },
+        {
+          "title": "14 gunshots fired in public: Gangster shot dead inside Haryana court complex",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUXBZd0hXR1RZM1NzOXV2N3E4V09xRVhKcGpaNUdUY2FfZV80Q2NfUEF5UFpZaDNWZTQzeFlFa0pYVmljQVNmTFRRYzM5TzVQUE9Pb0lDV2VNdFZWNmVYTEV6UmZpbkZwaWZhbjVtX0RfX3QyQ3RERm9kVFVibG1uZXBnOFZyOGJlWXUwY2JWVVlLR0RDS1QzaDc5UzYzWnZZMG9KTEs5bWl2TnBwalpLQndvTkNzNE1JRFZIZtIBwwFBVV95cUxQc2NNNC1vOW5xTlZUM2hIeWxTc29qR1lZUDl3S2VBUFVQRnlfZE5YVjNKaF9UY1lyeExVVG1uWVloaUE2Szk1X1FCUUVienJJVkxrSXpPbzBMNVNNR0cyWmNSMkFWd05BakhQLThjY3VKaG9qMnp1dmw5NFdVRzVSTUVyR21sMkh4ZjJQUFFhdkY5UExublkxSDA4amVfREFELUl3WGlwUWUwbHVYSmRmS0pmR28zU2wwd1hlekZVZUQxX2M?oc=5",
+          "date": "2026-08-21T07:00:00.000Z",
+          "source": "The Indian Express"
+        }
+      ]
     },
     "253": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 11\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -187,7 +225,7 @@
       ]
     },
     "254": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 12\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -195,17 +233,11 @@
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNODNaOFhGRnNReTFBdmZHS2dQaGRwNFpSdVhyMzBrRjg5Y05EQVprWXlwVXZ3WkpnWHlYWUJNZzNOTW9XT19md0pjZnhhXzFzWlR3NmJLazFKTjlFc0Z0bkJYVGFLVXFRU1BET2JTSnJibXZiOUFtX182V05GQ3VsSzZnY2NzQ29LbThORzN3RjJZamw3ajB3dnd6SUJ5cXFVc1pwNVFyWFRHUUpDM2Y1Zmw0S2xRQQ?oc=5",
           "date": "2026-10-03T07:00:00.000Z",
           "source": ":: India News Calling ::"
-        },
-        {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-03.10.2026",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVDBiajg1Q0xEMmtoZ3FBX1lBSlJEQmVrZUtwb3pObXRiSlBlb0lfeUpLelJoQzUtem5pSnNsMFdJNnZDUkdjaW1OSk4wU1FpY19lSHFpRjlzLUd0aHNoWUxNbTZrTXROTC15OEFWcFRpRlhPaFR4d2t1TEtNTTdhS0lpZ0lhbS05NXBHXzgtOEhoOWhGeThJbElUUEJlQQ?oc=5",
-          "date": "2026-10-03T07:00:00.000Z",
-          "source": ":: India News Calling ::"
         }
       ]
     },
     "255": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 13\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -223,7 +255,7 @@
       ]
     },
     "256": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 15\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -233,21 +265,27 @@
           "source": ":: India News Calling ::"
         },
         {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-18.10.2026",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSW1TbUxrUTBEczA3cUk3eWtkT3YwZnZKNDB3aUE1SVdDTVVGZEFJMlVHdF9haTB1M0RaRUFSemJWN3BDeUhsUklJWnM1Y2lOa0UxV1dBY2hscWNwZHUydG1TUjV1MHZaT3RUMnUwNHV5ckJmVmtheDZuenlISkJIRUN2UUFIUmRwT1FNZXM5bGs0UFpkN2tzQjd3cU5CUQ?oc=5",
-          "date": "2026-10-18T07:00:00.000Z",
-          "source": ":: India News Calling ::"
-        },
-        {
           "title": "Dismissed Punjab AIG Raj Jit Singh Hundal arrested after three years on the run",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRWNEQ2l2LU1qbmxVOUJXNGZ0S1FLWUtYcGNQcGFQeGZVRGp6TDN2WG51ajNTREQwemVYaXRCNkhKOVMzcXJSdWROWDl0ekpLOWlUbFhrRkxuMGFpcFVLMzlTVThnU003amxWdDFNYXhMN01mNkRUeGlSZmw5QzFmM0Z0Qzh3RkEwZnRtQm44eVNSMXlHUFV5Z0lybklfYS1BQ19oWjc1OEFxX182YXhuQU8xQy14ZU5FQTRfTV8zSGxteFI2R05lM2ZR0gHXAUFVX3lxTFBNaFY3aHhLT1hZRVpoWGg4Snh4MFNqSDBfdUtFNmF3NHZIVUlKZm1XZVA3bXc1YWhlaVduMENjc2t6STdTMjhFQnY4SV9PVGs3VFd4VC0wSHNXRWtTS1BPektjd01VMUpkVF9aMEgxMUNCMkwxMXh1R3ZpazZkR2VjaTRmX3FIdks2cEpXdHVKZEdrTDM1VkJFSXdYYXJUNW44NVNSU25WNVdPclJaMzBOeXpVVzk1MXZ2aTRTNEZjWFpuS2ozdnduaUtkcklMY2VPNksySzhv?oc=5",
           "date": "2026-09-24T07:00:00.000Z",
           "source": "The New Indian Express"
+        },
+        {
+          "title": "Minor sexual assault: SC stays arrest of SAD leader | Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMWJuWEZTaTdqcDdOQkFkQzlLdmttU2FBVUxsdG12bVI2MElRNlZQcWpRSEQ0bjJuZXlVODZHWFpYZW5wdy1nT2VqUklYbmFPam04YjU4eGFTYjhLdW8taUxBLXE2bW5BLXQzSFFnODV1bHRHdk5oYzAyT05YOHVaTlM1QnBCdjg1QXo1NFhieEx0SGhsYWsyRWRmbEF2WVI5TWlQdVRaeUc5X1ZXRDNqOTNweDVuSHZSLVZWRWNEVkowc1HSAcgBQVVfeXFMTmhzWTlSSGZpOGtKLWJRV0VjdklaaGxDTC1kMF9uV0s3QWhycmJRS01BaGVubjh0NGQxNHJjbUdSX1dJX0h0MTZWZWZxNTg1d0Z3YVhxOXJNa2xNT3lzQjRIODBWNlpLNGpGQ0xZejhrcmdOdThmNHRnVjgyZ2R2NTlycXhGQ0VlanRObWsxQ2VGdVFrRkRaZEJ3d0E5YTQyZm5ZTjVlVWJsWUFtRGxGaHQ4alhYRnFPbDMzc1hVTzJBdjJFSHVsdjA?oc=5",
+          "date": "2026-07-29T07:00:00.000Z",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "2 murders in 24 hours rock Jhajjar district | Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRzdiT0kxNjI1cUc0Z2xMUE00cS1DSDY3YlRPOHJIZFkxSGZZSUplNFZwZDRxOFZrR1A1SmFTVS1RYzZRSXFpeGRma1dXNDhOYkk5QXpBemd6b0ViQXVjRTl5QlBTTDEtYVBtUGFKOEtTRU15RkxzTnNXc1FyRTFORkswRmJGWUVTQVpnSWR4SktyTmtCLWFRajVkTlhJNExvbEhaUEtLZHhuX1dodEJEaHhzWHE3WTNaZFHSAb8BQVVfeXFMTVZ4SG1MejBucDRJX3RsZ25qVzV2TmxWeE5BWTVSQ1dSSFlMemVMWXRkN1dGcllpLWlEcnduelJ6ekxobWVEczdsTzB6VkxtalY3cWJPYTduVXI0MmdrUmlPUXdDbGdBeXIwT3ZwVHdkY013NUpJYXFDOGMyZTgtQU1mRElCcjEyaWI2YWRkcTJlWG5VQWZyOHdTUk1Lc1BJdFBOZm1OUUhpZ196ODJoU3BFUF9RYVJFTl95Q21pR1k?oc=5",
+          "date": "2026-07-20T07:00:00.000Z",
+          "source": "Hindustan Times"
         }
       ]
     },
     "257": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 14\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -265,19 +303,13 @@
       ]
     },
     "258": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 9\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-15.11.2026",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0tvOVM4WmJCQldQVVJYQnVOV2Zobk5zYkVhVkxWcHE0UW0wWlducW94U3FTVG0ybkpDckpfaTBuUXlWY3plTHNUTmFkNXgyMFpPclpHdWt4bzAyR1R0ZnppblhTR0FxcGRIb1pHRVNrVmhRVHA5T1cxb1l5Z1ROY1hIdTNvZW9oRnlaS2Z5UGtoWWFzUHRBdXB0ek1aY05aVU9NdDFTaUNLUGpfQTIwbC04Vkxsdw?oc=5",
-          "date": "2026-11-16T10:21:02.000Z",
-          "source": ":: India News Calling ::"
-        },
-        {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-23.09.2026",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORlhEU1hhRUpiMUdhcnI0Y2RNcWlEYTVIa3pSOXNqaEtXb05aRTUzVkRiaEctSlZIdFk0N0x5TzlwVC11Y0lpNzdlM3ZGS0J1bWYtazJRNDRvOE5xMG1kQndjbGppcERwOTU3eVhmQjUtZXlFekJjQ3pxQ0VyY29XcHNiY3lfaWxPOHc0c3BoMlZ3bWUtME5xQjZWcDMtQQ?oc=5",
-          "date": "2026-09-23T07:00:00.000Z",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcDlZZjkwTFZ3MV9KLW5IRktRV0VyNzgyUkpoSGJRa2dVMWpWMTZ0THZIOUxUeUlna2pQNFB2TWhRTlpHdUpTRXFVaTVEZDEzSTBMamoyUS14dmxfakdaREt1MjRscExjdUNyVTduaDVPN3dwbkRLSUpRLW1zM3E3SzVUa1kyUU9vQkhWdTY2TEtzOFRwTVBkX3lweVlPZkM4UDBvQ1VHUjFkMFNEQWNtVFFSbw?oc=5",
+          "date": "2026-11-15T08:00:00.000Z",
           "source": ":: India News Calling ::"
         },
         {
@@ -289,25 +321,19 @@
       ]
     },
     "259": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 25\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "260": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 26\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "261": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 27\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Bombay HC Rejects Illegal Arrest Plea Raised After Nine Years of Detention",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2ZzVXotMGtlMFNqam90Qjl3akNDR01ucllOMHZvdEtUWUczWDJXYklRb0Q5RW8ya0xFSUxRSDRzMWxlWDd1Zmh5a0dsdzhSanE3U0R1WEc4d0RNdmhBS090Qjl2UklBeU5NLW5zbHNUYVlPQ3ZOYlRHdkVrQVAzVTFJZ0dTblFNM3F6UXdIYlQyZ1dDQ2tTMmNRcFRNdVU?oc=5",
-          "date": "2026-11-19T09:54:37.000Z",
-          "source": "TaxGuru"
-        },
         {
           "title": "Jammu crime branch files challan in ₹8L bank loan fraud case in Samba | Hindustan Times",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaE05NEh6VnpsLXlZMk5nc3dDUGFSZ0ZvbTNCYTlOQ0puNTNha2g2WFBScVdsMjJRc1dhM0JxM0lDVDd5T3dYTHJfWVJ0UkM0bWhSOFRlX1VEVjZMQmpmczl5YmFDbEtiZG9Mb3E3VXlZaHU5SDBwWGp1bnNybTJPOTVjSmZlT0JuTnVxTHBFeHpfMnhYelVuVEJKTmRfQVBEU29yU0FlTExoakhndWdFdTF4NnFuWk1NcVdQQVlidjRRTjM5YWI0Q01GS183SVp3N1NUT1lreXI2NmfSAeABQVVfeXFMT0g1Nkc4MW1CcDVQUFYwT1habm4tZFN3MmNtWHlLVjFXUGZTbXVjclhIbDhOZ3dWOWd5a2NWQ2N3OG5teHJweFZKSFRBcWhPcGFiLWYySGRxOVB4VEh5cjF5RHB2cnllcjNCZEFtSjMzeFU4OGNGdFpaZTdhaThuS3ctejN1azRrMmZ4YllScnhHSmtnUEZwakplWHpkQzJvR3lRWUlzWGJjTmVBMVhnUXhYWFJXMEZPWmZPWlRDS1RLLWNBY19uSWxrdC1aNkg1ZGNUWGZEVll6ZlcwWWJTX2Q?oc=5",
@@ -317,46 +343,33 @@
       ]
     },
     "262": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 30\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "263": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 16\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Vigilance Bureau arrests SDO for accepting bribe of Rs. Eight Lakh",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQmF0TUV5X1BNUWk3Zk5oYTFOS1ZyTWtGcWhoMjJKbDEzNGZpWEd6RHhmYmNvVXIyVWpQdkFad1ZMMFVfSkJVTGptZUoxTDBob01KVVF5Vi1UMGVkNTNNTHI0Mm55ekRMM2lQWDlWVVJDbG1ZbDB2UzdzNXIzZWMwaUQ0S1d4X3AzRkVQY18wT0VUMVFzQThybTVRMi0?oc=5",
-          "date": "2026-07-29T07:00:00.000Z",
-          "source": "Living India News"
-        },
-        {
-          "title": "CHANDIGARH POLICE PO CELL NABS 13 OFFENDERS OF DIFFERENT CASES",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3NvdkJ1UzZ6eHRJb2NLaUZmRmc2ZEdJZ3BHOXZ4ZHZrNEdNV3ZVNHBpZ0RWOXItNTYxdWd5WUxfY19TT1JJb0t5UWkzYmQ3OFhYLUt5NjBsRl9KemZqSm9rOEdMblU3bVZLNDNnOEdzS2J0OXBsVUQyN3NJNV9mN0Q3dlhvOXJ4NEFHNGlINWszVlNU?oc=5",
-          "date": "2026-07-08T07:00:00.000Z",
-          "source": "Face2News"
-        }
-      ]
+      "items": []
     },
     "264": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 17\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "265": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 18\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-09.09.2026",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSWlmZXI1U2pTOXZxQTY1MjRhTURkZE5RbDh1XzYzdXJweWtwZHN6RVQxMmZGc2RNam1FTDZESXdGUzNTdDlJUndfam96LUpaZzdFeExvVUFGY2NxU0tmSzlzaUlnREVYUzhhNkZFMlVScTdwbXVCT19mYTNUSFphMERuR1pLVzc0eTBNd1JsWFg0a3hoeXQySUwwZklyUQ?oc=5",
-          "date": "2026-09-09T07:00:00.000Z",
-          "source": ":: India News Calling ::"
-        },
-        {
           "title": "Anti-Sikh hate crimes in US rise despite overall decline: FBI",
           "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYi1iVzc0SFg3QnMwSkFpOUkyeGRiNUlKeElqZ0JIR3FXSmNPZHZjZ2RUNTZhekdWSWR1UnlWWjR4cjBXbGtJMGVPSS15cS1JV3U3aTdYVWJ3Y0h6NlV4VmZpblJ1Mm1xejRLMURlZXd3MTdXVGNNSXdkYTFpSmJObTg1WGdJRlprXzFoMlBiOGVzY2c4YmZHTEFlN25FUXBJTElnd1d4RzcwLUkxMUk2bTVNMXV2M09KR25hYU9PUWtab1hNdTd6cUg4MVFDZE1TN3ZwNNIB2gFBVV95cUxQSi05NkoycEdRblRUWnhEWXg3Q1N0dlFfNnJjTExkVUtiMW9wWktxN0gzcFR3UEJXUExrVzNsUzdEdms0RFdvelBaMk5STEtfVEg2ZElCSERPeUt3VW1Ub0YzbjZHM2paTGpVYWVTaHM3dmxEZFgwdzlCTGVjRWxzQWRqSlZDaHZOcElnWlFNdW85cmdIVGh4RWUwY1gzZE5nT2JhUDVPSnNNOTFqSzZDcFQ5VHpKZnNnZ3BfME82ekpnV3FQclAyMmk5cG84dEstbVIxbE9nOFZHUQ?oc=5",
+          "date": "2026-08-19T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "2 MBBS Interns molested at medical college in Sonipat; protests erupt",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSV83eXVvV2JXRlhJOEthbWJsX21PSVhkTkgwVDZzdE04T0FhbzM2cFMwYlk2WUtXc2kzaDJxZjZjZDV0VjIyNGFHLTdUWlpsaHlPelpfZTBoMVpRUGV1NWFTUE1DMTJLR0ZvVDdIcHZGcmtLS3hHWjV4ZTVRc0NOOGNJOGJCWlNIaFkweFI1NFF4NHI0blltQ1dKUGtjTU1QdWFHcm55NmcyOTZ5OE9vdWtaUFBiM0Fyekc5MTJwTGZaT0dUcTlVSUJJV05xYW0tZDlpWUl4QVFiMy1HUkE00gHkAUFVX3lxTE9DRFotUHphdTJkWHFsVmlnZ0k3STZGOGgyZVdFOEkzV1dYOFJHdjJ3b3I4aG94T1lEN1dCaU1LZGFPZEVyYngzX1N1QlpsUXlRV3JVejRsWDlqZlhyUjRGYmJ5aHk4aFVXc2QxcFYyZnN4bmNHaEtFVVdWalktWUk5MVBzeVNwREQxYjhWbnhUOUxUWDRWa3JwN0dOdlhKUWczTlY0aVYwbG92ZVFyN3FhVWV0VloxR0ZnMkx6Rk1ibk03V0VZeEc5OXdULXRqN3FrTmZTUFVrWW5uallKRzQyZlY2cw?oc=5",
           "date": "2026-08-19T07:00:00.000Z",
           "source": "The Times of India"
         },
@@ -369,62 +382,42 @@
       ]
     },
     "266": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 19\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "267": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 21\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "IDFC First Bank ₹590 Crore Fraud: What Happened?",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFFIZWZmbHEzZHdCNUFwVk9IbndXaEMzU2p5X1Z1VHBQb2JLazI3ZVRubFlyY2xyTWljOG5jZVFPdnZYazRuSXduM2dsN2NtVHdxS0tqQ0dFLTQ0T3JodHRPdzl3RHFUTlRmS3QwZjRJZENqZ1VEZ2liU3A2aWZPNGQteElUMXhOZ3pRV2l5SWx3ZE9XNWtqR0pFS1U?oc=5",
-          "date": "2026-08-12T07:00:00.000Z",
-          "source": "Kotak Neo"
-        },
-        {
-          "title": "CHANDIGARH POLICE PO CELL NABS 13 OFFENDERS OF DIFFERENT CASES",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3NvdkJ1UzZ6eHRJb2NLaUZmRmc2ZEdJZ3BHOXZ4ZHZrNEdNV3ZVNHBpZ0RWOXItNTYxdWd5WUxfY19TT1JJb0t5UWkzYmQ3OFhYLUt5NjBsRl9KemZqSm9rOEdMblU3bVZLNDNnOEdzS2J0OXBsVUQyN3NJNV9mN0Q3dlhvOXJ4NEFHNGlINWszVlNU?oc=5",
-          "date": "2026-07-08T07:00:00.000Z",
-          "source": "Face2News"
-        }
-      ]
+      "items": []
     },
     "268": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 22\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "269": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 23\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "270": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 24\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "271": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 31\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "CHANDIGARH POLICE PO CELL NABS 13 OFFENDERS OF DIFFERENT CASES",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3NvdkJ1UzZ6eHRJb2NLaUZmRmc2ZEdJZ3BHOXZ4ZHZrNEdNV3ZVNHBpZ0RWOXItNTYxdWd5WUxfY19TT1JJb0t5UWkzYmQ3OFhYLUt5NjBsRl9KemZqSm9rOEdMblU3bVZLNDNnOEdzS2J0OXBsVUQyN3NJNV9mN0Q3dlhvOXJ4NEFHNGlINWszVlNU?oc=5",
-          "date": "2026-07-08T07:00:00.000Z",
-          "source": "Face2News"
-        }
-      ]
+      "items": []
     },
     "272": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 32\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "273": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 33\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -432,12 +425,6 @@
           "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQmNobGVKekdOSy15Z1RXcW8yRkN3bUNRTnIxVEIwQ19zM2tVd3F2NV80dHBndldzRzZKRVZkVWh4N3h2ZmxmX0JNNVFNSUcwQmdheV9WT0tTMlEtMjNrUlE4aW9WakZYSHE4WGJXaERoYzdWVTR4blpxbXktcTB2VHNtUER5SWc0c1E5dkE3TUd3VWo2Z1VZQmpXalE2MVRGaHl0VXMwRmxSMUVQN1NmMlNyTEhVdGFURm9DZW9xVm5FRGxMclZ1ZEtIaGJ0UkpCUkpWXy1BYlFfOFpQUFk3WTdaSDJvajU1WF9XVmV0RmRtQdIB9wFBVV95cUxNaEFxX1dmZ29EUmJaZnRWVXplMnh5MkM3dHVkandWZm5WM0xRby00NTBmS2dTZ2F6NU5ZdlEydFlna3lSTW9kZl9DOXZXZmNaM2I1YWl6RHZLRXE2MElDSkduVVliemxwOXNlb05VT3MwNy02RTFFem9WM3ZQRklwLVB5UU1uTTlsY19haGhDekpxVmZBdmdTcU15ZTB5NUtrallOV3lQOFNnelRwSUgzZTFZaWQ4Yko3MTJ0b1VMXzUtYlZST3Q0V000RGdHQWlwUHc0dzF3ZnpGaF95X25OMlNmakliVnBHYnRFZHBBYTJQRTl2XzVj?oc=5",
           "date": "2026-11-29T00:56:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Section 41A CrPC Notice Not a Prerequisite for Every Arrest: Punjab & Haryana High Court Ruling in Cybercrime Remand Challenge",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbVI1VXJOOXI1SkFqeVJtOGFnOHdSODZtSkdGQ056cEtLU1FkU1pEX2J0a2RPU0hDMGVYMjdUUTl3VE9oYVhzYVBTRjA0SU9mbmhWMVptSVMyUk9DRjNmNElkMThra08xejdyRHZlWWxNYzJrcFVQVHd0bEFxczh6YXhJOWZHcWxFSWRFZFlkT3Bsc3FlM2ZoMkpmMzZDY0lQLWZpcXFuN1hIbEtDeHc?oc=5",
-          "date": "2026-11-20T16:03:33.000Z",
-          "source": "TaxCorp AI"
         },
         {
           "title": "Arrest Memo Cannot Replace Grounds of Arrest: Supreme Court",
@@ -448,7 +435,7 @@
       ]
     },
     "274": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 34\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -478,20 +465,14 @@
       ]
     },
     "275": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 35\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "276": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 28\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-07.11.2026",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMXA4S1BqeEJKZ1ZnMEt6RERPTy1JVzk1dW1wUllZc25SRWRrbWdpdDhzbkFyNXBhVDVaQk5KQm1mTTdiUUt4QjhkaUJCcWpmQlNNMmlRN0NGNjhGa1k4cWZrM0M3bFFtWFdxSERjWlBpanhHRjRPanVidlVIb25nbUZnRExNQnpLQmN5SzVpOVdYNm5tbTM1Q1loYVltdDY0dXEwaG9NbDI?oc=5",
-          "date": "2026-11-08T01:12:15.000Z",
-          "source": ":: India News Calling ::"
-        },
         {
           "title": "CHANDIGARH POLICE BRIEF OF CASES DATED-07.11.2026",
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ05MY2RoWU1lenRFY29YVTdvMTJsbXdjSnUyMm5fcmdYTmFHWG1pX1I1NV9kTUFNX0JZR29oUW9tLVluWjBUM1o0bXNXbjFTSHZMaG1zV0l0ZFYxN2cyQTJwM1lOVDlTcHZCZGh6WTM4SWFoeFJCVjhLbFJlcXNIWXBSWlV2QjY4SEM4N3RWVHlZWjV3U002cG1wVXA2Zw?oc=5",
@@ -501,37 +482,37 @@
       ]
     },
     "12307": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 6\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "57-year-old man stabbed to death in Jalandhars Boota Mandi",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUMta2lrMl9UMkw4ekp4Q0k3SDR0WUVpYmJCSDNrRWx0SHJIZWxxcGJTeGt2TXVvYWxOZ2pRTG5xdFR6VjlNcWxsUnNGQTZieUFYc01vdFpFakpzb3lPdFE5dHg0OElJZlZIM3VzN3RSanZIRVNfaHZMaE5CTjhMbjNLb2tFaVMwYkw5Q0V3emtqT3Z6UTBsbDJoeFJWTWtlM0xjOXZYRVJld9IBqgFBVV95cUxNQUMta2lrMl9UMkw4ekp4Q0k3SDR0WUVpYmJCSDNrRWx0SHJIZWxxcGJTeGt2TXVvYWxOZ2pRTG5xdFR6VjlNcWxsUnNGQTZieUFYc01vdFpFakpzb3lPdFE5dHg0OElJZlZIM3VzN3RSanZIRVNfaHZMaE5CTjhMbjNLb2tFaVMwYkw5Q0V3emtqT3Z6UTBsbDJoeFJWTWtlM0xjOXZYRVJldw?oc=5",
-          "date": "2026-11-28T21:58:31.000Z",
-          "source": "The Tribune"
-        },
-        {
-          "title": "CBI Probe Into Advocate Assault Ordered By P&H High Court Over Chandigarh Police Bias",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ05KVzQxdGNvYllRS3dMM3gwMkQyRmRzOWNYbXg4Vm5FUVpyMkNPX3BySlVSWEJwQVpIV29nd2Z4QlhNX3NrWWdDLU8zb3FwV245Qm0xRWpsTTFvaUZVMnNLbW01Sm5TaDI2TVdZcHloVUg5YTlwTWprbDRiRVBndWxXc2xMaUZRMW9WV2NFNlpKRW8?oc=5",
-          "date": "2026-11-27T05:56:50.000Z",
-          "source": "LawChakra"
-        },
-        {
           "title": "‘Chandigarh cops acted to support colleagues’ sons’: HC hands over assault case probe to CBI",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdnlQcDl3SC1JQ25fLXZJcHRybXhHN3V3ajlhRWpCY3Nkb2pfc0szVjlDZDg3YUQtekJIUFd0ZEgyY3U0U01uak83STNJOUpuUDF1WXplQ0tfZGtmX1dDWXk4VmQyTzNQMGZTcHNCU3I4Nk9NVDhZaGZfQWVmTS1aeG9ETFBZdXRPQ1pYVjIyUENmU2kzVC1sT3Z2OWpJVzhYX3VaUm5nbm44QzcxMDRqbVV0MHduOThBTGtHeURTN0tyWC1fWE9yaGdnbW1aLVloQWtjWFFTU3VOMmJEcUpFT2R2Zm5ZOVRZOWJnYTNROHd6MW16RFJQNHNB0gH_AUFVX3lxTFBhWmlKME9FRGFoemNUT044YzdUVnNKc0xtYk8yZEdlQXRUX1hER0dud3VGUFFoU3BhOXFsRG9yVTZHb1BaVVBnVU56MUV4eHdKWDBoUmVkZHZZWHF6RlNEbzVKLUtGSUV1Zkl0SUI3dUhsMzktVWNHWjFyOWNENUtHLVpKZ2RBelRFaF9iNVN1ZjVFOHhWVUw4cDV4OWc3c3dpLUVHejQ3MjNrNFo3a1NoamFVSU8yYzhQU21aY1pqNHpoRGc4OFI4Wjl6YXZubXVXdGk1MnJ3UHNaOHBQWm1DbVY1SVY5OTN4WG8xWFFnZ2YxTVNkaHBJdUdQVzh0Yw?oc=5",
-          "date": "2026-11-27T04:49:00.000Z",
+          "date": "2026-11-27T08:00:00.000Z",
           "source": "The Times of India"
         },
         {
           "title": "ED Raid Row : Dr Sunny Singh Ahluwalia Files Complaint Against Four ED Officials",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA5ajcyMFVISDRuT0cydTZNb2N1cEljZjl4M0pTcHpqcHVreVRrZ08yU21hSmJGVTJMSVN5MHg5MnZHeVBhaGZXRTJqSzZIS1dLM3RXTW9PSXJlbTdfMlE?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lNVp6STdCWURPN3F3emxMaGNzQ3ZoT1NQX2hPZjRkaDhfTlFsN3NzUDUwbFlWcm5lX3dIZk9SeXIwSnQ2dkVRWG5DMW5pMVdTeEt3Tm1LZzFvNTl3dGc?oc=5",
           "date": "2026-10-18T07:00:00.000Z",
           "source": "Babushahi.com"
+        },
+        {
+          "title": "GST Arrest Despite Court-Directed Appearance Was 'Brazen Act Of Highhandedness': Punjab & Haryana HC...",
+          "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOaldhYjZaZlhsMjNNNFF3a2xQOG52cWhTbThtMk5UdFhwbVVoUWNpSGRtbjB0VU8tM1ppYnBnbTdndVZkS3FaWWR1elFBT0xTRXMwSFpTQnoxRzlqZXlxeWpHU0dIcUlJTHNlT1R0WlhZbDh1RjU2cm04N3hmSmYxLVNKSnI5SzhuYnpzUndFYW5pYURDNFBXUUR6Z2h6eWtqRlJBVU4xZXBrc25UR3luenBRS0xfNjBjQXZaSTNsQzNVVC1NeC0taUFtMmJ1LU50TXg0N3Rpc29YUDhrYUxzZTZTQV9fY19OSTB6MmwxUlBKYWtoSk9iYjYzdm9pNlR4cHZrT3ZSX1lOUWx5bUpHR19NYjJ4YkVQbGZZRGlZWmRMcWgwTV9KRNIBrgJBVV95cUxObEJhUHprb3h2YVg0aXJFZGlFNF83OEVOYXlqaTllRzQ0Vm96Sl9Xb3JOc09xMUJneFhabG5HYWpOVTNLQ2J6TFo2b2F6azVZMm43WGplbVc2aHNINzB2N2RKUWZxRFpER0hLWFpUclBMZ3J0b0tma3hGSmxudU42WFRuRUtIRzJoSk0yZmJzUnJ4enZueUt1MmQ4c0h0NXlTcktjcHlyUzZtdVAweUpzTnp2eWx0aFFaQ0k0Z21DczZZeGZiRWR2WXJvYVZMbUpOT1pCU3JlVDN4alZpQVAzY19Sb29Lc3lMNWNqYUMzWkdlYWdfLU9Ecl93TjB3UGNock05MkJXdW1yVVdFTVUzNDNoblRwYjE3RUZRS2NVTmd5R2xkMDl1d09kOUhoUQ?oc=5",
+          "date": "2026-09-25T07:00:00.000Z",
+          "source": "Live Law"
+        },
+        {
+          "title": "A Rs 5 cr claim, CM’s wife & NHRC: The Punjab ‘rape’ case that has triggered a political storm",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWnpVczlrY3kyMlFuRkhLaFEyTGVrSGxSWmpLYWxfMjlZUUR2Q1NlaW9LTFVibDdac3lDYXh0eE54b3pyWXgzVHdHcFVMbUl6V3VCcXZUUVRxVVZhV2tnVjkwQk5Ub0t0SkJfa2ZuLVVjdnQ5VFc1bmN2MHhTVkhMbWFVbXlfZjdUT2VoU2NSZFlpVDV2MTNkc3RSUU9NVEUtYU1sWWkxS3k5NlJaa09scjBzU3VjVHJCZ3pSX0tWNNIBxAFBVV95cUxPNDFwNFRpX2VEN0FhcEZBdXU3cXl5R0R2Z3FRSGdDak5VdVpUNWpVdGd0Tnl6WklpY2Y1aFl2aVJJRnRFYnNfYmFOZk9lTHJhOFJjZWpNd3FFaHZCV25YcFR4LWNYeUxqZWk2Y28tWGFZVWtWZXN5bzBxc29ITEh1UnNDMDFWb1JiY0FpQXRhbktoNnBXdEh5UVJ0dkFmdmRIZXdzUmplVlhLTHZtZVBBUlVyZVlPY0FwLVVDRWJFZ0ZCOU5t?oc=5",
+          "date": "2026-08-23T07:00:00.000Z",
+          "source": "ThePrint"
         }
       ]
     },
     "12308": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 29\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -553,15 +534,15 @@
           "source": "Babushahi.com"
         },
         {
-          "title": "CHANDIGARH POLICE PO CELL NABS 13 OFFENDERS OF DIFFERENT CASES",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU3NvdkJ1UzZ6eHRJb2NLaUZmRmc2ZEdJZ3BHOXZ4ZHZrNEdNV3ZVNHBpZ0RWOXItNTYxdWd5WUxfY19TT1JJb0t5UWkzYmQ3OFhYLUt5NjBsRl9KemZqSm9rOEdMblU3bVZLNDNnOEdzS2J0OXBsVUQyN3NJNV9mN0Q3dlhvOXJ4NEFHNGlINWszVlNU?oc=5",
-          "date": "2026-07-08T07:00:00.000Z",
-          "source": "Face2News"
+          "title": "Love affair turns fatal, 22-yr-old stabbed to death in Sirsa",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGMtN1F3RURMekl4aU84c2FuRWNKUUtOYXBfZ3lremNVZTF5RUJZZ0JUckZ5MFJGY1d6bUVGMGU5ZDJuWTlITG5uYlFLNzRIcThMZGp6VExLckgwX3lRWHZlWDZUdUlQQjRsTncweUd6R21pMTIxWlBBcTY4YlJvcGZFSmR3bTlHNWxXR3dUY0RTQkhTNWVFRjF5VXRVc1F2bnRRVTRscWRZYi0xRjF5S1BVczY4a0NqdFd2VWxoOVJ0dkRpX1llOEFfQWNEQTBWeGJ30gHYAUFVX3lxTE9iME5BWjQ5YTRWYVRrQmI3bjI0Tl9ra0d6R2hUOTNPN3Rld2dwRWdvX2twcXBvYVk4NkhZcmJVTDRyUkxTQ0ZTbWM5UjNYUm1NNjBydG1Jcm43UmdlMEx0UU5pMzVrOHdjd1JIWkJweEIyYk4tVmVBaDRoOURBTVpOWXF5a29ZaWt2MHVYS3FmZmhGbm45WTdaR2EwcDh4THRhQm9IeXFydDJVS19ZYTdJSFVqVGt6VmprZEU0QlRwSHhTY1VEVmIwOEx2d0JJcWluNEFXak9scw?oc=5",
+          "date": "2026-06-10T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "12309": {
-      "cachedAt": "2026-11-29T13:37:34.043Z",
+      "cachedAt": "2026-12-06T13:33:38.324Z",
       "query": "\"No 20\" Chandigarh (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -581,12 +562,6 @@
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPa2d5ZzRxUEI1WUtLWVREaWpybWg4NG11X3U3UkM4RE9NY2JVRXNIYzg3Vk92eXVrdlQwM215VWdnY3pGNlpsa2plby1kU1Bub0hmUEY4R2IzU1MxN29fU0x5dWlRU3ROTFhxOVcwZ2lkUC1xbHI4ZEduY0pKOHhfemZKY0VLWmdRNEwyOXRTckRZUUlsWlY4SmtKb1Q4RE9Sb0s5RURIOFVHMXVJS2c2bDlWQlRPOG9lTXdqd0xtWVctNkZSUjRXb21KSHVzU0VMU3NieElQSHZ0OVVPdFdaUmNTU0E?oc=5",
           "date": "2026-06-20T07:00:00.000Z",
           "source": "ANI News"
-        },
-        {
-          "title": "Chandigarh police arrest three gang members with firearms",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWVhDRXR2dWtvVVdLaFpiRUd2eGNoRDItQlh0RzhXaGRQcEtGa2EzVmZ4ZTFNQmdScDJnNm9oVDRJekNtbnJoTlhuUHAyWlpWcjZDczIwVDNtb0FPTW1pbUZ1MkpLQ1Y3ODNQSEN5N19WeF9WZ0p4MTU1dWpESkFQN1gyWlY5RE1GcTk0cWQ1bkc3OElBZ2RIQkVqTWZ1YUw4?oc=5",
-          "date": "2026-06-20T07:00:00.000Z",
-          "source": "The News Mill"
         }
       ]
     }

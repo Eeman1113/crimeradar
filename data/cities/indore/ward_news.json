@@ -1,16 +1,28 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-11-29T13:21:16.342Z",
+  "scrapedAt": "2026-12-06T13:17:27.397Z",
   "wards": {
     "1": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sirpur\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "2": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Chandan Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Indore Crime Branch Nabs 42-Year-Old Man With 11.80 Grams Of MD Drugs Worth ₹1.10 Lakh",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVFlRHd1X0xOTU5pUEgyY0VFZWgtMl9ncGVwVThnR0d2ZnM4elU1blUtTEpqNHJLUjZEUlhwMXZUMnFXNWM5WFJUclpQWjg2LU9ER040QW81R3g1OEhfdUZWcm5fSEZWY3FyMWNtNmdBMGwzVVNhZld4U3JtLUdXazRwVHFfTUk5T2txQWxReWJwc280SEd2YjE0MUh0T2hpTlBrMlE0MjZIdFhudDVYZF9wbTQ4SFd2bWtmVV9DWdIBxAFBVV95cUxQUVNpRFN3RjA2WDc2ZDA2RmNwWUFlalR0RzBQTWRuam4tdkNBalJLVFJvSWoyYmN4MENUY0thWnkxOHNiTVF5M1RkaUVmNDNjRXZDeUE4cWJYUURfbWJlSUw2ZWZ6M0JtbEVaVWtHOExxY2g0OGhrU1ZxdFpiSzNQdXYyeFFFRFZQM1Z3SGEzdjhvdjdUQUFOYVRrVmN2cUl1cUxFcnAyMjRIU09EZWZ1bDdlQThGTmJaWXNMSTh3dGpsSDBu?oc=5",
+          "date": "2026-12-05T10:35:11.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Man posing as ‘Ravi’ to marry woman turns out Junaid: Arrested for allegedly raping woman in Indore and abu...",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0lxcXNuQzVBb1hhV0ZpYkliQmpsUUxVcDJPU3dvblFHaXM5aE1GeVVPZHdER3BHUHBOZ0IxUG1rTVgyMkdKSUE2bFFPOVllWWcxNmw4U3Rkb3NmRnJ6dE5EX3NRdFp1bGtWXzUyOTdZU1FHQ3NmVHFXWUhIOHRIMEIySk9fRjdITVRFdDJaTDl4elV1NlhzRjlLZWVhaDdza0pCWmRhUndJQV80Wkg3WFlTWlFCamxpU3AwUHN5c9IBxAFBVV95cUxOTktEWnRWRWhIRmJUa2lSakdVNmJXdjkzek1tc2VhTjdSRlFqQnAyREZDM3gxaWhXRkhRRGpCRWpMMGpUTVhWMkVQdDdrZVctcUdjRG8xcE5EZWFyWjRzdHcwdW1Nb0pKakx1SllIa1JFek1qWWhZNEd0RUVPZHY5d3IzRnNRTGx5YTd1VmpHZE0xZ0xjYVlNMGZzeUFjYUE5VDI0NER3NW9lR09NNURzOGU5QWxCU3AwZXd6UUZ4RnNObnpj?oc=5",
+          "date": "2026-10-26T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
         {
           "title": "MP: Police arrest Nigerian woman with Cocaine in Indore",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0RPMWZuWUdtSng3aTRMSmoxeURRLXNxVGwyUUlWaFRocThhSW1HQzFDLTlsRnZSR1ZHcHVCcWprc3BTajkyX0R0WDFnWURzakxuMDNaT0RxU0VXdy1VeElvdVNHbmNGbExQSGdGc2t2UVd0Y2hWUkNncFVLQ0R1bllnUzhOV2xYdjRXTFQ3NWh1cUF1U1g4ekM4bWd5VzhyUktZcDBvVjFOZDJqU3ZGQVp5dFVHM0JNT2c?oc=5",
@@ -20,35 +32,35 @@
       ]
     },
     "3": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Kalani Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Indore Double Murder: Son Suspected Over Property Dispute",
+          "title": "Property Dispute Suspected as Police Hunt Son After Father-Daughter Murders",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQRmViYWJLNFB5eWp1VFdWT2JIVngwN3M4aFAyNVlxUlhJVE9GbGtHMVY3R3dHTnNsNW1OUlNlSmJDUDVETHdzdkM4TENBMDkxcHFxVVZvVTNsRVV6ZHlJZm9EcWsyR08xYWw2Ynhsd1hWTDRwMEIzb3ZiUHQzaWd3OVNRS3YwVmdNVmVfY25JREZaS2VCT08zTjdkWUdWby0xWmZKMEVaaTR5MGdyZzktWVVnTXB5Ry0zNWdiazhCcFprVEtmd1ROODk0cmdSRkpkQjJBb3FhSGVxV3hUYmY1aHp3?oc=5",
-          "date": "2026-11-21T10:24:54.000Z",
+          "date": "2026-11-21T08:00:00.000Z",
           "source": "Dainik Jagran MP CG"
         },
         {
           "title": "Man posing as ‘Ravi’ to marry woman turns out Junaid: Arrested for allegedly raping woman in Indore and abu...",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0lxcXNuQzVBb1hhV0ZpYkliQmpsUUxVcDJPU3dvblFHaXM5aE1GeVVPZHdER3BHUHBOZ0IxUG1rTVgyMkdKSUE2bFFPOVllWWcxNmw4U3Rkb3NmRnJ6dE5EX3NRdFp1bGtWXzUyOTdZU1FHQ3NmVHFXWUhIOHRIMEIySk9fRjdITVRFdDJaTDl4elV1NlhzRjlLZWVhaDdza0pCWmRhUndJQV80Wkg3WFlTWlFCamxpU3AwUHN5c9IBxAFBVV95cUxOTktEWnRWRWhIRmJUa2lSakdVNmJXdjkzek1tc2VhTjdSRlFqQnAyREZDM3gxaWhXRkhRRGpCRWpMMGpUTVhWMkVQdDdrZVctcUdjRG8xcE5EZWFyWjRzdHcwdW1Nb0pKakx1SllIa1JFek1qWWhZNEd0RUVPZHY5d3IzRnNRTGx5YTd1VmpHZE0xZ0xjYVlNMGZzeUFjYUE5VDI0NER3NW9lR09NNURzOGU5QWxCU3AwZXd6UUZ4RnNObnpj?oc=5",
-          "date": "2026-10-26T07:42:07.000Z",
+          "date": "2026-10-26T07:00:00.000Z",
           "source": "Bhaskar English"
         }
       ]
     },
     "4": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sukhdev Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "5": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Rajnagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "6": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Malharganj\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -60,18 +72,18 @@
       ]
     },
     "7": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Janta Colony\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "8": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Juna Risala\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Man posing as ‘Ravi’ to marry woman turns out Junaid: Arrested for allegedly raping woman in Indore and abu...",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0lxcXNuQzVBb1hhV0ZpYkliQmpsUUxVcDJPU3dvblFHaXM5aE1GeVVPZHdER3BHUHBOZ0IxUG1rTVgyMkdKSUE2bFFPOVllWWcxNmw4U3Rkb3NmRnJ6dE5EX3NRdFp1bGtWXzUyOTdZU1FHQ3NmVHFXWUhIOHRIMEIySk9fRjdITVRFdDJaTDl4elV1NlhzRjlLZWVhaDdza0pCWmRhUndJQV80Wkg3WFlTWlFCamxpU3AwUHN5c9IBxAFBVV95cUxOTktEWnRWRWhIRmJUa2lSakdVNmJXdjkzek1tc2VhTjdSRlFqQnAyREZDM3gxaWhXRkhRRGpCRWpMMGpUTVhWMkVQdDdrZVctcUdjRG8xcE5EZWFyWjRzdHcwdW1Nb0pKakx1SllIa1JFek1qWWhZNEd0RUVPZHY5d3IzRnNRTGx5YTd1VmpHZE0xZ0xjYVlNMGZzeUFjYUE5VDI0NER3NW9lR09NNURzOGU5QWxCU3AwZXd6UUZ4RnNObnpj?oc=5",
-          "date": "2026-10-26T07:42:07.000Z",
+          "date": "2026-10-26T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
@@ -89,7 +101,7 @@
       ]
     },
     "9": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Vrindavan\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -99,23 +111,29 @@
           "source": "Free Press Journal"
         },
         {
-          "title": "EOW Raids MY Hospital Pharmacists Properties In Indore; Assets 108% Above Disclosed Income",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWdOcXh6NzIzYTZ1REFRRXRXbDczM2xHSzhKZ1ZNbFV6bHBuUVpGcUpvMS05bXdaX3BibGt1dWRTeUw1S3NRN3JjVDRUbktQaWNjRmFMR0xqZ1JweWFCcUtXVW9fRHF3aXpINUZ2S1ltUFBib1pXTVM3TzhRc2pVWFNLNm9SamZhc0FBRE51N1NvSXViNmI0NXo5VkpVQWgxVXlmTUs4MXFuODExdnl0V2lmcHhfaUVkUkpIekdYRXBIbDZGS0HSAcsBQVVfeXFMUFowUU5GQVlLb0dhVl95SlctSXV3ZkJYZjZ0YTAxZmNKak5QYjVIZkVjOHNtaEN3SHBKTThaSE1WZUVGOG52cXhBeXdDc0ROOHlMQXdpNjhpZWJJd21QQzlVTjJmYTFkcFFzcU12TDBOdkExRDRsc2QtTHpQblYyRlN2LWdMOTdoTTZONzl0ZDd1Q2otM0FxSFIwOFNMRDVlZFg5VFpGNTkxTzBFeHBaVmRXZGdhRWEzU3lvQl9HNTFhQjNNOVNMVW9sbW8?oc=5",
-          "date": "2026-08-05T07:00:00.000Z",
-          "source": "Free Press Journal"
-        },
-        {
           "title": "MY Hospital pharmacist turns out to be a crorepati: EOW raid finds 108% disproportionate assets; visited Th...",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2NIbDBXZVpFTF83Zm9WZC13dzRjUFJTVzhPek15X282OHVUWjlDNjhkM0RQeWR5OUo2Q3Y5eDQyaGRKUHdmbVJuVGRKY2JBYV9TSTRtaHZyNFFVdW1uZVZUeHh4OFpvWFNIeGtLNkpxZHNqT2VhZ191NjVTMlV1MXJGcmw3Y2RLaVdhWXJnTGtqZWlZc3NGdFVCMkFxVmlOOTlsZFdFOTFwbnFXWlp4cEg4UXAzWTI4SEd2bnNpRHRvZ1nSAcgBQVVfeXFMUG5TSHRwQTE5clNtMldEaTFDNUUxLWItblpBQjdwT2VEZExFWlVzS3pkOTBMNUR4cnhOdnRlZ2Mtd2ZLZjVaZWhhNG5YOTR3Q296Sy1pRzdmMVNjbklqQnpWWklhakxqV3I0MGMxaC01TTJGYm1mX3dQY0Q2YVUxbERJYmpuWEdTaFZJdWxVQjAweC11WG1WRVRRa0tPNFdpNUE4VHBVSHp5MHI2c0g4akg0MkdKZWFteVg5eVBUZGV2VU95akNVeEs?oc=5",
           "date": "2026-08-05T07:00:00.000Z",
           "source": "Bhaskar English"
+        },
+        {
+          "title": "EOW Raids MY Hospital Pharmacists Properties In Indore; Assets 108% Above Disclosed Income",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWdOcXh6NzIzYTZ1REFRRXRXbDczM2xHSzhKZ1ZNbFV6bHBuUVpGcUpvMS05bXdaX3BibGt1dWRTeUw1S3NRN3JjVDRUbktQaWNjRmFMR0xqZ1JweWFCcUtXVW9fRHF3aXpINUZ2S1ltUFBib1pXTVM3TzhRc2pVWFNLNm9SamZhc0FBRE51N1NvSXViNmI0NXo5VkpVQWgxVXlmTUs4MXFuODExdnl0V2lmcHhfaUVkUkpIekdYRXBIbDZGS0HSAcsBQVVfeXFMUFowUU5GQVlLb0dhVl95SlctSXV3ZkJYZjZ0YTAxZmNKak5QYjVIZkVjOHNtaEN3SHBKTThaSE1WZUVGOG52cXhBeXdDc0ROOHlMQXdpNjhpZWJJd21QQzlVTjJmYTFkcFFzcU12TDBOdkExRDRsc2QtTHpQblYyRlN2LWdMOTdoTTZONzl0ZDd1Q2otM0FxSFIwOFNMRDVlZFg5VFpGNTkxTzBFeHBaVmRXZGdhRWEzU3lvQl9HNTFhQjNNOVNMVW9sbW8?oc=5",
+          "date": "2026-08-05T07:00:00.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "10": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Banganga\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Indore Crime Trends: 56 Murders In 9 Months, Alcohol Linked To 40% Of Killings; Family And Relationship",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZVhxWmxEQjF5WjFNOWc3Ylp4bXU4eWJ5ZWk3bzFSQnJTSThndVpMVEU0akhoa0h5aEVmVldQOHZia3JFXy1hNUF4bHhRdXc3aVdrNDkwZ2xnWjcxWmRMTGFjeGxTRzN0UjNOenNkdFVQS1lRT3lvaXprcEl1Qjl4eU1KU2otZ21yMWMybmZKRFVwSm9YbzYyVEtaMlA1UEs3VzR5bU03SEFMUll2SDA3WkFnSkZpLVJkMHJQZ2Y0V0c0aWNKTm9FZWxMaGxaNjdHQXRLRVNEZTA2c3NHdm1LdmVYbEZoVlNueHU1NFhfMUxkM2fSAfgBQVVfeXFMTVZXek9NWDE2ci16T3RkMXdvQ1VpbWZ0bXc1cVZ3Z2ppT293bjl1R19xMkk5MnRodmdwSmVoQ0phWlN4TlRiTzI2bWJPM0FaWkVuMzhRTzV2bWdJd2dKR1RRYnp0NE9tRTJ3VE9JdEs2VE5YXzdKSHU4NjRuRDN2LVlIUTZfMzl6MmZBOG40TW10SmxDelIxb1Y0dDBMb1FDb2Y0RG9rRHFHekhiTTFMc0kxSDQ4TVB3OG80X281cHJqcHV5cEk5N2N3cUhxalFrdkF1bnR1NnBrdmJtUmR5WGdxaWY1OG1KcjlWOC1rd1dqODJLVXhkNjM?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Florist arrested with 4 kg cannabis during checking drive",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQlVSdlp5b21lTlJNVjE3OGEtRzFuN0dtWGFtNUxfYjVQN3BFWnpVODZXcHdnUUMxQm9rSmdPazZkOW04SkhSUU4wUlJ6Tm4yaXQ4YmJISU5QcUJDUjY3akJWY05pai1Kbm1tcU44QjlVa2pUQ1dLenh1VlZrd3FxaE5oZ2VjTlBkSEhfX0EtYUFxWWFqZ2dmSHZVT1NOM1FrYjNpQl9TZXo3TDNJUnRuZnVhUjJUYUc3dlVJbEVWNXBWT1RWRHQ3R3ltONIB0AFBVV95cUxQU2JtcEtqeTFNZGd0MmJtM0NKZ0lkM29XN0FNY2VWYXZxaC1jcE1BN0FFLWExUXlfR25UNU11ZUU3YVhsMWxtNVh5RllTa054TGU1SzJialJMS095Mkc3b1N6R3M3V3k4SXVXXzZZaWswR2R2emZTSG90NUxDcmJBZkQ5RXRHeENFTFlnMTFibzVGcngyaG8tM1A1X0s5dXFFZ20xOVFYcjQ4aHNnWU5EanJMcEY3U0tfV1VqME1qY3VwU2hmcmFBWHdQNmZTNm5t?oc=5",
@@ -123,30 +141,36 @@
           "source": "The Times of India"
         },
         {
-          "title": "MP Shocker: Restaurant owner son killed employee over long-standing dispute, arrested",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPR0JIQXZ6ZHdpOUtVYS1IN1QtdFBvUkQ4bGJQRVlPMTRsMllmaDVTeFhfcnJDei1qbjl0eU5HTGtLd1hnOHBVdE9kSEhDQXduOTJtSzJzbE93SktYWjFobnlhcHVfd2pkczJKcC1Ta0tGLVNrc3B6MVVUdVduV2steWxodEJpdG1HZVBiUEhsMWtGTE5YQ1hkbmpEM2xFbk81aERpcS0wdlkxVUJYRXhPZm8wZUc5Ry1SVjBFZ3Utc1hMOGlkWVFQVlplM1VYMTBESWQtbEFMb1U2Z0nSAeABQVVfeXFMTXh6QllKbWpvOHNuYnU5VmdiLTJVdk8yZUxqRllUSUx6STl1YWZabjhrV1lMN3FhVkJiMFpDVXZjR2t2UF9BVkVFbWJ2NFdOZEZHUVZQeDhRZW95b3Fsd0JjRWo0S1hDTm9nZk85c3NzSjFJMHo3ZDVoMGFXcGh6TXEwbkxCVlZpbHNJc3NXbWR2aFJ2S1N4UG9Da2FrblYwcVBwRWhXTGp3a0FlUE81WmM0djVIbjVfV3ZCZXN6dmNnTTVoTW9RRGtWZ0JmNHRvSTRNT3RpTzFUYUNGM1NwVnk?oc=5",
-          "date": "2026-08-17T07:00:00.000Z",
-          "source": "India.com"
+          "title": "Indore Car Crash Kills Two Men, Driver Arrested After Collision",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZVdEQWlRaVNVdGVLYjZKQ0xMT2IxUXlMaFpIQmsydHNnLURrcnhPUXhmQThnUHJfMkNSUFdDa09PcTdDMmhxWXB2ajd5UG5XTmdYc3VnZ2dMTUNPZjgxWlNRempvZTMyZmxyRENwX2JDRFZReHFSUXV1ZVdDVGl4S1F1YjhzM2l3aGNaVXVUYnFEYV9fUHZ5OHFHc0NUMzFjZnBFa3liSjcwdGQ2eFVINk12ZEJYTl9hMUVTN0lEbkFBcHJXdmdoWVR0LTNfQU9tU1HSAdcBQVVfeXFMT3dBR01FU19Ma3o3ZWhPdVNFRE5NUV9RRS12VHVjWEVMcWJkaWJGYjkzcVRTV0lNQm0zczFncWtiQS1yS3VyUlphOW9ra1FxNDg0LWQ2NDBfR1NBZkJ1cThJNEVhWUM2R3VJb0VEM1psY21SSVdFVE4xR0F5YTN3UUQ5YzNyMTRZYzhwdkZMUHdoVnJRUmduT0Vibzd0SUxHNW8xUUZVMnl6aWFuYkozVWtBTFVZZEthTmtHMGR1SVRiRFZ3Ym9rN0d6aGRTS1hQcl84MjgwanM?oc=5",
+          "date": "2026-09-08T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Restaurant owner’s son held for murder of worker over salary dispute",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMlE3VGszVHNMX2JXOHVlaVk3NDJzTkFRMWR4WkN1RUE0ZlBLOGZYTGpJSlREcVRnUlprWnJndkpmNmtXb0hJUGFnQVBROXk4VG5yWEl2VXlBWnNhZ1E1U2s4dnlua1hrenRuVlJrNVFCRF9TTjFHdWJ1M0c0WmRIdG1NMDAtd1ZIb1VIR211dEwzVHNsTXNoZGdrR3ZFQVg3eXEyV28xTnIxUHJUWEFYUmN4aWo1bW92M1lsSkVWa0R2RndpOTZ2b2xfVllkZFhaYlYyaFVxYkfSAd4BQVVfeXFMT20tQWdYUVR6ZmI5MDdkcU5TOUxSNnNfSjk1cHpVMVF0WkUzRDhzQmNWY2haRW1QZTduYThpS0dDdDhucUstSnZaMUU4Y0R2MnhSUGU4bVdhMzhsMVNaYWs3UzZ3TzN4VWwwSDlHLU1YME9MeUJCR0ZoQmF5Mi16RFk1QkJEQjdoMWRRSEVjcWZCZDJkbTR6WW1pdjNJal84c1oteEh2OWp2MHRYX1drVVdPRk1YRkZ5NVZmNkNyRS0tS280NW1VVnNRa2lPV0E4b2tiR2toM0I3YUFBZWxR?oc=5",
+          "date": "2026-08-18T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "11": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Bhagirathpura\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Govind Colony\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "13": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sangam Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "14": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Ashok Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -154,26 +178,32 @@
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOM19JZW5JY3dMT2h0cnRweDVHclRNdk1HNy0xNVBZWG5LRVVraWhEbjNQUndKUFpGaHVGZzdDcG5hZ3c2SFFZY19rUTRfdkE4YkdUNVY3ai1HWmxudUhpbUhqLUV6Wl9NNk4tWDI0RnV5czNWQkl0VWd2QXZFX3hlWEJYbXEzZ21zT24tYXlFV1hHczU5bkNnYjZhY211ejZNeWdHQjVabGtfRXktY3RsbFJvSdIBuAFBVV95cUxNcmN4Ui04SDM5cmMxdFZZTHY5bW16Z1JUS3dUUzg0V0I0OG9VOTRGNjRReTRmRkJ4TEJ3Y2w2VTJKTC1nZ0NtYmtvMEoxT2llLTBwUnMzdldIaXJQLVh1OTNkbXhaanJrRm1vaERjSUo2NXJDZDVjSGtadjIwYWItSEZ0YTFrMEY4RVlMUml1ZU5RQU1Rc252YkFIdWh2WEtIMjRrM3RwSEwwSkdQSngwa2dzTTkxVi1y?oc=5",
           "date": "2026-11-25T10:56:57.000Z",
           "source": "Bhaskar English"
+        },
+        {
+          "title": "Mumbai Crime: 13 Arrested For Allegedly Stealing MTNL Underground Cables Worth ₹9 Lakh In Kandivali East",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZmxMZEJJbVBidFJ2Y1ZrTW5lMmt5dkZIQkpsbzBrTFpMTkJzZDB2eVJ2VDdMZDFNN21zWWtCU0pjR3RxYjdoVWQwVUJseXBSbmpqYUczQzNSakItUG9kXzJJYWkzaTBYSVJLdFRtNW5IemNNU2hiZU5VamxSenJsVHRPeTJ6b04wN3RjWE1RSElUY3oyME8xNk44SzEwNEpjRmVLa204cm9jakZ1VV8yOHpLdVBLeEI2RTN6aGstTGJGN2JuYllHSmR4MWNMT0ZFc1Zick10SGLSAd4BQVVfeXFMTzV2RWFKc0lhd2plYTluNDBKcTh0S0g0elFrZUJ3eGp2eVJzY0hSc3hoMmJMQVRZcGFKX2FKWVd4d1Z6TEtpUjR4WVVoOHQzYm5KeklZYnI4NXpuOTBUbU8zTmhlUXZJLWpFN2haVDNoU2ZGMzMtdVJlVHV0ZkQwdG1yY1F5bzNFV3QwdFNFcXgwSG1kLXd2WVNUY0EzMVVxR3h0UXdudE1IdGtMOVRLUUNqb2R6QkxqR2haZFk2LXk5RGJHMUp0VkEzOE5hMnRlcG5HMUtVRUtiZ2M1Z3pB?oc=5",
+          "date": "2026-08-13T07:00:00.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "15": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Bijasan\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "16": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Nandbag\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "17": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Kushvah Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "18": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sant Kabir\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -191,44 +221,37 @@
       ]
     },
     "19": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Vishvakarma\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "20": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Gauri Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Two Arrested for Allowing Bank Account to Be Used in Multi-State Cyber Fraud",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbVhUMmxEOWxQSDVYakp3bU52eW52ekJWc3RaQTc3Tkp0RXhpVlYtSzJlUWNnUnpfSEF3eUZkN2dFdHhBNktMRE9HcTlzMFJZWERmWjFnMTJ1dzNFYWJ0aUxxVmg1ZWFaNFotaHVvNExPNFJhVTlPN2wwRHJQbGQyWE1idF9wY3FDSEhuREZn?oc=5",
-          "date": "2026-10-04T07:00:00.000Z",
-          "source": "The420"
-        }
-      ]
+      "items": []
     },
     "21": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Shyam Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "22": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Pandit Dindayal Upadhyay\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "23": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Swargiya Rajesh Joshi\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "24": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sant Balaji Ath Maharaj\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "25": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Nanda Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -240,27 +263,27 @@
       ]
     },
     "26": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Jeen Mata\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "27": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Pashupati Nath\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "28": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Ma Tulja Bhavani\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "29": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Drshyam Prasad Mukharji\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "30": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sant Ravidas\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -272,23 +295,23 @@
       ]
     },
     "31": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Maharaja Chatrasal\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "32": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Atal Bihari Vajpeyi\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "33": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sukhliya\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Uber rider molests minor girl in Indore: Slaps her brother for objecting; abandons both children on the way...",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObk1paFBNTjNNVG9lUDRYdlV1WFd5MHVnMnpqLW1BeWpUaE9JbnBNSDhwVVVjbGtkQ3NJX0pkbTVKaTR6Yk1RX2hsZ0VIUk5rSW5ld3c0Y0hrVzIyVlRuZWRHQWxKaGV4Mm9ieTdkRnpKV0V5Q0JaQ3EyaUpfLWVQMWkwYzhHRDQzT3BZQ1hoQ283NEx4MU5NSFVDV2JpX1MzbFdwTWxTYXNnZkxrN2pHNzBxWdIBuAFBVV95cUxPYzhvQTlqQXZiZDV4MTd3Y1hqTXROMmRWS0xzSUExdmppSnNFVDVoOUcyOE5xendGOG5uRnp5WHVQQ1ZKcWppWlBucnJ2QVVRLTBRRXdfaFBPY0lRQlhtaXR5WUZYa3RXVjdic3pmM3ZOVlpBcXV2Qy15Q1EtU0drM0M5SWdXX0JiRUczOVZSNWZVbGhvLVpRUFhvQjlLWUVBWHVpUDVZdENtVGZrSmxyaVkzTjE1cHFU?oc=5",
-          "date": "2026-11-18T17:39:48.000Z",
+          "date": "2026-11-18T23:10:09.000Z",
           "source": "Bhaskar English"
         },
         {
@@ -300,72 +323,92 @@
       ]
     },
     "34": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Shahid Bhagatsingh\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "35": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Lasudiya Mori\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "36": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Nipaniya\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "37": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sai Krupa\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "38": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Haji Colony\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "39": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Nahar Shahvali\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "40": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Khajrana Ganesh\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Indore Crime Branch Nabs 42-Year-Old Man With 11.80 Grams Of MD Drugs Worth ₹1.10 Lakh",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWVFlRHd1X0xOTU5pUEgyY0VFZWgtMl9ncGVwVThnR0d2ZnM4elU1blUtTEpqNHJLUjZEUlhwMXZUMnFXNWM5WFJUclpQWjg2LU9ER040QW81R3g1OEhfdUZWcm5fSEZWY3FyMWNtNmdBMGwzVVNhZld4U3JtLUdXazRwVHFfTUk5T2txQWxReWJwc280SEd2YjE0MUh0T2hpTlBrMlE0MjZIdFhudDVYZF9wbTQ4SFd2bWtmVV9DWdIBxAFBVV95cUxQUVNpRFN3RjA2WDc2ZDA2RmNwWUFlalR0RzBQTWRuam4tdkNBalJLVFJvSWoyYmN4MENUY0thWnkxOHNiTVF5M1RkaUVmNDNjRXZDeUE4cWJYUURfbWJlSUw2ZWZ6M0JtbEVaVWtHOExxY2g0OGhrU1ZxdFpiSzNQdXYyeFFFRFZQM1Z3SGEzdjhvdjdUQUFOYVRrVmN2cUl1cUxFcnAyMjRIU09EZWZ1bDdlQThGTmJaWXNMSTh3dGpsSDBu?oc=5",
+          "date": "2026-12-05T10:35:11.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Indore Crime Trends: 56 Murders In 9 Months, Alcohol Linked To 40% Of Killings; Family And Relationship",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZVhxWmxEQjF5WjFNOWc3Ylp4bXU4eWJ5ZWk3bzFSQnJTSThndVpMVEU0akhoa0h5aEVmVldQOHZia3JFXy1hNUF4bHhRdXc3aVdrNDkwZ2xnWjcxWmRMTGFjeGxTRzN0UjNOenNkdFVQS1lRT3lvaXprcEl1Qjl4eU1KU2otZ21yMWMybmZKRFVwSm9YbzYyVEtaMlA1UEs3VzR5bU03SEFMUll2SDA3WkFnSkZpLVJkMHJQZ2Y0V0c0aWNKTm9FZWxMaGxaNjdHQXRLRVNEZTA2c3NHdm1LdmVYbEZoVlNueHU1NFhfMUxkM2fSAfgBQVVfeXFMTVZXek9NWDE2ci16T3RkMXdvQ1VpbWZ0bXc1cVZ3Z2ppT293bjl1R19xMkk5MnRodmdwSmVoQ0phWlN4TlRiTzI2bWJPM0FaWkVuMzhRTzV2bWdJd2dKR1RRYnp0NE9tRTJ3VE9JdEs2VE5YXzdKSHU4NjRuRDN2LVlIUTZfMzl6MmZBOG40TW10SmxDelIxb1Y0dDBMb1FDb2Y0RG9rRHFHekhiTTFMc0kxSDQ4TVB3OG80X281cHJqcHV5cEk5N2N3cUhxalFrdkF1bnR1NnBrdmJtUmR5WGdxaWY1OG1KcjlWOC1rd1dqODJLVXhkNjM?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "Free Press Journal"
+        }
+      ]
     },
     "41": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Kailashpuri\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "42": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Swami Vivekanand\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "43": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Shrinagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "44": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Hig\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "45": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Drbhimrao Ambedkar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "46": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Somnath\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Indore trader duped of Rs 65 lakh in tur dal investment scam, FIR against two Maharashtra men",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRnV1UllQMTcxRXNzc0h5Wm9WRTQ2b1RrTHJ6Q2o5ZmdxbnotSzZMMU9OVE4xUUxydjRQVlJYV1BxdEVuWmRkb1ZDcUdNMmtrWEx5RXVzcFNHLUNIUU9VX2FQdk1RQ0tERlpDMVBzeGJNMXdkbGxPZGR5UVJIempNeGdqeFpuQnpHZmJuSDZMQ2NwTmhORkVxWjZxNXlVZFFPanZhaTNhamJnTVZjcFVkOUwtQ0E4VncxSFVsbzh0d1VpYlhCUFVyMTF0WEZJcHNYUDhrRFpqTkJLbVNDYjJIZlliUURhb09md3M2eHVWTmNGYjhIN1k0YjZR0gH_AUFVX3lxTE9vSUxseHV6eFcteHJzbk5tSGNYVl9WYlZ0ZUdvam85VFpUelhWalhOeTI5Qm5pQmVqNHg0YkE4bUppanJ3S0g0TUg1RWw5Z080VHo2cjhLRDVpcVZEOXlrNkMtc2Vha18zUERuVVdFS1RUdFd2azhlbmY1UHFFRFJfYlNVYTRaZlVVZGtNcG01QVQtbkJHQmhFdXd6Q2U0SjdXSm1DWUtLYmc2Ql9DUEE2YnNOSjdNa0VEcnhMUkV1QS1DYzhUOVJGOGJ0aEtIbmFiQmlzRnZMSUZSejQxTnlBLWdEMlQ4YXp4NW1CY2pydTBzWm9aZ1duQ2JpTGV0cw?oc=5",
+          "date": "2026-06-25T07:00:00.000Z",
+          "source": "The Times of India"
+        }
+      ]
     },
     "47": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sardar Vallabhbhai\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -373,43 +416,31 @@
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWllNZ2YzZGlRUHlrWXZmMzNad2ZrX0FJWFFMMDEtOU5VLXg1cUpCLTlLc1VzbkNyLWt2bjNuTEQ0SmNLMjRQcENUM2FQU1BPbmVUZmVjMlJlZV9aa25DN2stQUFJSGJvcXlHRUc4RkFhb0xuRGJSNlk0bWp5WHp6Y1h1VUgyVmVrcFdIc0lxeVpUMnNrWVRlZFlvU2R2VDlTLU5IUW5iMl85WFpQOGpZZDEyblFzUzJpV2FUM09icGxnYlJoQzRyR2NqV1VOaVJHa1NVWUR3cjhHTUJJX0NTY2hnMNIB6AFBVV95cUxNRDdfTXZZRGt4UHBTZUJWajd3TEtvemRjZlgya3FsUHNGVk5Ddjlza3JvMldUeC0yZHZsQ3dKOFV0MmMyeV85dUJLdno2b3NxdDhWMTBnU1luUERzdW9UenA1RThMWFdsRnBNNWdsLXVaUWRIeWxLakJnWVZNaTNnUkpQM002Q1BDRVRzOThpLUZIUlhILU9aQWIzZ1NWVG9VLVl3b295ZUZVQ3JpZ1d5MHRwRVlnMDBYdDNDRjl1dXV5S0c4RTJtQm5qYXFleXVRbThQdUZlWVJLRG5ZQjk3aUFZR1U3Zm9s?oc=5",
           "date": "2026-11-11T08:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "7-year-old girl raped and murdered: Head smashed with a rock, body hidden inside a hollow tree trunk",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcl9fZVUwRWZFak5lYU12cklBVkFIc2lrSnNHRmpvVENMT256TC1WT3J6MmlqNGJ2cDJTd0dBQ3NCSFpCdVZsNnZ3cVI4LUxzNUh2Y0o1dXQ3RjBxNE9tem1XTDFEY3JJR2ZxcXVJaEF1MGdDc0VIaXBXTk83V21BdUF1SV90VHFIVjRzeFh2LXFodXZWRlUwbXFNSkprTUpmQ3lNY1BFOWxGdUpvV3draHJ2UGo4S0VK0gG-AUFVX3lxTE9YTjQ1OVpNdUJGekVnRG9lTHM3cXBrY2pXVzZzdHhfUTJaZlB4eElKQW5CWVpvN2k3dTQ3eDVoOUNORUN3SHVBM2c4Q2YwU0pqbTBpdGtBaFRrQ1ZDMFVyX0ZjaVNxZDM1dXRSTG4zQVdYUkFLek9aSXZVUVVseFpVeFN2eEN3ZDRlSWxLZ2h5amN1bDRxM0VBUHZoRFU4MHpTSmRtU1BGZnp4VUhJSTBQcHJTNkRacDlndHh1MlE?oc=5",
-          "date": "2026-11-10T12:18:06.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "Chaos at Prayagraj Run for Unity marathon: 5,000-6,000 people protest, break chairs and snatch certificates...",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGstTnlhV2ZheC0zQzhBN2xQVlEwMUtCby0wWWxfZ0tBU2tiYXgxMk9VT1p0Y2xLLU93ejF2eDlLVmo4WFZ2V01kU19JTTZDRGJsNDF5ZUxRMmdtZG1SRUNSUGk2T191Q0lVUzhTY3J2a2cwM3AtNktmNER2NGh6ZEUwQmVGS1AwYlg3SFc1SHA0ZXlGU2NSTy0ydEJKeklCQXB0TFhhVlJ6end5aEJHLVBNalg0a1ZJYkU2Q1hfa2tLaC1v0gHKAUFVX3lxTE5BNE9ETnNaUjQyaUN1Y3Z2MUFvMjRCTHQ3SkhBejhfZlFRbnU5YTlpTGlhbGVQZ0NKcHMxQkVDLWR5QzhIc1BwME5lRjZVZ3Z5OHhpX3luU0l5VnVub0VrRU9PaXBDRXM4WWpQRWYwQURVcnNRdnl0a1FVdGpJcWRqMjJIbzE1d3Q0dy1ySDhSYzdaM3YtOWNKQnh3d1VRdkJhamU4U1ZWUkJIaEQtbFBuQ1ZtcERJV1YtajlqOWpjODlMdXJrcElLNlE?oc=5",
-          "date": "2026-10-31T12:57:35.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "48": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Gita Bhavan\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "49": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Tilaknagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "50": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Brajeshvari\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "51": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Bhagvati Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "52": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Musakhedi\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -417,70 +448,33 @@
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdXE4eVktOUtFZW4zZ1d4YVRrLTFCb2d3Y3JvbXVubkhhTFRGZ1pkV2hkYnV4OWVkcnp1UlA3OFk1R1pfZmxVT1VYLVg2VjlqWi1CZGpOSTIwcXExcXQzY240dXpwczFGc1FwYWRzWV92RlNPMk9xRlVvdVpjZmpsRkUzakw0VExHUXVPbF9odUU3aE1rc2lpNVVMVXNQOVRlcUJjUmx0OU55QjZjbVBKSVQtbTh5N2ZOLXItdU00RTVKd2PSAcgBQVVfeXFMT2piQTlDUHlCeVJXXzE2U3VaOHhNOWRxcGU0NUN3NTdrMGlnaE9HWGlJLW9FVE9YVlFOcndZaGxNYWJaWUc1SmkzNnVBdzV2NTVMT3Nnb1lRUFZxb3NaUjFJc1JpTmdsUDRHd0pRYk01WERITW1GaGNPSzh3YVBSaEgyaEYwY3V2WlJuM1VIQXNFams2cFFyeEo3Tl9HMUMzX2J1eWU0c01MOFc3dnF5UC1Vdk1iQXJlSDNWbXhxZ3MzeUdOZEFzbzk?oc=5",
           "date": "2026-09-30T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Indore Human Trafficking Racket Busted: Minor Girl Rescued, Four Arrested",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUFFKS3ZfVzRYZlF1dEdFTzVtdWd3cEdNZ19PWjdLWU1ndGt3M2MwQTIyWnU4bk5UMUNZbkd1ODhBNGZsa2ZObU1lUjZEdmZCNGhfSElVTFJPclpCcUFGYVpOZWtLaDRqYV9GbWJPd3dwRWhXUlA2MlZTUkY1UUdoZ25BbFhtUjlsWF9id1lQa0x2T2Vqd3oxY2tuY1NQU01JS09zSE1oWmhRcXhGUVI00gG0AUFVX3lxTFBVSjFwNVJ2cjB2NS1sQVV1VDlMSV9HY0NWUXhNT0F2NHdMcGw5LXNIbDZ0WU9Qbll0bktNNzJBbVR5TlR5NVVpNzdkSUJHYWNCcWkxUXFtc2I4b056VDlhWXZEVTkzQjJ4Q043TkhzeE5TRTNJeE9uUktmelpURUt3RWxMZEh5eE96Nm9HaE9HQm9hUnVwVlBwSG1GbkdYZnQ1bFo5amJOdWZJdGhwUF9mSkpCeg?oc=5",
-          "date": "2026-08-03T07:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "53": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Drmaulana Azad Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "54": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Residency\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Two youths operating betting racket via mobile app arrested",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZDJJLUVVeFpPWl9XVXBIbFdlQnFIWGhLUTRFMjFsQlJXQUMxbUMxdUVJd05TTTl4a0VvWHZJYmppM2FYakxuWG83NjhwYjRXZUJ4QUZmaFk3OXcxWGlqdDRld0F1aGstNnBoZk10ZVV3cW51Ny1JeFZ1eWlyZEhLWnN4YmpkZzY3b3A4YnhmOVJpN0JreTl3WlFTQmhIQUZVN1hzbkxRZDAxb1BRY1lBN0FJX19hQ2xYVTZKV0x2VkFQRFc3bDRrTWgwUUotQdIB0wFBVV95cUxPUTVuQU1YVkZZd1Z5SGxMOHBoQkR0Tk52TDlsRm04MkFEMVBiVG1XYTl5cEl6dTFVbFJuY05RRDNOZEVTdm1LcUZPOXVDWVVkbVAtYVcyMktKdVhYVVB4QzBDWU5XdU0tRGM4Y2VodHNONUI0SGJiMWFpU0I3NDdidWFRaWpFSGxyME5XcVdDc3JDZHRocWZpc3kwN1dkc19penF1RmEyd09rd216dDdHMDB3bGk5cDRnWkZRa3dNZzZDNG1TaTZEalljUUtWRk9hY0ZN?oc=5",
-          "date": "2026-10-24T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "7 Girls Stripped, Beaten Over Theft Allegation After Retired Teacher Invites Them For Kanya Bhoj; Threatened With Death, Locked Up For 4 Hours In Indore",
-          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNWEZReFFmSHh0U3g3ajRBcjY3dlFSMEtROHFaSVZIYndZQ0xiaG9HWW5YcDNrQmk2XzVsQU5uQ2NoRWY3RWJKbVRsQkUyaXVDX1NRa2U4Vi1tNm9URldUM0VucGp6ZWhWREt0N2pBX0hoNkZKSkVMeGZtelR3NEdsRTJ6Ymd4d1MtbXU2eUk4OUFhb1dibVlmTC1sY25tZEcyWjR4cDkxb3k5R1cweXFsMDZBaVY3Y3N3TmgxOUhkREhSYlNZZTVTZHhidU1CREhHQ0UtVE9FVXZoeDVCZlNWNjltaFY0MHo3QXVDOVY2b05XRXFOaFdmd1A3ZUhyYkk5WnZkSWZWYU8ySjFZZ0NVWTVjdkJnUi110gGeAkFVX3lxTFB3TVF3WGhKQmI0TlhHNkhKUEFFMXpTUk13ZGJ3U2hRZGhHdEJyaWM5RTBGdUlRTkV5MjZuSHdURzFvTVQ0NW9xb3dvdEpKNHAyVTN5aHU0N2ZIZmUyVnBJT3pOVlBTbUIwY25aTUEtN0Z1Q3FIWkw1akJUZnp3QURUTE5xQmhBMUhPWFJ3TDF2U1FnMDBmLVBGeHF4QVdWOXZhZzlHMllZWkJieUVlaFZJU1hldkMyYzN5QkhqWl8xa2RXa1U0YldkUjhGc0lSaVJETWxGMzRSMC02RzRva3ZYcV90ZnJuYTRna0RRUzhCdlltMDVKbjEtUVVOQnNjUm5QOUV3QUhLR25qakRaN2NQNWhldkpLZ281U2lSLUE?oc=5",
-          "date": "2026-10-21T07:00:00.000Z",
-          "source": "NewsX"
-        },
-        {
-          "title": "Indore EOW Unearths Disproportionate Assets During Raid On MY Hospital Pharmacist",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOEIwVDYtZWw0SUJZNjBwSjJ5YUJzZVlvd3BhMXNGNWREUXlTbzVVVWJiOHB6WU9SdzlkUlREbEN2dGNBMkNuMWVWbXhZb2cyYmNueDZQOWxuTFl5QTBwOGp3NGwtNHQ4RExiblRVYjRwdTRqODB5MTAyTWRfeEhFeG9VRkV6YjFLSlkxUUVFdy1jUlpXNU1adk5QVmNFN2VJZW9ObTBLQTlUTVJvbkszcWlkcGcxQnRQX2xrctIBwgFBVV95cUxQT0RtM0FqTEExejYwdU5vOHloaG9ra2Qybi1HMEVPdUZYZUlVN2F6OGRNOG5DOEI1OExmUU1XRi1XZGNnak5lMVplaXJnaVU4NTJaN3ROSzNub2JNZnU1MFR5NkJDTUd5WFYzOVYwVXFNdjk3NjIzNS1jNUZDQ05rOFRuRm9Yb0FfelU0QkRuVndtdjdqd0o5YUg2dzNCNjRyQTF2VHk5Q0lhQ1k5dEtmR3NkaEtjeFhhbUhCMzlRV2JPUQ?oc=5",
-          "date": "2026-08-06T07:00:00.000Z",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "MY Hospital pharmacist turns out to be a crorepati: EOW raid finds 108% disproportionate assets; visited Th...",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb2NIbDBXZVpFTF83Zm9WZC13dzRjUFJTVzhPek15X282OHVUWjlDNjhkM0RQeWR5OUo2Q3Y5eDQyaGRKUHdmbVJuVGRKY2JBYV9TSTRtaHZyNFFVdW1uZVZUeHh4OFpvWFNIeGtLNkpxZHNqT2VhZ191NjVTMlV1MXJGcmw3Y2RLaVdhWXJnTGtqZWlZc3NGdFVCMkFxVmlOOTlsZFdFOTFwbnFXWlp4cEg4UXAzWTI4SEd2bnNpRHRvZ1nSAcgBQVVfeXFMUG5TSHRwQTE5clNtMldEaTFDNUUxLWItblpBQjdwT2VEZExFWlVzS3pkOTBMNUR4cnhOdnRlZ2Mtd2ZLZjVaZWhhNG5YOTR3Q296Sy1pRzdmMVNjbklqQnpWWklhakxqV3I0MGMxaC01TTJGYm1mX3dQY0Q2YVUxbERJYmpuWEdTaFZJdWxVQjAweC11WG1WRVRRa0tPNFdpNUE4VHBVSHp5MHI2c0g4akg0MkdKZWFteVg5eVBUZGV2VU95akNVeEs?oc=5",
-          "date": "2026-08-05T07:00:00.000Z",
-          "source": "Bhaskar English"
-        }
-      ]
+      "items": []
     },
     "55": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sauth Tukoganj\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "56": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Snehalata Ganj\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "57": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Devi Ahilyabai\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Gold smuggling racket busted at Indore airport; Air India Express employee among five arrested",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNb1l6ZjBIM2I2N3dMQWJJaWZCd21mTlhqOV9vODhxWFcwX2hvbHpSa3IxWFpoX09PSFlvTVhlSFdjNmhyalc0ZVVWNVhBV3Y2aGVpQWxuVVVpdUxEYmtHZFUyTkQyYXgtTEtGanJGb3ZJcEs1LUJYcmtIdmxORWNMMjFJRFFwVjdTaHZkVnBCX3R1WmQyQUJqU0xCLU94cXI5cmcyaGFwb0VGNElreE0zRUlKSV9PNDhjUXltQWh3ZXlsVU5KZWJ5WmEwNWVZblhGRkUtbnNNUENEODB0S2Rn?oc=5",
-          "date": "2026-08-06T07:00:00.000Z",
-          "source": "Indian Aviation News Net"
-        },
         {
           "title": "Air India Express employee, customs assistant among 5 arrested at Indore airport n Rs 1.44 crore gold smu",
           "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNMllIekVGS1lKQ2lVdmRmZHNfcVhLR3phZUFTOXE3cm5pYUFkUnFhdFgycVItN2ZmXzM1VTdaVjQyYTVPVXRlR1NWMWxDYm5acWJlVGdYRWpqZTRFMlczMHJfWlJSYjNSVi1NR25yTVdRMWN5V0g3SkI0d3hKcHd5bmU1Y1lZM2JpVnk1UWFJVW1kQUFreXNvZldmVzNoS0lGMEQ0VmUyUjB0T0dCWURTeUpsNTVOMEd1N0V0VFc3eWxpVHRpUWd0anVUcVNES2Zwd2JPUUZhekt5MXlBbnJNaDdaRzY0M3o5VXdXNU5FS3RpZnNWWV92NG1tZUN5QmlHa19VVWlJNmpBMUXSAZACQVVfeXFMUGs2Z1lQanBHbDFBNzRVa1pKV3dlSlhSTU13OHdabVljNFYySUlDb181MFhqazlnNU5VZjR6MkY5OEhjWlctWjRMeGctZG5OX1pVMXUzSTZWb2NoQzRFUzVZUzlyZjlmWWozN3ZOWklRTEkzNDRaNTdBYUk1am52dHpRYm5DeTZUUzJabmxLUElPMTdVTWNPZnRLUXJvVkN0a1dKZjBGNFE5MnBXcVVITUZjVGFiekYtS1dpbVpWY0Q2Wk1oU3I1MWxBT2dQMUlZMUZYNFdYeWVFYlZPNmFSSXZGNmNpN3Mzc09wY0djSjg4WkpLVzNLazRxZTg4WlplQjVVeUZlQWJzd0w4WkszWVQ?oc=5",
@@ -490,12 +484,12 @@
       ]
     },
     "58": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Imli Bazar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "59": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Harsiddhi\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -507,7 +501,7 @@
       ]
     },
     "60": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Ranipura\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -531,92 +525,92 @@
       ]
     },
     "61": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Tatya Sarvate\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "62": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Ravji Bazar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "63": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Navlakha\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "64": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Chitavad\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "65": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sant Kanwarram\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "66": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Shahid Hemu Colony\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "67": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Maharaja Holkar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "68": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Bambai Bazar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "69": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Jawahar Marg\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "70": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Loknayak Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "71": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Dravid Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "72": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Lokmanya Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "73": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Laxmansingh Chauhan\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "74": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Vishnapuri\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "75": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Palda\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "76": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Mundala Nayata\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "77": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Bilawali\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "78": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Choithram\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -628,22 +622,47 @@
       ]
     },
     "79": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sukh Nivas\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "80": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Drrajendra Prasad\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "81": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Annapurna\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Youth arrested for posing as sub-inspector and issuing threats: Police seize fake uniform and pistol after ...",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYjM4V1ZRLUh3R2p0NUMxSEJFN1pvdU5aWVFuOUVid2czSFp2RXhXWFppZWVaeHV6anpYbW5Qa0RQUjMxNmpVcU1sS1JxakpSMDhjcDNCdVp2VlowcjhRU2RhREpfSk1hbXdVTzN4X1g0QUg3SlRqdHJoSE4xd295NFg1Z05sM2JYWTZSbVQwZnZMMTNlTjBzSjd3ejdENmFsb1YyZHVKTVdZa2pRNG9nVzBWR0Z5dmxIQVktcG5tNF_SAcYBQVVfeXFMT0dzWEF4LW1RZ1lMUUZoVGVUOE9hbmw2Q0pCV0c3aWMwY1BrNHNxb0tHVS15U1FmcEFhSUh0REpLRld5LUozRk05aG9hWGMxRXh2WVZxenB1YTFPTDY4dmxmQVpTYTdDQjJIT0k5a3Z6ZmEwLXh5TGNtM0l5S3VDZ25mTjRTSEJDZ0FFUWVCZWt1NW1hOFU4dkotRjZQRkh6VmtoYWsyejRWWThrTVRZVzktME53N1ZMNDN1SDVSbHF0OG1qcktn?oc=5",
+          "date": "2026-12-06T02:32:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Fake Sub-Inspector Holds Man Hostage For 10 Hours, Extorts ₹1.20 Lakh From Couple In Indore; Arrested",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZjVLemF1M3RPUi1RSTNTanR2bXdvRFNaQS1jbTVKcmo2eGhVeDVraXlIRnJSUy0wNmNvdkk5b1lfUXhkRzREajJ1Ny1KNnA5cHA3YTU2NkRacTJiUmNMX3pNS244YXZBa3oyb2JRc0Jsd0dnN2p5LUpkemUwLWhrajRzTTlTcXQyOUNDWVlRRmxDOWFZRTJFdDRnajdLb1hJRF9nNEJrOXRBREFsYmtKT01QQnAzR1VFbFo4Y2t5MUpSSnFZQlpTMDZBZU5PSDRRUGfSAdcBQVVfeXFMTnpVRXJiNkl5VV8ydTQyV0JFMUFDM0h4V2hNWm1yZWx2aTlMOTl3TTQtZndGMDBZY3FNWWdscGxERkNuT2ZIQlNzQm04UThFX0pvR014c0w4a3MzVlRQMWZzZmljaVp1VzQ3dFRnZ3NfdC1kdkFQVU5DMGJuemZQb2c4RFBKREFvNjVDc3haTjVVMFZ5SHUtclBManhzWXBsR091QTRha2R4dThtZk1VV3NoQ0FCdFI3dUVBR1Zubm5vdTVKeE1Pdm5EekpsSU1Wa0ZFaDI0MHM?oc=5",
+          "date": "2026-12-05T23:30:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Kalyan Crime: 17 Arrested In Guest House Prostitution Racket In Jhunjarrao Market, Including 15 Women",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMjFDTm9SY1BQb0tqd1lqcmkwZlZ6QnRXZWVXYV91T3FreEdianZzMDBXeU4zbTVKUGJ6b1hJbFZPQkhYd0gxSWVhSWVsOXBuOGJfMHRmWXFoV19jRU45LWhQeFliZTl3bGZEX0I2bWpVTjh1WFM2eFFEcVIwcEF1cUp6OUJmaHVXWlNJSEtVMUNNNTJmeUphNmZna25Qb1dQNWszN2dnVUV6a1R1d0ltQkdxUGZPemV1RnRnY3lMUGliSHpuNlgwU0NtVXhyUnFDQ2w5SNIB2gFBVV95cUxPYzVNQ2lLa1doNVR6SjYtRVRYaHlESm9YVjZqNXF1S1hCd0djYng1WUY0NHpZaTVSa2h0LU5ZWGc0eEpDV0tUOGpRRjY5RDBPakFfVkJTSFFCX1BYVVhJa19RYW9uUF9zOHhwLWxVaWNrbWtDZ2w1LVVNUkJSZ0RGN3lOckN5WlVtaEh2bFNWLTNNc0hnOTAyQjl0MUU2VE1VRl9EWVM0Z2hBVW5yUmphbjQ3Q0F0cWtYWGxQN2dFd1lSMFR2b3lUS1dTM3JXbFBBN3ZrOFNmZThhZw?oc=5",
+          "date": "2026-10-23T07:00:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Indore Crime Trends: 56 Murders In 9 Months, Alcohol Linked To 40% Of Killings; Family And Relationship",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZVhxWmxEQjF5WjFNOWc3Ylp4bXU4eWJ5ZWk3bzFSQnJTSThndVpMVEU0akhoa0h5aEVmVldQOHZia3JFXy1hNUF4bHhRdXc3aVdrNDkwZ2xnWjcxWmRMTGFjeGxTRzN0UjNOenNkdFVQS1lRT3lvaXprcEl1Qjl4eU1KU2otZ21yMWMybmZKRFVwSm9YbzYyVEtaMlA1UEs3VzR5bU03SEFMUll2SDA3WkFnSkZpLVJkMHJQZ2Y0V0c0aWNKTm9FZWxMaGxaNjdHQXRLRVNEZTA2c3NHdm1LdmVYbEZoVlNueHU1NFhfMUxkM2fSAfgBQVVfeXFMTVZXek9NWDE2ci16T3RkMXdvQ1VpbWZ0bXc1cVZ3Z2ppT293bjl1R19xMkk5MnRodmdwSmVoQ0phWlN4TlRiTzI2bWJPM0FaWkVuMzhRTzV2bWdJd2dKR1RRYnp0NE9tRTJ3VE9JdEs2VE5YXzdKSHU4NjRuRDN2LVlIUTZfMzl6MmZBOG40TW10SmxDelIxb1Y0dDBMb1FDb2Y0RG9rRHFHekhiTTFMc0kxSDQ4TVB3OG80X281cHJqcHV5cEk5N2N3cUhxalFrdkF1bnR1NnBrdmJtUmR5WGdxaWY1OG1KcjlWOC1rd1dqODJLVXhkNjM?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "Free Press Journal"
+        }
+      ]
     },
     "82": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Sudama Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -655,18 +674,18 @@
       ]
     },
     "83": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Gushmata Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "84": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Dwarkapuri\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Indore Student Death Case: 22-Year-Old Student Found Hanging In Dwarkapuri, Family Suspects Murder",
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSHN1TVhPLTZhbkhyVGJub2hXRXpNUU0wUzZsRUpVRDBoQjJINTBTWHJyVFE4b0Y2QW13OTN1UzREeGI2TjM0QTZpRW9pMUlZTzRCUWd2aTNrUDNJaTFoVzc3TGRQN01mRzNYdksxV3dQOFJCaTNkSkJEc2FRV0lZOGw2bUQ2UkVDeG4zQmlaaHBtTnBDODVYeGdrWGctMmJ4bURpYWtEX3lOZ05xbi1YdDdROFJfSVdNZnQtOVM5MWpzQnhPdXNWRXdFVVXSAdIBQVVfeXFMT04wdEI0N2tvTVFtT3h2bXhxOXBUMEpSX3RYYXJ6WU1VbVgyaXh6a3I2VnI5cXlGc1hwS1hVcTgyQ0k0bUh6cGNOaHNCaGpveU82ZXpUTnl6ZDJKTktueHo3aG9Vazk3RkxQRzdnRVc4SEhieFhiYW9pYnEyZll5bDFnQTcxUW9hd0I2aThpX0RwcEFzMTM4OTg3Qzl2QlNGRVhVa2RURWdabmc5aC1ld2ZrTGpoeVZHaXNNTWFuZk5YU1g5d3c3YVFyeTFNd3Q1ODV3?oc=5",
-          "date": "2026-11-20T10:17:41.000Z",
+          "date": "2026-11-20T08:00:00.000Z",
           "source": "Free Press Journal"
         },
         {
@@ -678,7 +697,7 @@
       ]
     },
     "85": {
-      "cachedAt": "2026-11-29T13:19:50.470Z",
+      "cachedAt": "2026-12-06T13:16:02.206Z",
       "query": "\"Prajapat Nagar\" Indore (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

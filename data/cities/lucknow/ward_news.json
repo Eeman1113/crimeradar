@@ -1,21 +1,27 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-11-29T13:24:45.866Z",
+  "scrapedAt": "2026-12-06T13:20:57.730Z",
   "wards": {
     "Sarojni Nagar Part 1": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Sarojni Nagar Part 1\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sarojni Nagar Part 2": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Sarojni Nagar Part 2\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Airport": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Airport\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Woman held under ‘digital arrest’ for 5 days, duped of ₹6 lakh",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGl2U1ptYTV6d3lXWUdmLW1rWXRMY09uYzhqYjZ2cHJjZTB6aDY2Y3FYOW9VWmV6MXFKOVlKbXlXcHAtZEZRcktCVkdkaUZGeldJMmxlZzFkdU9mYlUySGRTODItcnMzVkRHQkZ2WFhmMkNzUWVXcHdBSTBIMHd2d0V4UWR2VlpCLWU1U1RyYXJpX2FZeTB4UVJtSzI2TmRER0R1ZDQ1U25kUUx6UXplekd3SFNvNmJ3eXo1LTY2TmI1cmFmZ1oxa2llc1R5Z9IB0wFBVV95cUxPQ3lnVkhfUGFnMTNYdk5nZFJNN25JSlEtcE9hdkx5SVNZM2cwbnJzZHBvWVB2V3Nkdy1aU1ZaeG1DYk9wbXoxSjFNT2N1QWNrRVQ3R1hEOFdTWDhWcS1HTTJCN2ItUUx5SndFaHd0NlNnX082NS1TN1BRVXhvdkxQczRfOUUtbktHTjN5LWFlYjVRcG81UlFZQWtkZm9JLXhjVHBsX1VZaXkxUWJhM2l1Q1B6aWV3d2piZFVEUzAxbzJtRVFaTkF0RlBjMHRZTE1iS2hv?oc=5",
+          "date": "2026-12-06T02:48:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Lucknow Police Bust Illegal Telecom Network Linked To Digital Arrest Scams, Seize Six SIM Boxes",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWtHM1JtMHl2NHQ3VHQ5b3NTWGJqTzJVMjV5TTRGbGVGQXp4NzZIa292eWI3Q2RWejVnSXZvSUZ4U2dtTlBydHgtZTB5WmplaVRBR0VwN0xrdmJqeW5wc2hGcnZtS29UQ1hMcDhNTHFUeWZpZlR4cmR3YTJHeHd1VF95NVp3WS1jVTRzc0c1Y1huRy13NVlULUxOdURTY1duUXRIWlB5cFhKa0lzdnlMNnhFSTdBeDVPMFFxUGtRYWFzbnkwZTdzM0RqanNoNmFOWVE?oc=5",
@@ -29,86 +35,80 @@
           "source": "ANI News"
         },
         {
-          "title": "UP: Lucknow Police bust illegal telecom exchange used for 'digital arrest' cyber scams; 6 SIM boxes seized",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0VFQVEteko3dHRGdEptOWhSRzNma3BuYlQ3b21VenVVOWQ0M1AxNVhKeUtjU2FFamZpbjRta3luTWpaRlByYU1TaWMyYnlSNUpibjNpTXpweTdtRkstZk1GbjFIaWJkanBpTjFrdU9FbjBqNUI4NTItVEVOb21GdU40b2NYYTU5eUt5emFMcTJmN1dSMXhaV0I4YjB4WERkWF9ZRXNNeXhYUERRenU5MVpQUmVHTVBKZmVSM3lHTk83OUFYd294V044eVZYMTJjWTNyNldQZ0dlWDlrUGo5VzF3?oc=5",
+          "title": "Lucknow police seize six illegal SIM boxes in digital arrest scam bust",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZTMwV3JKTHNEemU3VUtjQjZrdnJseEFKdU9yMkJSTEdYcnR6RjF6R1B2XzFRcFdoU3JWYkx5WThkWmlwMEFqX3RiRUMwbGZ3QWczbnloLVlzSzlCcFJwdWNIcExGek9jYk83WndOc3d0WGIzSHpTSXNmMzNIeUpqTXB2V2R2YW1sajIxbDdoVzhuWEZ1eHRLQmJiZ2x1ZUNSYUM3ajZn?oc=5",
           "date": "2026-11-01T07:00:00.000Z",
-          "source": "Big News Network.com"
-        },
-        {
-          "title": "Nepali crypto and 1XBET racket suspect arrested in Lucknow with fake Indian passport",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbHVuRFgtbktaMUY1aHV3RFE1UDA3TkNmc2xGNjRzQzVteGpCLV9CSmFQd0s1OWpyVXdRc0YyYzRQaXdNNjY2MUMwUTdyYWNjLUZIQ01FRmRzWTh1YUp1MlNiSWlISGUyR0p2ckJ5RmpsM0ZzX0RndXdaUjAxb28tSlFhWl9fRk9jN2M2QWpSQ1FMTWphd1l2VFRPc0ZXNlJNdHJfa2hjbl9uVjk5WTZ3V2l4LW4tdnJXNHZ1VQ?oc=5",
-          "date": "2026-10-30T07:00:00.000Z",
-          "source": "The Himalayan Times"
+          "source": "The News Mill"
         }
       ]
     },
     "Raja Bijli Pasi": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Raja Bijli Pasi\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sharda Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Sharda Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ibrahimpur": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ibrahimpur\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kharika": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kharika\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Vidyavati 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Vidyavati 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Vidyavati 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Vidyavati 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Hind Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Hind Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Chitragupt Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Chitragupt Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kesri Kheda": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kesri Kheda\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ramjilal Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ramjilal Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Gurunanak Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Gurunanak Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Geeta Palli": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Geeta Palli\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Guru Govind Singh Ward": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Guru Govind Singh\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Om Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Om Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -120,84 +120,96 @@
       ]
     },
     "Babu Kunj Bihari Lal Ward": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Babu Kunj Bihari Lal\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sardar Patel Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Sardar Patel Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Alam Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Alam Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shahdatganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Shahdatganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Haidar Ganj 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Haidar Ganj 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Haidarganj 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Haidarganj 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kanhaiya Madhopur": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kanhaiya Madhopur\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rajaji Puram": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rajaji Puram\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ambedkar Nagar 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ambedkar Nagar 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Chandrabhan Gupt Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Chandrabhan Gupt Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Babu Banarsi Das": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Babu Banarsi Das\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Vikramaditya": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Vikramaditya\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ram Tirath": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ram Tirath\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Mahatma Gandhi": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mahatma Gandhi\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Lucknow Congress says Constitution Day march on will court arrest if have to",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX1FTQ1pnS1dZLS1kN1JhUnRfNlZlcHJsWTQ4VmszRGVqeDNJOVFuUDlDZHlYYS1US05xeEpuS202S2ZfOFFCUWFIYWNOem5lTXJ6MkJ0Vlp4aVphYS11NHBvaG5JQWJmb3UzN25wc2RNcWpyTWNaUjJTTXhDLW94Ny15MzZjT3g0d0pHdTd4TVpPMVBpeU81eVljNmh4V2dpVUhZUFBKM0w3MEstWjRGV2JaUlVERUFOb281ajgxU2g4Wm15STBhOUFLaDdZQzh5NThz0gHYAUFVX3lxTE9JMjhncmxXcXJuT3Q3WWNpZW9uVV9nb2RDaFpzZ3psZHRWVmJOeHJQSUpwMURQYjZKaTJsNTZ1dzU1Y0RuZnJFb0lMVUItYmh2dC1WNGNXZEktYmMyaFNWdWIwM3BNbklQQnRnYnR1RHhlRFBLN25Oc21GYlF1b3NHSHVhNnFPMzB6TjRaLXdFWWpsbWNOUWNfTDZ1ZkRHYVA3LWNmUkRmRThpY1BULVpvMFBTdUhkejQzSGZYRHNrOGVVQy1RYUhfOThkR2lZVk91T1RxekExLQ?oc=5",
-          "date": "2026-11-26T07:13:00.000Z",
-          "source": "The Week"
+          "title": "Lucknow: Congress Says Constitution Day March On, Will Court Arrest if Have To",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQck1zZWVFdjctaVY4amFQak5saWpRdV9fRVlRZnpleVFydFhrU2h5NlFyUGFmQjRPbS1iYVBuOFlOODNUNGxZYmFORjZOdktWcnpvNVd0empsRVM3dGdRMGZjZGxlV1Fka0JLMVFVWi1obTdMenBUQkJTSmN6eFR0Q0hWRWNlVFR3eTM4SWpRMWx6MTlfRkxvb25ZazhPVXRrRy0xcU9pQzdXeEJFb1d5VdIBtgFBVV95cUxPZnhqVi1yQzg2VExYSGViai1VOGNEMUFjVlU2UmwycURGVDZqVUNIWEZXcDJCVWNFOV8ydTJrYS1jdF80SUtibnVIZEVlMnFSTUdwQ0RaTERCZU1LWHdqb3g0eF9YM3RBcDNWQ3BScnN0Mkp4eE5tWk1HWlpvMmNPamR3U092MXkzbUlHdjBqdUlac0p2b3daZDEtTENiVFQ3YmZPLVVid0ZzbGN6VTUtV21UZnU1UQ?oc=5",
+          "date": "2026-11-26T08:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "‘He killed his own mother’: YouTuber Pragya Mishra’s startling claim in Lucknow double-murder suicide",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNzNJR2JSZ09jaXR0bGxDa0hYQkFlSFBfeFNDYnE3QzJLMWQ0dE5MWURFU092T0lRRlAwUTZLLWY2NTZYTkQtbmRYYzdyR1N3MFhrUnRreV91NlJSOTl4NXMwOFhjQlZUWWNrbE80bDJ0UVc2aVBpTjh4cmdqX0Y0LVVTSEVBRTFwcTh4NzZiS253ZTk5cjJmMThHWjhmajFTeDhIaVJDSzVRckpNQUlQdlZkVGRrT092Q0p6eVltTW9iUmgzeVJETEdWTUlLVjRMbVF3SVZiSWtLZVE2TTVDa3hyZDRhSl9nblg5Q0xOcDBqU0VOb3IzaXBkQW5TMTBKWkHSAYcCQVVfeXFMTkNMUmNGNmNpaWMyWXVxRTZkTVh6dGlxVHMyclllc2VXaUJqOV85LWhheHh2S1pHek5iQzVOSGMxTVlpSzVhc2cxVW1OcTEzSG1PSHdUSTBaeXE3dXFITjZxS2VBSkZidTgxemwwOGhpYWlFaWg2Z2JCZGswNGd6bWFqdVVPZXJCMDBScHZseUR6SnBkZ0l2TXhyTUFMT1VWWUQxUE5rYlRETWwxRk1qdUM5Q3ZCdF9GRk1keUZuc0c3ZmNLUUt0NXFzMXhYUmhYeG1abWxYd3FkMlM3bGVxWDFicXI4aDY5bUl1YV9tNXJpelFDSzBYQjVJdWpEd1ZhQjN6WG1qT00?oc=5",
+          "date": "2026-08-21T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Gorakhpur girl’s rape, murder: Advocates protest, demand strictest punishment for accused constable | Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeE83c1k0ZjZKN3IteWc5c3VCSTRhbm5maVM2cGJZemtyMzJ3dy1MTDRtV3c0UkdWbEhMLWhqcTdoalNfQWhqeDAwcUYyVW1KRjRlME9sSjBXaTdsVGdxUHF6R2pvNHRWejZCUGJPa2diQUZJMVhnUWxReGg0dWc1MXRkX2FYLWdMeGFJSE5OZERaYTRZanZIRjFPOGhUSHg5TEVLUHVsQ2tFdG1yNHZIaDBKSjlzNllVOFpfYjhGMndGcUcxQWoyZGpBYnQzTTZuaVliYUlJNGJxSG5QckNYU0JLRldUaUM1UE9uZDA5RXN6WEZndklOSG1pMjPSAYICQVVfeXFMTkN5UUtJaGJORElYekVjRlp1dFk2TDVIcEhXdlFJN1V0Vmo0VjBSMTV4WEVJa0lTRnlwYTIyV2NGSFNidmJtNEl2Um1xNnZXeUhlS1FmNE5vQi0zQlFHb29pM0JfOVJvWjZibjJaT3ZVbmRJVHBEN3kxeTNTUlB2akhIb2VfcnVxY2xGTHpITzZJZFE0N2JsUm5ucUFiZU1tS05oVDNXTi1zTmxXdzd0c0RkUjRkZDhpMk5Gc1ltbF9NYWYzU3I2S1ZmMTFrVGNSMUVJc1FpRERDQk5hLWRUUEo5YkFNN1A2WHptLWtvUzFnc2ZWdDZRdGFZbzB2NDZRRklB?oc=5",
+          "date": "2026-08-01T07:00:00.000Z",
+          "source": "Hindustan Times"
         }
       ]
     },
     "Lal Kuan": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Lal Kuan\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -209,17 +221,17 @@
       ]
     },
     "Yadhu Nath Sanyal": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Yadhu Nath Sanyal\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ganesh Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ganesh Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Motilal Nehru": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Motilal Nehru\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -231,17 +243,17 @@
       ]
     },
     "Kunwer Jyoti Prasad 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kunwer Jyoti Prasad 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Hardeen Rai Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Hardeen Rai Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kashmiri Mohalla": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kashmiri Mohalla\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -271,7 +283,7 @@
       ]
     },
     "Labour Colony": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Labour Colony\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -279,55 +291,79 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTlpscHp3QVoyczhfZkJLNm44Tm0xMTl5SUZZSXFzbllJVkRkZTJzNFdLcDB2NXpvTFE1cmxEYnVUend4ekR1ZGFoMnhmZWh0RWlfbzJ3SC16UlRaN2FSS2RRR09waWMzNnJKaGxZRzNTQ1BveUhqY1l6OEx5TE5PZW9rWkFhcGZ1RjJPSmZjd0xmcVlJalFTWDlmeDV1eGtXZ2t6bmVrRWh5VGNreWtvMlV2LTBrdE5NNFpiM3g0bENla2I3b0Z6SVJzeDVhQ29LeFQ2Y3pZeDJTMDTSAeABQVVfeXFMTVFNTzVYcEZ6QXdXb3d3WENNdUpkeVl2YkpYQ1NSQzV1M1RyVnB6TUxQT0FFUS1QdTRILTJVVVBLWkVxVGhaUnBQb2cyWWtXLU9scURJbnRFaUpqaGFScjU4dkx5SWNraF8wN3V6Sy1VWXBRbWdzdkdScG1mcXVWY3VuazN2ekFPdmd0a0hDRVN1LWM3aTlENVJBNm53dktJRXlJYUdyV3R4R0c5MkhacFFjaTFMbklyNkNrR2NiVWpKQTVrdHBsZW5feG5RckxodkMyLUQxR1UxdHVscXIxckk?oc=5",
           "date": "2026-09-29T07:00:00.000Z",
           "source": "Hindustan Times"
+        },
+        {
+          "title": "'Delhi park gangrape accused threatened to call kin, I said go ahead’: Survivor in FIR | Latest News Delhi",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeEVFU3h2dFFGTEptejRQN2s1dzJTRXJxN3p0WjhLRmJvazc4bFBHRlVOME9qbTNTbnpUbDZXbWE0Smo1b2lRXzRMUmUxbVEzeTJULXRHLWJmbU9Lc3VWRUVwYUtWSWlNV21WOHBvLTEybTM3R3Q0ZmNXUlh0dkZxVFlnejFQRGN2M05QS0pMaDYzbUNVT19RUEFhUWtIYTJjbllMOW5vRmRJWE5udEhMZVF1c2w2Rk5Ed01MOGR2R2dLQXhxTGRWM3lvRWRaRENRVF9aempIU3Uwa0JrWlF1bndYMmhZclNi0gHuAUFVX3lxTE9zd3Btc3dzNmo5emdqUkpESFNaN1NMX1czSFBEMTQ1U3VjRkw5c0h5dnJqMEg0Z1hCbDNrdjlCTHhQVjZsU1pFdHF5aTQxTHlOQ19qeGZ4cmd2b2Z5MGJpOHREMTlhbmRCZE9laG1oVC1JV0JGaFc0d3BqbFNUcU5PMGt3MzFCaTVqcGtwYVMtbm4yTlRYbWhHTHhVNnVfODAyM084UG90RUpqWF9lV3doSHFNZzBuWlNqZGxvTGlSX0l5NjZoVmt1aXd6b2ZvbnB1Z0xHU1hCV1EtRlV3M2hTX2oxQW5FZy1PTFE0T0E?oc=5",
+          "date": "2026-09-26T07:00:00.000Z",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "Irani gang member held, gold worth ₹32.31 lakh recovered in 22 chain-snatching cases | Mumbai news",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNYmg3X0thSEpmN1JDUlB6Z0p3QncyVDZ3NmJKbUZrN0NnaGJqSE9NcXkyWGpqUF9ZSVktV08yTzFaaXYyTGdBalpDQnBxeHdFTDNZYUdSVUZjTkMxVEtscnVqQi02Mm5CZDRtQVFzSlZlU1d0OW11WmF5QlpDLWowZWo0dFY1YzY5NFFRZ0dmTHhyZHdEVFF4R2p1Y1lac29WMDJ0Qmc5d1E4T0JlSlY3cUJLcHA4S2xadG9sRlkxMWZvVVItMmNOeXEwci11OTN2N3ppOUJKZE03TFNvMkw3ODlsdE9RZnAz0gHuAUFVX3lxTFBvVGlkdTh1dmlzR2VVM3VyQk1zeEQ1S0Y1VVJSRHFGbnA1YkxqNkNiYlBrTy00X19xd01Mc2N5VWR0bWUxd3I3R1VQYVNXOUVqR0hwN0J0REhqODhNUG5MVWxTM1AtUWxMREZyeGF0bGRQV052MXN1eGNFdUd1a0UxbjNqUlhaLW5USFh3LWYyQW9uX3FMeHhrSWhOU092eDRfQmEweS0yZFh2OTR1cFJBRm9Qa09NUWdZcFlGMkxzdDJRenkzekJkX2tMcVJMcWN4VERNWEpoRkxKSmh2YXhtbXhPazNydjBlbWpFYnc?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "IIT-B suicide: Parents insist on arrest of IIT Bombay director, professor; warn of hunger strike if no action taken | Mumbai news",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPR1ZGdGhaT3RaY3QySjlTR2VVeVZBcHEwVmZlLUo0Q2xiR2gxOWFRTGJVQXFTVzlqY1p5Uk5aeXZtZEJtMmhFZkZHem1RNzhqSWR6b0UxakdTYTRLVVUzeVJzQVJRV0E3Y1JNd1h2OEVENVpuU1BLcE83RzRMX2pLVGdKZ2YxSU8wWTlLcmdyN2lMMV96eHNOcnczRHNEYk1IdndUZTNIaWVSRm1iWlFldjlRZG1zZGY4ejNWZDJ4RlIzMW1DWXpCdXNUMFJRTE8xTUk1dUVTVVAwSDFaV28yX0tMTWhkSTZO0gHuAUFVX3lxTE85dlJEay1FaW1GX2RwR0tmSWEyOEVCSWgxUzBJSGxnUy1XYWVXc0x4bzcweExOWUJvY3c2ZjhHOFNRcmhFNTREejM1MnhaZjdwRmNqVzRGMDJVak1MZG82bnpZRmw1RjNhMFoyTXA4UmZPZ3QzR01ucnJXZWpoZ3B1RHpZdm5SYjZRMng3MWVfLXVFR2VDeXN5dldzVHJkYTlyRVhWZzhPSVFXNlVhcDZFS2FYQmswbXJJcGNfUjAyaUVGemZZZDMwR1ZEYjFKYXVrNzI3S1F6aU1VR1dYZXdZcHp0M2xicW9YcjZiNlE?oc=5",
+          "date": "2026-09-23T07:00:00.000Z",
+          "source": "Hindustan Times"
         }
       ]
     },
     "Ambedkar Nagar 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ambedkar Nagar 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Malviya Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Malviya Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Two police aspirants foil rape bid by auto driver",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTEJYXzVwOHh4c1dVSWVJbEdZZHdLOUxYTlVLdElfNzhtOWpETnJ1X2dkNE1XX05Wc3ZsZHFVbnY1OERPVG94dkYyeFROcjhEeWs3UGRoMmdSMVg4NE5Kd0dTbUVrSFN1SVNtOUhRWnpfYjg3WGlOcGFTZHpfUkZCZkVUekFZS3RRbjhMQ3BJRW9EUjNsWDExUGZpNC12aTN5dkxQN185UTJkOGhQWmhId0F2SkxEMnk4d3NyYzE4dDVkQdIBxwFBVV95cUxPQ3QxUzA5dzNXYTczdkFFUVhDSzJxR2ZaMzhKaHpudThMcVNJczZfdUtuTm5KMlRSZE9zQXFtQVJEdlhZMVRuamdMNVlXVVFnbVVIS2J2RUdWTDQ0Wk9sa29XaEt3WEpPdE1ITy1RazhKck9rMnlPbzVvMzR4Slg1bUVXX1lTS3VZYVoyc09zc19YN2NZNFd5cVgxVXRvaHJMNkNsZGVZV2xNX2E0Rl9pM2pJM2VYWk1iRjBJYklxVkM3Z200UXpz?oc=5",
-          "date": "2026-06-10T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "The ashes of apathy: Why India's fire departments cannot save you",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUkl4b1k5bzE5TXN6M2JyV1dfNjBfRXRrOW9OMVROS2JXZk1pdEt5b01KSFNzMEJmUlBCcnQ1VGhuNElvNF90enBmUDk0MGt4UGFyVVZEZWtRU3dVbm1Sakh0U1NocnRiNGtEVlJhOHRVUnU4OGhQUkZHQzZnb2Z4anVMenVuYkNGdmw5NTR3Ny1TbVQ3Tl9YZkFiZjNqV2dKODUxRUx6ekpqcVltUlVwRnMySmZrYjQyaTB4Nk9FUnE3cmx5NjZCYy1EVdIB0AFBVV95cUxNOHpLVndJTkRIWUstazVwNTZmWllhM1lRTUV3ZlVVbEhtMGh1VE4zMl9xbG1fUFdvUEhQWFZjaWlJVjFmMENScUNLZl9GRTdRVTZhelJ5cEhKMUxnMlFtcVVPUkljTkRqc0g0Ty1uM0pLZVJqZ3FVaTgyQlMyVUxvRWdObUdXQ04tengwZk1vdHZORHpfODRvcmhYYmZxemlLWGp1QXdodEd6NngxOWJHNFlDcHNzRkRZWWZnNFp1TkRucWNLbUxOUHgzSVF2ZzJq?oc=5",
+          "date": "2026-06-27T07:00:00.000Z",
+          "source": "Bhaskar English"
         },
         {
-          "title": "UP former Congress MLA Mukesh Srivastava arrested in disproportionate assets case",
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb2lBb2VRYVRlZjBPdU84Y29WeDctM0JuNENQaGx0U2hXckM1c3BjX3VUNzJUQXRCNzJKRG5mTmNteFdtRElMRE9jZmVrM3loalNpRTV4Y25vVUpTc2RSXzZjSkNFYVhEODRIekoydWxJMVQ5S1FOYWJtWWNaU1RlNnlDVFR0X3lXOGhzcUpYckhaN2pacUo5cm1ZNjR6azZwWmE4X2lsSnRva0c2bGhXdlFqTUNlZTM5elFHSXVuNTFEZktURU1yQ2NRYjl4ZUg3eHM3SDFoN09zMXhvTGswMG9JX19vamF2VEVHU9IB8gFBVV95cUxQSEZoSkJ3MWlINkd6blBodzF0U1dyU25WT0tESkxaV3dyUkpKV1dWbHh2SDVTMUtsVVQ4YW9fNjBiSURpeVI2eUNfRjVqeDZnQnpxOTI2ZFNOdmJEeUUxUWNCdndqZ2NhZXFJRE5NeGdzMFZETmV3NG5BTVBYRmFKdVRnNmdaYVZQYkw5cHNPZUpYZGlFV3A3SGxiZkJMWVlZQjFMNjJTSWxTaERHNFpPNmhvc1FJTVFpdEtBM2lYT2NkcEdha3QwZnUycXlCblZKNEt2ZmZVM25RMDk1eGJ2Q3FkT2ZVSWJVN0lGSHkwaE1Cdw?oc=5",
-          "date": "2026-06-10T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "Editorial: Anatomy of India’s fire tragedies",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wcmwtaDBGNGZSQ3dIMnhvcmVIOVJnSGpFQkwxODJTTW4yUFplR2c0ZVVGNVhCTWtCcDBQcnRXeW1qeDdScFI1NEU2TnlwaXRwRklWOUNRTFZ1OHRtVnBoenVnbmdOd1ItU0RlWm9aWS1GdG1CVk9qQw?oc=5",
+          "date": "2026-06-25T07:00:00.000Z",
+          "source": "Telangana Today"
         },
         {
-          "title": "Zero tolerance on crime non-negotiable: Yogi",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXYtelcwazlFckRmbjNkdE9YWUF1SEFCUWZwVG83dXlGeU95dlBQNjZIa3daSzdPTWRZTHpua1lWQ3BGWVRUSzNrMTZ4OUxBQmd3ZWJMSGlwV0dnMFQwTHFsZ3U2a05zUVNTNHNXejhJcnpkY3lwS0pUTjVValJDb1E4ZENTSHFnVjJuNFBrUVhIUUNZa2lrYVNhSmYwTkM4SkRabUdHVnRPbHN0RVNnOEpFU29LYTF0SGfSAb8BQVVfeXFMT0hXeC1Fd01mVkFwU2Q2M3ZFaXh6RjhpMzFlNDBDWF9GX1ZVSHpfS1BNWHBlaXY1a05JdTBMRDdNbTM2VDJhTGJCLU0tNzVTOFI0cUdnODBPT3JXUkh0S3Z4aWdCSUNjUDA3QUhkZjd0aGIyLWcxeEhBQlRaTjRRd3MwUDZnZ3BxdkxqS1RpOF9LYkNnVTBmei1xbXZKTUJyZFk3VlNQWUg4U3ZGX2dKWVFlRDI0bkNhNW82NUVCSlE?oc=5",
-          "date": "2026-06-04T07:00:00.000Z",
+          "title": "From Lucknow to Rajkot fire tragedies: The recurring story behind India's deadliest fires in the...",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOdlNOZ1VKbm9Edk5EVlhXXy14bThaNWR5VmN4SG9NZ0xPWHUtM0QzVUxPSm1aalpwT2t3aDMtdmNjdEtsTzVISkV6T3AtaHczN3UwQmhsUFdNbk1yRWE3WGpsU0NGUng3Nk9yLXppaU4wUEFTb3g5ek10Ym9DS1ZfakVPX09ReElJUEVscDdOZndnQ2Q4VWhaSnpSVmN1QThPTzgtX0NqMkxJNGtUUkFFaXltN3g3OFU0ZmFvdFRPXzZ4NmNaeldybEdWSmNidnNaRVFyQmFpUVZ3ZWFtZVRvVjlCSW10RUdFNDV3dk5TR3hUdUnSAfgBQVVfeXFMUF9FUzBaR19uZEtVRzdocmhxZll5ZUlVTHE2cS1waFp3TlNuZHdIVm15UTM1Nk1mVTd0ZHlCdWprTEVYLTFnd05vZHJJTmsyckZlbnNWa3FZc1dWMFNXR3pfaTBTV2hqUG0zVzc4eC1NWjNHU1luaEhERmdFOEI4bmpCTGl6M0kwZTJaMWE2Xzc4MllzSnBUeG5NRURxWjljZk1Xajh4VkpFMmdBRlFyMEhZTDNvck9xSk42aTRzYjBKUmZKVF85cTVLc2gwV3ViemI0RGxON1A0Z3Q2QjBDcm9PXzFMSUhuRmd2X3gyeHR5dERVRC1CR0E?oc=5",
+          "date": "2026-06-23T07:00:00.000Z",
+          "source": "Moneycontrol.com"
+        },
+        {
+          "title": "46 coaching centres sealed in Kanpur over fire safety lapses",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQldQUzA1SjhNTTUtR1pyX3lxVFYwMHpxMFFVNE5DeEpaQ2hOWGxZYkd5SFZ6ODlhMXlkMUMwYVgyeEFSY2p4ZmVISXVoUE9kN3Y1cXFCcDB2alhfdFczTnItVnlGcGNBaGtLcFZpajRhaEhzamhTZ2RKRmRBQkR6UVRWbnhmbU9HdU81TDFidjk4S1VhTDdDVHk4RnJKV25YWlY0bE1NNFpub2xZNWpYcUI1OUR3T1VFSkdhcXVQdE53MG5RMnRwS0oyZHAxZ03SAdQBQVVfeXFMTmpkLTlWemZfZTJ6SW9CX05lVVB4X3B6NWVYb250bVlRcDA4WV9QLWlWeUk2bEU0d19yS0pzNVRZQm9mSUVnTTU2cGlpOVJJbjZwSGlhak1keDRPN1RMM1FYcVFrOHdhQTI1RWc1bUNuRlNzYm5OX0hUbWRKTE50cmQ3R19LU2gtU0tSNkcwQ2xzb0NjNUIyaDVlVEg4akxXdTVCMURTbTZSUHFDdTVudUNCb0lFY3V3LXp2amVQdHAzUE53R0doNEJFdlI1YURnNHdYM1Q?oc=5",
+          "date": "2026-06-23T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "Sheetla Devi": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Sheetla Devi\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bhawani Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Bhawani Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Aish Bagh": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Aish Bagh\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rajendra Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rajendra Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -351,14 +387,20 @@
       ]
     },
     "Basheerat Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Basheerat Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Tilak Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Tilak Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "'PM Modi Says He Is With Gen Z, Then You Slap Youth': Kejriwal Demands Parvesh Verma's Arrest",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUjJJSVJzbU5hWi0wYTQ5c1NudmN2X1EyWUxJUGt4UURncHNHTU9OcVNNdUo5WVRWd0ZwcWxPMm1TNFdnVktkR0lDTmdkNHFrLUthX0ZZVUdWVGNjcEc2ZnRWTkJpQ2h3dHVwUFA5X24zZTU4azFGYk50X2hXQXZuV3pVcEhGbTZZMXZvUU9RQ2ZSckl5RFdfT0JjWm5BQ3ZNbG9QMXU4MjNvUW5jSmpKSDI3R0ktRVc5ZHF0NzFYS3dDbU1IMEJZUjJHQkNERjE5RWZSOXFB0gHbAUFVX3lxTE96S1lld25lYVE4VzBjUk5hS09CYVllaC03d3dEMERpYzhSU1oycy1mM1RXX3IyNzJaRHBkYXpaUktNOGNKRzBtTF9TbUlPTGlvd3J5YUd5al9ybG1IZmhvaDRWZGFzREtFYm9mcjdvX1ZMWnhqN3p5aGhQdXMtVnIxZ20yeGZtSk9aV3JJYVYxNmlqb2lxTnVfSm5ONFoySlZNVGh3eUFnVFhEaGpiNGRBV1YyTFVGcHRmSElxMHJRNi1sWnhEcUhMdTlMVlFlMWllMkxSQ3d5SXBLWQ?oc=5",
+          "date": "2026-09-28T07:00:00.000Z",
+          "source": "News18"
+        },
         {
           "title": "‘Hooliganism won’t be tolerated; what is his crime?': Rahul Gandhi, AAP rage over Parvesh Verma's slapgate | India News",
           "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNakh4WHZYWDVyanBLRzBLMm9HZHczNVNCWUxQUm1DYzQzOU9RYzc3c1gyd2JlUTNZTEYzSTlwRTl0WnZWVlE0N1RlYjNCMVQwUmM1YUdTU3p3dnRnWHBVWDhrTFVWcThlYzF1bVFTSTdqT1B5YnAtSmFkYkM1eE8xWVJuNHlCMEV3emRuNWptYTI0NC1neXRSOU5BWTVteU9aQkNPWDJkci1SNWVDRC1zR0xHdUZkRzE2cWx1a1FTVkppdHFkOTE0RTgxSkdCV2tsQlVQVzZnUXlaWnpJb3hKdWFKZVduWnFBSl9xaFdGYmwydG5QMzVDdDhTTmIyQXBfOFBr0gGIAkFVX3lxTE1HX0hsbnNVY0d5NFZsOUFUU0llcmo3bzFrZWtKUXJOTFV1clhEVUZfdGpaV29NazEzb1F2TWR5bENmSHRxTXZrcG1OYnVUYjdfa2ZrU2NKSWRXcWcwdGpjOTM1Z1hOVVJxNTBmeVhNcVhPZ1NUNVBBVVU5SlU3alZUTm9NcmxQbkZpd0cycmxMNXVrUEpLVFNRTG1MdG9HWkFDUHQ2Q3E5Vm5lZ2Q2ZGZIXzRHTmNvUjJ5Vm9iSWhXMFpoT0VEVUtKd29Ncl91M0U2eDBhRUtTemdLRGFfTk5EV254b2l2Rk1uN0tWRmZ4UUR1VjA0elNBb1I5dHkydXViMDJyYWpDbw?oc=5",
@@ -366,37 +408,31 @@
           "source": "Hindustan Times"
         },
         {
-          "title": "Muskan Sharma Murder Case: Delhi Police To Seek Custody Of Accused Aqib After Recovery",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQTFRweGE2SFZIcEdoZ3JvZDFybUc5SUF3YzVfQWhLUE13OUxwVzJSQnRXTzZNTmRMbmZXQmF6RXQzeDVGcG9NVEpmZVVzMGZPTkR2dHVaSzJUcjRWeUFFbVh5UGZPRlNHeUJKbDR2VzFxYTA1SU0xS3IxUHJIZ1poSlg2V2RRTmh0S2kwS0lOekJJX0lLY0xJQWphS0RXenNBcUhPQldmbjh1QjhLVHE2anA3VExYZzdlNld3OE5QMWhvSkhhMVFHZ3BPVUN1TWM10gHWAUFVX3lxTFBVNTAwQThjTVVXbXNfT1NSbXFmdEJlaEFwOU5sZjJfb2F3dVRHUS0zaU1ucmhVa3cwYXk2VVhWcGV4VzVzVndxVllaUUgzODdRM3ZVeWdvd29TOVlXWlBNOTJSTmxfd1pVUF9LTy1RNFZHaWZMMHVvSW5mY1kwRUU5eENVWFdiNEk2V1k4M3JaTkNwVzRFcWxEbGNQcjFhb3BZZkZnYVdrZkkxYnBKdEZpcG95d200UjdsUng0QU5hX0o4VV9ULTVxZjlkb3BmcWFFTUxrZFE?oc=5",
-          "date": "2026-08-31T07:00:00.000Z",
-          "source": "ETV Bharat"
-        },
-        {
-          "title": "Muskan murder case: Police arrest accused gym trainer Imran, victim's family did not file complaint despite months of stalking and harassment",
-          "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOY1EteG1DVHJwOGZodWhScV9xNFBkYVpCT2Fsamw2SDkyVTA1MTVZdnRXb3BrRWt3WElIcFlsV3lqMnI0S0FaU0E2VDZkelRzQnVsdHdjdzlRQnVsQ0w4emM3M1loalN4cVFHdlFDbGhFNlJVcUFtWFZEUWM2RF9sQlUybm9GcHdsVWFlNFNVVUE1dkZjQTd0cGtvdXBUSUJ3Ui1pTFhwVXNZb3NMOG9wa0NPcXdLeFJDUV9EdGtRRzRvcy1tbDFYOUJ1OWozUmVNVmJzVHRKMWx4ZFZBdWxmdXV0Y0tWcURsa2xULUg3b0tjV2p1SjRaZ0cwSXQ?oc=5",
+          "title": "Delhi Police arrest prime suspect in Muskan murder case",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYTl2djNGWnBGa2NKQk5NdGctVkNMTEE3X3AxdzNfSWkxc2QxRmxKUkVwMU5lMUJjbFlzRE1SWTc0LXhIQkJVb1J5VnpITHR5NHRSSUs0MGtxRjhhZTNuTVY3X004d3ZJaC0xQWd6WXQxdUFHRnVLYWZWbnRtTnp6SjhQZUNqenZFclBVQmZHWXJXeDdSZkY2eTRfUWN5T2F5S1U5UVV4UDg?oc=5",
           "date": "2026-08-28T07:00:00.000Z",
-          "source": "OpIndia"
+          "source": "Awaz The Voice"
         },
         {
-          "title": "19-year-old stabbed to death in Tilak Nagar over Rs 150 dispute in Delhi",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXp3SmUwaWY2eHpNQ3owVkhvZ1hlaW5IMTQxU2RWRGdkejF1N0RUdnFOVS1wVXRoOFQ5WkdTT2s2QUR1dy1tVGNsaW9UZkxqVFdwOHptcjJBR2FVZVFwaFExM3Z6dVhmakhjN09YU3k2YVJCMHRkZ05TS1BQSnhNZFdQekJvc1VrOEN4UFA0c1BianY0cGNyZHh1WWg2Sm5ZMTZqRWk1OG4zVGlnVUVBWjN5b2RZZEhnekZpaTE0NmlUZVFzQ3ZGN0xPM3ZzWGMzRmpTUkNLM1pUYnFCU0HSAeMBQVVfeXFMUGo4aVc2UHRWeVpsWEVXOHRGSl9hT0pmU0VfWUxEUDJQWWc4TEg1SzJXWTFrQVVkc3Q2S2xpeHZaODNEOV9VcGFtd1RLVVlwODZrTFgzOXNvOE5GQmE5Y2Vpb25JcXEzQU5HTlBYM3pGU3FVTjJ4R3k1SHB1WEJpc2Y5ZnpBZ1JCZDh4bU83ZWNyZTRjYW4ybjhJN2daZ0tBbmN6SjZybFNDREhwb1dSNzM1cmwzSnFQTzdmTmQxT1kzTnlaYVBSYWxGMzRDak1SWUtUczR3NzI0Yk5DOXMwUW1xLWc?oc=5",
-          "date": "2026-06-24T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "Muskan murder case: Delhi Police arrest prime suspect Imran after Rajouri Garden encounter | Latest update",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaUktcjRVb1kzMzFCak5aQVNRa3NNcTRXdmhoR2xZbVBHSGJHSTA2eDNaZk9UWGZjb2xicm5udEJyUjJob2owX0ZXeVpIRlh1SjdsUVBBdzFLbkE1djhmTE5yY1prODRVMlY3VzVRaHNJd0dZU0ZkaVpXZVp6NUhMd2VxLUFTQnFpLWlfdHFFN1pfVHpKZ2FOZXN0eTdrWXVwZzVScnNQRnU2N00zcEIzd3JrMEZkbUNMOURxQ3V4Y1pEV1lRbnQ5dEk3dkMxQ21fcHVlc19yWHY3eEk1TzRDT3hXZVhBV0YyNWxHZHZCeXc0aU3SAfgBQVVfeXFMUDlIVTQ5TldscXRwWkxDSzcwNEhHLV8tNlU2VWdYNHp2cDBjMG5lLUV2c3pheXhwOERweTRUYmRnLTF0Yk84by1XcXZyVkdQYXZnTHdBS3E2R1RyRUpfOS1YMkhqTUZsZXpJYmJpSm5ReVNIT255MVItd0hGWjlYcTJEYzd2WnJaY0MwaFM2ZndlOFpBT0pTbDU3aW9OZzVoWmRSay1rSm54MTRGWlZ2QXF5c2tJZ1I3eVdQQlhPdEdpVW81endXRTNQci1FYUc1OThoNUxicGdoTGw4UVlVbXZHeGNRdVVBYU4xMVRYMmFBU3JiLUN6amg?oc=5",
+          "date": "2026-08-28T07:00:00.000Z",
+          "source": "The Statesman"
         }
       ]
     },
     "Kundri Rakab Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kundri Rakab Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Moulviya Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Moulviya Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rani Laxmi Bai": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rani Laxmi Bai\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -404,92 +440,93 @@
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQY1dCUDRLb1ZXR2tUeXdvaUREeDFrakFvY2E5T2FZMDlUVTRPR0NDeGtQaDJCMnBfaU5nQ3JKT0FTZk5FOG9rQXZHZkV0clpVMmNNMEF0TmdRRlhwa3k5ZkFMYU1iM21OMjVVMXd6dl8yRGRJVDZpUzJkZzV3Zmxtcy1XZmdENHhVai1xOGhfQmRoS3BITzJFbk5TaFR2dGR2aW9hMnJIcHBzMmUwVlZBS0xXc0NDamhMdUtERFBBc25ZZnNJeHQ1UG94cWlWYU1xMVlIaGhSc3VmQdIB3wFBVV95cUxQZzJOQmR4Z3YyN0VqbmlmOHdHd3V5NFVTZVFFMzRqX08yV1dFTHVkZUV3XzAzY0NSbEE4ZHEyYXluSFFsblEya2lQa0Z3WjBoUGotbTlrdGM2Qi00dl9IQU53Z1hMTUFiRkR4dTc3RTJEaTNYQVJjQVlUdlVXdlpNRFF1ZHVOdTVicTh0aXYyTWQ2R3lkM01kNlF4a0xXQXh6U3Q2b2ZaMG5KQ3pmeXlNNDdJWXlvSWR0OEplWnpERGtSa0w4OFpMeHBsQ2tIRDR4MjNIRGY1aXVoNXJZZWxR?oc=5",
           "date": "2026-06-12T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Rape attempt on girls travelling for police recruitment exam: Both resisted fiercely and fled the spot; Luc...",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNlV6c2ZyTVVZeXdLbGlIV2djR013S1BURXJMSTUzWVVNdkFwTzJaT2F3QUVDUnc0SmlHUGJpVHBQRy1Xa2tqRWRvVGt1akVobmdoU0F6TjJZVU5KRDlja0FicHVFb09nUXFqVXFJMzZFZGdYRzM1M1I2WXcyT3FwT1BGRHkzaVNULXYzcGdBX0hXSTY4Z2t4Y3hSRDJNWVBnV3ZuNldSRkRVWlBMY0dPY05pNHQ4c2NkckUwZWd1UEM0bEZZYTl3T2ctb0hSZjI0a21n0gHYAUFVX3lxTE9lOERFUmNGY1BVMHJCdVVhaWNIRnZTNmw4S0xsME5pTWo4OGxyMHQyeVZfSjhXQ3pZTGotdFcxMkJGOGdSN2U0QS1weUE0NFIteDBSMXZtZGNCUmZDTjJtNU1vWHpKOXpPd2lNVmhrbENfbUpIbDh3N1VxdUxxc2Q0Smg5dDFmM3ZycmxUUEFkVEJ1ZHlQWG1XX2FDaklzTnpOay14SUdzU09wYkRNa2xITHAwQm04cVhzRmFmTi01TEVOVDQ5OW1Qa3pDeFJRTkEzbDRtMENpcA?oc=5",
-          "date": "2026-06-08T07:00:00.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "Nazer Bagh": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Nazer Bagh\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jagdish Chandra Bose": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Jagdish Chandra Bose\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Hazarat Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Hazarat Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Raja Ram Mohan Rai": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Raja Ram Mohan Rai\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Maulana Kalbey Abid 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Maulana Kalbey Abid 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Gadi Peer Khan": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Gadi Peer Khan\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ambar Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ambar Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Maulana Kalbey Abid 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Maulana Kalbey Abid 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Asharfabad": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Asharfabad\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Raja Bazar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Raja Bazar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Patna Builder Arrested in Alleged ₹1.5 Crore Bihta Land Scam",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kcFZ4bUVBdk5sV3NWUUdwYWFjNUdoeTJzR2hsQXdETWU4d3ljdG8yeDd1aDl2TjVONmp0SVVFdk9obW9EbV8tOExFaDZLbTB4VkxhR3RoUUFEY2JBX3NoRXhIZ3V0MDF2YVNoemdxNDYzWllVWktjbw?oc=5",
+          "date": "2026-08-05T07:00:00.000Z",
+          "source": "The 420.in"
+        }
+      ]
     },
     "Yahiya Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Yahiya Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bala Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Bala Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Mallahi Tola 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mallahi Tola 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Mallahi Tola 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mallahi Tola 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Daulat Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Daulat Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Acharya Narendra Dev": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Acharya Narendra Dev\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -501,77 +538,84 @@
       ]
     },
     "Hussainabad": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Hussainabad\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Mastermind of cameraman’s robbery nabbed",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWJaX2sycG43VFduODl0QXZzUzRvRXl1SFJEUmtObnc1LUswcmlLZmF5bFdpc25rd0F5UHVJYnNJLVIxUllJNGRaTXA5UE1Rcnk2SU5ST0VxbWhSU2dxN2QtdGRFZUowVEYzZUV3SjRJS2FId0dtMDc2Q092UGpHOW5VNXdiX2dSVnJla2xadDBFVmt4ZmQ2RzR5TG5RYTJ0NHNGZUM4VU1MajY4Tm9tUjZzRnLSAboBQVVfeXFMUG1IZTd1Y00zcFVDX0RLSldaUW9pRHlmWEg1NWFPaGJNVUZNSktTUmhfUUFQUmMwZlkxVVJhU0xSUEY3cHRTeTUzaVNadktHakNYR05lc3d3YUJFajZhRWk2ZEZNM2ZqWGlZbW05MUw1YnROMEY2MzA1NjhnRVVwMVM0ZWlBVmYwNDJveHFTcTFmOW5MVDNEWWh6elZHN24yelRRNmc1aTVsSE0ySHpTUkE3TDRDazh6Z3d3?oc=5",
+          "date": "2026-09-20T07:00:00.000Z",
+          "source": "The Times of India"
+        }
+      ]
     },
     "Chowk Kaliji Bazar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Chowk Kaliji Bazar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Netaji Subhash Chandra Bose": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Netaji Subhash Chandra Bose\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Mashk Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mashk Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Wazeer Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Wazeer Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Golaganj Peer Jaleel": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Golaganj Peer Jaleel\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Faizullah Ganj 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Faizullah Ganj 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Faizullah Ganj 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Faizullah Ganj 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ayodhyadas": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ayodhyadas\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kadam Rasul": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kadam Rasul\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Triveni Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Triveni Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rafi Ahmad Kidwai": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rafi Ahmad Kidwai\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rajiv Gandhi 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rajiv Gandhi 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rajiv Gandhi 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Rajiv Gandhi 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Chinhat": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Chinhat\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -579,12 +623,6 @@
           "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNYmhtaEU2RUc3Wnc4UzNpZktmcmhUTndnVVdhbkFOeWhXaDdBY2hPVjdvU2tUTkhjSTlmTWp5SjJtMEwtbGMzNzFlbHE4YmVYNjlVZzFDeU1reWpaQnJqdV9WWUxEYV9DR2dLNlJUc3Vfd0E5UVZ3S1Y1OW0yT1I1Uld6Q3lMX3pnUUVUZEFHSWFqQ2Q3QVYwMnltNVpYMFlSdmxneWRjLXpjVFJ0dGdGMzR2VzhZOVdkX3EydkVnQ3FIQlQtdlBla1dWRjNSSno5Tk1tMkQxRnRXOV85Y19sWTYxM1IyU1FVNVdCd053UmljaDc1Z0FKUkNCVXNVZ9IBgwJBVV95cUxPSEdSMHVncEVFR0ZCV3pVUDJwdVR3TmpkOXBYd08tZTl5aXpXWlQ0T0JKNnNMSXRTUzI2ckxTTzJmUEwyZXN4a2RJSzVLWlFINWxDc0tYNDluczhNeFNSa2pNTURLSG53RlJ6RnZ1dWNobFlCZ0JmTTNoSFRHMVEyU3ltd21GZlF5TEYzVkV1SlZfZDNPeGxuMDZwRUVqVzhGc2ttMzhSZ25TME9MX0ZzS3lJVUp5NjlmcjZiRnNnVjgwVUZ2MnhpTWZMTmh4al8xVjQyQ3lFLUg2ZzhMZVg0Q2lhRXFHOE1mOFpndnh3dFFtcVlfWGpCcjBKQnUyQnFtVnp3?oc=5",
           "date": "2026-07-24T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Lucknow Fire: Massive Blaze Erupts at Chinhat Cold Storage, No Casualties Reported",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWXpISFEtTFhuNzZBZlBDbmxKc1hFSGFsRzY4NTlrZC1HdHh5YUZfY0ZRS2k4Z3d6V1pGZlNSVGR5bEMxYVNZc1pLQ3Juc2wxYWZnbXRFQzU2c3UxWENJVTB5UmF4UDY2Q0VrZDJNdUtJNXVicU42S1I4TEFoZEZJU2txU29xMlFzN2FEbEJCMG41UDdYWFBlUUtQQnFWclRtbjJKWERncmFSYnd1bDRJTUJFanhWbkU1UDBmSVNVNWpKVWRGNi1F0gHMAUFVX3lxTFAwVzlFVnVobGFlbURyZDJnTFRNeG5GWWh3T3REdlNrVzdmUUMwSWdFTXNkWS12a0lHYmVGLU10SUNPVjhLWnI2djJ6a2VJbU4zYnBxcDdfU215RWpBbFhkMUhLMUQtMzZRVGJWUTA4ZUJPQkliWk5KbmZ0b1N2aHhnWEVoemxHMWU0Zi1HT0dEXzkybFE5R0hfbm1hT3hZcko0ZFJDazJwRGdPTUhEMDZELUx3a3BJREVVUXpIMTJxdFgwVExhajFoY0FndQ?oc=5",
-          "date": "2026-06-28T07:00:00.000Z",
-          "source": "Lokmat Times"
         },
         {
           "title": "4 arrested in Lucknow, including UP police constable: CRPF sub-inspector absconding in ₹5 lakh hostage robb...",
@@ -595,32 +633,51 @@
       ]
     },
     "Paper Mill Colony": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Paper Mill Colony\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Nishat Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Nishat Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Colvin College": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Colvin College\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Nirala Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Nirala Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Promised 15% Monthly Returns, Lucknow Man Arrested In ₹1.09 Crore Investment Fraud",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZmh0U181aVlNLUJHdThxaktMcW5sa0pnVXZYUU1sOTlIcjB4bi04X3VUbXE5TzB0V1dRc1duaERKOWdwMm44N0lxTFRkMFo1cDY3cmlLb1E4cEFLRHpONHNENTNLMk1Jbk1mbU5tRzZWbzhYWHJEbHhaZkx2ZUhFVWFGOUxZUkdrQkc0aVNYR1Vrbjd0bGl5RXJyaG5NRWE3QUd2eUg0SjM4WkU?oc=5",
+          "date": "2026-12-04T18:00:16.000Z",
+          "source": "The 420.in"
+        },
+        {
+          "title": "UP STF, Mumbai Police arrest Lucknow man in Rs 1.09cr investment fraud",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmlvR0VyX2xrRUQyVlJfcjFidjlEalFRQ3JmdktPRTFMbVNEbHppNlhSdXR5MUdkLVgtbmUyUTU3b0x4ZGQzUjFlQlRPbE80eHJsOWRwZ1h2b0hEa2VnMkpsUUdFRGgtZW9qaUkxN0t6SFFIeWlZMXFRTW12bG1IQ2pWM004VjVsQUVjcXN1WEl1bmtEdUJSLWdSQW5mWkpQakI4NU5HUlkzcUtqRml0SVlJRnVEd281bHFtQUtkbVVuSkJGaktaQk1TcGxZTmpBVWNQVVZQUGo0bk1m0gHiAUFVX3lxTE9VU3N5YkpwckxBTlNpZEZjY2N3OEp3Q1NRZjM0WW9hVkt1QWJFUW02ejBFRkh6SUozM25HWGJIY3hUZWltZjQ2UVE0TXRHZ2ltX0JFU0tCU0lxdzRzZFBIdVBfVTVFRjBXcGhvTlZJd3lCVWZGNXB6enJUdlJBR3p0QVg3QUI3ZUFxSFdJQkd5T2xSR3hOMjkxbVIyRU5NdFF3dkV3WmZUaV8yQUxPWllRLVU0V1RJcGFDaHBMQXVhMG1CZ0t6NzF6LXZjelpaUHg0ZWhPS3J2bXFuZ09LanNUM3c?oc=5",
+          "date": "2026-12-04T12:56:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Posed as company director, promised 10-15% monthly returns: UP STF, Mumbai Police arrest Lucknow man in R",
+          "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQbGZKQS1TemhVVEoxMGZsaVF6NFRuZXdRSkctLWZETlpEV3BBcUJFZ28xNnV0QTU1N1diNkJIQ1VGNXQ4Y2ZjZmw2NEJNUkJLcmtMVWZvOVVKaW14eWJRQ0NqdjlqN1hqUENhemUzR0M5NkRsTlJxV0FmeGdrTE9JbHRPQ0ZzOHVXVXRuZXZ5dzI1blFHVkNQMElpMFN2S0lyZ0JKUUVtVjc0dy1OMjFVUEQ2RmN2NS1qTDZBSjZtdFM1dWlMRGl4eFRTUThBcGdERzZmLS04NVY5SU5RTFRVLTV5V3FnVWZ0YldKY3FJRXdRTzV1NVYwVFBfRHVSSkk4Q29yNHR6dDExVHNMMXB5d09WZ21zSmtvMG5Ed2F5ZlJmMDh1TE5EU0R2SzJzZ1Z6UWV3c9IBugJBVV95cUxQTG51Q1JDS3h4YVlaZHRfNEtIajBqQlpvR1ktVzMzUFUyQXhoeGsyY2V5OFdCVEgxbUVadl9Jc1oxR1puSUstQm9GWTRTOU5GUkptYmpBY0lOX2x1U2NIRHZjOFE0WWpXV3ltU1hDMTB6Umx1Ml9GanRMVnI2MWFEYkdRdVdmbG5qU1dHMnRzMjhPSmNSRUg0OXpieVVsVUZOT1A2bEREdzJENVZvOWVraWhoZFk0N3FXcFo3TnY1TzE0TjBGbVZzZll4MElKMGNYb2RObzRZT0tLdWxrT2w1MUl3UFpUYUxIajhIY3VUckh3N2cxbFI2OGdHaUpzSGlrdFNWUFlyWUZWWGFfTFE2YW1DX3B1TzVKS2cwZTlTZTFKeHROZU9NZDgwV3RwcFZuLU0yczFYaWhpQQ?oc=5",
+          "date": "2026-12-04T10:15:00.000Z",
+          "source": "The Times of India"
+        }
+      ]
     },
     "Mankameshwar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mankameshwar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Dali Ganj": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Dali Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -632,84 +689,115 @@
       ]
     },
     "Mahakavi Jai Shankar Prasad": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mahakavi Jai Shankar Prasad\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ali Ganj Ward": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ali Ganj\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Vivekanand Puri": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Vivekanand Puri\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Mahanagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Mahanagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Lucknow head constable murders wife: Hits her on head with iron rod, then calls brother-in-law and sits bes...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOWJDckRONHdhbUJLM281bl9YRmJXMkFFaEpyZ1RoV3JZVnZmU0EyQnFWM3JaNnFWblB4ZmpTNmloS01ET25uUTVadFlHb0FtMVZfdklsN2pPUXN5dXlBRkw3SnNFX05WcXRhS1dhc0RONUpBY2tFa283UEZwcVVpT29EOXVlbUN2V2RCZmVBT2dpQnpfYjI5SFNFYmVDR2YyaDNBMGpQM0pHQ2JVTV9yelVRWEFyOWFwSVFySnRQZzJscHZZMTJYQ0hxdkpNUdIB0wFBVV95cUxPLVVEYkV1Zm1TcTlRUU5SNDVpYzJVV18wUFpiQmRqVVk5bFhJUDVSbDF3UWRSQmxILUt2T3V2bHBJZ256TlRnVVlMQl9KbVhJUUliU2NUM0RIMmVydkhjODF5WUpOQTJCc2FFN3NfZ1phaFJWN2o5amE1dkUxNFNwRGlFUnJNdEtveGFNYXVqcjV2dUxTQzRQTGlNQlFETF8xUElndm1nQ1BkVXdaanFHT1JxSTJFYjNZM0U5enR4VTFlNHItRm8tSmZJNWJLbHJlbVA4?oc=5",
+          "date": "2026-09-06T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Two chargesheeted for DU student’s gang rape",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM0JvT2NFbVJub2h4RnQ1UHBqcTJFeENqVlVJTVF0TlkybHN2UzZRdS1xMUJOaHY2NTM5T21kX1ZDR25VRUxOUndNUWNsbTYxMVVJNGh0WE1YMmRmUVlPTXNyNEZjWjNWZXRtZlFmT3phWDFXSUREYXNlVmwxbFA0WVJ4ZG1KVktjRjlJWTJGb1FHRV8tUkZsYWJjV2t0ZWphZGlNTVROLUNteUZSb09yc0ZnNXdoaG5ZV2fSAb8BQVVfeXFMUHh3SjVfMldNbXdvc1J1N1E2aWZyYW9pNmxsN3JYQW50OHdKX0d1RWZIUVdWekhGUXFiOVpBRTdWMUdDLWFuTkRoaU9TalV6Nzk2bFNKNThzR0tpY1c5WW9tRW83dGxXakVGWk1PYkFFNkZKYzA0dks0WjNJY05HeTdtam1UV0ZHUEdLVWFHYVhINlRiSWhwS21SaXhqREtmMXQyUGgxcjlCbG16cmhDaC0zX2tscl9qMXM0cDQtS28?oc=5",
+          "date": "2026-09-02T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "UPSSSC exam candidate arrested for bid to use device to cheat",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUlhrM3lwVDlKWVdVRjhTaWtmenk2OUh4THU1bGlLa2J2VUlCdmVnUlRnSUFLenBHR1VrcVpPWmZsVFhJQ2VXUzBqZEE5eTd2UG8tbUNrUjExM1JLMklEWDZNU0Z0WkExZEpyQ19Za1oxcDhzc1hCZGFoLV9jOU5HWFNXNmRhbjNyQUtVWDVtbjFTc184MDVGUFBUb3ZGUnc0ZlZIb3Q0U1VzeC1XUjExUEF4eFlVTHZjeUZNUEVObDBka251bktOeWJleVpldGRaYUHSAdcBQVVfeXFMT01uUXk0UTVuQ3M0QjJLcEtacjJjaUEtZGhKTWRvb1VJMk92Q0VkWFNhbm9HaG5TT2d2R2p1aThaTWZ1V0xLM1VhbkZzQlMyUS1WRmhTX1ZGQVVxd1AxWVFxMlZXMlk1ak1zaHMzeFFEeGFRZ2xwTWJ0ejJfUjNiZ0pndXRCSUZIdmphY0k1VTI4a1N6NlE5TkxKWm5lRjdydUxPczB5OFppY1RTTThVS194bTZXbWV4UTIwYU52MDNUYjAxbVBDa0dva0FTdjk2ZXNNZHd1U0U?oc=5",
+          "date": "2026-08-24T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "3 arrested for stealing from temples in Lucknow, stolen cash, valuables recovered",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWTl3d2pYZGFKdWE4NmZsdE9RODlJSURTM3Bpb1VwakFsT0l0T09Cb3lvaDA4YTd4QzA0TjhTaTRsZlZEVDdjT3lqX3dYVURpRFdjQ1N3aXZZQy1XYWgtR1N6R2xjRDNVdnVXV2ViZERZWE1wWmJZLWpUUHV5bnhycjFJWUdfcEV2Z3lWdUhzbjJndS05aFRYc2dkRVdjRkFic2hwbi1IMmZPOVdHZU01bDR5Rk9NOWdXVXhlRVcxVDNBLXhpRXfSAcsBQVVfeXFMTm11WkVtZDJCUGpoNzkxNzZCRFFZYkxqUy1KUlo2R1BSVW05eE55eFoxSE5Jc1o5NnBfVjJWM0Z5NG5aNmt1bDdHVzY0dzlheGZINHhSUUNSYUlEWEhRNExDWmdYZ3NScUdMRk1qRTYzWXhDblRyemZfUWlJbFA2VXZ4cnJfTjBwVEM1OFRCQVBwRWRnWlEwejhZN2N1RHJRUGU1emppVGQ2eWNBTGM4RWFTTlpGLUt2eWloQklkMVJpcmR1VElOZkdiT0U?oc=5",
+          "date": "2026-08-15T07:00:00.000Z",
+          "source": "India Today"
+        }
+      ]
     },
     "Jankipuram 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Jankipuram 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jankipuram 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Jankipuram 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bhartendu Harish Chandra": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Bhartendu Harish Chandra\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bajrang Bali": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Bajrang Bali\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Begum Hazrat Mehal": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Begum Hazrat Mehal\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Lala Lajpat Rai": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Lala Lajpat Rai\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shankar Purwa 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Shankar Purwa 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shankar Purwa 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Shankar Purwa 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Lohiya Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Lohiya Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Lal Bahadur Shastri 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Lal Bahadur Shastri 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Lal Bahadur Shastri 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Lal Bahadur Shastri 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Gomti Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Gomti Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Woman held under ‘digital arrest’ for 5 days, duped of ₹6 lakh",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOGl2U1ptYTV6d3lXWUdmLW1rWXRMY09uYzhqYjZ2cHJjZTB6aDY2Y3FYOW9VWmV6MXFKOVlKbXlXcHAtZEZRcktCVkdkaUZGeldJMmxlZzFkdU9mYlUySGRTODItcnMzVkRHQkZ2WFhmMkNzUWVXcHdBSTBIMHd2d0V4UWR2VlpCLWU1U1RyYXJpX2FZeTB4UVJtSzI2TmRER0R1ZDQ1U25kUUx6UXplekd3SFNvNmJ3eXo1LTY2TmI1cmFmZ1oxa2llc1R5Z9IB0wFBVV95cUxPQ3lnVkhfUGFnMTNYdk5nZFJNN25JSlEtcE9hdkx5SVNZM2cwbnJzZHBvWVB2V3Nkdy1aU1ZaeG1DYk9wbXoxSjFNT2N1QWNrRVQ3R1hEOFdTWDhWcS1HTTJCN2ItUUx5SndFaHd0NlNnX082NS1TN1BRVXhvdkxQczRfOUUtbktHTjN5LWFlYjVRcG81UlFZQWtkZm9JLXhjVHBsX1VZaXkxUWJhM2l1Q1B6aWV3d2piZFVEUzAxbzJtRVFaTkF0RlBjMHRZTE1iS2hv?oc=5",
+          "date": "2026-12-06T02:48:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Two arrested in Lucknow call centre scam; past operations traced to Goa and Kolkata",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNRGZ1YmMycWIwYXZDam9vQ2h4dGdJNEVOV2k1aW9kR05mUGpjYzVfMXJReExtZVVUYTY4RDkzdXdubWd0S0t5aXRfUUxManpBZlJYNzFhY29Xbk5UdlA2RUo2MmpSTlRjNG92aHFqcGxVMHBjV3dGc0ZBbGxYdmZzdEFscDRseWN2SEVFQ29QUUdvMS1PdUxkcWdINmNFZ0NoWTl6TlI2UEM4NHhudjhGWXpadlZwVG9kWXBWLTRwZVUxcktGR0djNkNzd0NyMTV3Z2lhZ1oxTk1vbFNiMGRlYjQtdndEaDhPcDlEdkFn0gHzAUFVX3lxTE02V2Q4ZEY1RlhWdEJYWUc3ZjgwNVJQbnVXOHBfY2Q3cERzd3c2VkJxZWtOV0M2S1BwMnd2QnNtWXU2UHZKYmdkX1N3VjVlZlJtcjlISkQ0SWhId0Q3MVJsbU1tZjUwdlF0YTBoM3RUSWQ1dTJEMEN5WFRpVVBlNXRLdmtjYlo4eGNHMEpUM2JuZ25RZ2pRYktuNDJOLTJkejNjSjA0SjA4WUZFb2FoYms1Tmt6c3ZmNmNVLXBiNWJsclRpOUl2aEZrYnlPM01EWEs3RFV5NE1SdjNjRm9Wa2dyVjVfc2JUQmgyaS1sOGI4Z0xGNA?oc=5",
@@ -727,22 +815,16 @@
           "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSjNfRXVhVlFLTFl2YTY5TmhoTWFtbHltTEhCc2htel9vYzRheWZGME56THAwMFFfSmtHWFNGekpJX0QwOWpNUk1KYVBZNC1hbE10d2czRmtrUklhdVhQRlBnaXBlcDVuTUVHaHYyV1Uwczd4V3ZFOE9SdUU5eVFCNzRBY0VJUi1COTZjZll0WHFDd3hPOVh1WV9nWU8yRWNmdjBmQVF3V3h1T3VyZThnS1lRVTFNclRJMVo5ZGVBMkJ4bEtYY1RCSlJCb2xrSDd4XzZLd0dNNzQ5ek1sYk5ybjZmQ2dOeTQwMjMxYXpEck44OHZnS25RZHBGeUNkRktCTkk1RkdVdzRESzRFWHFvVdIBlgJBVV95cUxPVHhHNWJvYmRMZ3dqdHZYTnVhUWRreU5QYkh2MVlBcVBkX0ktWUMxUkoyRFBHeDNPUERUYXJNYWhBNUh0Rjljd2lzUFpZZ1UxX3N5YjNsTThvdVR0WE1Pd1FkaXJjS2RzS2pMckRvektFelhkWFVXcGhoOHlNUzdHSkZXWFZIdTMzdjhtRGljTDNiNkdaUkpoVU9Fd3dfRTdjc251NGRwT3NNN0pUME43b1g2SW1MMUZLejB5a2xsZENhNGtVT0dNYmE1azlPdVVzNUpDVXk5Ri05bEZkR2R1c3BkMzBJOU5WM3Z0Mkg5NnFZRnZZTmFNdEhlNk1vUFltNDl0YzR1R0wtM0lzbmVMZ2R1UDU2UQ?oc=5",
           "date": "2026-08-20T07:00:00.000Z",
           "source": "Hindustan Times"
-        },
-        {
-          "title": "Lucknow Horror: ICICI Bank Officer Divya Mishra Shot Dead, Husband’s Triple Crime Shocks City",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX2xZSEdtRGx6dUJvOU5RY1lObmhHLUJoZ1Y0M1NlV204NlZsY3p4UVgzTEdHcEdmc0pucE9wQm5NTjhoWHB2UHdtUVZUdkNSVkJKaTdCX2pkZWNSTGJ2b3A4OVZuYklTWUZ6YnpUTTdNMGtqTDQ5QUJtdm56NERzNzd5YzZlX3lZS3lvR1JZeHY4cjNXZmw5UWxaV09iMkVfX2NObVJrOTFWeHZYdHVXT04tcFlZRURZcGN5T05WbUx1TS1ZWlNWdjVyWUpsQdIB0wFBVV95cUxQekFBLUptb29kWTMyZUpBWEVOZlBPVXpBM1Z3OHdTMWlGY1NQa2tuZVV4a3QxdUIyTDhMNm9UM2FvNVF2bnBFRlZnRjVfV3pKWENxVmVXaktmMkNtZ1hieUhWVk11MkMxLTVSdUNFQ2h0dUxlaEhmOXVXZEpNdEhmWGRZRmJSN19waXNIM1lONk53QUtRWHROS1BLM3hTWmMxekV4a2RyVEZWTzY1aHNabDR6Z1kxNTBKTG9xNGY0MTBTNWFQTUFGS1ltTUR4eVhDYkRV?oc=5",
-          "date": "2026-08-20T07:00:00.000Z",
-          "source": "Dynamite News"
         }
       ]
     },
     "Maithli Sharan Gupt": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Maithli Sharan Gupt\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Indra Nagar": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Indra Nagar\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -754,7 +836,7 @@
       ]
     },
     "Babu Jagjivan Ram": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Babu Jagjivan Ram\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -768,28 +850,40 @@
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXNOVkVYY3VBd3V3MUJYMTVVODBkbWw2eEhuY1VUSTRhVGxlRS1QbS1ZSGRkRzdMRlp3LU1XMGdFa0lnZDVHNnRtZ2JjWU1ZNmJsVUhBd0NTaHNwVXdBc2RKRjBUWXRyMGZ5cjZGZG5FRG1walZfQjBfV0NtUXI3SWJxbU9vMkJKaWFXcGw0TVdtb3dYVHByTjFSajAxUWtWVi12LVFUNGpJVFh1NkJSaVFEZmRDZURlUV9OcHZiR1pUWUY3Q2fSAcwBQVVfeXFMTkpoR1N4OEsyLWx0UGlra1RORGFwTDA5ZEtCYWxUeVRYUm5rbEpPSm5XQ2RkX0ZobGNBSTA2Z05iSzRFNlRBYklaaHEwcm1pT016blNKLThZTFc2V1JYMFowVkg3NXVpblFsZlJvSkl0cEdFSFpMbnlERTF4S3lsNnk5RG96QmlxakdzUmJxZ2pjUWxOYkdOelhySnJxeGtRYjZ1VmpTWGlkaC00T0cxZVE0dWl4bnFWX29SOXNPdW9PSmFHTW1TQnF4UTR4?oc=5",
           "date": "2026-09-06T07:00:00.000Z",
           "source": "The Indian Express"
+        },
+        {
+          "title": "26-year-old woman dies after fall in Alipur, suicide suspected: Police",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNakZ6dGJHSndKOGU5dzlWdjdsOTRtLWl5OTJfU1ZrYk9tYmFWTHhjNjJkcFQwVnZHV3VoWjJrRmxUMlZyNnFIbHRRVXFvNE1CVDN1MGRfQThNcHRscHlDdHVTWHVkQy11dlNQMWFFX0NrRUF3aGI2SlBVWlo0QldGX2xZYzFOa1o3RzFxdkx5X3RkQVAzbi1NSDlGMDUxZXNoclFxWFFZM2NxUWZPQTY3STJRS1ktbjJrTU9mMFBWZi1LYzRHdEtUZTdsWk5fYjZjOVVMVUFGOXbSAd4BQVVfeXFMTzZUWmwwekF6ZkVablBjbzNndmR5MFZBMXVvR0ZMVlZ3cE9mQU5tTTd2SF9ULWVEbWpxblRrdjdDbExzZUxwcHBrZTM1RGdvOEVtbDlQZWM3UjVMR3BnT3Bmc1loUkpvdF9haEtJUjZuYzUxR1JOMkFqRUY2eGFhWUxHSEttd1NCZ0lvNXJXb3pBamNBQ3JvOXNqdDdlTjZjcHhKNlYyN3ZUdTB5cm8wWHJJYWx2WXd4c2xZNFU0cHRUcVBuRWtVQ3hUczFJQW5XdkM2ZDg3MnNzdjJSN3JB?oc=5",
+          "date": "2026-06-17T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "Indira Priyadarshini": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Indira Priyadarshini\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ismail Ganj 2nd": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ismail Ganj 2nd\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ismail Ganj 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Ismail Ganj 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shaheed Bhagat Singh": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Shaheed Bhagat Singh\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Uttarakhand woman, lover held for mother’s murder over property dispute | India News",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONF9ab3YtX3FMd3JnZ0NRaVRRM01jYndROE9aSkM0Y2htX2FLdExGaVZScGJuRloxRHE4dFpVZ1FHb3pUY2pOVkxTOHZMUHBodkpHaXRCd0FNUWEyZW1BcnUxVFhITXJlNXY4ank5ckFOQXdNdVEwT3dMNEhIZFJVb3NVTEEzd1V3QnU3MGxtQ2Jwb0VaakRUSmFtQ1dNSGFxd1hNUU9xVXJtTlhKdkRGQUZZTnFBQWJOekdXYk1yaDVoTWtqY3hDMkM0V2xuZ9IB0wFBVV95cUxNX0NXRkc1TUhnSE5Vb2ItQ2JMdlNBZUthTE0tcVlwckNKYlNHbktqUnZqVXQzTktzb2pQSXE2ZDlnZHFaUjlCMmR1QjZ3Y3ZFa3ZvM2R2eWN4SU0tSU9yTnBKSkg2ZDhRVlB1VERWT2xJNGZaM3FzQVNKbzZiaDc5U0hMd3lRaHgtOGJ6MEx1YmhKYVpsV1JPLUV3M2NqSFFVRFF5d2ZLZmhtX1dQd1hEcVZ1TDB2SVNBNkx4a2o3Zy1IcG11MS1xbFpPRnVpUGIyUkF3?oc=5",
+          "date": "2026-09-26T07:00:00.000Z",
+          "source": "Hindustan Times"
+        },
         {
           "title": "Wanted in police stn attack case, Waris Punjab De member Vikramjeet taken to Punjab",
           "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN2Ywa2taSkRlSXJ0VWE5UjVJaTdXWWhLOU1sZGJacXh0X1ZYS2ZxOVVaZV9SREVRb05UQVh6cnlDdGxqdlI2M05iMEc1N0dYQTFqaHJrTFpia1pLWnVmeFFaTjhwbWhILUM1RDhLckNLUDE0Zm5QTmlGX3hNWFZ6c3pyekNFSWdaZVRFZU1tbi1iRWFJUmpjeXAxTXZoRkI5blp3NFE0SE5wcWo1b1JLOTdfR1V4ZHQtdHdab1NBLWZJdDBFZHZlSDR1dGVXYmQ5dWhDb0hSeG5JS0Q5WHMySGdRNkROSzF1RTdVQWxn0gHzAUFVX3lxTE85SkNWVXZsSlAwVE1HdVVmUXRrOVR5THVTaG5SOE4ySDBFeFBUN1ZLaFRUMnFwTkh2akdRdFRVaUlCWkRBWGt5MldJcXdjaW9sVXhVM1p3Rk16clViTHRBbVhoWlBBUmN5dHhlMERHVXNCOXp0SzBlTXJkVk5XS3dQbjhqVDJxaE1GUVZLRmxjemRhYXlORUFWb19ZNFZXbkM2bXBKT1BwZ0RJdjNfOGRKTnFuRWtyd1dycWhjZDdIallxaTVDVUN5eEpyT0NoV0s4b1dZVnZBbWN1M3JCNy1YU3J1WDY0NmtFMVBiWmJsdGJucw?oc=5",
@@ -799,18 +893,30 @@
       ]
     },
     "Kunwar Jyoti Prasad 1st": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Kunwar Jyoti Prasad 1st\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Cantonment": {
-      "cachedAt": "2026-11-29T13:22:51.533Z",
+      "cachedAt": "2026-12-06T13:19:04.244Z",
       "query": "\"Cantonment\" Lucknow (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Lucknow Cantt to get city’s first robotic multi-level parking at Sadar Bazaar",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX1NDTE91bml6ZmFYUHdaMndZZkxQTDlhV3MtaGhKQ2hMbTFUeDNHUllxTXlxYk1vT01FUW0zc0ZLWFd4Q0F1a2pxT0tUMEJUdmNxemZYYkY2M2xzdEN3bjd6Q056ZGhVYXVhd1JYa2d3Z0RzZzJsOTd4ZF81T0VCQlVfbTVTN3pHWlBFZ1ZOQmJBUGZvcTN5ak1OWmphZXA2Z1BkWFJnLTVIZFBRVUpyclJaN2ZoUGtCVTdvM1A5MEtGdV9Dc1NqNHNJWGEwUkZaU3JwZE52S0ZHV1N1UUpIU0lycEU5UdIB6wFBVV95cUxQWUxPT3JHVUdZaVNaZnF2MllTYWVrQ0ptSHBUZU9weGJfNm93Yng2VElTSFpibEdqTm1sb3hqTWNXaWhYSHg2azZ5b0lsRWNoMEw2X2ljQ2NxZmZhamcwQWU2YmQtRFl1WV9mcFJ2cTlvSkRQcl9jS2FzOFNzWW1tdVl2LVFBcTRsZ0NEd1BQMlo5ampYQlI1S2p3UmJ6WHM2ZzAwaTl6ZnNlU2dkbHl4WFg1dmNZa1pGbGpYMmVwT19RVWswSGY1M21yS3VNVnYzd0l3QkpUZ0wxNHN0bDVzaXZMRHlFTkg4TDY0?oc=5",
+          "date": "2026-09-07T07:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Sr SI accused of sexually exploiting rape survivor",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3ZIRDdzdHcwZ0RXTXRSLTFrNW9DMDVJNWt5dHc4U3VoeGJzRWZmR05VVWQ5NV8zMUNKSzlfSGdkTkluTWtYcS10ZWFVX0RIN2dHZ0daUld1aGxFakxrOGhoTDI0M2lpN21lUVloUVdJenVwY3hPMDBUdkpTeUVUZU13M0pxeWdqcldTVmM3Q0tYOGttOXRTV01taEYybW9hWFh5anpnMEFQWTVGNEdhMndRT1pHUGpMdS1OdFUtWW5kX0HSAcgBQVVfeXFMTnlNS3NGYTJCcHRXQ3Bta3VMc3N6SFRJTnJxWUNUNW4ybVh3RE85S0JzWXU1WXJqeDJWNUlQX09lWUhzRzdWS2J0cFFCQ2N2bnN2RjdHVE5GeDBRUUNMRXVnTzZVYlNUeEo2eGpLRVkxWms5WG55Njhvai1wV2pQeUdZekRyeEs4NFVUX29XLV9qTk95WUtwM2xuN0V1dFdxdWg1SGJZS0RmdTlIMUprSURqVS11bzJlYS1tZjhWeUx4cjVlR1dhcXE?oc=5",
           "date": "2026-08-03T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Bareilly Cantonment India’s first to achieve carbon-negative status",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYTJ5UElxY1Y0WjF2dnUxWnU5TTA1b0hjcGhOcWs2M1NXN2N3dU5zdVRQNERZR0FkWjloOUZOY1ljbGlsWjVhclo5Mi1SSHZQZlg0M1lqSGJ6VjBFWWJuRU1NQk51WS1kNnRKY0M0TUpIZlp2M0xXTUppNFpuSUEtb0lkOEtjd2JCY1BuU0ItNkNaRGlITFlPYkV2ZXhfVzlCSWdjQld0ZUNHMVB1UHkyUGVWd0dfUlF2dzQ3OVFLUUp1Z0ZycGh0ejhYWVpiWEVrNHdKV0g1SkfSAd4BQVVfeXFMTWlaOFR5UUhLX1BLYTN5MGtwbUhIUnAxNS1WWW5Zd1RSMFNoMzFaT1FHWXFCb2gyRmJ4UTJXQWxJVkN4OEY5QU1IenJUaUxJdzc2YUQtOTRHU2lfbW9ia1JZY19VTXRTMnRHNlNlakRiOVRpU0tBcjBudDlRRlFQcDh4VEVUa2drY1J0OC1wS25GajFPYmhSM0h1Q1FVMVRaX0ZyTF9pclNvVDBuLWpEdDNPYUc5cmhmc0drcVhnN25yVFRNRVIzMTBCX21YUTNjZThPZTR5MTV5d0I4cExn?oc=5",
+          "date": "2026-07-05T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]

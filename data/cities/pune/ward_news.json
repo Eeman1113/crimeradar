@@ -1,74 +1,99 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-11-29T13:18:16.393Z",
+  "scrapedAt": "2026-12-06T13:14:29.582Z",
   "wards": {
     "AUNDH": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Aundh\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Elderly man in Pune loses Rs 5 lakh in digital arrest scam",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSndCNmVURzFmeG1uNjM0WHJldW1kMVFNY3JuMFBwUzZkaEx5YUhKSVd3cS13R0hmRWR1T3o5a1JMcWRuTkpqS3pZajBuS3dVUWJTUTlQaVd3endxSUJ6aDlTUS14ZmY2eHkxbmVUMHRyaWlfYjNRVlNyUlRpLVhaTWZmM05EWTlSLUdyUGJGVGMxVGJJOVdCU2xaOUZyV1Vycl9sZHZVSDBaYnVDUWfSAbMBQVVfeXFMUG5ndF9KRFc5YjRVNkItanNvZDQ2RjZhbHNiY3Boa3JkdVNoN0h3ZDFJbVUzMHJnSGczbmV6bkp0UWlPcFd4U3NSWkkwUHdoNWhzRTdfV2Z1SGlmYVg4N1ppLWl5cnh1V05FSFJibXAxNzNhU2NMaVZGcFlJRlUzekJTOWVEWmJLVjdjVGoxcmIxVkt4T2wzNGd2c21oY2JBYU40S0drNzliRGFQRThkR29Fc2c?oc=5",
+          "date": "2026-11-21T08:00:00.000Z",
+          "source": "The Hans India"
+        },
+        {
+          "title": "WATCH: 94 Fire Incidents Across Pune During Diwali, 50 In Pimpri-Chinchwad",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWRNTEQ5dUpIVXlQZHlJU0Z2RWk5bWFTN3VQb2NQRUdORXZ2cVBBdTduWnJ5Y014MUpzVXhmVFNhYXVEQ2hQTnBBYVJWZGVGQmdBXzd2SEVwekh1bWREa2F1R0pMWmFYclo0RjItSGc0a01hem8wQ2tKQnRpOXNnaUxKRVBuRS1XcGJOLTlwUEwzVG1ocWlqYzlOSjRPel9IZmk0TDdoWnhuZ19Fb3fSAbMBQVVfeXFMT3JDc1FHNE1JTVBLTFJvdFplYmpJemQ2QjVHbE1ZRTZITjdTLVVfd2lfVUhFRXFjWFhhNXloTFE3OWtPLUZlNHN6XzZRbDlhOGNmQ0VVMy1NcENQY0hPaUJaVDZyd3VMalFpZVd2UXBNbjVPNlZnT3Y1NndtU0lsNW1LblBfSWhLWHZBS28yWFA3Vlo1YUw2aEN2dEpoeEJHd3VRY1BQTW1uSkZXa25DX3BNMWc?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Tavashi Murder Case Solved After Bloodstains, Firewood Lead To Two Arrests",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUUoxSVZOQzc3VlJWVWVjN19oazN6OFRKM3dfUnBIUjZZcXRiWU5hTjlBTGJIVFZmNi1hUDY3UzVFX0pycVdJM3lTaTNqaE5KcXhLQVFYcHpUQjduX05jb3FJaXZZYmg5UXB6TVNtNGxVbkNOa2s5RzNPU1p2eWsxZUlMTFBOS2lxZ0diMGh6S25GQjJUWlRNRF9EVQ?oc=5",
+          "date": "2026-10-22T07:00:00.000Z",
+          "source": "Pune Mirror"
+        },
+        {
+          "title": "Pune Crime Branch Arrests Man Absconding in Cafe Flying Gypsy Murder Attempt Case",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcTJiOTkwMXc5ODBZTEk2cFNDNXAybDhKNTRmZkdpMmR2bW1QWHVqX0tUR0NQLWZKRkJ0LW4tZXM4bG1hTlNySGlrajJKTVB5dklFeUdZQnlWR0FxZlo1OWVEZUFZWlNiUEM0UHhjSFlZMHUtUW85dGJ2bnpabTJMWUFwVHA1WWNNLXBRYkx4SkhjT01Hb210Sl9wUzlld255djB0MnU0Y9IBtAFBVV95cUxQMk1CbmhjNjBlQ1BENTZ0NE84MjdoY2pzMnZBbmptMmd0VW1LUUszMS03NnlhX0RnczFxS005eUkwb3JXSWpYM1FoMWwyaUtkQzJHdWR1RE5yM1FqeFJLdDZkZ3Z4RGpxS0w3bUtMck5wZmkzV2g3eGlqSWdtZnEwVmQzUHBOQl9lWHByYjBRWkJEelFGUXlGQ09PdFk2V0lyMmRfYlA0Yk9WMEUzY0pnR1prcS0?oc=5",
+          "date": "2026-10-16T07:00:00.000Z",
+          "source": "The Bridge Chronicle"
+        }
+      ]
     },
     "GHOLE_ROAD": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Shivajinagar\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Pune Court Attack: 3 More Held in Pune, Arrests Reach 10",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlV0TDdaZ3NfNEp6QUpWdFJhYlVNWmtwYXpZM1B4RXJwY3NkWjZ4SDNvUENQRG9wSFVzOWNkdjEzVzhvNHJQZy1aVGpLbHFnamJqRFkzQWtremd6TXBRajJUNEo4dkVrRzRmVkZfY2ZVZ25QOEJON0VsWWhYOUNadnl5WkpqVmgxdTBSb3hSMXBlT1BTb2U0?oc=5",
-          "date": "2026-11-29T12:36:13.000Z",
+          "title": "Shivajinagar court firing: 16 booked under MCOCA | Hindustan Times",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQaW5sRUt0RkdKd0xrYkxuQ21ibVBOZFliWmpWcFYwLWlmZEdwR2JNMm5ZcUxyQzNPb2lKTHdmdnpaUjZERVJlWVJadll5U2FTV0JIeVI0enFOWmJIYUhQTTVXVnFma3JGM3hhNDNRX2U0YUdCemVvRnlybENORFBpWV84SmlGQktNeUNxOXNFbzlsRHVKOUJ2VV9YazhRV215MUVsV1VodGphdFlFbEpuWFpkWnlVUlpteDYwYtIBvAFBVV95cUxQaW5sRUt0RkdKd0xrYkxuQ21ibVBOZFliWmpWcFYwLWlmZEdwR2JNMm5ZcUxyQzNPb2lKTHdmdnpaUjZERVJlWVJadll5U2FTV0JIeVI0enFOWmJIYUhQTTVXVnFma3JGM3hhNDNRX2U0YUdCemVvRnlybENORFBpWV84SmlGQktNeUNxOXNFbzlsRHVKOUJ2VV9YazhRV215MUVsV1VodGphdFlFbEpuWFpkWnlVUlpteDYwYg?oc=5",
+          "date": "2026-12-04T02:07:00.000Z",
+          "source": "Hindustan Times"
+        },
+        {
+          "title": "Pune city police invoke MCOCA against 15 men for attacking man near Shivajinagar court premises",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQV3I0WjVNM3JFRXZlcGtrQ0hXeHdZQ0JvcjFhMnZlTnNUNUQ1WWw5OTBTd3lxX3hMaWd0Y0prbE1KOG8tUXRQTDNKWWJsX1JiOEhPblhNZm5YM1ZXb0hkWU1uQXZaZF9VaXZZUGdiRmQ5N1RaSG1rQTdTdVBrRmp5eWVqQmltZGs1alFBWWljb1gwY0EtV3dsUjFnNW1HODR0cUVvTEItQVl2TTBjRWgyNTFRSVVKNlIwT05nMlFwMVRXRHJGRmFDa09EeV9tZ0FpeWFLeFFEMWNUVDNQcHQyaFFqbXpBZnRHMHo5ak9MYklwWWhjN09JN0x6VdIBgAJBVV95cUxQWUFOWk8wTURMMnM0UC1BRlhRSE03QzdvVUp2NHRRTUJtNHU0N2VGRkluT2d0UkpHeWprVVhzSFVwc0E3QWxqTS1BUGo3YU13RHZvQ1FKMjhBWUhzRmxMaFB1WnY1WE5WaHFTalEyOGN3eHBpb0hGSTV2VDZmR3VBSVBjZ3djVjBXTGN5dlpvTWRWR0RQdllmdGF4ZWhYcWVmd2phNUltX1hzS1AzQ0Z2Q2dSWGNCY0Yzb1kxeENrZ1dUa25sblphVzRaeE1ySTdUYTZMM2g4OV9Hcmx0bjJLOTJmYW1FMDNHS0w3NWVLWXVZM3BhZnRYaE5BSldvZ2N5?oc=5",
+          "date": "2026-12-04T01:18:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Pune Crime Branch Arrests Alleged Mastermind in Shivajinagar Court Attack Case",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSjlvaXhxbWpySG45TTFYc0xsazBSd3RJTWFCYW11NjBiOEdLUUNxaF9yRVhEWTctRUtNd1BjcFRYdTFMZjdoLWg4SWtDOHZkTDdOZzF1cVFvd1JBcGxiQnJ5QWZVX2lJLVhYWGNLUXBtMDRKRWhhcFlaZnZEZ28wQWJjX2pTMjBOcUY1TzZhZW4wWkFycTNYS3RlSlNIdk9jN3czVGV0Y0Rpdw?oc=5",
+          "date": "2026-12-03T11:43:34.000Z",
+          "source": "Punekar News"
+        },
+        {
+          "title": "Pune Court Attack Arrests: Two More Held in Shivajinagar Attack on Murder Accused, Total 12 in Custody",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjd4dUZnYUJEeXNIamV2WlZFa1FpM3p3eWlyR3VZZ0Q4eVQ5cmQzV1RIUXNVekYxcTREM2ZFb0RRbXFvLTFCSkhCSC1XWF9XY3dLLXBIbGloNGJYMGFfU0FHWWdKOHJZVFR1aG45YVNNaWhxdHZpcFd5bDQ2MkZLVXpOSXFpNGM?oc=5",
+          "date": "2026-12-01T05:32:00.000Z",
           "source": "theopenpress.in"
-        },
-        {
-          "title": "Pune Police All-Out Operation: 68 Weapons Seized, 31 Arrested",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMXBkNkNPNm9lODBJcDB3RWxwNzdQMlNDTV9XVkk4bElHTklLODhGd1hVVEtscGlmSW1haDFNRWZnMXBJdlVGbHRsUnhQVUd0RmkyNWZGSHZLclcyNHNac0ZnRU8tRXJteWlEeWhsbEdYVVRwamVncUNYTS1hQ0M2SGxWclJ3ZGlzUzVnZWN2ejd4VXcwZWhhUnhUWHMyYmtvQVJpMkJrbEZLYmc?oc=5",
-          "date": "2026-11-28T11:29:34.000Z",
-          "source": "Pune Mirror"
-        },
-        {
-          "title": "Shivajinagar Court Attack: Three More Arrested While Allegedly Fleeing to Karnataka",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZUdvWHlNSjM3Szd1Mm1tNmVWWThkazM1VlIxeDhXN19panJERHpxSV9MTDIzY1N6M0pza2szblZzOS1PcU9INVE4LTBKLXc4OERJOWZlZDE2ZnYzc3VQZWlqS1RWWk9XUXRyRGp4ZWd2Qkw2QXlFVGZZVUVzZVpWcVN2VHJYaFpUM0wxMW1WLWQ2MENvTUlZ?oc=5",
-          "date": "2026-11-28T07:05:06.000Z",
-          "source": "Pune Mirror"
-        },
-        {
-          "title": "Pune Shivajinagar Court Attack: Three More Accused Arrested After Police Chase On Pune-Solapur Highway",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmdtTW1ZQUI4LUYtVlRtblZNaG02SElyWnB1ekMzMW45RnYxbGdTSER3WE1Eai1EdjBiY252dmJUNE1Kejd4Y1VNZzA1bXMzQTNGTTdhSW1vX1VzWkJ2MzJTYmhNeU80OUpManVPWVJtSE5ZamNFa3VFX2NycWdwZW42YnFQem56U2x4M1VuSUowX3pSeTZEYzBraGZ6VzFXNm8zMEV0SENtYU5KeDlDSzN2MDM1SUNjdGJvWmkwcC11V2lfUFJiOGg0NlBaVGs3UFdnVUkwT1EwQdIB2gFBVV95cUxOMmdtTW1ZQUI4LUYtVlRtblZNaG02SElyWnB1ekMzMW45RnYxbGdTSER3WE1Eai1EdjBiY252dmJUNE1Kejd4Y1VNZzA1bXMzQTNGTTdhSW1vX1VzWkJ2MzJTYmhNeU80OUpManVPWVJtSE5ZamNFa3VFX2NycWdwZW42YnFQem56U2x4M1VuSUowX3pSeTZEYzBraGZ6VzFXNm8zMEV0SENtYU5KeDlDSzN2MDM1SUNjdGJvWmkwcC11V2lfUFJiOGg0NlBaVGs3UFdnVUkwT1EwQQ?oc=5",
-          "date": "2026-11-28T04:56:51.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "KOTHRUD": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Kothrud\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Pune: Minor Girl Rescued from Forced Prostitution in Kothrud; 63-Year-Old Man Arrested",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVRFNlB0UDMwVl81MXJ5M2lzaGJMaGlkWDhSNHI0QlZTMWE5Nkg5amlsYllLY1ltZmhMb3FjVE12Q3VUXzV2Mk1faVJFUWRKU0M0eFI3WEExaVIwaE5NV2FGWXJfU1o1d2stVkI0UmIwQVVkQWtFdnB3eTdDT0s2cU4yb3VXZmVUdTlxNUtPc0xCNmhRbkJVTHdZQUlzZGZWOWpmRHgtNll0VjkwRE90X093?oc=5",
+          "date": "2026-12-04T16:26:56.000Z",
+          "source": "Punekar News"
+        },
+        {
+          "title": "Pune Crime: Minor Girl Rescued From Sex Trade In Kothrud; 63-Year-Old Arrested",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjN3Z0loUVBQZ052dlNEdkhHaUJYZGJsRUZDeTltS05NdFFLcVd4OXNkTklJcllKdUc0WXp3U3Z4OGNvcXFLYV9Nalp4cE1EcmVkWXJnZy1vVW5CenBHVUtZVDR4eVUzR25oeTdnVDU1R2FqU25LWjhWeEFLeDNDa3lwaXQ5QVh0NGpDeEtreUpiQS1tX3QyelN5MTZONmNldTJXRnFVeW9QbjhTZ0pLRFB5c9IBuAFBVV95cUxOT0d0RHhNak1fRFZ4Q294dGR6LUIyR0Q0X3VqVGZpWHNlVjhYY3g0cm0yZFFEbVkyUHhFZGFKRXI0YVVtc0c5blZEQzRPSi1MTmtxOXdlS00yS1VkYTBMNklWTE96NnpYajJaWE04YnIwTlQ3WEFUTEdFbnhRaU5pLXlPWlBoYzNsUjg2c3N0eExzLVRuN2hES1B1NVpqRGJ6ZUU3S0FJd3RwYlFOWW95bzdjQ2UyRUlL?oc=5",
+          "date": "2026-12-04T10:00:29.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Pune Police Bust Sex Racket Operating Under Guise Of Ayurvedic Treatment Centre In Kothrud",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUFpyaU9RRkdkX0pIQ2pfZXB4S1FSdkU0azAtbEFDSWtDN2s3X0RUVkRyYWRIZEhWUnJLcTJmU2tyckNmcGlPa2xrM0R0cDVYVmkyc1N1aEcyazlYVjRod0JCUWoxSVc3bnhIXy1oRWQwZWZOZmtkWVZXMi1nellKLVJYcFJrbXhJZWNraHZDNFYzYjY0N2NwbmpvT3hTSjhVUUtXWXI0Nmo3cjYwaG51T1dTTWw3NWtCd1FTdjkwUFppOGdlbnhJR9IBzgFBVV95cUxNSHlGYzU1RHV5NTk2YXNOZGdIM1A1OFlNUG00Y2FmODZTLXFnUXlrMl85YXhwbFp0YWphTXJmMFRTV0NrY0xocDFkUVFLZU56dnFfQkRGOXlJSU1ib2tkT0VlS2V5UEQzWjNvckpXdzh2SUc2d25KcjhMbXFxbVh2anNYMWptRUNDeWl4Z3JsT3R4YThMbm9oYXpYV0prUV9KNjJWXzVzUXNrbDZFaV9aaW94TDRPWnNuSEhlMzIyeTRfbFlLdW1QQ3lyTDRyUQ?oc=5",
+          "date": "2026-11-29T17:58:21.000Z",
+          "source": "Lokmat Times"
+        },
         {
           "title": "Pune Crime: 27-Year-Old Stabbed To Death In Kothrud On Eve Of Diwali; 2 Arrested Within Hours",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQzVtNkFGN2JacDJRLXJvT0RXUEZhLWVBM1V4R2l3UEFDSjN3MXJsazQ2TDIwVDRiQTdNNEFsNmk1eEEwTmZFaEpUUXZPMXBOSFZ6aXpEZUotZkYxaFl1MDJHbGdkYlhsLVEyUDNtMU5CRE01bmI0aUQyTkx1TDUxTi05Qm9pRnUtU2ZrTkdZc21hZmpCTjA3dG9xbVpoYUQ0d1RmNTlFM1psQmRETG9tUWhJQVNISXBRdXlqY3Z4SW9Gci1jMThR0gHMAUFVX3lxTE9yOE45NVM5MmxZR0NrX1NCZHZLcWxlUmRXOW1KNGdHcm1RUzdhdVJfR2Z5R3Z4ZW1ucGY5WXRFNDVlcHp4bENDMDNoU0ZqOGxOeTNOakJaSG1JZjYzdXlJV3ZBQzR6MnBxNWdUWk9YRlBTdTdMYzdQa3NtdjJCN0lWdEtoSnhhMlJWalljU0lRR2NZckt5T2pjNi1QTG1rclpiTE1wRDRwb3FWRzJMeVFOcVc0MWZyZW5mZzZ2cHR5NXdYU1k3blc3Mk5lMQ?oc=5",
           "date": "2026-11-08T08:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Pune: Youth Murdered in Kothrud’s Sutardara on Diwali Eve; One Held",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON1h4TUJ1WHY0S2JZekRPQlFqM2VnVHpfTVpaVlZZaTZETWd2WTh0bHNkMXQ5cDJrOVNHcVN6N2FSMjNBTFF0R2tKV0tLRm54bGVONnA1cFlJbU1EUlJKckxCQkVvNlliOVdxVU9BSUtWcHVkU1JmTkk2dkJXUDQ3X0ZYdkJhNDctNG41UjB5SnRLWWM4b2xhSw?oc=5",
-          "date": "2026-11-08T08:00:00.000Z",
-          "source": "Pune Mirror"
-        },
-        {
-          "title": "Police arrest influencer Santosh Pandit over remarks against minister Chandrakant Patil",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTkl6OGFmbnBSZUF0S3RJVElaXzhBNU5aZW1SbHJueXVKR3JsdHBrODNIYXU4RElxTmdIOUtQUUJoQllQdDJwcU83M3o3Y0Jrbm5EUVBmVjJmY0hMVy1Rem5WempOMml4NWczcUtLRVM1NzdsSlF5UjdqRDhUdTZzcE56OUJ3dlVVeWJrUEVfTkxDYVpKZW9TZXh1YktRSFlZV0pxVUR2WXY1Z0UteUtFR1BPUHpMa1lJSmx5UE41dEJTU1hGNGREaEFvb1h6b0c4UWdGNEpScFZscmEwWnpDVnln0gHoAUFVX3lxTFA3MUdOaXp6MkstT1hwblBFMlRwNm8yak8zZTZQVENkaGxNTGZTekZjdWZPRzE5MlJ3NmZkamZyMS1WNjJTNVdQekpUT01DVG8xM1czMG1LQ0k4LU5iRDFwdm42TVdGbHlnb0hSNGFCdEpnWkZwZ01ycUFsd0VMRmxLc3dsOTBJZm9pQ1BNVllQN0F1R196MUFhdXhlYjJ4NnVhRU83ZlViWll1eGxuN2FyOVFtQmp2SVQ4WWQwTVNRdVp4ZmV6WlJ6eGJpM3V0MkdXNlZuNzQ0aWswNVpMTjBxSzZ2SmtGUW8?oc=5",
-          "date": "2026-09-03T07:00:00.000Z",
-          "source": "The Indian Express"
-        },
-        {
-          "title": "Pune activist-YouTuber arrested at 1 am over obscene remarks against women",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMGpGOHJ3c3JtSE9YdnhQcHctbFhNbjhBNmxILVNCUFQ0Z2FQQVkxeXd4TlFqN3BwRjNFTFVWd3NjeHNLSFI0SHVzeVhPN0VOZUhoOW5OVFZEY2JzajZzMVl6S1FsUlVpdUllTGpEVmI4bS00VXIyY0hkWk5oRmhTODFjQW1tdklaMVpLZkM4bS1rMHowSkdjeGRSX2c5LWJQYlN2amhtQmlTN1o0bVVfTXhYSWVaNVV6eWxwWVBVOFZwaGZ6ZmtES3Z1WEVZTTByb2Qxa9IB2gFBVV95cUxNazM0d2pYU1NNcWVoWnJwZHNzcVhxYm43bFVtczlYVGJVQnJGeGVFMmFzNksxX05mVDRIWjlNR1BqM2VTTkZVc0g4OF9UXzZuV1VMaU5ncXRNTVdDdUVUSDloVXYycHBPUXBhRDYwTW9hTnBhM2dOZlQ4X0ZhLWxUajE3R2dsRmpma3MyWU9QTDVwbnBNSUxmb2dWdFA2UXlGNGJ3NS1mOEJ2UXlPcF9iTUc2Qm1kWVBmZmZmd0E4MVFYMEw5VmFsTFlYdnQ3aDN0Zm12ZWU0WTVaZw?oc=5",
-          "date": "2026-09-03T07:00:00.000Z",
-          "source": "India Today"
         }
       ]
     },
     "WARJE_KARVENAGAR": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Warje\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -86,19 +111,37 @@
       ]
     },
     "DHOLE_PATIL": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Koregaon Park\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Pune Police Raid Koregaon Park Hotel, Book Owner And Waiter For Illegal Hookah Service",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbGRXMEVqd0lEUWhfYzdyejNjc1ZlVTJmS2htS3U2NmpKUFZMaDdGSS1xUWVPUnJaVTl0enJuNmRjclhqUWlGSHlGcWw2VElOd1FraWVyckpKMnVSQ1VLR0ZTMllrVWJfbVpPdlZLWmtUZ1h1cjZJbHVJUlJQRFYyVGNsR2l3eE9IZUM2ZkxWSUN2N2xmeFV1QVZLRTQ3ZF9kMnlrbktuNlVrenNraXVn?oc=5",
-          "date": "2026-11-21T08:56:11.000Z",
+          "title": "Pune News: Sex Racket Busted At Baner Spa; Manager Arrested, Case Filed Against Spa And Property Owner",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQckF0OTZzVTgtb1g3OEJWNC1oNGdHM1h5VGhZUGl4VmI5OEU1S0xfWXFVd2JZaV8xXy0wdnRuX2hUOEl6aE9RZFVHR0FpQllYTFZIaTRfakhlbWgtUkRka0NCc2lHQkJFM21rVkVfYTI4dkNyeUZzcnAwbmRFY1hWdGlnbzVpamNPQzNLRmhJUkJGeGstTXR6NUdxWHhJZTdIeHJjTGhadXV4Z1h1aGthZFF3eUM2cDExTGVfd2trTlNZZw?oc=5",
+          "date": "2026-11-25T22:28:36.000Z",
           "source": "PUNE PULSE"
+        },
+        {
+          "title": "Pune: Drunk Woman Slaps Woman Constable in Koregaon Park, Case Registered",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNN2wtamFWdEMyQWlBQnlFSW5fMHBMdjY4Q3F6cmtYWjdsNjBxUjFpUEdMZHpxdllidjJmdEZXRzh0M1hGUFZDRDE3cG5hWUpWYUR2UDVUY3M4NFJtLUt4akFuVkprSnFJVGFUUFBldUdUWGxUeFBJLUU3dWlxRlc4RF9wdWFjZHJoME9mU0xsTFNDRC1QZW8tNV91LTkwODQ4?oc=5",
+          "date": "2026-10-20T07:00:00.000Z",
+          "source": "Punekar News"
+        },
+        {
+          "title": "Three towing van attendants held for extorting Rs 3,000 from Pune businessman",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV3hOUEcxSXFWUWtWb3RTMnU1ajlrQU84OU5LRjlKNnJTNnhMTHJJSGNRN21lQXdweTZfWXZOUHBmTF9IeW1qMjNsRHM3aHJQa0VjVWlRdnF4ZzRZaHRkcDlFYmZWeU9oSVZVdUl3Y3JpZ0hveGtvM0lELTRiRVRSb2hnTDdOTzd0a3E2R3I2VldxSkgzX0VUcV92VDFTdGdocG51bE9MVWJWLUNIaVZsVXRYWTFZR3c1UEJEVWNXdmdHZEN1SmotYnFHVzM5Nl93TTVEV0p5dXdSaW9wRE1lN3ZR0gHnAUFVX3lxTE1yV2lZcW9LYnZRRERNZnUzd25wRUI5OFNhcVJybUYwZndWeGp2X2ttQ3NSeFRfMEIwbWRFOFpacDlxRFZ5V3FoSGlhbVMwZ0RCM05vTldUYVR0WjBLeTJfYlhYZWRtdllLTmhqNXlmcnhsWUtEMGpXTXROdTlWZkw0X21RbHFEdElMcFJTbjg5UXNEdm8zTXNqWkQ0N0lnMGpJVGZncEZBZjJSY0xPbjJSVzJkWjkydE9pOG9oQkNkY0hXR1dIRmJ4SFNnMUJWdk5RVlBRejRjeUR3ZDRGUUJBWjBfY2JObw?oc=5",
+          "date": "2026-09-10T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Koregaon Park police seize 300 fake Rs 500 currency notes, arrest two",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQ1VWN3VKWERyR0Vjd0NTVUo4TW5NQzNGcExWdmhoVkp6QS1Bc0FDaHJwSkFHUXFGNC1tdmh2YlMxUmRVcnJjamlFSEVLX1V5MlJDZl9mUC1fSnJxUjBPQXRFaFJWM2g5VjI4VWZlWEpZYWQyc3c1dGZOS0JkZnpUSzJpaGwyaDNHVkVoV1JZN1BvaUt5cHhvNWtkTDItcVh4VlBEZTYzQkdPU3BVN2FmZXZTNzJFMEVkSWo2UlVCQnViTVNLb2dqVHVZNjJuOUF5QzdPcl9GSdIB3AFBVV95cUxQX09aaFNJRXhLTkRyOTY1bTJLVUVDOGlkUmlfZGc1cmYxMUNPZUNVUUZLMDJCM1ZUR3hJVzFWSWtsWWNKU2JxRXFZem90MFJXcFpZSzRDR0V4SUR2b3h1TWtqVnc5VWpNMEVhblhjSGd1NEc4aFNfWXlSNVRwaFFxaWZJQmlocGZvcUNXQmMyUUlNRXFBTEdIZ1dBeGNieHV1Wnk2RGpHSjEyYUlYYkozdEU2ZVZuNWtlcXhQS1FabmltYVNfNEtLMGFGREVDVGc1T01jNzl0M2hRSWVV?oc=5",
+          "date": "2026-06-23T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "YERAWDA_SANGAMWADI": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Yerwada\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -118,13 +161,25 @@
           "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMHRDYURpUXh5NWJYcHBVRVBwTkZTRHhwSHRPelFBMFUtWVUtWEJoYmpoU19QaWxDVVNfdzJtU1h2M3NpcHZIcTlKcmxtb0ZtQjlqalpIV3Y1eGNpeUFHMTg3bTZyRlljal9aYWFvbDUxSEZwc1duYXhYRVNxLUMtLXBMc196cDR2YTctQUdiSS10MjVlTU9IOGFXdlB5Zw?oc=5",
           "date": "2026-07-26T07:00:00.000Z",
           "source": "Pune Mirror"
+        },
+        {
+          "title": "Pune Crime Files | PhD holder ‘consultant’ who preyed on dreams of NEET aspirants",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVkRaVHVlemhncDJCR2tUc2c5dl9ubG5fZ0kzdldmTjdSSWFsdDBDelh1TlVPZ183QldRR0gzZzdfMjBlQXNhdm1wNnpqcDc0NThVU29NYWtxc1Utc3IySU1iU2lTMFpYakVTVWhoYkhCLUV2TU04N2FfNzNpUXpzdTRVSFBITDItOW41cVlkSTdQdml0TnRjQ3c1bmhLd0owWVV2VHl0dzk5VTNfbWN2aFRvZ25KeXlzQWNxNVBjUW9UOUhYaUthQUhLWjdmUdIB1AFBVV95cUxPMlFaamtCc2JZWHNMWHZ3R2ExcTI2T1BFdnlLRXNZSGd2ME5LSDR1UG9NYkJmaEg4N3Z0aW10MWYycFFBR0ZCMURqeHJvNWtKckswc2tQZlBuYUtmR0hMR1NNRDJJRGpKZTM4X0RCLTVfTl9PcE9RUzVvTjNwbmJYaFF1N0VDNXZEelFCMTZVdEdWZjdxNXYzR1pnYmktWWtUZlVxVXYxTThYY0s5RWkxWWU3cUoxa1FjSWcwRy0xSUlienYya0FISGN0WTlzQjR1VkZTWA?oc=5",
+          "date": "2026-06-15T07:00:00.000Z",
+          "source": "The Indian Express"
         }
       ]
     },
     "NAGAR_ROAD": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Kharadi\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Two arrested from Bihar for Accenture techie’s suicide in Pune, blackmailed him over obscene video: Police",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNTE54OXM0Yl8zdGtTVEd5Y1diMXVQcS1vbFRUR2tBcDVQWlBNWmgzQWh0OWpKNTM2WlIwMG1fbGszdlhlQWNxS2I0bEhWMG5UbFFHckZNc3lOWEZkWkItcjNUYzd6MTlOVUsyRzZpRTVzZVdpRFNwdkFpS0xjT0dyMEkwWVZuanEtSDJXQU5TNUI1LVZuRUZNWnR5ZGw0QjZNMHJJMF9CNUdTaVZVUXZXNFpqTUZ1VnZPR2hfRWJZYzRBQ1hkVl8xWVBzQ1FxOE5ITmV0Q1VvYnlFRDZvMnZZVC04eTRiNHh5S3V4Mm1NM0g3ODQySDZTetIB_wFBVV95cUxNcTAtQzE5eWpaUDAzNXQtUTVQalQtVERuYTdzUG00OUd2WXhrMV94ZWNuRG9rU0hBc1dLeXU5WWFwalFrTGFseTBZTkRpdEtCSFFwQTVsckpITjRaZTRjd1ZSU0NWOFZoS2FJNWxSS0NRY0xGS2o1SmJfMWtzWGM1R3pmT3o4MV9FRVJPYVJReUtXd0d1a0lqMXEzNlJYY05kTFNCWHo2UUpjQTktNkZzZmdqVEtJWl9HTlllbWRQNGNWT1l5bjNVMTBkaXVoYUp0bW85RlJyZ052a2hJTG96Q0FhcW01aVlidC1tWVNLYjN3dUY5Z3kzNHl5S1B6Rms?oc=5",
+          "date": "2026-10-27T07:00:00.000Z",
+          "source": "The Indian Express"
+        },
         {
           "title": "Pune Sees Two Cases of Juvenile Crime; Student Attacked, Youth Abducted",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNXhldWRsOExfcEU2VjRKbXhJYlZqMTNHRy1iZzU0ZERGZmhuWmlTTEN0OVFWc1EtRlgzQ04zdVgwd1QwcG1LZlFUWkJjMG55V2psSkJWRUlweFNZWDV0bC1RNnZGR3VRR1pPZGhnSE5UWHJCU04zd01XR1k1ZjN2eDJCYm5ZSjUwSXBCOVpnUmpIOTRoakx5X0ZCdzDSAaoBQVVfeXFMUEU1bkdieWpaV1BWUjB5aTFrblQxa0xiZTh3VEhVcnRCQ2MxRGtlcWZ5SlE2MzBrdWlPcWg2S1ZXRzNXdnItcTF3RTlOejAtVFh1Vm1HRjJpa0hpVl85LUtwZGZ2OWF3Z2RROFB3MXVLMXpENW9pcjZVQTVabHNpMlJSTjdsQWFWcXQ3aGRhYUZ4V0xHNTVVV2RWNC1CeWRaamhNQVNaQTF4SUE?oc=5",
@@ -132,27 +187,21 @@
           "source": "The Bridge Chronicle"
         },
         {
-          "title": "Pune Police Bust Alleged Sex Racket Operating Under Guise of Spa in Kharadi",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeVVKbTZISDJBOGtMaWZYekJKUDhPaFRUYndCaEF5UWxjOFZJTVJMUzJ1M08ya1c0NkVPNkxwME1XSlFfX3pic3BkNTd4bm4xbHoxYXdZSHJpVlJiUzg1eGMzTzRodzNlQXVuTVd5emRxMHZ3dVRSa3g5X1RpTnRjY3BrcjFkek5PLW9aQktCQTNLcmZxUHhWNkVaUlgzRE1GRzBhQW5n?oc=5",
-          "date": "2026-09-07T07:00:00.000Z",
-          "source": "Punekar News"
+          "title": "Two bogus doctors caught in Pune; FIRs filed after civic body raid",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWEdmQ3lHMmFGT1YtZXNWYXVaYnB5TUhtWDc1YjFzMDBiWHhNTHdIeWVNN3NpaXY0cTdYNjV5RWctejFZX3pyNnp3WmR3Z1pSc3E2WTJEemRCVlVQeFpjWFVncFFFQzItNVpGaDlkSVpYUWd6cWt0SUw2Q0tjMEVIVXY5bWJ1N0pHR3MxeVV6RndFYy1tOE8zWm1fbUI0cm9MUFZiT2Y1dEY0cXJXV2ZPdlE2NmVpV2hCMVFUak1KNEpNeEJWTXExNzh6OHFPMFVnX0Nz0gHYAUFVX3lxTE9HdkYtMmllWkNsQS03UF9sT3JZRWRWUGhsYVNTN3RXa2JoYXVGcE5lZ2hnaU9tSkZBdUtOWFNwMWpLY1MxaEJYeUVvQ0FkUDZBRVo5WU41TC1hcEl2OEF1OXJlekRRX2tKTzA3UXh2MUNQN256QUxXWTJFOTgzb25sZlRsclRRQUh5Ui1FaDREemVUc0txb3pCLWw4VWFTRVJ2WndoT1AzRGhJUVd0ZmlreG1MYjA0cnFsOFY5NU9QLXVLTm5ROGs5QXdPY2tvdVEzdWJWQnlINA?oc=5",
+          "date": "2026-09-12T07:00:00.000Z",
+          "source": "The Times of India"
         },
         {
-          "title": "Delhi IT professional arrested after live-in partner dies in Kharadi",
+          "title": "Kharadi Live-In Partner Death: Pune Police Arrest 23-Year-Old IT Professional",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWmpSSTZ5dDdGX3VrUWRxc1c2VWk3bHRjUExhd0x4YmZ1SC1fdlZuN3RBNmlzeEhXdFBXUFhpR1FhS2tmZGMxRnFEMnN1aE9nRVdzUW1mSlVKblY3akp1c0duZVhYZ2U0SDRiWGUwcF9saHRRcjJFU0lwUzZNVjA3NXNjQnVnWFc2OERwSnhLYVZaaElKQkJLdg?oc=5",
           "date": "2026-08-31T07:00:00.000Z",
           "source": "Pune Mirror"
-        },
-        {
-          "title": "Pune: Boyfriend Arrested After 23-Year-Old Computer Engineer Dies by Suicide in Kharadi",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0tFZ2tJYUFhcmJ5WUEyV3BOeWtpa0pPZzhWei13cmNzLVBjUFBMYjBpY0s2Z2xXdnBKVEQyMnpSc05Qc1VfTXFzUlJwcWI3Y01VODdPaEhQS2xOakttVGdxMlBrQU5UX3RUazcxZV8tcFo5V0ZhQlgxX3l1aVRTRVhLN1hkVnJ2aXFvUEJhcFlBQ3BpUV9lOGxiaWYxNVl0c2FRSjQ2Y2VFRlNWcDRuRHdRZDdZZ9IBwwFBVV95cUxPNkJXOTNZbG9Rd2ZOWFpYYV82S0EtLWpXX3o3a1FMLUJvTmdNSmdvTnZ1aWVFTExuUGNreklGdGsyWHZSblpkTm41dmNRemx2RF9NdjZUSzJqZ3ZxaDRDSG9tM1prLW1wRE9FYk5wRVVCX0YzemZ2NDl6eW1jcTNUeDU3NWE5OVk1SWEwcjdrNXFob2d3aEotS0VpeFJITmRKZm9IMVZ1OUxDX2JNanVxOGNTcWhEN21EVTZmRXlCMDQxRnM?oc=5",
-          "date": "2026-08-31T07:00:00.000Z",
-          "source": "The Bridge Chronicle"
         }
       ]
     },
     "KASBA_VISHRAMBAUG": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Shaniwar Peth\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -170,31 +219,69 @@
       ]
     },
     "TILAK_ROAD": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Sadashiv Peth\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Pune: Police Van Goes Out of Control in Sadashiv Peth, Damages Five Vehicles; Driver Detained",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOWdqSE9BUG03cTBpU2JKRzBtWk1pTWU3NWFjYkRFTktlc2JqRXJFWFM0cVJMelI3Q2NYMkxDdjhBSVlNbTdkNU9ZMWlhR3VZRjFoRHZhcndlc08wbjktR25JZXpCMzNPWFlHMVhDeVZYaHI3TWJ2U2FibnVyM1VreEhVQy1nY2pxOWVJZmJ4VUZobWJNT3lRTXFmQ3M2R1p0VGpsVks2LUlma28tN05fZUx0dmpnMDZ0bEtENnZUaXVzcGRwZnpB0gHUAUFVX3lxTE1aMnZIUkp0anozZXd2emxzVFQzcF9ZWUctcmpscm9BU2VPV2dyTmhrU1Q4WVRzbHB3MjNtejV4TVUwMVJ5Y1JyQjFhVXZlRkFKbmVxMV9VV0dFZHVObHdoR3Mtbk5zSEdJUTRESmR6Zm9sZHR2Q1VJSmxNY0tCdGJHcHF1ZnFiUU00VzJ3alZ2WUdHSUxvNGxVY2xGN1ZiMVBhT0NPZWxMQVR3YmdiWkpfSk9MbU9SS2ZsRzZkZVE5QjRIWThFcDFaMmc1RWdfWE9yWWR3?oc=5",
-          "date": "2026-08-01T07:00:00.000Z",
+          "title": "Pune: Two Men Who Attacked Mandar Kiwale Outside Shivajinagar Court Arrested After Five-Day Search",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTk9jUzFGUHpjZmdUamRKbU5MeW1FNXFNYjJYdWQ3NVlmUjIzVlpOSndIc2pZYU9vTGhlajRjSzY1X3hZTG5rTDVyYVVXanF0bC1JaWJRdnJuVWxXZ2tnM1ROOFRqT0MxOEE0ZVpqem9GSWU5UnVpNWNPNWtxUThURHlDMEhRbllrdF9rTjRhX2k0bk8yV1RPMmZoNnFkM25uQTVOeHF0QWc3TUZ5NTBybGgtb25lZm1lRW9mV3hfTEpFZWc?oc=5",
+          "date": "2026-11-30T07:23:32.000Z",
+          "source": "Punekar News"
+        },
+        {
+          "title": "Pune Court Attack: 5-Day Hunt Ends As Last 2 Accused In Mandar Kiwale Case Arrested In Sadashiv Peth",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQjZjZU94WXdMQnVDemw4QjR1b0RraFpLTHJtX05VekpIQklYaHJZQy1XeHdFTzJ3bWxtaTh2S3EyazI3a3RIRXlfOWlNTThGRTMxNUlOcS14cEdjZUsxaV9vaUNGc2FOemRqQ0xHQjVMMnZUbUVfYlNIZVgwT0FkVjNGQnBjcnA2Yjk3ZlRTaDNpRWJXV05Ecy1XZWlxWjJEeWlpVVVsVzRtUlNRdmtQYmJ2TVpaZjBYSktSODliTU96RTRGUlNGSEwtb2VodUtwS2fSAdcBQVVfeXFMUHNNWGJmTjM3a1FKT0diR0RPa1hNU1VSbGllb1dBbkF3X3ZsTkowOEJBMm5ZcThRUE9xSU9qSHJRWENHVzBhQnMyakdmc3ZBLTNwNldFVXNuVVZhZ3N3aU0wYThnQ09kdXlCdmo0M3hNeURZenJlRnVVd1A5dFZITTZSdXFUVEpvOVJLTmdmNDFJdzIyVGo3QlNNbWM4UmhUQ1BYblNXM1NmMDJYMkozLTh5OHJua3cybmNuTXpfUHBCMk9FNEdyajR4UXhXdWZRbngya3J4Vm8?oc=5",
+          "date": "2026-11-30T06:38:08.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "WATCH: 94 Fire Incidents Across Pune During Diwali, 50 In Pimpri-Chinchwad",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWRNTEQ5dUpIVXlQZHlJU0Z2RWk5bWFTN3VQb2NQRUdORXZ2cVBBdTduWnJ5Y014MUpzVXhmVFNhYXVEQ2hQTnBBYVJWZGVGQmdBXzd2SEVwekh1bWREa2F1R0pMWmFYclo0RjItSGc0a01hem8wQ2tKQnRpOXNnaUxKRVBuRS1XcGJOLTlwUEwzVG1ocWlqYzlOSjRPel9IZmk0TDdoWnhuZ19Fb3fSAbMBQVVfeXFMT3JDc1FHNE1JTVBLTFJvdFplYmpJemQ2QjVHbE1ZRTZITjdTLVVfd2lfVUhFRXFjWFhhNXloTFE3OWtPLUZlNHN6XzZRbDlhOGNmQ0VVMy1NcENQY0hPaUJaVDZyd3VMalFpZVd2UXBNbjVPNlZnT3Y1NndtU0lsNW1LblBfSWhLWHZBS28yWFA3Vlo1YUw2aEN2dEpoeEJHd3VRY1BQTW1uSkZXa25DX3BNMWc?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Pune Crime: Man Arrested After Creating Ruckus at Police Station to Free Arrested Friend",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNQ1BURWxSb2NBTnZYQ0xpV0Q2cHctbHQyMlhfV1NSdjIwQVZCR2stNDVqWldER3NCQzc4Z2JMS3BjRkt2bWt5al9MM0tETzFpTWhwNU5DbEtVWnVqZkJ0NWlRZVpBTF8xVEtnQzUwM0dadjA3N1FGbnVycmN3WGRPWVp3UlFPc184YVU0OXpDLXBNdThBMnp3bTBTQzE2a3ZYT1lrWDVWcXRsUTFVMVNSRmt4bWJ0aS1MeTQxcTdUZHRVZExWajN4T1FkOWxud9IB2wFBVV95cUxNNTZaVzVrZEZ6djJYMDZYTmNfNkcwREdMV2REM2VUZnBCbjdaZTltNHBEZkMwUE5DbjUtSnBkQlhMYnkzeEh6a242M1h2M1dfb0w2N2JkTDhmbHJjRHpPYzNUc1UzN1dPRFh1Y2hEcXNsU2hweGI3QXJwVzhEUmw4VFdNaG9KRm9sekVicnZtTGx4dXpIRWxfQkdQcER4ZVZkTmNhM01Fd2szR3RQV0pTcEpfb2MzUFd4aFpybEVuc1dlYjNhM2VmTElIOThIdE04OTFOdE9JZnMzcVU?oc=5",
+          "date": "2026-08-03T07:00:00.000Z",
           "source": "The Bridge Chronicle"
         }
       ]
     },
     "SAHAKARNAGAR": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Sahakar Nagar\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Maharashtra crime: Pune gym owner seriously injured in firing and assault near Bikaner Chowk - Mid",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdFZzVk45T0NlUVRQQzZlT3pQZlNSOVE0SkZOVFRDSW04UmhHWWZwQnpyZVprQUJ0QTJsYkhTUDFQR0hFVlhfZmN5Q1k5WFlnTjN6VTh5WWJmY1JvaUhHeGRPYWprMHhFVXVObVBYOW9WR3JRZ19iX0JadVozalMxNENrRHNYbHQ1U3A4aExxNG1kcTJNTzFpZ2tEeUdfUXo1TzUydHNJUWI3U2JmdU1obmpObVFtS3JRckc3OGRManVuRnRFUnYyS0lNdDdtN09ZUHhyQ2pRRHFzS25rSjJOMzVR?oc=5",
+          "date": "2026-06-11T07:00:00.000Z",
+          "source": "Mid-Day"
+        }
+      ]
     },
     "BIBVEWADI": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Bibvewadi\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Pune Crime: Thieves Steal Gold and Cash Worth Rs 64 Lakh From Homes During Lakshmi Puja",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0t4bWtmZUJZVk9UWW5Eb0FDOC1mQnRtNFRuNmd4RVJxLXl3U3Vod1d0amphUDhvbzh4ank5RERYeTJGM3pLYlhwMVNHYW5rS2NTVWNtbkF2TnM2MWk2WnhsNWQzSFJzelhTeURyYmhvSkU3elBsc0ZvM3IzX2xqbndqUUdjTnpUb3ljVmJ5anRuZ2prQjFqanBuOFV0LVhQNjRqRENqVWlkZ1F3MGh2SXh3aTE?oc=5",
+          "date": "2026-11-12T08:00:00.000Z",
+          "source": "Punekar News"
+        }
+      ]
     },
     "BHAVANI_PETH": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Bhavani Peth\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Pune: Simply South Among 16 Restaurants, Dairy and Food Units Face Licence Suspension After FDA Raid",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMWk1ZmFvQzlILTVDY293aExIc0YzQTY5VUIwanE5NFZvTnc4M2lGS2lCU3g1MlVQSnItTXFZdWNDVjB3Yk9MV2NELU9QZEpHSE9oQnBKeV9QcUJjV2s3cFV6TFd1RWtlMUl0dzZDLTdaQWhUR24zVmJhd1ZvQU5WMVh1RGE2MkN5SjQtRDc0ZjFjZDQ1U1U3QlRaQVRrbTdhZFNtS0hiLUV1UHpUTGl1RHp1VXpqSUtwNjBzX2ZCT2c?oc=5",
+          "date": "2026-11-22T22:29:52.000Z",
+          "source": "PUNE PULSE"
+        },
         {
           "title": "Man Arrested for Killing Friend with Cement Block in Pune’s Bhavani Peth",
           "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFI1c3U4M0xQeDhXajltR1pYTnpPQUVsa3VQY2RfZkk5WWJhN0Z5UzA1S3l2VzhwaW1KZ3BtaDktQ0xfR09qZFpTWlJDSDdGMThOaERscGtuVFdXQk5sTDF4Mk9adnFPanRSOHBqb1JWNG50OXJnT0prdjdZU3laV2RZVHJqMnRlcmZSNm1WT0tZdGNHd0NhRGZPU0N4b3l1aVE?oc=5",
@@ -204,13 +291,13 @@
       ]
     },
     "HADAPSAR": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Hadapsar\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Pune Police Crack Online Gaming Scam, Raid Two Call Centres in Hadapsar And Phursungi; Over 400 Victims Targeted Daily",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZXIzZDg5cEpZU0Vvc1AxOHpBQXZvOXZsZnl5OElEcXZ1REs4SHNfOTFzaDdVNFJ6SkdZenJRQWlfeDJuS19jMmR2NkItY3MxVWh4TVRnYnMzUkl0c3FuYksxTFA4RkJ6aWpzeWRXb3p5d0dDbUlhdkZjNFhxT3RZWWl3MjllM21XZGRWaGVLaFhLeTgyNGkxenhha25XV19UMUhPeUlUNWtBVXFVcGNXdzRzTkRqRExSMGxrZjRWVEVMSFM5M2pGclptQjRZOGxwMk5tYXY4MGw?oc=5",
-          "date": "2026-11-20T20:21:09.000Z",
+          "title": "Pune: Crime Branch Unit 6 Nabs Notorious Criminal With Over 100 Cases Of Burglary",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORVpCSms5eDZaNXliUGN2ZTVtcGNWNHJSWUhCdGtObzhJZkVnaTA3ejUtOFQ0MnJ6TXhhWktHVmtpNlVpMDRJeVdXa0YxVWwwbE5ZRFVCVm4tUUVRUHphanp2Vk5YazFMbHg4R3lZUlNJNDQxLTc2WFA5VjlvNV9QWk8zd0dwcFhxQlo2NW5QRi14OXdEN0prZDF1bklIamN0OXhxTmNfVTc?oc=5",
+          "date": "2026-11-21T14:26:09.000Z",
           "source": "PUNE PULSE"
         },
         {
@@ -218,11 +305,23 @@
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd1FGdkF4Mm5WSWdTTjllaUFqSmhKUW9RRTQtM1B4TFdILVNWS014YWUyVWJRbzhBWkcyem5md0Y3bVAtdmtxNXJERUdxM3JwQTl2b09PMi1FQzYtdGRza3dNV0NEdnZ4RHR6Qk5uWlBRUWJta1BUOEt4TElkRmxNekFEMlZzUXVtTnFSZllOdlh3Y0h6czJnV2djX29UZklZVmRyZU13QXpIT05vWW9henBqdEI5b29ZZlHSAccBQVVfeXFMTjBtQTBHeFdKdzZMbGs0Y0VUQ0s4ZFEyUmNDTDZ2dGt4Y2JIdFBOajNKUjdJaHVrMjkzYkJlR2FHQ2Fya282M0dSSW9reDFia3ZmLXB0TjBjVmNkV1BDaE8tRUUzM2o4c0liTG9Va21PdVc4M01QR1lFZDFzODNXd2hjYTFKdk16ZU9QeldOcTFnYlRpczk3Uk5KSVg4LWZabjk3MVE0ODNHeXhDZnZHUXFpbXRjaDA5aDROZWViYlV4b0QxTHdXaw?oc=5",
           "date": "2026-07-25T07:00:00.000Z",
           "source": "The Bridge Chronicle"
+        },
+        {
+          "title": "Hadapsar Police Bust Alleged Prostitution Racket at Magarpatta Spa, Rescue Three Women",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTDluN2FqcktMWk1MRURGcWJCT3FrQndZUEpKQk9GMGlpel9HRTUtdG8yWG02QmNJeTB2amtOY0FrVHNyVm1NQkpkZExyZExtdTlRczhBalV6TFp3TUppZEFvbzVjS2cxSnhqcXlaeWZwNHJSUGRXd3YtbEZsMFlxa09XN0Vrc3FwQlQ1R0pxcGJyVXdPcmVlUjJLX2p1M2NwQ3J0N3NZREN0bWNi?oc=5",
+          "date": "2026-07-25T07:00:00.000Z",
+          "source": "Pune Mirror"
+        },
+        {
+          "title": "Gaming scam, forged IDs, minors employed: Pune police raid 2 call centres",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU3EwNXo5Qmw2MTlVN2NCUlFjd2k5SmVISU1tWnlvbFdsejNoWkpPdDlTWG42MFFFMUhyZVk4OUltWmhIZXlBLWR5TlA4MlBKU3I4T0pjb2hCQmtuZ2RZanVydmFQdlZ5cGRNNWhvUlhDM0IwYXZyOEl2QUFLWlFRUFFNakZRZnd2VDNsM2Q5VTMtOUt2TlBGRnFpZnVocE8wbGdoby1pR1AzXzhFWlktaTFRRlF2ZTVpSFA5SHpRQzloQdIByAFBVV95cUxPMzZoN3g0OGt5clJfVFN3MzRlMTRCRER3c2hVUXNRdURYV19PWGpmVjFHd3FaTWlNRGhvV2Z6QWFBRGJrYy1yU09lQzhCbDF3UjZwZVRIaXMzMmx2NEVBNmxzRWViaGxuZGdOWmJWeGlCQ3FuQk42d0FKYi14b3UzOWRqZGQ4WVc4bDNKak9qN3ZlLTZJUUl3OXlvaFRIN2Iwb215Z0hRTFI3YUkycXV3bG9EdEpsa3pLS3BiZmxhaGZmOTRPUGpKSg?oc=5",
+          "date": "2026-06-12T07:00:00.000Z",
+          "source": "The Indian Express"
         }
       ]
     },
     "DHANKAWADI": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Dhankawadi\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -240,7 +339,7 @@
       ]
     },
     "KONDHWA_WANAVDI": {
-      "cachedAt": "2026-11-29T13:18:00.034Z",
+      "cachedAt": "2026-12-06T13:14:13.410Z",
       "query": "\"Kondhwa Budruk\" Pune (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

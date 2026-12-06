@@ -1,34 +1,34 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-11-29T13:22:20.708Z",
+  "scrapedAt": "2026-12-06T13:18:33.668Z",
   "wards": {
     "10": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "11": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(JHOTWARA ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(JHOTWARA ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "13": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(JHOTWARA ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "14": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(JHOTWARA ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "15": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -36,11 +36,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "16": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -48,11 +60,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "17": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -60,11 +84,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "18": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -72,11 +108,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "19": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -84,11 +132,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "20": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -96,11 +156,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "21": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -108,11 +180,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "22": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -120,11 +204,23 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "23": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(CIVIL LINES)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -132,257 +228,281 @@
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOeE40b2plN3RERFcwb1RlbGk1ZkJhT0ZDazdTMG5SUzNDbEw0ZXJzUzFIYzdEM3FaOE12UmtDU1RINVhIelpZTzJoMm9YTFFsaTNkSVBzYkt2N05TSGVBWUtPbVhTQWpLM181ekdOQXBSc1ZfZGh4Yk5JdVNuZFdsQVdOMmN1YzVQcF81c0hoSmVoZjJrY3BNOFZNR0RlY0JwTjVnbmR4cW43c2hCdFdoQVF0d185X0VpOEwwdmk4Z1BiRjNXa2VaMC1nNllYU2kxU0haVFh0emV5eW5nMG1xbXZ0bFlIYVRZQ2tlRA?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Murder accused women prisoners made to clean jailer’s flat: Threatened jail staff with job loss; full story...",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX29JZ01qT3dyalVpSEtuOG91QzRBekJpVnlNZ1h2VnZUNU9EOGt3dGZOQVZaSTJlNjZLMW9WbnpmckRSSnN1RXdfVVFJT3E0U1JiTjM3VkJVMVczbUFueG55Z0hJek1maXloNDBzaUlBeVpXbjlHeUo0cE1pT29CYmthYnRiRnotcFZNZmNUeXVLZlZVMEtyNzV5X0NiZGQ0ZXVUbjZUaE1hMEl6bGFNZ1k4a1BtOVo5NXFqeHpfUVBlTmpaZmR2MXFHa3cwUdIB0wFBVV95cUxOazhfZFR0OFE0b3BYOERId3Y5NUtlc2hTOTBfNkFEYnB2ejdVZ0JuOU9TaVloZkpiYXB2NEtWdTFJLVM5XzJPUU9GdFpTRU9YMGo0Z2t0MlBteTkwcjZsbVJ3ZEl1MGQ0ZGw1M0x6WWxrQXFBSENnZ0dXckVkUWdxdEJ4aDV0QU0zbWdoMFVta0p4VF9weVRJMG50SmxJSEJTSDIxd3NDODZBeFpZRWtYbGk0ZzVmMHBVY00xYy1TQWJMUFctSHV0RHQ0WTRmMVpLbzRj?oc=5",
+          "date": "2026-10-10T07:00:00.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jagan murder: Vishnu arrested from high security jail",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlppb1EyWGhTOWVYOE5BUkgyLXE0anJsaU5DUTdBMWQ5YzE0dzBndnAxbFJwLUNkcmFRUlJxc2hOdTV1UVlNRW5uUW8tSlA4cS1BVTdHU1FuSGZQcjViNjVjZlRSXzYxd1lUZEJ3QUFFWVJRQXFzbUVmNHJtRG9MZTZIOUpYdEQwd09vaHA2OU9lZXhDVTVfSThUai1BbXo3ekJLQTBNazJEV1RXNEQtbDZfNFFwamtHb1drQXozc2lRaTdM0gHKAUFVX3lxTE51dFVneEZpNXRWZ25pajJ0SFY0aVJ3eV9lREFIMFR3Wlc3Yk9uem9JcWE0OVJKUGhwZnRWa3c1VjJTd1A2Yl9hVEJvVFlEd1B3ZXlKVk0xYllWck9iMGtzYnl6al92Qng5b3l5UGU0N2ZwYldhYVB0QnNneHhid2FFczQ5bVVJckkwQUdIQXRiVDVNTUNTaW1RUE9ZaDN6SjBqdThWMGk5Q2tFQU1nR1ZSeU83ajdqUlRJS3p4eHVIZE1DV1QxWHEwb2c?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "24": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "25": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "26": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "27": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "28": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "29": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "30": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "31": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
           "title": "Revenge Unraveled: Son’s vendetta led to murder of convicted prisoner; 3 held",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "32": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(SANGANER)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Two accused arrested in Jaipur toll plaza firing case: Police recover illegal pistol; toll barrier was brok...",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPX0YxU042OHdzWkVISnQ0VERBd0JYRmlFd1N3OE11RHVqeEhsRjlzR0RWQmIyLWwxUVVYaTVYYVo1M1RhbkxyY2FzdktlNlp5bnVmSGV5bnNCdWNvSkRRTXA4b1BoeVFJNmhrSVdQVlJZaVZTVl9kZkRvNlN6TnJBVFM3MWxXdUwwRThTaERZR3JtbWlhZzUweHpwVzJBekJSdGNIYmFYRzU2d1BNeno2Q0l4WGFEZjdyVnc0QS10ai0zcWVxd29XQ2lsX3RNeUtJbkhaMNIB2gFBVV95cUxPdnRTQ0xTMjJuVmttWEl3TW4zaDVyRm4wbEFXa1BVdW95ZjRzZGZUWVlwVy1XS1lPOUtDYS1fVURiQUJXQmw0THk0STN6R21VQkFFSEVLNDFKN19iLVdlQ0ViSzRVc3BsU1VQV2NfOWpHaGRqNWMwQ1lqS3I4ZElxb19OTUVRN0h3ZHhLekRQLXFzWlVUVW96a3NZQl9KRm1DWXdPUGtPYldSaG4zdEFvYnc1d2wxS3F0U1JMZGpMNUJtTWVXYWY1UFRHbHJoVEZkbVpDUWhKWUR6UQ?oc=5",
+          "date": "2026-11-22T09:30:32.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Jaipur: Missing Woman Found Dead Near Ring Road With Head Injuries; Rape Suspected",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObGxrUGJndXNBSXVYZ3lRMHNpY2lKdzBUa2VHeDhhQzlBSnJnTHRSdDJ1SEdSQ2pyMkJ0VlcwMGhBUXN0VW92Qkw0SnN0RHlBd2UxWF9NT0IzZnJxMjM1LTlCZHpNMHl5blFvSTBNQ2lIdnAtQzhCZXZqQWo3Q2FtQTEzUndSbmhFRzA0ZUhWcEdvc09jbkM5bnhtMV9ieTBubHlWWG9wX0NjQlc5TXFjN0pITF90a0lCWEg0bEdPcmJURXBpaFFjTy130gHPAUFVX3lxTE9weExPaWhoM1VjcTNzamVfbC1JcnRaRDJzVmt5dm5hYlpJUUtzNmpZaWw4ZVFDalVEQXg0M3Y2SnZYd0VNeDdfejhQamhFaWJxTEVKc1oxbkZ0X2pTRnh6NHZFNlBVNHRDaVFXUW00RlB2YVp4ODIzNUpUckIxRFVZU2cyTHp1MTB5UjFMTnRVZ2ppU21SS25vMmZvR3I5QUxSLU5WaTFWQkx2bFJmczc4WUlHUkpBbWRDSE5oRE1ReGFpX3BoN1p5YmphSy1VYw?oc=5",
+          "date": "2026-09-24T07:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
           "title": "70-year-old wife kills husband with son: Body stuffed in sack after limbs bent; tempo driver reveals murder",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONzdKLTFGb3NOYVVTTXpZZDlIcHlublBQenJONGhYdzMzR3ZSTk1sYVRfbHhZUmdjeHlfd1BzU211OXdueHloOW40cnpTaTdCeGFiZmxEWnJmSW9RMENPcFdVTlhKd0JrVGdfSUFHZnhRSDI1SVYyUUFPejdjeUFFbHQwS3JFeVdHUTRQUUx2RWNnUUpsbExUQV92cERQZktMS3ZUbEtES3dYMGE4QkVIdjRxUUNUN1YtSWfSAb8BQVVfeXFMTlRUM2pyT21pVW44UVd3bTZMMEVkejNnMV9DZlBaaEVEeEFSVWJYelh2UjlON2pPclpSREp2b1NoTmU2ZlU3X1FRUGVqLTg2RTFZTlhrMDQ2Q1BVbEVZVGt0WF82emNDbG1HOEdnQ1VFVGdYaXQ2SjVrSG40d3VCS3JWR1dWR2ZsTEV5VFRlVGNmcDdVWEM4ZmVfNzlSQUpMeTFyTE5LZ29PUnpDMHhWZm1kd2hINUdqZTgyUzRsTGc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
+          "date": "2026-08-22T07:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
@@ -390,51 +510,33 @@
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQYUk5UTJQZFV1WEtydlBKRnVjcDNQTnBsRmZ3UlN0OWxvSGhsaXRkWUFnZ3pVamFGODBYMGNRdS1OZndtZ05kd05BLWJUN2hBVzdGek9SblZBa0RQdVJSdlBvQmJKb3F6UnZhSEY1SnczZ1dJdUdkMUVUbk1QeTdKZVBEbmJpVGNlcEFxWXJ0S1haXzZVX3dLZFNvVkVRU2ZUZ3A0VE16UXROVXY3d3RFZ2JxX2tHd01Sc09xMGNYU21qNkJIVjRqOUxBcmt3cVhEbnpNeUN2TWIxaUZiY3dGWHp30gHnAUFVX3lxTE1WZlJFcWZNbjFvcUdpYzE0cTJjeWtXT0Y3STh6VmFGaFkyR3g2eFdqdVVWM3lXbC1xY2I1enBwVldPSHVaV0kzQ2VVdlNmM04zbXNES2JqbHRES1czdThvWDB4NW5qM2V0UmFyaTIxSVJ5S2RnMHJGUGF1SnZqbGkzZHNnY2hUMFRUZkloMUZCUGxUQ0gtbVdOY3ktSzRKUGVLNzIteTY4SFNXZXl0MVhHOGhBRnVwdWtDdXI5X0JxWU9iTTBEdFktLTBZWE1ycV9tQTRFV2tiTWcxT1VKakl5RUxKelY5Yw?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Prisoner shot dead in Jaipur while being taken to jail: Prisoner serving sentence for murder shot 3-times i...",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc21fS1BhVldTTFdNTjdLY1FHeGtfQ2laLWpSRkp4bTNibE14dVhNREE1bzZEQXhzaUVyZjl6RUg1RkFoakpsZTJjUloyUWNEQ2lRTXl4VkJXYkp2U2xLLWFFNlJKSWRCNEpISFNZYVdUWHFCUEFDS1c0aWhIX1VGSndCQ3RUMF9DZ29oOTJReWMyQkY4SkFiQmdFUVBoVjhCTHoxZWlEMzdzVWdBU096OVpFV29iU3dQVWpQRzZyYmc1QVpzNDNGWjRqNNIB0AFBVV95cUxNNEtnWmF3UlhkMEdmR2NaUl9yU0tWaGhpN2pvUmJRdXZOSjJsT3ZRM0V3YmZ2UklUUUJhYzFjOGhRZDVYYnRwUkdvRDg0dVBzMjhvbzhzdmVpRVN3REpfSHlQM2lrM3BwU0g4Wmg5M2tLVVBJMjJEWklyYktVNDY1bGJkcHNaejZzNElGZjk4ZkFhZFBCbC1lbkI3d0xLUGQ4aTR0YkFPQndKaG45dkVKQXNqclJlbWMyUjYxR1pnMDNOZ0ZQWDQtRl8wa2lzZWYz?oc=5",
-          "date": "2026-08-12T15:21:08.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "SOG cracks two major job scams, arrests JVVNL staffer, teacher",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRC1tNVZLMlU5Q0RTaHgzWm5tQWtwc3ZISU9zbmVNOF9ZNzctc3MzbmJ1NWJWVmFFUElxOVhpaEtTU2QzZnk4Ulc4US03ZG9iS1NUSzJraXZPbUVDVU9ybXF2a1hZQXNfMVViUVFoVzBrSVg3d0xfZVl0TkpPMUlGMDdyWmxVSWRKVnQyNnBKUWpMYnI3LWI5RklVTV9lNTdJd3Z0SVRTZnZjZHU5T2ZYQWRTYUFUQVl6bHd3N3Y5OU1ESXV1bllHeVNnc3ZIZjDSAdQBQVVfeXFMTU9CNkxHUDZwNGU3aHk5Q2JOcGVyN0lOVXBlTEVyUjlVTHp0VDdfVFFhazFmTFRqY2dZal8zYi1hTFdHVjlqUjBSdzA1dlVVdlJyUWQ3MGlFYy1HUVlHN1E0STZLN3VSVFg1NUNveDVjZ1E5eS04QlMxZS1mZkxmVFB1NFNLdjc3cER3cG9adTFXQXNTV1dVNWR6cHBEM3l6eHhRZUt2N0Y2aGdBSzh4Qmx5b0p3YlpaTlpRZy1mNGZHMlJBZnBPbWdEekdvcFM2a3kzUlo?oc=5",
-          "date": "2026-07-02T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "33": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(BAGRU ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "34": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(BAGRU ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "35": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(BAGRU ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "36": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(BAGRU ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "37": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -446,25 +548,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "38": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -476,25 +566,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "39": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -506,25 +584,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "40": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -536,25 +602,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "41": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -566,25 +620,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "42": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -596,25 +638,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "43": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -626,25 +656,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "44": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -656,25 +674,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "45": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -686,25 +692,13 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "46": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(MALVIYA NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Delhi Police bust Jaipur-linked cyber fraud module, arrest two",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObW1HSFprMUs0a05UZnRRMkl2NVplcDktS3JFUTYwLXNyeUxBaHQ2cTAtZjFfdVhsLTBUdE5iY3JCZmsxT1ZzQl9yTFU4Q0ZhVXpTOVY1djdJb2FENC0xZEI3M3RLN1RqTWk5NTZTbEp2R1pMU0dQamNaWE00c3JTbXVzZXZiNDJmWWlkelptNVNCcEMxcVRLZU9B?oc=5",
-          "date": "2026-11-27T06:33:11.000Z",
-          "source": "The News Mill"
-        },
         {
           "title": "Five assault medical rep, flee with bag and phone",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSk1Edy1INTFzOThLeENjOHVrQzJqX29CV0VrZzBfR0ptczBCZm5XWVNydmNzejRhRjJDeGROajlHVW1MazJBVngzd0Fqa3pBN2VueUprSjBIR0xSbU1jREFTMWYxYnB3djZuUkJjRjVEeHhvU2Q4ZlQyVGdVdmFSTkpNTWhsalFZb2pFSlhjVzNJOV9FTVZUZkFvYzdybGVlOVdjNFZUSWpZUUhHRUE0U08yQW5zbDNGV0o4SGxaVdIBxAFBVV95cUxONHE5R3g5MTVTOU9fV0l4UEFDc3JhcEVWdnZrQ1lBRXVCSDBUanBLUTg0cmFwajJBdEU5Y2F6RkZsb0E1U3hDZnJyeWJrVUpET3ZIbWdTOFphcGVlR2NLOERqVC10NGlqLTNSQ0g5ZWRlRUIxZ1NqSzB2ZXRTYzlrT0xlZHNUTDF6dFFteTZHVnFoaG1QUU1rNTVLMHVKTGlVUWpnY2VFaFFYX1JfZkdlX2FPVzVleUp1NzBtMzZJaU5kVXFf?oc=5",
@@ -716,17 +710,11 @@
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTXhtT2tqTzVoX1k3NzdSYjZadzN6LVUtUTlRN21fbW1ULVR4R05Jdk9qd1hVLUxadmttaWdIMVNOV2pISlRPRVZwQ3N5dDFJUmFuU0hMMnlCd3cxLUU4VlZCV1JZcnBPa3NUeXZCUG4yYmp1YUFyRFJ4YWNSSnd2TWtfU3FTY3NkTjc4cl9KQk82WVdPMmVqWTdNTlFmYkdUQ3g1TkxsdU5UNG53V2lrS1lSYmlSSWVfV2J1azdhS09ELVZjcHdwOWNnVnFEcHZwUmE4R2VEdGd1SDDSAeABQVVfeXFMUEs2Tl9GY0R1UHoyNlN5enMtaXJOUU5mUzh6QW9XbWZ1RGRYZkc1ZUd1d2pjV0gtUmc2OEpRS3IybGZ0S0ZCMlhtcUI1bTBZSFQtX3phWnJGdlRlZFdialpGdFIxSm0wMy1VR0NRZmVXRWlSWXByYl9wRjE3QWNleElwRlQtTkpSRERQWThza2VBVW12b2NQRkRCN0UyQTFDblRrSEV6X2ZnelF1U2lHTXpGdGZVa3BZYUZOUkVkUVpoR3gxb3NoRGFmLUNydHdyMnFYSjlqMTNLX2FEd05ial8?oc=5",
           "date": "2026-08-01T07:00:00.000Z",
           "source": "Bhaskar English"
-        },
-        {
-          "title": "Nagpur Man Arrested Over Fake Online Trading Scam Targeting Jaipur Doctor",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDAxMkpmZU5XdFdVZnRIUjVfclNtQnVtT3VPVHVjZWtHTTlhSTdCVkU0RjVpN2htVlpXNWVCSFlrLTR3LW84MjJZSEN2cl9MYnhvbXdMY013RDlUelRaNmFIUllKWlhRbTFzYjNXN09lM0Q5bkRmS0tPMUg3aS1FbHRNNHRCQUU?oc=5",
-          "date": "2026-07-12T07:00:00.000Z",
-          "source": "The420"
         }
       ]
     },
     "47": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -756,7 +744,7 @@
       ]
     },
     "48": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -786,7 +774,7 @@
       ]
     },
     "49": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -816,7 +804,7 @@
       ]
     },
     "50": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -846,7 +834,7 @@
       ]
     },
     "51": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -876,7 +864,7 @@
       ]
     },
     "52": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -906,37 +894,12 @@
       ]
     },
     "53": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Six arrested within hours of posing as I-T officers to loot Ajmer bizman",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc1VwUEtlVU4tcHdNMjhUZkJ0U3k3VFpWZTI3VGQxMElrVzBYenUwcUpQR2lhcW56bDYtZE1udG1EWlBDS3laNjNTOENuY1FsQ3ZKZmxQSTBJVDhldGpyWmZkZ0I3M1Y5MFBJNVlJbXhQMXlQZE0xbV9DeUhZSDFIWVBGOG0xeFlaMHhTOHhRV213aGgwQ1I1a3p5cTlrN1dBM3BTOG9FVXBpaHZ6UlJHSXc0c0hoWTRwUUR4SmlUQl9haHNjSkxwcmd1TUNoYVRXME0xVFhkWnk4RW9wVVhv0gHkAUFVX3lxTFBQdXFVY05nSjNpUVZoRU50bXQ4V0p1MnFyalpnT3hBSGFGZW8wSlp5QVdDdjluNmkzV2tzUXlmX1d4SUE3QVVySnpkdktweGVzY3VxVEw3NHI0NFhGaDNaX3ozblhiWVZOZG5GdUdpVXNibC1jNTVJVFIyRUMyaTEzNExUZUhETnhpSmtiLWpEQUhNNDNGNWkwVHFWX2VncGk2RE1HVjBhZl85WmtaUzgySTI0Tm50WkF1QzBiaHhVb1FaX3JhTnpnVE4ydVNVaG84YTB0TzhzbllCaVNDSDV5MDlVMA?oc=5",
-          "date": "2026-10-09T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Jaipur Police arrest three docs in fatal Jawahar Nagar hit-and-run",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdDkweVdEb1FzdEVSamdCSEFkaEl3ZGdnWDgxcGw4MHoxcmVhNDhCa1pTSW9TNTFlZkdXbUxDQkY0TFV0Smdab2lVdHhUR0lSTlM0cU5ZaWl1Y3Z4ZEdoR1NBUXFiQmltOG9MOTMzMWtVdHVVQVVDUVBPME9HdnRzMlB3Ny11OWpxZGlucXJLODIwR0xDbi01VVAyVnFjME0tT19EQkprdE9FVGpwREtRYWttMnozNUtWMDRZSE5rbDJERnpWbzhXNlJsWVJaUlhnUklaYWo3TdIB3AFBVV95cUxPOE9OQ1hWSjNOZUV1RW5QTktlc18tY1hFVS1yVVRhVWJNTDFLRTVIVDFkSVN1U2dWak9iZ0p1THVBVUtPYzFvU1h5X2I3bHZvRUh2SVduYzE5d25yVDd6RkoxU3BxNzdQMDJSWEE3Z09KekF3VG95UVcwWkw5WWdvajdPWnQwd25JWmJJdXpMWG5Da0JULUR0SGlBdlV4eFdzai1YWTZzSkFpT0x2SnVOT3ZadmpfendlUzFzSUFzanM0MldkeTA2WW9sdkJsYTBuY1ZTQ0N1VmM0aG5k?oc=5",
-          "date": "2026-09-29T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "3 doctors run over man with Thar in Jaipur: Police check 400 CCTV footages, apprehend accused in Salasar",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeUMyY1RXcXNUV3VVRmNDajJ6M0xRUFZJN3p4S09MY2V4cU5McldaaHRjcURBSVVRQ0dBQmNtM0lWTG0xNG12N3VZQ3htZk1IMkRhblNicEZZTUwwWFExajZMaWZHeE5NbmZHVDYtZ1Mzckd6alNPVUdkNnVUbkRHZ21rc01wQWdMWXZBNW9VTFJEd090TU40eWx3bHNXczVKWDZQcUZsUHdCRUUwUndfdTZDX2NpaGl4SUpDMjh30gHDAUFVX3lxTFBZalR0bzZXZUpLTzM5WUZXNkNaVnBlclU3OTFhMjEwRlJ3bEhFT2FEeVctVWNRQXVhNWYwVEZLT2ZFankyWEtFWWlmZHNwVXgwZHVEaGd2WTBMWXZuOFFTLUFjQWIwVFdsWW90QVZPenp2ZmhxNm5JTzE5cDBDaE9oaUxnemE3RzUtTHJhbG9WYXRqS1lvWGRjMGhOUnRNN2J2NHQ1M0RfN3FaMmtEemFBeEtiVnhwSG5mYWJ5SGg3MDRQdw?oc=5",
-          "date": "2026-09-29T07:00:00.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "Blinkit Dark Store Raided Over Food Safety Violations; 800 Dairy Packs, Expired Items Destroyed",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ3hZU0VBd3Z5MldnM1lxMks1RHMtbHFtMG5Kd1Q5RGV3dXktMWdBVXVteHdySzMwbHdUNXl3RF9sWi1pZG9WZ2ZuQlNodVdqRjdCS1luZzZuTHdrV25oSUFTUXJEWENhVC1RaG5Sa0xfNnpuNWZadnIyazFCX1VvdGI4a0lsT2k2WnZSYktwTUF3REZsMlJrY3JRbXJjd2Y3VzNodnpMSjFRUWtMMThPeUZlYWxYTXpldmNIOWJ6NVNNU1pyMVFIWmRQbnRpbzlvay0xcjF2ZE5POUJWV0twMmlXVHM2cWtGNGgzQlVZT3JSOVJRYXfSAfsBQVVfeXFMUFZBcTlTRllXS3E1NmRhNm9hZlloTXpXTGFPNnFSZDBuUThxNUNmd3VwZ1RoSVFBQWtOTHlBOTZFaV81ckJjU0Y2bFhMcVJvZ01DLVhmaEdWdVhMWGV3SEgtNktoekpnQ3pEM09BdWx4UHNWUWxfQmVnd1hXSks5NV9nNS02c2N6RHItOTFfdm5nX2hYc2YzeHRSa0llOWt1bzcyWk9oOXR2LTU4LUg5RlBhMWVNclZ3MTZFR2pkbU1nZFdnM2tEN2dzZ2FGUXNBeHVXQ0FWZklQb3lvR2RHbUc0d190VndPRFpoSHVDeE5jVGNpYjVNQ0VhYW8?oc=5",
-          "date": "2026-09-11T07:00:00.000Z",
-          "source": "rajasthan.economictimes.indiatimes.com"
-        }
-      ]
+      "items": []
     },
     "54": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -966,7 +929,7 @@
       ]
     },
     "55": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(ADARSH NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -996,157 +959,287 @@
       ]
     },
     "56": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "57": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "58": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "59": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "60": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "61": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "62": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "63": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "64": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "65": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "66": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(KISHAN POLE)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "67": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "68": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "69": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "70": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "71": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "72": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "73": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "74": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "75": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "76": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(HAWA MAHAL)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Jaipur tourist guide dies after stabbing; family demands justice",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUHpLRTJ4UElxM01ZckJsVWs5SW5vX0NCU0ZEWFBFZ3U0b2tkdUFKTEVLRVFGa0thRjdfNnpiMHlYc3l6LU93WWdnT0ZWMHlFbkhKWXlVdzBaOVo4WkFTcWRFOVQtNV9zTC1uYnk3ck9vQlFQZjE1UTlIOTFaZ0dWUXRSSlZUVzlmejlDZzhJQ2VMd1hBelU2MXFFSjY?oc=5",
+          "date": "2026-09-09T07:00:00.000Z",
+          "source": "The News Mill"
+        },
+        {
+          "title": "High alert across Jaipur for Muharram: 3,000 police personnel, drones and CCTVs to monitor processions",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2l5NjBGalo2a3dUYVlQQUEyNERmckRfWHAwV3VLZlRBUEVWSnhINlJpWTBxVm9PSDNnVk1JaGZJTFlWcVY5ZC0xQlJwQWZVblp6MDRqSEZ6Nm5TYW1sX0x2VzFxcTkzRGtVZThYbGxHVU11RjZKMGxXZFRpWGx1R2JDRUpQZzhWQmJ5WWtUSjVmUmdiSjhKd21CY0hnV29BdkVZMFFJRy12Q044amtzT2czUUxORldwcktN?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "tennews.in"
+        }
+      ]
     },
     "77": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(AMER ANSIK)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "01": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "02": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "03": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "04": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "05": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "06": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "07": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "09": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "08": {
-      "cachedAt": "2026-11-29T13:21:16.389Z",
+      "cachedAt": "2026-12-06T13:17:27.442Z",
       "query": "\"(VIDHYADHAR NAGAR)\" Jaipur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }
