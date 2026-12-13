@@ -1,9 +1,9 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-06T13:23:42.205Z",
+  "scrapedAt": "2026-12-13T19:17:47.402Z",
   "wards": {
     "1": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Old Kanpur\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -33,22 +33,22 @@
       ]
     },
     "4": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Gwaltoli\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "5": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Chunni Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "6": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Mecrobert Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Chakeri\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -78,14 +78,20 @@
       ]
     },
     "11": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Jawahar Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Transport Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "119 sacks of pan masala, zarda seized in raids on two warehouses",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWTQzTWFjaG5CX0JRdzRIY0FHbEZYTzNrQ3phM1RvU2V4b2Yxc1JKV1NRRzZBRUNtNGF5SUx2Zm8xYXhrbWNBT3J1bzA3NFZLeFdBdWg0TDdRZ1BsN1Z4YUVzX1lNaW1NMUxWUTI4OVdQOThQOFRjR1hPajBGcVNzMWQwYnRldy01MTlkX2p5Z0p2XzhDVzdZTkRwUUhnR2FEbEkxeWs5SmI5OU12dkw1Y3dHbkJRdkdQeHRLNVpXdG53SGdUZ2RpSUFBTzlsTnBfWjVZ0gHYAUFVX3lxTE9FcGQ3ejhQc0JtRy1yYWo3MlJLRFFCb0U2TnFWUF9YRExVeFpEbGZ4QnVTYzU2dnAyaGRWaVZBOW9GSlpDU0pfbldhcEtkWGo4M0k3elVmNUZWeWJEQzQwSU1TbEQxa0Z5ZHJudzFsa3dPNkV6Uk9LV1o1Tno0S0p4RmVRc3B3YWVpNmpFN0duNGxRak9hWFpHOV9nYndOOW5vRW1qNldZZGFONVhHeno5d3gzN2tvRDF2MEtYZXI2MjM5OTFmb2dZaUtkcXgtSXMyVzdscFh4bA?oc=5",
+          "date": "2026-11-24T08:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Crime Branch to probe codeine syrup case: Anti-narcotics team seizes 25,000 bottles in Kanpur; transporters...",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM29EUDhYaS1jeXBkTUxwQ3QzT3lNQzNqSjAwUDAtVDNBalluNV9ZLTBxWU4zaEdnd3dsbjJhc2Y0X2QtazFmY0p3REFCMHl2X2hjUkdyV0hYMFJ5ZmwxdmZESGEzNWdOczBNaGJqVnZNVVhvQm5NWVp0NUhscHRsa1lnaFQ1ZlQ2VnFaTUN2MWVOOUczcHcteGF3VEIxaFZ4VFlVMkhGOUEtZy13cGg5Tk1HUkQtTm9IZFZ1bVJ4cGp2V2ZET24tMlZQbGs4YnNsU0NvMXhkcVrSAd4BQVVfeXFMT2dtR1BLTmVDV1pMTXZTc2xkMi1va1ptcGwtNUhBQUMzSFM2MzRYRXZ4alRERE1QWlJjbTV2by1WRW9pRFVxNkR1Q2UwOWNtMUo0Y2NIcUtkY2dPRFh3V3VLYXJnNEdoSXVsTDNGMURjeDVsRjVkVXJkWFl4bjJod0tpSy1vV3FqQ3Y3bVVQR0x3TUxjR2lBMGtrcnI0dm9lV2NuMXpmenJfa284dEZGSDBmUW12eTltMzFSVnVMWDlkQnctNEpETjNYRVNRTEJ1aUVMeVBRMk95REdNdFJB?oc=5",
@@ -95,17 +101,17 @@
       ]
     },
     "13": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Khalasi Line\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "15": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Permat\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "19": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Sanigawan\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -113,42 +119,36 @@
           "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS2JjNnNKcWRoNUxNdzFySGw2NDFMMV9VSmFOaHZrQS1hR0tzTjFZZm91SE9RV0d0RnUweUktYWlEOUJwcDVHREpjZFZ5VllJVFFVb2JpZWFKODdYM3djcXp1VjVkeUFTRzE3OGhBMC05Q2M3LXVJcmZGQlZSMVA3OU45QnhrUHdiSWFmQlUyTEo5ZFZuOU9USnItSTlfTE5wdVI4WGRabnFUVkNCNWtxRG5xeDhZcTNBdFN3NTE0YTdrVkRMWnfSAcsBQVVfeXFMT21ld25nSmZzLTFEWkpQNmZHcHo0a2x0Z2t2MHVOczJtNmI4cXZBeS1sS25XMmYxeE90NG5aM1FSTUwwLUdYclNieFpnNnJzd3VRS2VZYTVzQVJDLW8zSTBBdXI3dUpWQ0pCUzhXVnJNYmk0bXhka0YtRlVvUm1iUWdUVHBqSVk3WWRkVnAxZ3BLTGpieGlINnNrTVRROGNTY3NnMXV5eFZKTWFRLXVhTldhb09kUmhESmhEbmZiWDVnMkNnRWMwZ0JpLTg?oc=5",
           "date": "2026-09-26T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Police arrest absconding criminal after encounter",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVHlOQzc0UG5xaE9VaW9IaXV0cG9uOTVzY2dJMEE4QUlOc0Jzem8xUE9OYWktdG1UbWJueGY2Z1lhN1ZHS3JqbG11M1VuWGpDbTBEWC10TmpQS2VGcnBhVElVbHBxVW1jbExjZ183eThYMC1ITUNCUTdnQlRONGNVa0hsYTVZc1VGaFRxUjg3bG55TkpxbHAwRzV6RVVmNlNMbVJfY3JnNjZ2c2xwUjZ3TmdIVkg5SERxUEMzOUg5c2fSAcYBQVVfeXFMUFlrWnUyR3hZVFRiVjBRcEI4V0lfb0g5cjQzSVhkSUtCLVhqbVBRbUFScWhDS2J0MFB1dFZBRE9jaWljNm5iRFpISUZsb21pRjAzeURGZ21WR2xUY2phS29GVHNCV2FjOUZUa3V4UW9Jam9fM0xPMDRzQWNDWTd5aVVQVlNfSElGbHlzQ2JPMG5QMURFLWs4aVZyZmdrbXFaRmREOEZFcjN3QTBOYmQ4Mk1FTnpMUjJzbTRQQmZ1VGl4Rk5KTFRn?oc=5",
-          "date": "2026-07-16T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "20": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Naramau\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "22": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Behna Jhabhar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "23": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Kidwai Nagar Sabzi Mandi\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "24": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Usmanpur\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "25": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Juhi Hamirpur Road\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "28": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Krishna Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -172,29 +172,22 @@
       ]
     },
     "29": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Safipur\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Woman attempts self-immolation outside police station over rape case against son-in-law",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN2NtUF9kX1JvMzlrMVRzRFVaMlhUWUdhSGxhTGQ2ZC1lTkxwUGs4SVc0azJzNlRXaUNUM2VBMk9CSW05ZTNDMFp3cmxoZkhzTFNCY1pQUUhNbXlhQ1F5dW9WaWhPWkpVcEJsMzJ1STdDZjFoLUMzNDM4VnYxend2ZGY2UldJX2dFeWttQ0dSX2FjTUNxak16MDM1SzhsNW9yZXpBbTcwM1NLNm5GaU9Ca0JpM2l2Mk1veVZsRnNrQU1TdzNNNnBDQ3pwVFNzbUYyVjAyQ0N2UGlHLUQ2cXlvLVk1VHNNbnl1T2lGSV8yRmdhQjTSAfgBQVVfeXFMTzVydGhPcXJfSWMtZ05QOHpoUVVCUEFIVy04S3NqRUZJekRUUldKbHF3M1lWaEg5dXR4YUhOSXV3M2plMkV3ZzlzV0VlQnI5WmltblJaN20yZ3N0VENYcFVtVGxoZ1g0dV9Ca2gxNEFWNkU2U19VU2w0TF9MTWlmTXJBeUFaazBzeV9UOVZhVzR6N1FjbVZ2VjF1UHQtVXo5ak15X2JBMGw1RG1OLUpIblVRSTJnVXdhd2ZJNjRDZVd3c2psa19XX2pzellrWDUzbHpUUHJfalRpemlKT2ZDamd6MlNCSGRXd2pEOFF6T01tS3d6UXQ0RFM?oc=5",
-          "date": "2026-12-04T03:44:00.000Z",
-          "source": "The Times of India"
-        }
-      ]
+      "items": []
     },
     "30": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Naubasta East\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "31": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Bakar Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "33": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Panki\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -224,12 +217,12 @@
       ]
     },
     "36": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Bingawan\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "37": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Harjinder Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -247,23 +240,29 @@
       ]
     },
     "39": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Hanspuram\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "41": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Sisamau North\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "43": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Ashok Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Couple murdered, toddler seriously injured in Kannauj",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSGpIU2JlRUpTcmw1ZHpMWWlvSXViNUpPVUl1MmFqZi1jZlJBWEZ2UWRqSGh3ZFJqT3AxeTBXU29PT3BxOEJ4ME9peEpvUjdYX21ncUVBcS01TVdFdEpscXg4OGJYV3N6RHQ1bzlvSnFkRjBMVVQxOGlKeDdxTUNuZzBWS1dHYW00Ymt5UnZfQzMtWHhzY1dnbHV2WWNFTmh2X29MTmx0Z3NEazkwS0dfQWw0U3owaFU5SG1lcXY3a2k0SEE20gHKAUFVX3lxTE9NQUJKR3pRajVLcTBZczF6eVdZYTZkTWFGSmZyaTlDYjl3ZGhaNHo2RW80N0l5dFpXa0NGVFRUOHRNWmc1ZlpGZ3d1cV9IU21fRU1kY1k1LUp0aFRKLXItWmJVcGprMlhfX1U5akpTSmpLRE0wVFFsNUx1V1lERVJwdURDdjRzMmZ0aWxEYldMRWRnNllDeFl5STZuck5YTnl4V2RkTjg2ZTUzUG9fSW1zZUhXTzV4NkY3OElpWUlvdjlKU29CV21JX1E?oc=5",
           "date": "2026-11-06T08:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Couple murdered at home in UP's Gursahaiganj, 1-year-old daughter found critically injured",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeXR4c1hrcnBiM0U5WllVUjhQVThiSy0tbVhoWi1vczZJd2pSYlJ5ZlR4cFBhTnFNbXMyRWhmQS1CUXQxaHREZWpBYks0S29KTkxDckNBSE9rTzd4SXRLUkxtZkVoVl9CRzNQV2daMUNacnFJY0V1QmNBMTd5Uk5NbXRqUDFTSVpJcHhOWE9BT1poZDlwa1hzdExDanI1cHFGbmxuVm9nRHlhUExpU3ZRcXlNWkdFRWxCWTY0LWFqcWpHMGkyMk56ckF3cENZVVdzUVBtVnk5bm5TTEpEdEhYcVM3QkZ3dnZoek8tMEZ4ZjUwNkhy0gH6AUFVX3lxTFBZUEVPU0dYenJ3UXFiRlNfR19KTHdnNURySUxxTXR4WjlrQ3dYb1QzamE2N1g3QzRKMURDN1BOYTB5MXhmNHRwU2VVc3JLc1RuN2g0N09oUW10UEdFemdac045bERvczhsMlZzemhaT2Vvb3RGUnFKVlIyX1JhMG9tOXhaSVF0NE1IMlRhNmpicjM0X3dZcDFObGNTUnhOMExDVHF0Q2FpU0ZlYmNsOXhWXzBwX2xLSUlSS3BfOFVXRVFHZUZodllsV1VranJXcm1QNnd1MGdyd25pZjRmRWxMWU5jUzdGLWFUWFRVMmNkbWo1U1F0RXpsYkE?oc=5",
+          "date": "2026-11-05T08:00:00.000Z",
           "source": "The Times of India"
         },
         {
@@ -277,29 +276,29 @@
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckNOQ0MwaHN1bjVLdTVjcVNlZGhHaXZTYktkSlR2Q0lkaFNQWng5YTVpQmJvZTh2dHpMY2wyWjQ5RWpHRC1tUHFveXFwN1lLZjR4dzRDWTZ4ZnBzbDFRUHREVG1KQ3k5S255dW5WSndWT2dEalh1MnluTFNuaWRZNktZQlpYdWEzRjVSN1B1TTYwYy0wSVVMaEhuajhqMTRTTVVYT0phUm9Za2pmNWtnTUlTbXdkMXRMQnNxNTF6bWR6ZTZPZ1o00gHMAUFVX3lxTFBIcllYa252dkVHRkxFcWhlYkt1bEpoMUtTN0tSbTg5T01BcVdGNXFTbi1rTXplU3ptbE5nZkdjS2RYQnNUbHlpczNSeUFDY1V2TXZZOEhqbzlROGh2SHhMdGpORUlrZHFQTUNCNmJ1Z2hvSFVXNWpfZUNpSUhMR1BoRWJ1MmtvT0t4WGlUeWhtU2pBWGdiZFN1S3phSWFmb2hqbnVrbjlTTFFSeXZJLVl3OURNeDVobk85V05hWllfdGFjdDhsaHZKeWg2Xw?oc=5",
           "date": "2026-08-16T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "FIR after viral video shows man assaulted by 6 people",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObnIwZkh5Vk05Q1lUM3V2bUI1elpwamo4bFo2eEd4cXU2UExhNzZTTGxpVVlrc21GMXF0NmRrZVRuZUJWaHkxNEZ5TDRNb2R2Yy1xUWZweU5ucFhNR3ZFZHNqMFBidWRBRWFuWUR4SS1yaHJSdkFEb2oxTWRYSDhPTjhnZjF4eTdfbkxNZ2NsWDRPaENsOGFJWWpHYUJuZS1VczYtOVpTeFVYTVBnMVNqWk1HMEJURUFBT0FiMmhYalNUcUR5VWfSAcsBQVVfeXFMUDlOMW1GbHVFcmpwelJfWERwTXNEeXByUXhpUTJlUDczY1R5bXZfcG5JSklMb1VGRWtEdjIza1YyT1VBM3BDUkpaUHhzT1Nyb0F4NDhvNzhQSmdZdm5IYk1EM3lkZ2Zwczkxa0x4c0Y2S1QxV29jWWV6bjJDMkkzRFBDWjNPWkYxTHl3MWlPSmptWVVPOWoxWnVBd0NsNmFmWGNha3djRHBlcDVpWkhrNXZRNVVoNHdqSl9Rd1hxM1NFZ3RPdGZEd1V4Nnc?oc=5",
-          "date": "2026-06-21T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "44": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Om Purwa\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "48": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Pashupant Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "51": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Nehru Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "26-year-old auto driver assaulted by aunt, her companion; dies",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOb1V4U2M2WW10MkFrcWFDNUdYekw4ZmlZcDdqZ0tzZC12N3pLS1VCNlBneXpuTjVXcUE1dHd1SmI0b2hvb2dQSzF3SjlEdkpNbmFBb2U2My1oNmpDZ2lkWmZiODJvY3dhNTBJY1R3UU9CNURkdF9rcmN0Mnc1aXlpSlVZb3dIVHAtOUU5Sm1ObUJSVU80S1JPVU1oWTdvNTZsOHZSNTZvUmFtS05rVWNHOFBpWmdBTV9XRmcybkZ6R1FNNUIzQmkwMGRXaGJ3ZlXSAdQBQVVfeXFMTk1WRDhpUnU4YUNzenVvVVpIWF9kM29icGZGVEdSTl9pMjJxbDRfcGdHV2loTDdtWmIwMV93NDJUclp0d2J2V1JvaThrcEd3dTNZYU5MRUdHZl9uYzJvbk53aDlxemprVXk3ZEdTVXpRankwNms1YmY0dnZOZktCeTA3M1JVRUJCSUhoNjZNb1ZkcGFoYWt0UExXdXR0aXV3ODM4endHY252bzEwempoWGdVWVdQcFRCQ1J5dnBzWDU5SEtSUDZTeG1jcU04S3Rlc25aX0U?oc=5",
+          "date": "2026-12-06T20:05:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "FIR against 3 for duping 43 youths of Rs 80 lakh on govt job promise",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMXNoYmJ1TFlaVEgwWm5xVkFRTG1mWTJJQmNFdEpWb012bmJCT1Q2WmRCM090cmd4N0tDRXk1UjBkMTI4cGt6ZGQ1SjVGVGdTcVZPQmdSTmdJYlI0cnBKSXkwdFp2aWYzQV9mRUZUSlJDaFR3RjA5TUVXTHZCeEV5dkVaQVUxMFI0Wm9RaEZ5ckZIel9Mcmd1V1Q4R25za0dFbzhyTnFWT0ZudmY1SGc3OUJsY3NMQ1lvcjZDeExRWG1TbFBQT01HZDZmVHZJaU10Rmg0WG9LTHVjd9IB3wFBVV95cUxNSDRPWHdhTnl4RDZPb0JQSzB3NGh2SnNZNnFQWEVXeDgxMHZZeHlqWDl3WkRlM0ludmJmQk85TnI0THpxajM0bVlISXB5Wk5xcGo2ZVpBdGtDZ2psYldyTk4tR3RzZjRHcU5EeFdUSk41SDdONGdqRzNmVW9sNVFpMmhaZ3puOHFmbzBWN3FvZkJ1blV2dWJ4MEVuY3M2aldJLWVUMzhRLURlZG5vOGFiclVCbEpkM0g5ZjBURnVtOUFFTWFLdHRwbXAwbVVjSlJZRUdGN2ZlaE94S2NQUW5B?oc=5",
@@ -309,65 +308,53 @@
       ]
     },
     "53": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Daheli Sujanpur KDA Colony\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "54": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Babu Purwa Colony\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "55": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Kidwai Nagar South\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "58": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Basant Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "59": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Civil Lines\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Woman running sex racket arrested in Kanpur: Etawah Police nabs her from Kalyanpur; accused of blackmailing...",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcG5fYURLWTY1OG94eVJDVDlpUVBkRHQ0X200UnB5RXp4cjRISllQRFg3dU9tLXNSQTZ4bFlqV3QzT1FENzc4VEFpclpCM01nMVVXMmowQ196REtSR2djSzRTSmY0NWM5RzdUTjl2cFdBcmNWSE5ZVDZ5RXl3WjhPQkV4YWRxV1l3SDFoZk5uamxTZDNTMVdwcTA1TUZVMVMzUWV4c18ybWR4cFpYcFktMmlTajZRMkFxS1J6OUYtZks4WVB0WmxBVWh30gHPAUFVX3lxTE1ELURzUzFJSEowUHlNVUtzMS0zTVpfMWxQbzJwaHJ1NTZ4LWJxam1hREE4T0VabmRyUkpJTG5Zd3pwRTZXN0lnbk1WY3JZRTY4NDlmeWRrdTZBZHlDa2VMWVFrTVROa2c1S0pjQkVyUEhNMDhtc1ZaVnhyMGpaNEZidGNkSExVcFFxcWRid3VTdE9yRHRfRm5WN1FPNUtyWGFPTmtzRmdyU1BESEpQaUdEUjh2MV9RVDlUcnFwangtZDc5WjRUU1JEelpNRXlDUQ?oc=5",
-          "date": "2026-08-19T19:18:33.000Z",
-          "source": "Bhaskar English"
-        },
         {
           "title": "₹3.30 Crore Land Fraud Case: Film Co-Producer’s Aide Arrested in Kanpur",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56b2EwVjlDeFFtT0Z4WXVFemVEQmFJSlF1NFktMGE3T0lwekJLR2pvUlM0c1dVTVlDX3hXekJVeFk5Rk5HUmswUGFfUnh4RVZzTVZWQTNXNEpJcnlvVG9LQnh5MTFRT0FtSVNNR0U2ZnJOVS1RNzZn?oc=5",
           "date": "2026-08-14T07:00:00.000Z",
-          "source": "The420"
-        },
-        {
-          "title": "Dark Web Drug Network Targeting Elite Kanpur Localities Under Police Probe",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xZWJYa2FsQVo2Q0sxeHN1Um5JWFN2TnRDRXBwSlB6cXE3RV9WQmRvVjFTOWZqRndINWtMUHRwQ0tFaFA2TDRmXy1RbE11NnFpSVdjWFpJTU9yVW5fNUYwdWZ5anlpeHh3MGFIZkM2V3RBbzkxOVE?oc=5",
-          "date": "2026-08-05T07:00:00.000Z",
-          "source": "The420"
+          "source": "The 420.in"
         },
         {
           "title": "Police bust gang involved in preparing and selling fake educational certificates",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNNFhTTXBBdFRGdkJmNDRnTmxmSEFMYmJkRHp6ZXpLNFhzZzlIWjJpeEdaMkFUdmRnVW5RMG85NXNIbWJpR0ZaQXJfRVZDVjBSS0ZEV1F0azhyaXdaTExiZk9RYUw3Q2YyOXNCRGlObk0yWkIwMWhkem1HMXp3YndHcXdMb05JSzVrVDNhQ3hnVXh2VEJxaDYyazduZTBpVThFZHliaFctc0k3c0Q5cVhwZEp2c1JJcUl0XzVraFNyMWFSSFVmbUN5Qm56MU1Cb1R1MjZBVTV0OHg2bDZkU3Z2bXItczJEdEVONVHSAe8BQVVfeXFMTVlhdmtBTXRFVWt0M0VJQlBMeEtQd0RUeldpbXZfU2cwQzFwZmRFb2hKOEM0UlR5MHE3elNIaXN0UlZ1dWtJNi03RURJMXFOdXVwaVh5YTd2TW5OZk9DaGpqcnFqTl9BaFN0Q2MtblJkeHExcEFuYWM0NmNnY2lLOExHaUxWcjNoODRjOEpGVmgzYmdVdGoyb3k5NlBsZTNWZEgxZ3QyMldDWGg1aXhQaHd0QjZHdkJ5LVJyNDJtdVNyLWN2c3ZzUnltSm4wV3B1OUVEQ2JaMWR3WTRScUt0VEVRSHdRR0tHdndHNUNxUW8?oc=5",
           "date": "2026-07-03T07:00:00.000Z",
           "source": "The Times of India"
+        },
+        {
+          "title": "Two held in police encounter for shooting karate black belt holder in Kanpur",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONlNRbmJ1QVVuT2NKYndqQ1B3RGZJU2xFc2pCY19zZ1h5WWNhMGxfYzNONlo1Y1lkdXdFdC1tZlF1MVh4U0lmSFpyWDBQM1JlLVZUbzFXcElmOUhtUjRtRHpWdEIweFEzWmUzUXhBYUdtcEpnb0daR2hkSVdIVXNYaVA3cGlfYWJxQXdKcTRJcHkzcFh5ZDNvMXpOSFU0UEFCMHVabHdDQUFJTFJYXzZUMmc2S2hIR0ptVEJQMnJWaTdxcjVPTnNQbzFxXzhQajltZWpfTl9QYk5JZEo2d2tidlhCeGXSAeoBQVVfeXFMUGN2Z2RjQnEzbWhWQjRvS3A5VS1ieXJpeXNaMDBrcU5Sd0RkeGREajh6ck9RYk95NWlxNUpXT1M4TEh5VlR5R3VaWmc4X2U2WEg5YnJkNm40RE4tV1A5MEhpdk1PV2xXZ3V6c2VUUjZLZzl2cnJ3SjR6dzhRNWl0M2hSa0NqZENxY3Y4blZMSjN4d1ZTNFVtTEJ6dW5nYzBDeGJqOWxLMnNsWENBZjItLVB5WTR6YktVVEVyODBTTF9jR1RJa3hKQUIzRTNqZXd6WGZxUVdxTGZXSTRPalNDT0xkYVFkc2doVHNn?oc=5",
+          "date": "2026-06-30T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "65": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Gandhi Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Two Killed, Four Seriously Injured After Bolero Overturns In MPs Satna, Police Launch Rescue Operation",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQT0FQU3A0Zmt6M1RsU0VXT3FweklYdHpHSVBmX2gxcUFPamdvcDZaYWVFM3FvNW1SeHJOakl4QnVqVDREa0tRMXB5T3FEb0lGNmNyRnc0NHR0TFd3ZkJYNVlYWDVraXFmUk5sd3RJVUhBbW1ERnAtU3lMZjk4X2o1V3ZLVk5xVlg5YXZMdlRKMmFSc1l0VXNUbms4N2t4RHVrVURNZjA4alU2anpDRzJKbHlZa1NIQWI0cmxacVUxU3ZlNC1pUkVLbmc5SHNuTnRaaWtDOHlR0gHbAUFVX3lxTE9jMHQ0MUtubG1vS3BMcGxOcHdDVEgweDRqdWZyYjVmZkI3VnVlb3d6cHlBU1JfWGlCRE15b3o2MS1tejYzUU00QTFiS3A5TzVSVURrZXpVQW0ybVRCbXVQYjhzQkN6Y0ZUSDJGNmpfRWp4Uk9zdXhsUlRFRmsxUGpEYnR5c0tsM0RCYkgyNHlxWWZWM0NDaktRYXAzUHh6U0JGMGJVMm4zaU9la0xGUDNFYWxpUWZTTmNIR2E1NktHaW1Mb1JkejlPYzFNS2FIaklUMl9Hak1qc3hKaw?oc=5",
-          "date": "2026-10-11T07:00:00.000Z",
-          "source": "Free Press Journal"
-        },
         {
           "title": "Man stabbed to death during robbery after his cousin tipped off assailants about cash movement: Police",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTWdsVTBxMkp3cF9YN0JLaU9XVzNqVnVHLVRBVzk1cld2NzBtZW4yTFp1UktWa0E2OFJIZGdNZ3kzRjJOaFRrREV1MWFVYkpUN3dVOFhXUDJmS1J5Z1lDMVdiZG5KZnBGNFRYNF8zNzgxVWJvU3UyQU9YN204YTkzYXR2Yng0NlZ4Wlo0Y05MQzRlMFp2Z2ZLb200TDR0ZXZKbkdtYlFfalp5akRRZUVZUDFPdWt4djQ4b1lfVERQRTZ1aVUyQS1YRlYzR3RNb3JRcFHSAdcBQVVfeXFMUFpIbHVHcWhFNzl0RFJBMUpJdW1UNHBUdDlhRzFyUGJib0pFOFRYVENQd0ZpS2hYaVlMdTdXSjZCLTVSYnZuX1VwYXNLZTRGYkxtaVpSY0pPcXM2WWlvUlA3Sk0tTUZzbVFMQ1NRWHhZaTF6cnNWdGdyNVhJa19ZSDRCUHRfd1h5UWJLQjd2dDVDN2ZrdzRkcFhjcng3QWVPZzZFbHJXMENQeDRuNkdRWGdtdUk4WjJyeVlmZHVaS3NhTi1zSXJtaWhCSFEtMlZvVWVWTmMydmM?oc=5",
@@ -383,17 +370,17 @@
       ]
     },
     "66": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Jajmau South\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "67": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Yashoda Nagar East\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "70": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Tiwaripur\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -405,27 +392,27 @@
       ]
     },
     "71": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Gandhigram\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "75": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Munshi Purwa\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "76": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Suther Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "77": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Shyam Nagar Sujat Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "78": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Prem Nagar\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -443,67 +430,67 @@
       ]
     },
     "79": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Juhikala\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "80": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Barra East\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "81": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Tarauli\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "83": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Naubasti West\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "86": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Jajmau North\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "88": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Karrhi\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "90": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Kidwai Nagar North\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "91": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Yashoda Nagar West\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "94": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Becon Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "95": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Chandari\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "96": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Baboo Purwa\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "107": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Talak Mohal\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "108": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Begampurwa\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -515,7 +502,7 @@
       ]
     },
     "110": {
-      "cachedAt": "2026-12-06T13:22:46.585Z",
+      "cachedAt": "2026-12-13T19:16:53.012Z",
       "query": "\"Cornol Ganj\" Kanpur (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

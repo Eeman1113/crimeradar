@@ -1,11 +1,23 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-06T13:14:13.321Z",
+  "scrapedAt": "2026-12-13T19:08:41.373Z",
   "wards": {
     "Ward 91 Khairatabad": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Khairatabad\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad Police bust prostitution racket run by Bengal natives",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSXB0U0FLcmhoOWlHRWRXbUxPZzRxeWZNQmo2NnJaaXI0bXJzeUd3NUdLYzdRRURjcFp2S1Vza0hSWEpINC01eWpJajBEbnljU3pVR2JmRjMwVzlLQ1p2aUJ3RFpqaWtjTlV5ZGVGSDlKT3RKMzktS2JOWUpveEI3NVB5RWJiTE9Lb2g0aVBZS3BqeVN6NjhFNlZCb9IBoAFBVV95cUxPMXk3alVmMW1pOEp3WkVJeURlWnQ4V1VFMmVKUzRpcjJZZGowT1JhRV92S1Noc3YwNFlKOG5oUkpSVjc3U2JJd2VIQ1lOLWFXRnlJSkdTaFFRdHM2eTlsOEk4dWpwb0tOSG1zblp6cmNleS1wekhadHlXZ3lWTE9BTXhIRkh4ay1VOHNqVVEwalk0bjhYOXktX3N3cS1ITVVS?oc=5",
+          "date": "2026-12-06T16:56:11.000Z",
+          "source": "The Siasat Daily"
+        },
+        {
+          "title": "Hyderabad GHMC Khairatabad Zonal Office Fire",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IdE9WSVVfaWcwN0ZRSk9fc1QwTDdYOEtjV3pOdVJKRFNOamRIdms1Q21XcnlRazNTZkNsSGFZaWRVMXJjZldSWDJQSVo2bVlSODJ6cHdQVlp5N0NZcGIxUEhLcmdrakVpQXFBcFlKYV9QV3I4?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "Fire erupts in records room of Khairatabad GHMC office",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeHE0WFVWblI0eFVROXg0UE5nTmVwVWVRZmdodjNSRC1QcW1haEZaMWl6QjFxRnhJaHB6ckcwMld5aEFRTnJnaUlpdlg0TUFfOTd4Q3ZnLUxQbE9uME9DaHNLcjR1dTFrR2Z2c091aFlkZkI0NW5LanNuS0M3MVp2bmdjWTNvQk8ybVBJWGlLb9IBlAFBVV95cUxNY0p4SlItc0xVSTRKU01IWVBiYUloWS16ZnZuR01fZzl2RWFsai1HZVk1cDY5TWFvcUp1bHBvcVNtN016SjZyckl0TFZ2WkI0NjlxYTh6WmJybzZQQ21EYlpLOUVtcDhaU2dKSzlPRFFYcXBkX3ZmZ0NPcGl4VUdQTS1lSHpBWXF5SUQ0Q0M4TVhLRm9h?oc=5",
@@ -13,29 +25,23 @@
           "source": "The Siasat Daily"
         },
         {
-          "title": "Hyderabad GHMC Khairatabad Zonal Office Fire",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IdE9WSVVfaWcwN0ZRSk9fc1QwTDdYOEtjV3pOdVJKRFNOamRIdms1Q21XcnlRazNTZkNsSGFZaWRVMXJjZldSWDJQSVo2bVlSODJ6cHdQVlp5N0NZcGIxUEhLcmdrakVpQXFBcFlKYV9QV3I4?oc=5",
-          "date": "2026-11-27T03:37:43.000Z",
+          "title": "Sexual Exploitation Case: Hyderabad Detective Inspector Arrested",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZTZCZ2JDMzhKYUN0ZG1WMEVnbnNHakRqd2hYNXlBMzNxdHhwRnhNRUxZeXdyZUtFNnNtZkFoQlZreHN5U0l1X2ItUmdKOWNCZHI4aHRHb2d4LXd3VWtuaWpLY1I3c3BiY2VQODZ1SVVseDM5MTlIR1RRUmtublhabFNxNV9ocmg1azQxNGR3?oc=5",
+          "date": "2026-10-11T07:00:00.000Z",
           "source": "INDToday"
-        },
-        {
-          "title": "Ex-MLA Danam, Hyderabad women police dance at Ganesh procession",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWlVfOV9WMEhOUXloWGVEd3U3MGdsa2paWU5MQ2VnUGdiamYyVHVCRmN3bXVfbVRZN184VmZRaDVvd3BFdmVyMDY0QTFwSnp4alJidXJTa055UmUtTUFmUnkyc09scGNrSllvaXpSSXNOQU9QSkk2eGhBWm5OLWJ6X1VpUlRHRFhDanBHQTNNUXA2ZkNyMnRlMGRn0gGfAUFVX3lxTFBnR1JNUlhhNkdjQldrNXdSajJCWGdxUkFKYi16YVdhQi1BQS1UTTl3dF9UbWU3ekhramloNFRiQ1BNNk9nbHF6MkhpSVNrVk9GNjl6cUwtSjJiYy11SGZFeGYxcC1tTXR2b2NKMHRURkpCRjYxRk5xSkcxSFRnQ1c2X1RkRmIzN18temRBY2RySTQwTG8zdGx4VkJ6LVBNYw?oc=5",
-          "date": "2026-09-25T07:00:00.000Z",
-          "source": "The Siasat Daily"
-        },
-        {
-          "title": "‘Rs 1 crore stolen every day’: Hyderabad Police sound alarm over surge in cybercrime",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa2M5YTBEbVRlN2VLcTZZTkNScWFfNFlhWHBzcnlYb3pkc2NNb1Z4T0hlcnhHVno5aVhoeFhfVmZ3UFRrUmdqTGdSZkZMNFREaTRPRTBfbkw4dXFsc05pZ09sRFdNZTFsQ19wdXNmTGtrVXFBSDVPTVVnQl9hUm10ZThSZ0ZISG5oRFZ1dlNrVW1kTHF5YUxmZ25LRUc1NEJiZGM1YWthOUxxQ2JNQW81Z2ZfcFZTMEtPMExN?oc=5",
-          "date": "2026-08-05T07:00:00.000Z",
-          "source": "NewsMeter"
         }
       ]
     },
     "Ward 105 Gachibowli": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gachibowli\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Telangana police arrest Sridhar over alleged oocyte donation racket",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1ZYTGgxTDN2Y3ZzcFc0THdPcC1ZQllBZEJiVDhrR1NOM2l5Qm5WSVM5bENWRFJwNldmd0w5T3QtTGQwUjJGRjNid3FpSE1YcjJPRzdDLW1IUjc4ajV5UVcxejNmZ25uVndMcGVNbklaLTlKWVMwcW5mcXQzS1hMQkhBTjBEdkU4RFNNWHh5ckNPQUptR0E?oc=5",
+          "date": "2026-12-10T05:48:05.000Z",
+          "source": "Hyderabad Mail"
+        },
         {
           "title": "Six test positive for marijuana at Gachibowli men’s PG hostel in Telangana Eagle Force raid",
           "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMFk5Z3I4cENqWnA1cUxVenFrUy0zazFHUTN2bHZXQ1Azek9QMkJDa21ONEtOZmlNeTdKdjcyOHZGSU1rdGN3c3VWWFNGSnVjMVdPLUp1aC1DeVlmOENjdUwwcUxfUVlFdTJqcnJtMWotNjgwQUFNa3k5d01wenpIQnl4YkpMdnBxcEMybUpEdGR2dklRSVdYWVRNMzkteDRVNW9hWjlKSk80WnBsT0I5TTNyeGk1RkF1?oc=5",
@@ -53,47 +59,41 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPamdEd3FNckdKXzlnUllfdlFXaWxLanpZc3R3RVV5YVh5UXM2bjQwZ1NJTEpyQ2RtQldzMWhhLXdFT3BUZDA4T2dCT2R0WWhaanZ1OE1qOTJPVnBaako3d1JjSkZTV2dFV1BpaHNXUzAyeU1OLWFZb0RmdHphZGtYZTkzRDdoZ2ZXX2hGSTV2NGFDVmtH0gGaAUFVX3lxTE5faV9UdjBnaHJOb09lNXlnU0ZCRWswMFVJUHhLclZtMm9VVEtsbjNsT25qeWZPX1JvMUFUY2dQSlNCcHhUc3J4eVVhRTNsc1lmVTVBVjBDdF9rOGRyX0NoQzdpbjg4SmREMl8yVDFwTGE5QzIyNlFLM3dxV3hXdlVLYm5KZ1FLUG5jRWM5LUNqOV8zQTh0Y2l5b3c?oc=5",
           "date": "2026-11-09T08:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "Gachibowli police raid gambling den, detain 27 people",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUpmLUN2c19sVE9VTW91andWLTQ5T1JUcHJkMHZHeGEzQ2JUWnEyb1gxOVQyZHdRTnlvYlpuNVJGek10N1FEN2J0d0Jkdl9nTGZGaWxuTDRiRDR6eDVna0tSV0ZrZzVjVjhDUUx2bXhybHhHcUIzTk5DOUlqeWhjbTJlVmlCdw?oc=5",
-          "date": "2026-10-31T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 60 Rajendra Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Rajendra Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Hyderabad police arrest 11 in killing of ex-rowdy-sheeter AIMIM leader Murtuza Ali",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaUdFVnlVWW13OGNXaVNWbnYyTjljZmIzVlNnQ0NvSHRjTWlUZFRubTRvay1CZVQtZXUxeG9uUmNDTlkyS0lRWVBCVHFKYUFuSlo0QTdDeVg4WGpWYWNpZm91NjJEejBqZ0p1b0JjaG01WGY4eW0wZTA0aG1UTmQ1ckZvUlpSMDVQUWRQdTNEQ3JueEJKd0dOYUVaZC01S1FZREFoaDNMcFFiM0ZkQXZ4ZlBfMmY3VGFBaW8wS2pDX3Z5VTJYTTVzUDBhMXF5c1ExZTFjRXp0ZnJJQlnSAeABQVVfeXFMTjYzbGZ5VnJtUGZ6MmNaSU4yWWRoWU9fNUlQZnRoakNiMVRzQzFLcTRBWThkeVFQc0ZrRkdHOVplbmdGQ28xbWFrODFWTU1FWVQ5UmlRMGFMeHR3ZkoxTWxBM1kzVGV0RnhRekIzaURHQ0NXSUJzeWZLM2hlU3UxcmxYcG5aS3luVS1hRkVwTTNjTk5NblZTZEQtWDkyVHpiczN3YkZ4OG5MWU4zNWcxRmJielk3ZDUtLWh5Y2hrZ2NGenVaSHdvaFI5WWJuZ2lIdWJ3bDNOWGhOWm9MeDhRcm8?oc=5",
-          "date": "2026-11-30T16:43:00.000Z",
-          "source": "The Week"
+          "title": "Hyderabad Police Arrest Cameroonian National in Black Money Fraud, Begin Deportation of 3 Others",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPN3NvMzJHWEgzM0JEWmNCRmYyQVN2ZGpjeGtVdjREYm9LdVhPWWlZbFNnLXB2ZEdkOWNLLUJaXzJNdHFSZkxiMHFxZEczbU9Ed0J1OF9pMWVNMVdTeFhaQWVhcm11eDRyQlJkZWhycW5ib05yd0pUeHM4SHYySjJ5dU1lVERoUXJZczl3V1plNTBMYVNSWjlVOUU4QkNCUDBsZVVCbUJydzFzRVN2TEtTT2tYbFJoWlZrYnlMX1F4RHlWNkl4elNlOUFMR3dxOE5nTVZJbjVROUxKc1QtNEpJT2x2SdIB6AFBVV95cUxPV0FxTTM5VklZcVE5dU1pMUpPMmxHTFJyUUVKd21wUUdCblhyeVRwSl9ZOEJYcWtPck5qSHB5Ql9qZWdRSEZwTmpXd1VKRkRnSTZmVUZoamRfOXBfUElVR3c3TVdBWFR2SkttWk9zYTRVU0daS2RySzVXOHRGdTFGYjRtZU03bFluMnJOUlExTDBCOTVWdzRHZXY3TU9GM1ozOWtubnVCektqbVZqTlRJdmRUUzl0MG1PSFFxTzJnYWlYRTBoZG1ublEzNWl6aEpGbGVQbEJubDlOTWlLR3ZwckxkTG1oeUcy?oc=5",
+          "date": "2026-12-12T13:00:33.000Z",
+          "source": "Republic World"
         },
         {
-          "title": "Hyderabad Police Arrest 11 Accused in AIMIM Leader’s Murder",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcVBRemZDYms3SXg4eE4tMnhyWTVZOU5tZG01XzBKRm5BZ3dGc2Fxay01OEdoOTFQVjIwdnJMdk9lS09OT2ZKYkd2ay1WeHk2SEFISFdheEFES1FqWFc4OXhVdU5qNy1ZTmdkckxndjBiZWYxelZKaGxneUJwQUpnM21OS0wwMU5zSlZFbA?oc=5",
-          "date": "2026-11-30T15:43:15.000Z",
-          "source": "Clarion India"
+          "title": "Bandlaguda Murder Case Cracked: 8 Arrested In Hyderabad",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS2JsTHJfdE1BNWVOQlIyckQybEpJN1Z5ejhGclZhTk5aS3dZanJmUFpHOGRkQnJqb2FQZ0ZfR2F0Tms0R1AwdTV2V0ZWeFVRdDdGTHU5dzd4ZzlJaHFqSFJYMHZrVEoyb3hMYm5UOHdFcGVuMVNIUHJMcjJEQUNWeDRR?oc=5",
+          "date": "2026-12-11T13:53:24.000Z",
+          "source": "INDToday"
         },
         {
-          "title": "Vanasthalipuram theft: Thieves steal 30 tolas of gold, ₹20 lakh",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTR2bklDaFFwMmhwbnVxblJ0Vm5GNWhUNnZNWHdGV3ZmaHoxaF9QT09LMFhBWFc4a3ZGRTk5REc1Z25DOEdDT2FYbm54VG5TcHFfbFdVZHE3aFp1Ri1uRHRYM0k0VGNlQW1WMmUtS0RvRmJxVzN3VWVuRDlwRUtoTXBqLWdlOXptenc?oc=5",
-          "date": "2026-11-09T08:00:00.000Z",
-          "source": "Hyderabad Mail"
+          "title": "Hyderabad Police Arrest 11 In AIMIM Leader Murtuza Ali Murder Case",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWkxEOFBnOGZNQTNlZk5GR0h5TWF0Z0ZyVjVTUXhaQjctdnVKb0ZZbFJiUjd4MmhqU1Nod2xJOTF5YVFVY2JaeTNUQTczdVg2UkZwUUUxSFFPQ0h3SUsxSkV6LUpyYWdIQ2VzdjUya3dCLUg2bG9hVDdpZDJ5dnR4a3lHdXBscHB6cjBDMlQzWW9URGgwREtTcEpYUXAzY1ZWM0ZiRNIBpwFBVV95cUxQb3lQaG9hdXNaMjk4emVJOTFHc1VlRk5jaXJkRFNjYVlxUDlHU2VlNEhENDRuQjJYeVZGN2JCd2dFUmVLOU5iUWlieWs3ZDR0S1FET181UVNfYm5ud1dsX3ItVEtaVXJJVmJFd0RWanJ4SGthbUZTdlpBODd2TEdkZmliM3pIZjA4Vmc5Z2Z1M2xKWVU5eV9wMXdUdDFINlJWUFQxQy0xdw?oc=5",
+          "date": "2026-11-30T08:00:00.000Z",
+          "source": "Rediff.com"
         },
         {
-          "title": "Security guard stabbed to death by wife in Kothapet over family dispute",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbkJwWk50WndiSEZFaUJTcVlTb3JHNjBFcEludW5ORmJBaEZiaGVoNDFzVFZaMG8wRW43UWhOY3Z0SWxXalFnd1Fsa0g5U0lwb3UzYkVXLW5JcTV2LTFKMzNlSnZtUkFqczFlU0E3d1RQZGJtZVJyT3ExSXZxNUgxeE95b215UWpBTTln?oc=5",
-          "date": "2026-11-01T07:00:00.000Z",
+          "title": "Tarnaka medical shop raided, 50 intoxicating syrup bottles seized",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzJobFdrNjVOWURGYjh1MTNqV2UzYzk3aHVvc1U5UjVubmVNRUN3SzRHN29lbEVoYVYyTmR2dFhPT19sZjFOdElkS1JYM2ZUVHo5b0JpNl90anBPOGxZaUZSZXZmejd4STQ0elZpdlVnc2tfOG00N0VvQTZsT0p3blRzZGs0WG95amc?oc=5",
+          "date": "2026-09-30T07:00:00.000Z",
           "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 95 Jubilee Hills": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jubilee Hills\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -123,9 +123,15 @@
       ]
     },
     "Ward 6 Nacharam": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Nacharam\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad: Police foil bid to sell hashish oil to students; 3 held, contraband worth ₹40L seized",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFg3bGVKd0l1TTA3NEZVMi1sTlFtbWE4RUJGam5SZEFRaDhUakZlNnJtZnFKUWlPcE9UZVVqZ00wQ1lQLWI1MVY3WnZCRjlkVlFRQVZzby01OVV4VzFpTjJkaXlmcnlVNElOa3NiaVd1WWtnTG42Yll0a0lTQVlvTTBkT2pCek9mbFA0ckdRWEp0b1RzZFp6RGdOU0VHWVZZY29GWFlndlFUamZRSkpZb2VVRG1HSGRDZ2JkdUZSQ0pteWRn?oc=5",
+          "date": "2026-11-17T08:00:00.000Z",
+          "source": "NewsMeter"
+        },
         {
           "title": "Fire breaks out at women’s hostel in Hyderabad’s Nacharam",
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ1VjUDZnaUxIeGpuUXhiSHJQZmZSM3JQYjl0akVlQml1MVlYVkhISktPSHZBX0FrXzk4R28wbEwwcXMyT1hSeFM1NmY4Nmx5N3NIZzBidlVOQ2d5YWQwTUVpeHBfb1Y0WWk1cUR1U183SDhqSkJkZjhadkpfcFhscDVZckR2bjFJNVBWVFpVQjXSAZYBQVVfeXFMTUpPenNqZl9tekhudUlfNVZLckdUNFdfYzg4QXlMSTNJMVlxZFh6aXVEMnplclFLVXRCdGQ5S1BfTkV3S2dlSmFxWkNGcVNZS01PYlFtNTVoMlpZTVR4d01nU3V5bjA2blo3eFZlbG1fdDQ5MGxPRTR6ZDlVY3VCMWtfamtFWGo2ajlSVm54bTljUzVOSFJR?oc=5",
@@ -143,47 +149,41 @@
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE02SmFXMkhFVlo2X3l4UHQxUVd2Sl9xczZOZnNHVXNscVI0ajZobEg1M2N3QUJvZGpCWDlaVVNmWmlYamtxcXB6YTBzdUMtSktoNXRsRVkydFMxMVR0LWVjejJCbFVlRGlXS1F1RWp3NlFDQVEza2c?oc=5",
           "date": "2026-08-26T07:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Banned synthetic drug worth ₹1.6 crore seized in Hyderabad; case registered against chemical firm",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNcld2cVdfZERMQTRGRl9CVV9xd09Nb3NVSFZZMTFwS3ZtVkRyc014UlozdHY1dmxvTGFMaE01d09BT1hiWkRkdUtDM3I3b3dZRXNOQUJKVmd6Y1VqNlJmaGRzWHpta0JqdXRjaWV5RVk4ejhpTHFqUlFnMGdsZUYyMVpnVVNMZ1Bxa0JnOEMzNVFmTVV0R3JkWWxUc29NYjRPOFlTcmpUYVNyN2JDNktmdllGbVEweklQZWJlcUxWOVprY0t0MmQwamxYQzJWNFdlVWJ0X3JQNGRDZmo0X3pzaVRjM1pzUlRieFZtdklxeERHT0HSAfoBQVVfeXFMTWJ4dFVCT3c1NFpwdmdsX05mZUtYeDhpN3lUOHU0dUlXMENtMHhhdUlIbmN1bGU3SXVYbkJGZmM5S3pOLWdBTTJqbTdEQ2pnUm0xanhyUWppM1lhMFItSkplUXYwc3ZWWDhYTGZYWUNkcE93NTFKajl4bEpRR2xGZFFvbUpjZ2RQX1haZWpIWm12TkRIei1laTlyRkZONi0yQzBTcjd6WUg1dlgxaWRYdVdhVFVnR05kRVE2NzBsVzF2aXBqTmlmUW5TT0g1aVVoWThYOEZuNzdBNjRLTi1WNk8tcEN6Z2RoUVJGT0dPaVdJSHRxR2NSMlBPQQ?oc=5",
-          "date": "2026-07-07T07:00:00.000Z",
-          "source": "The Hindu"
         }
       ]
     },
     "Ward 59 Mailardevpally": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mailardevpally\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Caught on Camera: Mobile Phone Snatching Bid Turns Brutal in Hyderabad as Two Bike-Borne Men Attack Youth With Knife - What Happened in Those Few Seconds Is Terrifying!",
+          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOb1RmNmdPTzRQNnc2eUdoY3dlSTA3dHFENlRub01vMWduRVR6bGRBdEdBSGJHTTBCeXdzcXhwV1RRT3RLZXhLR25jcHRoUjdxWjYzaEppdllCQUtrT0h0Zy1oSVU3cEd5OGROUVJzb19IdG9HNlloWGV4ZV93dk1laHkwSmFHVnRjTTc2dUlmN2hBcDRUeXZPOHBqb0JLNjJKeFgyZTVPV044dUpKbU93VVRvQXBKRENOWTl4NTYwd2drT09lVFFTbnFrYjlVSkEzNmxyTUxyd1Y4WEZSRFFLS3NVS21NUDdxeGhlNl9KMm1GdWNYbmIxME1fNGRVZHBHQWd1WUZXMUxNWXFlNFJIMGhRbG5uMVNzVE1Lek9LRjNpNmRwYU56THh2d3NSVTBSQTZWZ1Jwdw?oc=5",
+          "date": "2026-12-09T02:21:51.000Z",
+          "source": "The Sunday Guardian"
+        },
+        {
+          "title": "Man critically injured as phone-snatchers stab him in Mailardevpally",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZXVYYUVIczE4eDFEMGhpYzcyT19jQ0N5OUFLQ1pVV3pfVmVQcTJ3U2h4YTZFVFM3R1lER1lqTFdBU3l4RTZWemk0Y1NOUVJsSWNwYm5oYjU1d2pLNFB3MG9BdE1EQXZUamJnenp1ZnpNSjJDZkZ5Z2lIdUpIWDRnSUl2X0xIMzdLVzk0TC0yQV9xTGR2Uy16Y0RoWU93emxJekHSAacBQVVfeXFMT1RnZEM4N1pSaWZXRS1aS0c3WXVDNWZWOUhUbkNUcXhmRWJLR1dkTV85N25mb3o2SkRvOU91ZjhnSXgxZWdmOXRybDJHR2h0VWNQdEUtVFZYbXpWNEhkUFc0V3NDd0UtcEZIX2lFN3RRNmFDYWpCeGE4NlVmWTNJVGdhQzJ4Tno3TzdJSzBvTFZNWFhLR0ppTVpsZjdzWTJRZzZjdGgySXc?oc=5",
+          "date": "2026-12-07T11:13:38.000Z",
+          "source": "The Siasat Daily"
+        },
+        {
+          "title": "Hyderabad: Youth’s throat slashed in phone snatching",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xeFEwRG9JaHVoRF9Dd1YxR2ZOeTVMUEJ5ekpxZFFYWDhnUFM3dE5Sb0xvcmktU185TjJ1YzlGMHM1cUtKNVZxdGx3d2tIeVlnMGxCajdaaFJxNlU2OWJuTUpSZ3RCQ2s1NGx4cWdxbjM3bXh2VllV?oc=5",
+          "date": "2026-12-07T03:29:35.000Z",
+          "source": "Telangana Today"
+        },
         {
           "title": "Six arrested in Mailardevpally gambling raid; ₹9 lakh cash seized",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNG52ZmlpNkZPOXJac01lOVlQVS1aejJYX25HUUVfa1RrTFpLUTljWmh6Q2dmS3BXN1oxUnM4Ny1zbkZ0X2pMeGs0dGtqTHM5WlBveUlKckhwUlpHVGd0RWRVLW1SR0wwU3NBSFNPMzE0dlZCZkVQVU8tWXRDZFNEYzBjV0JrajNoSW9Ia2FIbUtidGtB?oc=5",
           "date": "2026-11-17T08:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Hyderabad police raid gambling den in Vattepally, seize Rs. 9.3 lakh",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQN2dYUWt2UFk0NW5fSDhGdGZ5N2NIem42RHNIS3dPa01NdXBDSzBVUU9vZ0tUOEdZWUlzcTE2MXNPYUJqSUowcjFHRTVCTTVPdUx2cjhtUk5rbDdHTDVoM0hvRlhBM1I4dGpIRmRVTU9PV0Rza1pSbjBneU1IUmY1SE91eUpOQVZRa3pEbUpBekdmU29zRnoxWA?oc=5",
-          "date": "2026-11-16T08:00:00.000Z",
-          "source": "Telangana Today"
-        },
-        {
-          "title": "Mailardevpally police arrest man in Lakshmiguda house theft case",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeWo1ZGlIS1RPa1hia2pVVFB5ZGhJdU43V2NFakpsaVowTFFCZ1M0SFB5R1BLYTUxZDJSS1JTS0M3VDVkTS01NUx6UkR3S29DZ0xnRVB6dUNzbHN6T19JREl2QkIzY3RfSGp0TkJJUl9ycnVSbkc2bFdxMEJoTHNsMmRub1V3cWdzUE9Xd2RB?oc=5",
-          "date": "2026-11-04T08:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Mailardevpally police solve 13 burglary cases, arrest suspect",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUHp1dkZfU09VeExyY25Zb09mWnZiSmVaQXNMREswX3NwWVNGU3lGQWZFRXJnamt0dXJNN1BhTEUxUV9mNG9jdlM0cnM1UlNLMlNQejN2alNkSTBXMDFPQjdVeEhwelFOT3dDUGdwUmZXYk5Nb1FlSU5iZEFEYUdPcVR0LVlQTVZqa3p1U0RDTHQ?oc=5",
-          "date": "2026-11-04T08:00:00.000Z",
-          "source": "Telangana Today"
         }
       ]
     },
     "Ward 133 Macha Bolarum": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Macha Bolarum\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -207,7 +207,7 @@
       ]
     },
     "Ward 1 Kapra": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kapra\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -225,20 +225,20 @@
       ]
     },
     "Ward 136 Neredmet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Neredmet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Neredmet Jewellery Shop Theft: 2 Kg Silver Jewellery Stolen",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVWNaX0Z5Q0REU3A0WkNvNTdxc0RtQWZ1RTNSeVMwMTN5TkUtVkJKeEtZNmFDNHU1V1B4d0h1ei1hRVpwNGRwaWlRZm8wYXR5bXhfTk9UQVcxdFNCQnRsRnlHQ09xREtST0k1dUdEYlpNcWVBb0JwbFpPc1dXVXVpaWt6djJ1bUU?oc=5",
-          "date": "2026-12-03T09:16:35.000Z",
-          "source": "INDToday"
-        },
         {
           "title": "Hyderabad Gold Theft: Burglar Held In 556g Case",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5uV3R3dHE5T0kzX2U2Wi1kcUtPdnNRYmp1ckNaeHAzc0l0LXBVaEEweGVMUG1sa1VQYlEyZl9SS3ZBOVB6Y3hDekZ5NGVLUHM2MkpaeU9EY2huNUtSVTR4eUlYZ2VTY0FjU2ljcGExVzJicTF3QU9J?oc=5",
           "date": "2026-11-06T08:00:00.000Z",
           "source": "INDToday"
+        },
+        {
+          "title": "65-yr-old woman murdered, gold stolen in Telangana’s Huzurnagar",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHlMSzhOVXVTNWdHWl9jVFFDNXdJVkpsbmJycjRyejVvQngyYmZRN0VmMXhCS3ZhMHF0YXdlYmh1RTluLUlrTGFtd1h6MUhlQWM3clRTT2JEcml6N2phVkxrM2xiWVJ4QmhFQjlIM25UakdKcjQ0bFplaWlhTDQzSDlNNk9HYzRGVm1Ba09LQkdFX25IN3hIS9IBngFBVV95cUxNUy1nbnVhS3lHZzNnS1Z4c1lUZkF1NHgycDdJMllIRy1BQVV0S3d2bEVrZS1jelZqbG9hc19zMDlFTkIza2t1TVFQTXVDN2MxRWFWY2FZWnB1Y3diT0cyT0V6Q29kTEFaR2RUTHZWd0hoQzNpUXl5YWZOTkJnSENJZGdNWjFBQk1MNk1MR0V0cnotOXIwbGhpTEpNOUFJdw?oc=5",
+          "date": "2026-10-21T07:00:00.000Z",
+          "source": "The Siasat Daily"
         },
         {
           "title": "Man stabbed to death by friend in Hyderabad’s Neredmet",
@@ -255,12 +255,12 @@
       ]
     },
     "Ward 2 Dr A S Rao Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Dr A S Rao Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 5 Mallapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mallapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -272,14 +272,26 @@
       ]
     },
     "Ward 7 Chilka Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chilka Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 10 Uppal": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Uppal\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "253 ml Hashish Oil Seized in Ramanthapur; One Arrested",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnFtUUJ2cGE0LTRPLWtKN1VrekQ3Zmx6ak5yOU5WMm91MW9UUVZ1TGpFZVFpeUYxcUtqQnUzb05JaVpMVnk5SzBEdW5OU05RTmFqb0s0ZVRfX05pblZ5Vk1JN0VPT1dFV3NLbTd0ZVN2b3FvT2NvemRzNXZhY2hYZ19B?oc=5",
+          "date": "2026-12-11T13:56:50.000Z",
+          "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Hyderabad Gold Theft: Auto Driver Arrested",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81eGpESTlEcHV4S1VpWVMtZUVqLU5QeE9wRTZLOW5DdGs1RDVhcklHLTZSSXVzVU1XWUtNVkNBdGpzdkRsZHNhQXpPS3pFZE96SmJpcHp4SG1sM1didjhnRGVVS1pWcjM4blNyanVfTGw?oc=5",
+          "date": "2026-12-09T14:16:28.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "Bike-borne duo snatch 1.5-tola gold chain, phone in Uppal",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFhrZ1BKdzNueDFidVJ4c21JTjZNWDItVi0xcXJHZ0JYUFNVRHIxS1llazlDeHRTWGxXcEF3c2hYOFFYVDVvbG9TaHhpMk5MUkU5bWh6aE1XRjR3bW5kRE5VN1MyZGlHVGlka1BTTXlaOTdXWVp3NkZQTE1hSFIwODhIcWs2eG5xN3lZ?oc=5",
@@ -291,31 +303,13 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTXJlQmp3eVFmSVhQdklDLWpRd0txMGZtSTU3NV9GWjJpZU85SGpOUHpvSW9XNjlTdUN2UVB6UnpVaDI4dDd0cEloUXJ4dXJ0ZjhmTFVzSHp5OHhCRlBjbE1MMFFzdldIRzB5QVMzaHNEdzMzS3ByaUJQY1BpYXRCTGdUd3VyeXBWbDJJ?oc=5",
           "date": "2026-11-17T08:00:00.000Z",
           "source": "INDToday"
-        },
-        {
-          "title": "Uppal Fire Station Raid: ACB Finds Cash, 80 Transactions",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXUtMnY1UkkwV2RsODBHdG9OV01jOEE0MXZJSm5rVnhTcFZvLW85elEwUzgzemxpVUw1V0p0WGtnY1J3NGttMUgyMllNRzBycVNfaDVURUhGUnBIWEtKSzhEYnlWS0hkZUlicUtCbVV3ZFdMTjBRYTR0djNtOUNFUFZKQmlsMnZD?oc=5",
-          "date": "2026-11-06T19:36:05.000Z",
-          "source": "urbanacres.in"
-        },
-        {
-          "title": "Uppal police foil murder plot, arrest five with two country-made pistols",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR1FKbHpwQUk2SXRTREJILTc4MW9VQk5ObzdUZ3NPQ0R5TzZ4ZS1pS0liU3RGNkc5TUlLNGJVUGhCNzFtY0RZa1VzV1o4Ri1RSUhneDRQclRnS3EtVTQ4Y1MyQzlVZWhLdnJoaEduYU5SdGdlc0duMXVodXJxVVBSNTZEQ3RnN0dxSVhyandvVHB4RldfNEE?oc=5",
-          "date": "2026-11-02T08:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 12 Mansoorabad": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mansoorabad\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Babies sold for lakhs: Inter-state trafficking racket busted",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSHhaeFh2SjRScTd0NWhCMU9zWk9Lbmx1NWhVclMzR1dpallBNTRrTUc1UzMzWTBuREpxQVRqOHJMTUgxeFJjMlAwaWc4dWh2TVUxVW5SN19CaER3XzBOTGlyNi00RnRNNXp1NllManl2bzVaRU9WYnNfNVRjTXlNWDcyd0czdGkwOVlVemplWnIwbENweDNNNmRPZW1WVF93WDFEVzFsbXFPSERfYndQbS1KNmxVTHZZc2fSAb8BQVVfeXFMUG9wR1NvcUpWbzFXM0ROeEtkb2ozdGRvRUFsTHV5eDEwWUtYdkphRkhxdVB6TFlnMXRXVVc2T3U0X1BOZzNjZnZaMEc0WFNvYm5YTm1GQnk0UWx3SEgyZGJLV3JpUkFIMU5lQnE0X2ZVYkFrNTdRc1R1LVMxWUlqUnUxdk5DODdhTTREUllBSWh6MXI0Vk01OGZ2ekpNZzdxanpfd0hKSU9PR3B2ODl5d19EX0otalN5Z1BLekFaSms?oc=5",
-          "date": "2026-12-03T20:24:33.000Z",
-          "source": "The Hans India"
-        },
         {
           "title": "Fake Rs 3.20-crore robbery: LB Nagar family stuffs cash bags with stones, clothes to divert cash",
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX2MzNzZXNWtzSW5uWWRYRGpiYXQxeDB3ZFYwS05sLTZDbklIM1lhZ0U0MjVqVXRxdWdxeGwzN1lVMV92Q2FFN19QNzFUdkJzY0x2VUV0N2lkVTV5VDMtWnByNlltR3ZSMXZBcF9JSUxPLXJES1ZPc2E5NWRiY0NCUWI5dWdmdkNNckhLeWNWLXYxZkJjSGx3S3hqQ21sY2F4UklKa0JhbU5WQlFQQVg2WndLWk9LZ2FpSGhTOW1FQVlJTlBKMm13d0p2dw?oc=5",
@@ -325,15 +319,27 @@
         {
           "title": "LB Nagar police uncover family role in ₹3.2 crore robbery",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkJKYVNySVl5ZmxlSlZkUHJoenEwZ1FZSFlXQXJqU1R1YjAxaWpOS3VxOE1MSmY1Ti1nd0VOZk1kcWxUMS1ObUVPNFhPajlXTVIzNnlUSUljbkJzajREWmVnZ3NrdXc0YklfblVlS1p0dEt6LVVtSU1tM25oVXBVRGQwV3VVdU9oeHhnQw?oc=5",
-          "date": "2026-11-30T07:10:04.000Z",
+          "date": "2026-11-30T08:00:00.000Z",
           "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Hyderabad Robbery: Rs 3.2 Crore Stolen By Four Masked Men",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQWxoRVI4ZTlVWTI3NnUzdjlPWl8yRkh6Z0tFUzZlVWVQUjlHMW1RMjRzNzNYSUo1MWluaVZoanJvenBZUzJjWlFjRFRtSFl1TnktR1ZYTW4wUjB1cVB3c0FQMTNkU0tfUWhnZW11bXRPX1RpZTRVOWdXMlctVUxvTTVB?oc=5",
+          "date": "2026-11-29T07:59:50.000Z",
+          "source": "INDToday"
         }
       ]
     },
     "Ward 16 Hasthinapuram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Hasthinapuram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad couple arrested over alleged 30g gold snatching from elderly woman",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDhRY1N1aUozd3g1UnI4NTNBUGhrd0s1dUp6cnhkaENlNWtqS0Q1S29aMlhITWcyTWc4ZUtDRktabzZxQVo3d1piUWI5aDNTVTdjXzBpYjBQZHl4SS1ESTcwcG4xVWUxTFpxd0xLVkkxV1doU2plcy1ZOEdBVDVzam1BRkRXZHRWSEp5UHRqVk1rbzJEUDhNWUJ5Nlowblg2bGtTcEVvbXFHX0VPdGxfSHQ0MkVFVTFUT3FqS3ZYZTN6UQ?oc=5",
+          "date": "2026-10-22T07:00:00.000Z",
+          "source": "The News Mill"
+        },
         {
           "title": "AP couple held in Hyderabad for chain snatching to fund wedding",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR2tUaC1zbDFFXzBKTGNYUGpvSlJkV3JFZHFwOXNNal9oTm5sZVFKemwyQ0VReHlZVzdWbHBaSDNwcTlnSGgzZmhuR2k3eFNHQjlSY1lWb09sMGVVazJxMUpOZkhjVUtESmY5SjlRSFFxY0pBQjRGUGd1UGk2MmhKcjBYN3ZkZEpQM2pJRUVGTGVKeWtlNEFIcXN2c9IBoAFBVV95cUxQaE51dDlHWndPS09vSHdITU9hRmlUVlpXbThleWpRSjQ2b1BBUW9MNko2a2RvQTMxMndLZWVhbnZuMmU5NWthZXBSYVh3VjlEcmhoN0FFRXl6OEVEd0lJQl95UGRTTndsZUc4ck43dnpaT0plWjZWd2dZb1dQZERxNVVQdUdmTERBemlxT21GZER4cnJyajlNSmVfUjM0M2ZW?oc=5",
@@ -341,21 +347,21 @@
           "source": "The Siasat Daily"
         },
         {
+          "title": "Hyderabad: Man, woman arrested for snatching gold from elderly woman",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPU2w1cE1CX3Y5Q1k1YUliUmVkeUFjT2FtckNKVVRsOGtJZHNWYUtOWE9SbjZ4Ym1IQ2NXUHdVVUZ1RTNiWG15dTl5RzBQSzBOaTJnSktXejg4RUNfME5Ea25IcEt2OU9ON1JLNlVWODM4ZlBhZXdnR0F2ODk5MVlkWVlMaHJBMmE4bWZKTVVCb1IzY19pcmEyeDM5YjZpc3A1U2dYLXRQTnZ3X2tkZlpXQXVNeG1vODVxbV9SQS1nTzNTaFXSAcgBQVVfeXFMTk1wbmhYZnhvbUJlRDE5czNBREVjODdpTE5HYzEtRWtILVlOUDhoQVBwWHgzb2RtbEMyazV3Y3dDQ0N3R21sX2xQLVQ3RFVDbGpTU0p4NF9kQzBGZDZuaWtfekFsaFpnTnhlMkNvS1lUaVo1eU8wSEd2RXlVMFRkZEpHdDExS2tURGhVRHp5R0doNnJjeXBlWnp6eUVDWFFManlCVER5Vmd1Sm0wSklTWi1PVi04RUwycC1MeG1tM0pxYkhOTWRId3Y?oc=5",
+          "date": "2026-10-22T07:00:00.000Z",
+          "source": "Asianet Newsable"
+        },
+        {
           "title": "Jobless Lovers Turn To Chain Snatching, Arrested",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcFFmcmpzTkZWM21YRmxFVGptVzdqODE4RlFoWGpiSEVFODVoZldVZG5EbzhsS3dtWnNCSWp3OU53LXl1WG1iclFoOENuc2RkUGpXeGZpblpLc1ZlQnRQMldqdGtRR0lIVUpxSGdIb2NMQm83UnlSV1NoSER4OWFNNjY3eDVvdmQxZmhXVFJvSlp2eGFRZlFqallNZ1dfT3Z5b2czNmg1TVQxUC0yWFFvWm4zNNIBuAFBVV95cUxObmhESHROQWEtdXRXbHlOdWJaUDlXeGhXcm80RE9POU9PYktrZ2xXbkVKUHhIS0YwQVBfNGJ4TEFib2ZVZ2dNd0JxNzdOMDFOYUU2TndXeDFiMWhsYkNNM2ZVMDZWMXZsa0h2ajFRVGFCNmlwN25ja0JycW5UNkRETGxkX3BfdGZOQWh4ZFZNYjJHUjV5SEZ2S3RvaGVRejVtNGxVN21BVkpGc1dxakZoNFZVdFJQRUpy?oc=5",
           "date": "2026-10-21T07:00:00.000Z",
           "source": "Deccan Chronicle"
-        },
-        {
-          "title": "Hyderabad: How jobless AP couple turned to chain snatching to raise money for wedding",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYk8wRmxsa01wWVNxcm1IU3VwcjdLMlIxbDRVUnhCSno4dTF1YUk3ZnlwR3hYQUl6NV9CREVZN2N0UnhVbHpTWWhGY0Y5Y01TZXFqV1p6WmpTMTNlY2pKbE1vMmI1ZzhIdlBTVXQxV1RSb2I3WXk5RFBEamx0bG9IZkdQNlFidXNvcHFnbVJHOUlpbG02cWhfenpGaW44czQtMjdLRHU1MVhFUHIyWkp5b1BXMlRZVUxCSVNVUTZUaw?oc=5",
-          "date": "2026-10-21T07:00:00.000Z",
-          "source": "NewsMeter"
         }
       ]
     },
     "Ward 14 BN Reddy Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"BN Reddy Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -363,19 +369,19 @@
           "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPY3V4UjRlVlNyT2JwQlRqX2lMMzdyMktReVRWaUVXekk0T2UwUnMzbHZUbjRWc1p6VTlMUEprR0NmQXdTSlliTTZ6R1YzRTNadEpJb29vOVVyODk2R283VURzOEZsYlNVUG5jTV9GeW9vZllRUzZZQVdWSkF3NEZRYWpMU2M4NmJTMmkxcDNsZXpfRWtCRFdCU3djbE1IaC1HUTBvZ3ctWnN6ZGFsUkMtX0JQaklnbEtVM180UFppcER3T0Vwa2tpaG4tYWEtX2NvZjZPSGZHYUdjeXYtTmx3LXRJUHNjVXNQRTVaRXB2RzBIZ2t3emJLTnVTb2NnWU5tYnM0R0VaOFBxOGd4cnVmeFUzNHgtREpVdjVPQWVlUXVDbWJqLVBLREJDdHBwRDh5R1pOWmRaVEJreVRDckV5RjlZeHJkM2l6NTZZRlRHTXnSAdYCQVVfeXFMUFRfUldpWXBaUFFCM2pkYjg1OHoxNXp1RnB1SEdSRzBGRXZTZjByUG9IanpVRktpbmpsSnk3SHVwZzFqZ2pXRkQ0UXp2V3RjZjkxeXUyMzM3SXkwUkVNMUVQV3RLUHdDOWQ2TmtIVWtfUlBHZl82ZlJXenR3WGZtUmhZQnZXZFU4enptRVhuWURadndHZEFuWU1DVU1lQjdsN1BCQkp3RkVnbjlXcU9lWTllU0FYQkpmcVhtRkVQTWF3LU1jMDgxODQyZ1FXa0xEY29MZFhOR0NpaXNsQVR0aGpoRjVaWW96cGhnRzlod0oxajdQeVVYRU5KODNGeUNWYXU4VFNfZzNYQmNHUWNkbkEtemJXSnZ2UGdVaU5LckJZS1h2WWUyVXhrcUdEWDhlb0psZkVrQ3I1cVlGOXlmTnpxYUdGMEtmejZ4NUpoTkladDJBTVpB?oc=5",
           "date": "2026-12-03T13:21:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Gachibowli Police Seize Rs. 10 Lakh in Gambling Den Raid",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeHlEZDljYTRBTkhRTzJjM0xaWlAwaWlmU2Jrb0ZuallSLVh5TFdYaVlhdVpGRW5nblEtSWJ0STVaa29WNTBTem5wUE5Pa0F6X1VJOFlUdkpGTkhjSXlpazNBTnFqSGhTcDRvdmRkQ3pyQ2lCVGVfVEJPSjBJYWtFVk8zVQ?oc=5",
-          "date": "2026-10-31T07:00:00.000Z",
-          "source": "INDToday"
         }
       ]
     },
     "Ward 15 Vanasthalipuram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Vanasthalipuram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Man stabbed with knife during Mobile phone snatching attempt in Hyderabad",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTHlkdF8tZWJvN0hBUkctR0VrNHFEQ2xaWFg0eVBNLXpXWVp0TkRBT0R4S0dxTkZfZHlHTG5pTVdJSVJXRmlGcHViTjU5MUd2Tlp6cGZvMGdBSkUxcTRpN2E3WF9SVUo3TDNEODFnaEF4dHFMclh5cm9oNEJ2U1prWnF0Y0JNbTBtVEw5dFdTaXRwa1FhQ0ItVUhUd2lfY3V2TUc2Q0x6SW9KREk20gG6AUFVX3lxTE8wdTJDa2xlRXhUYnA0emppVUZjaWNqYWQxVnNUcy1DMXFOUUoycEhFZHhFSk90QmV6TzdKU2VyYXF6WDZYemRhYzFUbThnSHdfT3NIRlIxa1NWeXdhNzVzbnl1SjhnQ1Q0NXdrNnZ6aE5ic1d2cFFRb3M1YXVlSU9jVUxqQmotTWNTWDRqMFFON1RvemdOaENpWjV6VWNmWkVRWWRRQ0o3a3FGYkQ4U0pwQ0k4RmFFSHdZZw?oc=5",
+          "date": "2026-11-25T14:00:33.000Z",
+          "source": "The Pioneer"
+        },
         {
           "title": "Man stabbed, cellphone snatched near hotel in Vanasthalipuram",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWGtoUTFFQnlfSmxsSGZWaVhBVUU5aGpSandTTEZBR2VGc3JlNWxQajFadTh2X3BfZS1xS1lKQnRGRzNYeUk5aHFsblRuakxEUnNucGxOUlljeGRJLWttRm44N0ZEb2k0VGFDZEdvU3V5RVdVSFJYSHJLS1FEbTdKeXZkRXl2Rk5lY2JUZ0pR?oc=5",
@@ -383,10 +389,10 @@
           "source": "Telangana Today"
         },
         {
-          "title": "Vanasthalipuram theft: Thieves steal 30 tolas of gold, ₹20 lakh",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdTR2bklDaFFwMmhwbnVxblJ0Vm5GNWhUNnZNWHdGV3ZmaHoxaF9QT09LMFhBWFc4a3ZGRTk5REc1Z25DOEdDT2FYbm54VG5TcHFfbFdVZHE3aFp1Ri1uRHRYM0k0VGNlQW1WMmUtS0RvRmJxVzN3VWVuRDlwRUtoTXBqLWdlOXptenc?oc=5",
-          "date": "2026-11-09T08:00:00.000Z",
-          "source": "Hyderabad Mail"
+          "title": "Hyderabad couple arrested over alleged 30g gold snatching from elderly woman",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcDhRY1N1aUozd3g1UnI4NTNBUGhrd0s1dUp6cnhkaENlNWtqS0Q1S29aMlhITWcyTWc4ZUtDRktabzZxQVo3d1piUWI5aDNTVTdjXzBpYjBQZHl4SS1ESTcwcG4xVWUxTFpxd0xLVkkxV1doU2plcy1ZOEdBVDVzam1BRkRXZHRWSEp5UHRqVk1rbzJEUDhNWUJ5Nlowblg2bGtTcEVvbXFHX0VPdGxfSHQ0MkVFVTFUT3FqS3ZYZTN6UQ?oc=5",
+          "date": "2026-10-22T07:00:00.000Z",
+          "source": "The News Mill"
         },
         {
           "title": "Jobless Lovers Turn To Chain Snatching, Arrested",
@@ -397,19 +403,19 @@
       ]
     },
     "Ward 139 East Anand Bagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"East Anand Bagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 20 RK Puram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"RK Puram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Hyderabad: Syeda Faiza Kirmani Arrested For Allegedly Dumping Fish Waste On Navratri Annadanam Distribution",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeDhtUXgxZFFvOEdDVnBxWlduMWs3ZlpYakhTcTduTmpfMlNJcFNlNkd4QmFKdExxcGhUN1oxY0tQLXdBY2VDZDNuZ3V6Sl9QS0hqanl1cFZ6SXM3bFRGcnBvTUpsQldLcEtZQjhRcFlDTUk1ckdHUGdYLW5HVXhaUHU3alBjbld1RUppRmthVnJDZUtPbFpDX0N4OTUwWlRfWUY4aEVjTExzc3pYZy1XMjBxWnlhQ19aeHZSM0VxYmFja1F5bG1RN2hLWklNUQ?oc=5",
-          "date": "2026-10-16T07:00:00.000Z",
-          "source": "TheCommuneMag"
+          "title": "Tensions flare during Durga festival in Hyderabad: 2 women named in FIR for dumping fish waste near Annadanam in RK Puram",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQU0FmS290RjlhY0tfOXR3WllwcVpxMFlzLWQ1bzFKR215S0ZmbTFKaFR3VF9sMkR4cHhWMkR5OVp1MlliRktNbGtHX3FOTUdYTjdxTVBnTENXdlZBS0duUHZWeUljQnlKRC1RblphUTNWRnJVOWFBYlFzTkxsNjFjUVlIV1BDZDN2VG4tUGtzMDRCeF9uQ284SjNWUk8xUWVwMTZmYVlmSjNtNkdUTUhGNjliQldrQU1ZVUZiY19NWlpRUTZra1hPZUVQVk5URnRiQTlpWkZVZEE3UUl1aDk0dFdhRmxtejRTeXJET2dRX09UdlJrYzhIOTJuZEd1RVJuZTBRa2pfSG5TU1hwbFR3Uklldw?oc=5",
+          "date": "2026-10-15T07:00:00.000Z",
+          "source": "ANI News"
         },
         {
           "title": "Woman arrested for allegedly dumping fish waste near annaprasadam point in Hyderabad",
@@ -420,19 +426,19 @@
         {
           "title": "Hyderabad Woman Loses Rs 21 Lakh In Fake ‘Digital Arrest’ Scam",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSlAzUXZURklGMWFlU0pTOEtyYjVvYTFreFVhTzZsUjNnOXZ5X0xSWm00SnVNdXBwNkRTRDF5SG8xa3VLZnpHQU42WlhWOXlkS0FMTGx4bDZGbmFPMDB4cHdJLTNMajhXR3d6LXRFdzlDZFkxZUMzaGpja0o0RUFDVEs4T2V6YTQtdmJMRWZyVUQ2WVVKMHVuOVVESk40cXlPeEtoQQ?oc=5",
-          "date": "2026-09-09T07:57:01.000Z",
+          "date": "2026-09-09T07:00:00.000Z",
           "source": "News Mobile"
         },
         {
-          "title": "Hyderabad woman loses ₹21 lakh in digital arrest scam",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTGZ2d05DMXNkZkg1bXo0WFlaRUNSMnVURjI1dHVzZGxUeUYtOWVPekpwZHFsaEJPN2hoSGtNY2ZBbWxLOWRzZjlCYU9YVTRLR29KaTRnZUt0bFVoVW9KNlpyTUZnVk9EQjdTQUtuTDFDSFNTdEpTbU9oOEM4OTNqZGJDNHNlZw?oc=5",
+          "title": "Hyderabad woman loses Rs 21 lakh in fake digital arrest scam",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjVJMVBjdF81ZGtkekg5Sldaa2pRRDZOTTN3aUpzMDNxNmlZZFVfNWFTcmtkeFBRdHpRb0JWYzVBbW9Nc3ZYYmtlTlpZSWlGbVRkd1lxNEo0T3BvTV9yUi1USDJmV19hR05ZejRsbW5ickp3dURuRGVBRm9uY1drNnRKSVlCWUF5QmczNlp5dzg?oc=5",
           "date": "2026-09-07T07:00:00.000Z",
-          "source": "Hyderabad Mail"
+          "source": "Telangana Today"
         }
       ]
     },
     "Ward 21 Kothapet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kothapet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -450,14 +456,20 @@
       ]
     },
     "Ward 8 Habsiguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Habsiguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 9 Ramanthapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ramanthapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "253 ml Hashish Oil Seized in Ramanthapur; One Arrested",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSnFtUUJ2cGE0LTRPLWtKN1VrekQ3Zmx6ak5yOU5WMm91MW9UUVZ1TGpFZVFpeUYxcUtqQnUzb05JaVpMVnk5SzBEdW5OU05RTmFqb0s0ZVRfX05pblZ5Vk1JN0VPT1dFV3NLbTd0ZVN2b3FvT2NvemRzNXZhY2hYZ19B?oc=5",
+          "date": "2026-12-11T13:56:50.000Z",
+          "source": "Hyderabad Mail"
+        },
         {
           "title": "Hyderabad Kidnapping Case: Nine Arrested Over Rs. 1.30 Crore",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWWVwWGhjanB4WU1Qd2VmRGVlWFhkcUxuME1BY19MUGE1enVJZWVQb25ZemI2R1Fvb1p3REswQWpGYlFhMDJhaEdOdEMyOHBZd2xQX281Ym1JMjE4dFdJLU42MExaVDB1UXZ3b0trTlczZ2tTZXlVZ3pxUnB1bjU4UEJDVExxU1E?oc=5",
@@ -466,15 +478,9 @@
         },
         {
           "title": "Hyderabad cybercrime police arrest two for supplying bank accounts to fraudsters in Rs 70 crore scam",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd25hQUd3RHdtMlAwMFVPOWhyUkFoemNpTC1UdURPZG43U2xVcFhMVGRMTGZGRXpUaV9BeGVtbVp0dERHVlY0VWI0N0hGUzRvZnlJTXdWMkx3MDI2dXBUZmlsVEVzblBYVzJyNU9GTW1tSEFZN3o3LWdncHhpZGFQLUFYZEVJa1RTbW5fMmw1Umh5blBSRmhGR19YOTNWX1hYMEF1VC1hc1poZW9nQnlLYTZJYmtuWHl6T0lLWDZrb0I3cWNESVFDNGl5Zm1ySWJxUDFLaFVyYlhYXzVqOHFoM1FpLXhRVE5VNnZhYTFaQ0hjLS1f0gGCAkFVX3lxTE91amtjcDZ0MlBEUl8wcGs4SnRWTXlOa2lZYzB3d3JSb2hKZ0ZOUnk3T0paaTdCSDh6dE1rYUN1T0Vhd0dDWFgtblBBZl9UV0dEQnd4czZaQU5aQU0xMkNKWnVYWmRmUG1vV0E5MGowbGNSVUVaM1JBRTJsa0xEc3Z3ZXMxNVJOZUJqR293ZU5hdmJuSmpTaTVzQ1hWRkJDZGtQZjZLMVRlV01IbjR0WE96S1ZuWEdaSTBIRkhTTFJHdXBmbGZRT0FGbnM3QndXYnlrUkJrWHdrS3pzRF9nSzFDaHQ2UDZyYW1fR1FNRV9URFUzeVdWLTN1WjR3QXI0dldZdw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPd25hQUd3RHdtMlAwMFVPOWhyUkFoemNpTC1UdURPZG43U2xVcFhMVGRMTGZGRXpUaV9BeGVtbVp0dERHVlY0VWI0N0hGUzRvZnlJTXdWMkx3MDI2dXBUZmlsVEVzblBYVzJyNU9GTW1tSEFZN3o3LWdncHhpZGFQLUFYZEVJa1RTbW5fMmw1Umh5blBSRmhGR19YOTNWX1hYMEF1VC1hc1poZW9nQnlLYTZJYmtuWHl6T0lLWDZrb0I3cWNESVFDNGl5Zm1ySWJxUDFLaFVyYlhYXzVqOHFoM1FpLXhRVE5VNnZhYTFaQ0hjLS1f?oc=5",
           "date": "2026-10-12T07:00:00.000Z",
           "source": "The New Indian Express"
-        },
-        {
-          "title": "Polytechnic Students Clash With Police In Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lM1YyWTB1cVJ2S0FDMXNHMFRUNi03djRDSGs0eWhKeVdWRUhncG9sNnpsUEI3Y2RrNTg1WENPWlQwcUxjV0RaWVhvZmZVMmMwUzJzNllTcTIyaGh3dnlGVVJGVGNhdVRoUm5YUDVOQ2pCWWs4dVJoRjR1cDZkZw?oc=5",
-          "date": "2026-09-10T07:00:00.000Z",
-          "source": "INDToday"
         },
         {
           "title": "Telangana BJP chief claims house arrest over polytechnic college visit",
@@ -485,19 +491,19 @@
       ]
     },
     "Ward 92 Venkateshwara Colony": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Venkateshwara Colony\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 93 Banjara Hills": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Banjara Hills\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Banjara Hills police arrest man over alleged bathroom filming — Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkpZbkJqUDVOSW5iS1J2QmZmdHEtQUMzLXdMNkFzUzlZU05NMldFSkM5TURla2ExZkJKU2dpWXh3SjU5dDNPeVNWN1FfUFBQLXBwZ1pydzExVGNDM29PQjZGbjc5WDJlVWdmaU5qTUNWaEtCZnAwTFlOenpYOF8zdG16b2htX2tDVTNwY1FHX3A3QW53QnJjeXhxaTh3UQ?oc=5",
-          "date": "2026-12-06T02:31:35.000Z",
-          "source": "NYOOOZ"
+          "title": "Banjara Hills Jewellery Fraud: Rs. 32 Lakh Gold Stolen",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hRy1iaFlGZ1ZJMFFvWU9tZlVib0pQendDRXZCcUxkXzN2RExaM0ZKd3NRRFJReTZ5V3I0QlE0anNnck1QMHU3Q1VTWnhSWDVtajI1RW1hYkxJVE5uTmxuS1Y3bHYxSjdxMUpzYVlvSWo5Ym5hbDFLaGZuT0RkZjg?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "source": "INDToday"
         },
         {
           "title": "Hyderabad man held for rape threats and intimidation",
@@ -520,7 +526,7 @@
       ]
     },
     "Ward 126 Jagathgirigutta": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jagathgirigutta\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -538,12 +544,12 @@
       ]
     },
     "Ward 124 Alwyn Colony": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Alwyn Colony\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 128 Chintal": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chintal\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -555,7 +561,7 @@
       ]
     },
     "Ward 132 Jeedimetla": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jeedimetla\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -585,12 +591,12 @@
       ]
     },
     "Ward 130 Subash Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Subash Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 129 Suraram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Suraram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -602,7 +608,7 @@
       ]
     },
     "Ward 125 Gajularamaram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gajularamaram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -620,7 +626,7 @@
       ]
     },
     "Ward 116 Allapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Allapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -644,7 +650,7 @@
       ]
     },
     "Ward 114 KPHB Colony": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"KPHB Colony\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -668,13 +674,13 @@
       ]
     },
     "Ward 108 Miyapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Miyapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Miyapur Police Arrest Oasis Fertility Embryologist, Niece of Absconding Sadguru Director in Egg Donation...",
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNSk1vWHdhaGUyZzdlNXdkSTY1VmtEdGtKb1RObjd4VHFJWGMwcUdqWlFoUnVYQ3paXzhXdDdjVVZycDByS09Da3FjMVhXTkdSVEluamhBWTVTcy1nTFVOYl9LZlJSU2YwRkNBRm5NMkFuODFFenN1WnM1RnRmeHpxWkFKWnJjSldnYjZHa2VPR1RqdU5iaEdXQmRUX3pzWmlGSTZqUXRQRkRoenJjUWJBTUR3TG5NX3pUYmlQMXZsUk51dDN3eXdDaV9ubEprMEcyWkZzNlF3Zm02SmlGNWhjdE5NN1kycXhVVXJmVWt5dVEtX1ZEdjIyZEJKdXBDQmhxUklKQnc5SdIBjAJBVV95cUxOR1F4ajF6V0pTdlRyMDAyMmdQdTYxeDF2MzlhZVFzeHpHa0N0VkdYaXNHeS1qTmxja2ZpdXBvdGhlUzRXTzZRSEM5SHhMZUZNdWpEQWk4bTdKbzRjTURxb2dJdklQeGdubjlydlFGS2wxUC1mbVhIZWpJRW5GRkVidmdUXzdsdkpDdXFCZGUxSHNxQi0yRlNsQi1oZkYtNmRkS0NfTjRKZGxUUThKcm1QRExTZW45Tng0U19JUHdDNVdoakhia1BDMzdSX21pVTRDTU5PNEptLTJzWkN6RzF3NXRkZnNLbllhaFJsWlF6VGlTZVA5MzF1V2RSVC1LbjV0LUZFOWNQakdWd2d6?oc=5",
-          "date": "2026-11-29T17:50:19.000Z",
+          "date": "2026-11-29T08:00:00.000Z",
           "source": "Deccan Chronicle"
         },
         {
@@ -684,23 +690,35 @@
           "source": "The Siasat Daily"
         },
         {
+          "title": "గోల్డ్ చైన్ ఇస్తానని పిలిచాడు.. ప్రా*ణా*లు తీసి పారిపోయాడు! | BIG TWIST In Miyapur Doctor Srujana Murder | RTV #DoctorSrujana #MiyapurMurder #HyderabadNews #HafeezpetIncident #DoctorSrujanaCase #InstagramCrime #Miyap",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pTzRuMmJ5LVlqbkFGemo3NXR5Q3FYT2NMTWI2T0VjYXVJTFJDZy1ZVjdXWHJtTHJaWEQ0bklZbWZJREVVWXJBdzk5OGh5b3FBc05uNkJR?oc=5",
+          "date": "2026-10-03T07:00:00.000Z",
+          "source": "Instagram"
+        },
+        {
           "title": "Telangana EAGLE Police Arrest Suspected Drug Dealer, Seize MDMA Near Miyapur",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR3RaeG9HTGRkSjJHSV9kREVsTVFQUGNRR2I2ci1Yc1ZSTWw1NHhCTHNZVHVhV1RsVHlGRVZkUTQxcUptUkRXci1qeXpxeXZtMDF3NkRuNnlsRHdxNzhtOExkZmNxdEVsODZFYWs1cVJiLXdoX0FwNzQ2MnQ5eHpjSmktZHZzU3Zfekxmcnp3VHFza2ZUZGdaV19Qd0dqQnNmRUZRdzBfRW1jd3BoTDF3aWt3?oc=5",
           "date": "2026-09-21T07:00:00.000Z",
-          "source": "Oherald"
-        },
-        {
-          "title": "Hyderabad: Dancer arrested in sexual harassment case",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXlPNXJReGNlQUZPVE9UM1IwNzhVUi11S3k2ekk3aTZwZTNtMTZFWkFCOXpHbGFtWHlwWHI3WDZzbGUzMnhETU1fR1FXZy14Tjk5cGZUbUNGTm1VNGx3UjQtbV9Ud2VwYUdqQzhueU1sVUVPYktrZ2FEWjR2ZEx3TEFueFY?oc=5",
-          "date": "2026-09-12T07:00:00.000Z",
-          "source": "Telangana Today"
+          "source": "heraldgoa.in"
         }
       ]
     },
     "Ward 107 Madhapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Madhapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Madhapur Police Arrest Four In ₹52.80 Lakh Robbery; Victim’s Friend Involved",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSmg3alpaUVNaUFJtWVZPQ1IwLWNYMlM5SUpFcWkxYUoyMEFyUkwwX3BIbFZ3WkJHeHdIRDlNTWxOTHhCX0VvUDkwXzNrQXNpNlI2Z3ZFWXhWZEt5cEJ1WXI4T0ZKeU9VQmVJWlEzTmVhbmhYcUMwQ2pYYnFpa3U5d3B4REw3Ni1lcTRmd1FiRm1teWJPalVjc0hseGx2T3NkUnVWY1N1aXExanViejBCTm9JS0ViaGM?oc=5",
+          "date": "2026-12-08T16:08:54.000Z",
+          "source": "Telangana Tribune"
+        },
+        {
+          "title": "Four arrested for robbing ₹52.8 lakh in Madhapur; ₹29.7 lakh recovered",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTlJUZmE3dlEwTktpNUJ4UHd5SFpLTnV0S1ZxaG43Slk1SF9XcFlJUmdlZnh6b3BOU0xYakMxTmpvVFhaRnJSOGN6M19Lc2VXMDVCbm84NVZBcjRYTFEtZEp4ZW44Z29NOHJuRnVpVDdHTVFCWXgyQlJ5R1ZJYzNnSU9oRDc?oc=5",
+          "date": "2026-12-08T11:22:38.000Z",
+          "source": "Hyderabad Mail"
+        },
         {
           "title": "Hyderabad: Man sentenced to 20 years’ rigorous imprisonment in Madhapur rape case",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SX3RCbXBacENHbllrZVFsdEFXa01tMU5sUGVNNkNlQ0R0akZyTXh2MEZfVHE3RWZqNTA1VHhFMWk2VWhjRUU5a29OakEzU0VoLVM5cDB5emcyV2RRZzBfVU5EeWtYakxhdTdBbg?oc=5",
@@ -708,40 +726,28 @@
           "source": "Telangana Today"
         },
         {
-          "title": "Cyberabad Police Bust Madhapur Call Centre Targeting American Loan Applicants, Arrest 29",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQelBxVGM1NlNWRGU4TGtGd0tuOE9DSXdySFV6YUdhT0otZFRycGZWVGUzMnVXRUstdnNyb1Z4dDBpSEZwa2t5aEc0Yk56c012blpKREZOTFJvbTJ2UG40SG1NSWxnRjNyQ2Y2NGJ0d09fbFV1RUhDLUY3WFRvVm1JM1RMeVZ2eG4zWEFFQXV0WnFTSFk0OTJiZUZ5b2ZLenJyRTk5YTVrVlMwcXptTWk2enNHM1VTMWFPcWNnZXdn?oc=5",
-          "date": "2026-12-02T20:10:45.000Z",
-          "source": "Telangana Tribune"
-        },
-        {
           "title": "TG-SAFE Discards 60 Kg Expired Cake Bases In Cloud Kitchen Raid At Madhapur",
           "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLXgyZ3JGTDJXUlFfcndCZjUxN2FrbVQxVHh3Z29uMWdTdnN3RWo0aXZUYm9HTG5Fenp1bTI5dGlQT3U5a3dhVDBhSlp3bG90ekNNTWlKTVdldkpCb3JqT3NLSUp4V1lVNG9JdVJfOXlDZUpPcWdHSnhTTDFISy05d3ZQc1ZXLTlTWUppREhJYTVNYTJjd1pyNGNIT20zNEJvSEl5clV3YWZzWEtrUnhjRlU1VC1nNWtRVGczMW5HT1I3Nm0ybUg1bXBUb0pYNGoyeHRhWk5TbC3SAd4BQVVfeXFMUFRVMFRjUGsyQVZENUtxV3ZTcDNibkZiUWZ3dElMREVNcUdfMzg5QlNtakhCaFVydGJ0WWN6V1lDTW9hZTJIY3N6dlczQjdUMkpGTVBKRkd5NTBrT3pzZzdXcVZfVGM0N2ZCcHJHVS1fM0Q1UzJ3d0ltWjNobkViRWJNcmJRR3d0NnY2NmxvNGtXeUlPc2cwRnJWN2ZkSE5SNVh5M3JDQXhGZWxpNUw3WmR3N0RGOG83Vkt3clRIRG9KcFp3a2NFcmJZaUxLeTg5djk1TU9GNTlrMF81SEJR?oc=5",
           "date": "2026-11-10T08:00:00.000Z",
           "source": "Deccan Chronicle"
-        },
-        {
-          "title": "Eight cloud kitchens in Hyderabad asked to shut after food raid",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY0NocFBFOFI2R1U0TERrb0FwZVp5dFFXQ3JBYmx5Z1NKdzJRVHZnWGJUWjV2V3ZVSGJsVjRqVWNDM09CNzl1YzJIOTA3R2JwWW54aUg1ZkRETGp6QTZJQWthZVlHM0w3emowY3pwRkt0TWx1VHFIZHA2XzVfbWdROWNfWEx6NXE3S0o0cnJTLXNyNlRZZjdfRjFYVdIBoAFBVV95cUxQTzFUTVhYQkxhVHBqVUdpYlNZa01sd1dYTm9sZEVMUnc3X25naDBzbjFVN3FQUXpKWmpPaUtNeFBjVUM3TFdEc0hfVUZVY05qdmZKa1lzVmhPUUJCdFQtcXVobjgzeFBFTGFyTUNHajk4VW5EV2pick9NQ2M1dFluT1lZNTdjeUoydXkwMDNvQWFDazdEQnFyV2RUb0M3MzFV?oc=5",
-          "date": "2026-11-10T08:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 109 Hafeezpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Hafeezpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "TG SAFE Raids Hafeezpet Pharmacy for Selling Medicines without Drug Licence",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcHVpRWs2NWRxLVhOMWpiY1lzLUp6SkE3R01IeHZTbnVMQm03cmFmY0t6TzgxUWM2Qy1XZjFNeXF5cmZkSUVOZ0s0SnRiakNpRWJDYWVEOVFTRmZZNmotQ3RUTjIxRTIxQnhSREpXaFBGTTNObWZxWDczMUVDSjAwUkpaLUtObTZyYnFDNUwwT3dBQWlRMVdOdEg1TWotNDNxUWhoQnVHMkJyREpNSjg1UnAyZFd5Ry1IcFhYb1FodV9CWlVtQmd5bXhkRmtlMmdHRC1qQTdGSTdaVnZFbUHSAd4BQVVfeXFMT3B1aUVrNjVkcS1YTjFqYmNZcy1KekpBN0dNSHh2U251TEJtN3JhZmNLek84MVFjNkMtV2YxTXlxeXJmZElFTmdLNEp0YmpDaUViQ2FlRDlRU0ZmWTZqLUN0VE4yMUUyMUJ4UkRKV2hQRk0zTm1mcVg3MzFFQ0owMFJKWi1LTm02cmJxQzVMME93QUFpUTFXTnRINU1qLTQzcVFoaEJ1RzJCckRKTUo4NVJwMmRXeUctSHBYWG9RaHVfQlpVbUJneW14ZEZrZTJnR0QtakE3Rkk3WlZ2RW1B?oc=5",
+          "date": "2026-12-12T08:16:58.000Z",
+          "source": "Deccan Chronicle"
+        },
         {
           "title": "Paint shop fire in Hafeezpet sparks concern over repeated accidents",
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSERaaU1xWng2Wkdxay14VkhYVGV6T3hqbkJEQTM4UjBQMVJhUnlfQ3psZTB6QUo5NkhiYUdwbzdnbEl4MW1KR1cwWXdzN0JGM3hmdG5wY3c1M2U5UjdWbkdTWk45a2ZnNjhXZ0RRSG53T2lTMmg0eTJrVjRxazRsZnhrUE1Dd2wwSER1bWxZQWxqSVJIM0RuWW10VDJSdjhm0gGmAUFVX3lxTE9OOWxKdWRIaEdDN1dwWnFJYTJZTm9yV1FxN3MxY29kUm5IeDBRaUlTTmEwVkJVOEVVdDRSenMwd3B0Ni1mUXdLc3VHNGxWNTNkWjJNdjRNY1ZoZkJaVHlXSVhoUG95QTg2eVAzTFJXeUNOSV9FajJreF9xQWNMTmE0MnJlYlFtYjg3bW15TGcxTTJZQ1NJN19jNjJJeXBjN0ExWWhZemc?oc=5",
           "date": "2026-11-21T08:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "Telangana Home Guard arrested, dismissed for assaulting woman at Hafeezpet Railway Station",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkgyRjJNZTZ2VmV0NFp4N1VKV0ZFaE9VMVcwaWMzZm9PcTU0Sm1iQllFN3hjYUxYMEl6TTJmd1hQaGVIa0dUcXJGbjNMRGlsVkZ5NGdweGtXNGVSdFFzdG9kZ0M2MXRoQlhVbFkxb3RPaGJ2V1RWcEJrcTVKX2hmRHdmN0E0VFpOUEhMY0J6NkJUdDB2NkhTQ0pRbnBDVDVXeEwyc25GOE1WU0R1eGdPUHpYcUZ1NVBrSkdleTZlUTd5RmdE?oc=5",
-          "date": "2026-09-19T07:00:00.000Z",
-          "source": "The South First"
         },
         {
           "title": "Viral Video Shows RPF Assault On Woman At Hafeezpet Railway Station",
@@ -750,15 +756,15 @@
           "source": "INDToday"
         },
         {
-          "title": "Woman assaulted, dragged by hair by home guard outside Hyderabad railway station; arrested after video go",
-          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQVhTN3U5S2NwLThJT0VZN1pCWEc0aEhIQk9yUFFrLVVrTl9VUm1La1VwQi0zbkFTMUluak5uSHl4MWtMdVkydjVmbUFjQjgydDlMUG5zQVhZU2tXeVlMYkMwRXBFWm5hWlJaZUlrTWJXQUdRZHR0MTI0QlE2YmgxMFdITVN2alJXVy1xeGFHWXpZNjdsNjRtcmRfZ3Z0TUpDVllYaTdINFhKdjB5aENBQldSZXdxQWFmSFZQMXpUcWdMT2F6WjVRMjhVSEZnWmJMVWxrcExXS2pWb0hURmFWTFJoVmxJUjRURVhNX19ZazF1YWVXd29xVUhPUW5XbmR4emZ4akxGZ0dQZEluUi10M21OM3lHZWfSAZwCQVVfeXFMTWNoU3hMNWxTRWQtMUFob0dxNWhsZzNQZF9jV3lSWDY2UGw2TXIwajY3VE5qR2JmN3R1bW5FY0RFTVRNRW1UeGVCQm9BR2dHbmJuU1RWaVpWcGFfYWFpbkFhR05BTXl1bi1EYWZUbUJUbV92azhwN3d6Y0lLS3pvM0NmZkFGRW5GdHdBR3hwaDVoRGVCWnFFQlRoSU8xU1BqZHVXdllLRUF3U092MEVvVmJFaVk3cndaUFhnREZITDNMdmJhV2FkMmROU3QtZUZzRWRUaEZGRks0eWFuT1J1ZG1SLU5fOFRDZmV5M01PTHdkdGNJcUE2Y1Jneld2OUxIUHprYXkxTjZRTVVNdWpoalJVd0VQY0llY2RfMmo?oc=5",
+          "title": "Telangana Home Guard arrested, dismissed for assaulting woman at Hafeezpet Railway Station",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQkgyRjJNZTZ2VmV0NFp4N1VKV0ZFaE9VMVcwaWMzZm9PcTU0Sm1iQllFN3hjYUxYMEl6TTJmd1hQaGVIa0dUcXJGbjNMRGlsVkZ5NGdweGtXNGVSdFFzdG9kZ0M2MXRoQlhVbFkxb3RPaGJ2V1RWcEJrcTVKX2hmRHdmN0E0VFpOUEhMY0J6NkJUdDB2NkhTQ0pRbnBDVDVXeEwyc25GOE1WU0R1eGdPUHpYcUZ1NVBrSkdleTZlUTd5RmdE?oc=5",
           "date": "2026-09-19T07:00:00.000Z",
-          "source": "The Times of India"
+          "source": "The South First"
         }
       ]
     },
     "Ward 110 Chandanagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chandanagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -774,21 +780,21 @@
           "source": "Hindudayashankar"
         },
         {
-          "title": "Fire breaks out on 14th floor at My Home Jewel",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIN0I2V1NCRlV3Z1ltQTB2QWhqdHUwdTQ0ZTRncmdWSXpuWXY3OWx0SXdkdUNLZmdSZWI1YmZESVRhOGFMNG9kRjNqczRFeXRhWHhfTHlFa01wSkNqZEpSV2gxSG54LTd0UW56RDdUaHhNb1BGeUMw?oc=5",
-          "date": "2026-10-07T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
           "title": "Four arrested in Balaji Jewellery heist in Chandanagar, Gold and Silver recovered",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2REZFV0SWR6RW9kZVdzNFlhY2VGVVNYVEJUZXFkOVNCLXdiTnBDTUhXc041cVBkSURaa1lzSm9HNDBvMFZQc05UbEtITUhTZGJCbUFoWmlTNjROM3hXa2F2UFJXemdtd0FqRkVJTkt1dnhHdzNTOHFFNXVhRUpZdzd1OFNIa3BkVVdEajVBS3FYdw?oc=5",
           "date": "2026-09-16T07:00:00.000Z",
           "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Chandanagar Police SI, Constable demand Rs 75K bribe, arrested",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUHVBWEN4WWFHdVZTUm4xbWMwUjJRYVhlcmhNMDBsTU10VGtpYkc3bk1feFN0SmVQSnJsZmtWYWw1Wk9yWmR4Y2UzVnhDZ1JGS0FsbzhIVUkzemR3MzUwdHdvdmpOeTFQYXc3X25lcXIyLVcyTkhVdnFNdTVQTk1pTDRCYkRYMGR0YU9sU1FsdEMzNVlERk840gGcAUFVX3lxTE4wTlE0aHQ2N3V5OTQzX1NoY3ZqdS12alQ5NUVmci04enZLdWxjdDBlMU9mYks3VWZpUWV2d3hzYzNrRXpxY1o5eW1mR2lzbWpCb2hlVVR5emJXSHNaakVBeGRJZ05oVlpyZEd0cm9lSzIySkhGY242YjhVM0dDb1BmWDU4QWhwdnpRVGo2VzdjVjFKd3lMYUhFWHZzbA?oc=5",
+          "date": "2026-08-22T07:00:00.000Z",
+          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 106 Serilingampally": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Serilingampally\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -804,29 +810,23 @@
           "source": "The Siasat Daily"
         },
         {
+          "title": "ED Raids Ganja Queen in Hyderabad",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVC1qTXhISjk2bzNjd2lySzJicGZQVDgxUVJYNmhjU3FCTTRPTWtEQ1F1TU82eGhGcHBaMmV3ejVPakVKaU4ydGhKNmlHT1RwTmNVUkZ1aUprbjMwR2lvVFZNcVAxTjFORjFVUEItWmY5d0JLcjY0X1BGNDBZZnFqeVRUdzZOTDBtR2RtalRPUDU2X3I2UGdndmZHNjFsNE1i0gGmAUFVX3lxTE9QMjd4WlZGZzIzZ2FuQUE3XzEwTmJsMEl2VE5TX3FaYkNVZDBPN0hVVjBlRlg2U0FfYnpBWFhwQXUyUmw1b3g5MDVzMGxONEF2bmRsSjgzYjZQcmpEZkkxUEpkRVZaZmV4M3ZEZUFaM184WEotQlE4NUVrQVdpMlp0WWtydnlHdTNQeUpRckRKM29SUHBOZFRwSjB6NjhxQU5MbFREdFE?oc=5",
+          "date": "2026-09-04T07:00:00.000Z",
+          "source": "Deccan Chronicle"
+        },
+        {
           "title": "Kondapur excise police seize 5kg ganja, arrest two",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORk5INXcxUmN2ZU9Pb2JZTWVtU3gya3pmWHdqVGw2X29DcmtLUUpGOEt4SWdWMGhjQXdqSHdIaXhYVkhxR2Z0SlBnZ2JsZ1IyZXlHMUNzTkY1VkRMaWMxZV9OLWlsUUZKSzFSeFBleGYzZmdyM1RCR205Y2oyVzB3TkJB?oc=5",
           "date": "2026-08-25T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Gachibowli police arrest HCU alumnus in drug case",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcmo2d294ZDBtWEExZTg3cHVCbnZIdW9xNFBvczdrNHpDOGFzblkybFg5MUVsQndPMVd4YUd3UmM3RkpDYko3bWZiS0hIU2hJTGgtcW5paGNpcjA5NTJHWThkVVVwTzhPdDBvYmVuaW9BWk5rZk5nVjFSYmJHQkNOVVZwdEMxb3dr?oc=5",
-          "date": "2026-08-12T07:00:00.000Z",
           "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 104 Kondapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kondapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Sneha Group IT Raids at 16 Locations in Telangana, AP",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MUEMwMURiX1JJWUlRaWZSZHh6SVYycmtJd3JpYlVwVUxMd2l1dGtYLUVxSnZZR2x1RllSQk1WdmJXbTEwWjNycEhiTklQT2g5a3daMWJHMGg5MDRra1lZcEJ4YWhTNlhrNHNrcm5tWTh1TUx0VmpQVmxhYlpmalU?oc=5",
-          "date": "2026-11-21T08:00:00.000Z",
-          "source": "INDToday"
-        },
         {
           "title": "Angry Over Husband's Affair, Wife Hires Goons To Gang-Rape The 'Other' Woman; Films Act",
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQVmU2cXY1UDFTRjJLLTFOVE5ZNU5QcVJjdDhVdi1BdHRFSjVGU3EtRkNFUVg0NDlCZ181MmdER2dVeUViVmZVZFpJZlM3VFhCd004MVQxc2prWE5mSUxabDRuX0lGdWwxSUtJWWhXXzFzMWpwaURSdkREZHhoNkpBS3BTSTNXb1habmQyNmY5RDJwX2x3Rk4yUXhQOWI3dFVtc3ZkRlNQUjBXOTV1dFRYWUJ3TUVOQ0hhZzF6VU5TSFh6TkVDQllVRlpBVjM3WEQ3Zjh5blNPbFdqd2NZcThqQ1Y3ZDBkZTh0TmVBWDB6WUxaSG1R0gH6AUFVX3lxTE9rTTF0TVkyOGxfeUdMc3BWUlhNamtONmNtQ2ZyS0FOYnNhYlloeFI5X3NRb3d1UTdyVXVmb1hEZ28yVkh1VWFmSmtMaE9zM3hiSjQ5bTF5SXhFSXQzTWVwU0NjeHF3dTlIaV9ad3R5OEl6N1J3clVqeXVnS0tWUWdIR19TcFVWYjA2ajc5Zkw3YkhpZEl6M3l0MTZWTnJGS3BCbGxSMTVwN2pCcE5iQ253YmFXSTViWUhrTDJNQjZLanUtdU42bHR0Z1U1YkIxdmctclZPQkZBeHhUN3Z0bGJCQmdnZTNsclljeFNYeWY5YjRackZpb091TGc?oc=5",
@@ -844,16 +844,29 @@
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORk5INXcxUmN2ZU9Pb2JZTWVtU3gya3pmWHdqVGw2X29DcmtLUUpGOEt4SWdWMGhjQXdqSHdIaXhYVkhxR2Z0SlBnZ2JsZ1IyZXlHMUNzTkY1VkRMaWMxZV9OLWlsUUZKSzFSeFBleGYzZmdyM1RCR205Y2oyVzB3TkJB?oc=5",
           "date": "2026-08-25T07:00:00.000Z",
           "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Gachibowli: Police crack abduction case in 4 hrs, rescue 2 kids",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV3JxaGFjOGdUbTN0NWhON0RzbFpLekpfVzhKd2hhWUhzYXdicGZJN1dsX3o0c2lYVzhUTGJfMEtfZGpTUWZIVG13UlBEZmE3Y09fSVRTMnJlS2hUTWNnTXhSWENRTHVHcUNBdDhKMnZVUkdZZ2tLaFZHZzhQNmFobXpsd3JNQUFJTUZiNmNWRlh1SDlTMHI5S9IBngFBVV95cUxONC12ZUhqU0VZaDc3bUEwZXJhT0VrUy01SHNDcVNpRS1UVmJHMU4xR0I3YkN1Q1U5NDRfbGNUWVF1Z0IycmtlVGpxOTdXZElNakRsR3ZUX0FEalk0NTAzM2FvTWVfb0VvMEcyRVJaODZEZ2VXRWFoUGpBVWpHSWVKUjEwRXRMUFZCallYdVRMWXlJSjVrWkMtNlROTGFTUQ?oc=5",
+          "date": "2026-08-25T07:00:00.000Z",
+          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 78 Gunfoundry": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gunfoundry\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Blue Sea Restaurant Shut After Hyderabad Food Safety Raid",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wTkEyRDJ1ZWFIdmt2eTVXQW1heDF0WkVnTGZCVFZDVldCblozd24talMxd19hOUJLUllWcnAzQ0ktWFJBWGEwNXFwSmNVUzc4dHd4NFpfYzJIUWxPNC16STdHLWRzWEVGMDJTUnlDODBuU3JQLUg3WFF3?oc=5",
+          "date": "2026-12-07T18:53:46.000Z",
+          "source": "Urban Acres"
+        }
+      ]
     },
     "Ward 79 Himayath Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Himayath Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -877,14 +890,20 @@
       ]
     },
     "Ward 84 Bagh Amberpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Bagh Amberpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 81 Nallakunta": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Nallakunta\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad Gold Theft: Auto Driver Arrested",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE81eGpESTlEcHV4S1VpWVMtZUVqLU5QeE9wRTZLOW5DdGs1RDVhcklHLTZSSXVzVU1XWUtNVkNBdGpzdkRsZHNhQXpPS3pFZE96SmJpcHp4SG1sM1didjhnRGVVS1pWcjM4blNyanVfTGw?oc=5",
+          "date": "2026-12-09T14:16:28.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "West Bengal native arrested with 1 kg ganja in Kachiguda",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUEZqdmtvWnJOVTZfZHJNbDlBd3IyaEQ4M1JENXZJSkE1bG5TTWFGMUp1VEl5dFJEQUVJT2FlVURQX09QN2hwUURabTUwd3pYOWhDdjdVXzYwakx5ak91RTBQbjJsazhocGRJbDhQZmY0TmJUS0ZCT1VhUjZmUE9oVVpNRHozR00tek52Z0lQdUxaZ9IBlwFBVV95cUxNcURFQ3ZEbnc0QTRxejNqLWZ3bkJHWUJvRGxrakhCZkwtRFpFaC1PYV9KbmpUdnFqa3NzbFR6dVZ3UENSWEFaM0IwV1NnUy1JdUZsV29GRGh5MUZlTGRZWFJCZTJaVFV5Yi1XRFdMU2p0T0lpVmkydXU0SDl5aXc3bjk3dWNkZWVxSGxxYjRYb1BSQW94ekFB?oc=5",
@@ -894,7 +913,7 @@
       ]
     },
     "Ward 85 Adikmet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Adikmet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -906,7 +925,7 @@
       ]
     },
     "Ward 87 Ramnagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ramnagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -928,28 +947,28 @@
           "source": "Deccan Chronicle"
         },
         {
-          "title": "Hyderabad: Ganja Addict Attacks UP Tourist Near Makkah Masjid, Arrested",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVjN6WWlIQlN3SnNWOEpUMHZmMDA1TGlKb2NWS1E4R2NmQUFxM1lPdDladTZSVXBLVTNwRDZUckdsTWZDY05oMnVKU2RBYzNYZFV1aDZkek92UEw3SU5pY2p3Ujc2SnFham9NWnJnMEtIb1FCTUhaUlpuaGl3elpRRjM4MFFqWXpSeklUVVlySHpkNjZiYzRVdGZOSE5vYmRWcDFTSjZubDh2N1F0VC15RC01TDlNUlk3RWpjN0liSTJMSEXSAcgBQVVfeXFMUDRkVmxNYkJoeE42T0F0Y3U2SUFNMzNFN1JPbVdQQUkxcUNkWHZsUHN2czlvRlBnbW9OY3I5Y3JUN2FBeDJLRjVLVlFqLWFrcllzSEZBUDdwczJ5WWNGaU1VeThvYXZSZjFxWUpNcG1VWW1oeEQ3cjhqS0VHem5Ra1F2ZWRPMWVEcW85SVJJNTdBU0RieWt4VFJRYjlTS1pEdndYWUI3RXduZGVRWmF5b25ZeG5Celc1QXZrWGJJVG5fNzFqYnpZU3Q?oc=5",
-          "date": "2026-07-24T07:00:00.000Z",
+          "title": "Counterfeit Currency Manufacturing Unit Unearthed In Ramnagar, 7 Arrested",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzRFX19PTHYxb2FseFdJSGNnM0lTYU40dHBXaVNVc0dYdDBROFFOTHlwYTVpbmNZanNzTkkzUXVyR3RWcV9JaEtRSzBpejg4bVFobVJ5Y1dxb3R1Ulo4QWZIbHlQWEVYb0MxV2txOWNydFI3dTJSbmpYVFRqT2lYYXdtbWl3X2JrYTNXSl9oOWhZU3pDTlVpNGtsdUhSZjRnbmM3VDZWQlVkQzNadmVZSThUT3NQM1hRSEZyUXlnTmVib3VMbEJhY3BCaFZvV3ZRc19McNIB2gFBVV95cUxOWENHTkwyN0c4QXU2bEc0TTlDY0U1Y1VhWkFEVy1WUlhnMzRaOG1TRzFIajlEV3RNa2JoQVJHMV9zYkhIUlhoZlRKbHNXT0Z4VDhkV3FvaVFLd090TGUzT2dyN1JjX2xZdVVhUG5XQVFNd0s5X0VyX2FOZExyMkxERlR1a21UeHhLREhMbmNnSEtzRWVuN0VaR3FQdmJ5UHg3NFhQbFVqRXo5WXkzZ2JwZWFMU0ZPZkVXRDVCN1hFMTNaUFNYbGZpdlRsbUk3XzVPWUZwdmc4Q2g2dw?oc=5",
+          "date": "2026-09-01T07:00:00.000Z",
           "source": "Deccan Chronicle"
         }
       ]
     },
     "Ward 89 Gandhinagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gandhinagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Police conduct rapid drug tests at Dhirubhai Ambani University in Gandhinagar",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTHoySHYtWGQ5QV9JV0V3Y3ZfZTFXclM1ZmxUQklnRjJDOC1ZN2lYNUl4R1lKVW5lWmRjbklTTUFPTGFiS0JfYXpjX2hFZU0tOURVTW5fWm1wMm5UdDVPa3hCeGFwSXBzX2Z3OFRueUw1cUpHdV9fUnJiSVpxaUZVVS1WTk8wSlpUa2JIeXNDaGhTS2JJS0VyYU81Q0ZmazR6V3VpMmdKZHlvRkhPLXNUVUZNVnZfRDQ4N3fSAcABQVVfeXFMT3ZGSXBsNmtPX2FEZkl5VTZxWV82TDlhMHUyWFdic0pfNVBiLWVBZWxYRUZzS0lQOUlvcUY2NmY3UVJuNi0wX0QzeThEWHBDQWdkaHhVajhJaWhMbkRmV2RvRzVKY1hpZnR6SlV4MVVpdXlFRTJpc25KZjJ2Vmh1dWhEM1g2SFZWbXdnNmROUXRWTEZZQWNqTnBFS2hCUENVSHBURnFYcWFZckVyVjQwM0RvNnFfM1lyaVpEUVQzeWEt?oc=5",
+          "date": "2026-12-03T08:00:00.000Z",
+          "source": "The Indian Express"
+        },
         {
           "title": "Year after CPM leader’s murder, police arrest 4 assailants",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeG0tV2kzZ0JJZ093aTNLVWl0SThCZ2hTLWNYbGFjNHF5NWpuYU9FcG9UYXhNV3c1LVpPdmN0NHhKdW5EU1A5b3RiUVVOMEhZb0lORUllY1VyR045UzUwRHg1SjQyUXNTRm80NndEN1dabEhQMHZxbnVYOHMzLUt6aFE2V21ORnp4b1NOSXVKMGQ0VUl0b09naWxaUkZ1aFhQQi1nNVhWSXBqS05HMTE5ZXdkTVItMF9FeDREbzl0cWJsdS1WTWhQdnFHanU4QdIB0wFBVV95cUxPYzdHSFlOMWpDSnA5dU51X1A3UzhFOTYyOVJzQV83cTZ2WWlGc2hISVRnUXZ4NXFiamplODZzV1VvVGxCVS1IbkNKZmhwVzNkN0E4WWhoQ3ctVlBEbHk4YWw5WEVnT056X2l1bHNWNEdLTF9SeGhXWTYyTExYSFptWGp3MlVCREpsVktfODNKUzFxdHVNcHhqNllOcWdqa0c4dklkLUVlWDRJSkEyX3IwdkdsbkNtcGF1WnJ2bjJ4SFd0WkpRSklIMjY3dmF5X0p4SU1n?oc=5",
           "date": "2026-10-29T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "She refused abortion. Police say husband, lover strangled her with handkerchief",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVNiT2JrNDBVd0dDclFQYlFyTDNCZjM4MDl0VnE4MTdPeGlZZF9VTDNHTThfS3htMVRGUjF5Rng3NF84bzFNSE9mbFNLdTRjNHktdHhTUFBaajQ0UERIeV9lODFBemxHWTlSY1Q3WDBlN0U1bWdveFNudmJ2MVZLWjNtcnYzbTJyMVQ1VE1Bem9oYjlfOVJrUHBnR2IyR0NHODI2dWpIeHk5eG51aHJHTzVYNlktcHdyV0NNMGVR0gHEAUFVX3lxTFBzaWtWZDZMemlYdk5wUnRUa1VkQUZ0Y2Iwd0Y1OW5UdThMYTQ3ZUJvYWduMmU0SkhLUGFNaWFLQzdVOTI3ZUtoMC1rUlZzbFduM0lsaDlucEhxdWVqSER5ZWt6ZlpTNFhwMmIzUEp3QlJlRG94bDMzRmQ1SmhwUEtNd1ZSYkU4dW14bS16WlpWM0VLYWdOQ1FjbHFOeDZWc2x0UVRLakVBLUhfQ2MtNVJMbGlYZm9UbHdxaUEyUTdLeUcwQW0?oc=5",
-          "date": "2026-10-09T07:00:00.000Z",
-          "source": "The Indian Express"
         },
         {
           "title": "Hyderabad police arrest five in 38kg ganja case",
@@ -966,7 +985,7 @@
       ]
     },
     "Ward 86 Musheerabad": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Musheerabad\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -996,12 +1015,12 @@
       ]
     },
     "Ward 146 Boudha Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Boudha Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 88 Bholakpur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Bholakpur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1013,17 +1032,17 @@
       ]
     },
     "Ward 145 Seethaphalmandi": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Seethaphalmandi\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 147 Bansilapet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Bansilapet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 40 Riyasat Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Riyasat Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1035,24 +1054,17 @@
       ]
     },
     "Ward 36 Lalithabagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Lalithabagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Three arrested for threatening Hyderabad vendors with sword, demanding money",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbS13LTc4T3dBSWxkVVBFRGJySkxDSkwteldfYlgxc09Ob0pua1UtYnQ0a21ham5kWW0zMGhQT0dvenRlNGY1WlB5TzhWLVBzY1MzTDBuSURpUmdKSzBkdlFBSVJMTWZnXzl0bWhvR3RsU0tGaGVpVnh2amtHZURaQU03bWEzNHJBdUkyUGlVZlROVWFB?oc=5",
-          "date": "2026-12-03T01:36:15.000Z",
-          "source": "Hyderabad Mail"
-        }
-      ]
+      "items": []
     },
     "Ward 35 Gowlipura": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gowlipura\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 44 Uppuguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Uppuguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1064,23 +1076,23 @@
       ]
     },
     "Ward 45 Jangammet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jangammet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 48 Shalibanda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Shalibanda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 43 Chandrayangutta": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chandrayangutta\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Bandlaguda crime case cracked: Two arrested in Shivarampally killing",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeXZ0Z2pzaWtIQ1FQNHEwXy1LUDRXYnhuVUoxYzFvek9pYndmXzNjUnVPSzRBRDc4SUR3WEc5RjRzT3JTUFI3c3lUcjZFS2Q5VGllS3AycGE0bGZFNTRjM05KektJZnJBcGYtZmpjaHVHMWJ5bkFWNm15SkhHdmYtYzY3QQ?oc=5",
-          "date": "2026-12-01T10:40:37.000Z",
+          "date": "2026-12-01T08:00:00.000Z",
           "source": "Hyderabad Mail"
         },
         {
@@ -1104,9 +1116,15 @@
       ]
     },
     "Ward 46 Falaknuma": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Falaknuma\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad police arrest couple in international human trafficking racket",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2dnU2RYVXpleGUtOGFjeEZVSklnTDl6TEdqblpBdjlhVTlPZHg1TmJxQnliUEVndVgzQlhhQVFkNVhOaTVFaExTWEx3T1JJT0hNYUhiLUJFb2Z6cVMyV2dmVW8xSVdlcmdidjZNM3didU1za3F2djRzU2twTF9QSHlSdzMwcm1OQVFuU0pfYWdRZ2p3ZW0xWnVZdkh0TE1o?oc=5",
+          "date": "2026-12-12T12:30:30.000Z",
+          "source": "Telangana Today"
+        },
         {
           "title": "Hotel Nayaab among 14 eateries to shut after food safety raid",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSWhkenU5LV9wYmFtZmRmeHdITE5qU09PTkVmZXZ0eURVVzBPT2ZRT3BXcXVTMlI3LVF3czZHcHdMYzFQc1ItYjdOMWR5QUpPVWpJWjRGcWtVZVJmZW5oeDRNaWhIbW9YRXJEdEhhbGUyOHZkU0EzMlY2MnljdklTcVc1WHo3b0k5OVNJa2VaUmxYa0ZNNGNPdtIBngFBVV95cUxNdDZVRFhRdjAzSklKLXNNbzUzSTRhX1QyWElUT3cxM2NNQzJSeklycldscTFJQVZwYUhpM0NjM25jWnczc2o3NEN4LWtGVXNpYVkwN0tPcFNzei1jWWgwUmtPclZUZjlTV1g0WnFJcThtTlFCRzBWTklOSGp5eUZNcHp2SEhmT2lQcExRR0IzdW8tWUVQenpPckQ1UDNIZw?oc=5",
@@ -1114,27 +1132,21 @@
           "source": "The Siasat Daily"
         },
         {
-          "title": "Falaknuma police arrest seven in superstition murder",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX05CVV9HbUdKUmRtOFh4N1FDU1NiMm9iajZ3SUxXcFBkX2RwZDRmMWlMaHV4UkdkdjVBR05MYXc4TS1fUUhaN3FBcG02WExpSWFadlMzUm1mdVZoNGpRN25WMDZWVGJfSUN3b3VYLWJrNUx6bE80RG1TS2ZCTFhSOFpGRmh6YVh1OEFDU2t6NERoZw?oc=5",
-          "date": "2026-09-04T07:00:00.000Z",
-          "source": "Hyderabad Mail"
+          "title": "Hyderabad Man Sets Motorcycle On Fire After Row With Police",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWplN3o5WXFRTlR4RTdFcExQbXRzTUg0bmlkZDRUTnQ4TEhSNm5JeXpzeVRhS2xQemFSOGdHRDFCcXhZRjlwN05KLUU2aWd2T2VLRGRqb3ltZnVkNmI2ZmFoSnltdzcwX29NemZDai1QbGs4cV9hazNCbUFDd3ZzQ2JKaVVzVEVP?oc=5",
+          "date": "2026-10-14T07:00:00.000Z",
+          "source": "INDToday"
         },
         {
-          "title": "Juvenile among seven held for realtor’s murder in Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3pRR0pLZmdqT3BnUFdHVmw2c2dFNG81MUlqMlhTRHJQWnA0Um9XalZBRktNLUtsWVRrVlh0QWtTNDZvTGZSUW9QVXdJR2djLXJCS1diaGU3NV9naXB4WFpvN0ExRTc2R0tKZW5hY3djZGpsS3ZuRGVSRVZsZ3EtVlphQURJa2pDenk0bi1CQnU4SW5f0gGaAUFVX3lxTE5sdHlmSTRKWXNLOHpjVklVd285cXo5azlhSGNGcVF2ZC1LYTY5MDAwU1l6RWR5NDd1YURlZDdCZGhhd1lfYTNWQWNDbkx6aUNGQnlTTXRJYmtqVDMycmpVVVo4eU5jcWhnZXQ2MXJxQURESUk1RHlpbUpkNm9rOEh5ek5Bc0pzRUVybU01bTZSNzNjTUdzOXh3Vmc?oc=5",
-          "date": "2026-09-04T07:00:00.000Z",
-          "source": "The Siasat Daily"
-        },
-        {
-          "title": "AIMIM worker stabbed to death in Hyderabad, lens on family ‘black magic’ feud",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObEJ3cGVhVm1wYnRYTGdoTzBYNF9Qb0ZPN082enBBZjI2ckFPU2l4NEpsQ0RheE5TcnVTdWRiMWhwMG9CNDZFZ1RrS1ZJekFCelRaSkpla0NXcDctWnNFNWJxN19uXzRZSkROdkFtdEVUajVNWXRMajV3alJKYTVrUDhWQnVkcmFKYUN3YWphWk41WUwxRTJla0h3eDlRWmE1VDVuYjlULXhnQm1KekpFYkd4Q1JENGg5b283N0J1MGlfQTd6bkZmRUpVcDA3QV9va0tBZm8xT2xPZjRONnZrOUNGRTRqZ9IB6wFBVV95cUxNck5GSy1YOWZTaUJTRjAxUG1rSVJObnJBRHBPNzlYaV9vVXJEeUlkeV8xR3FCR2JRSXhxcVVwUk5wbVpNQl9hTS1fOU5iZ203M2xTWkFQT043YnlDbjJsbVktQWNHWFlxNjNuTFdabE1HN24tZ2QxU0xUS1dyZFNvSVZlczU4T3BvS3pwdDF1a25XalliYW9La214OFQ0S1RXdE41V3pHYVlQS0RLcXBrTlBYZlVYbVRUSXdzZWRGc1gwNEpmU3NCNUpfM0c5LUVwNzV0dkt0dUlJRE5uRnVZS3NSN2dBQnVudUpJ?oc=5",
-          "date": "2026-09-01T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "Hyderabad: 7 held for killing 53-year-old in Falaknuma, police says black magic suspicion led to murder",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcUlseEx0VTVVUldPaU9oME4wUVd6N0lvSDhrVGdTUXE5dDh3X2NzbmRBV0U3dlNwdWxxVkhxR1o0ZEI3cUJES2lHY0pRTnJJcE1oV3VsVzRwTHVLSmlVNE9WSVBlQ0pvVFdQa04xN2NOYkFFcU9PLXlmeUJDWlpDTG50SXBkbmZ6SEdYNVctNU91b0YwWXZ1LU1CN3lYemxXdGpoTnFFNnIyY3lvTWdmekIzOUtLemtnQUM4bG5adFZnWlJSVkROU2xzVWlDa0YzNGdWNFhyRGJkel80REZhRVA0bF9SQXM1cXA1QXNVWmlBSkNhRUhyWmRn?oc=5",
+          "date": "2026-09-05T07:00:00.000Z",
+          "source": "ANI News"
         }
       ]
     },
     "Ward 47 Nawab Saheb Kunta": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Nawab Saheb Kunta\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1158,7 +1170,7 @@
       ]
     },
     "Ward 54 Jahanuma": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jahanuma\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1176,44 +1188,44 @@
       ]
     },
     "Ward 55 Ramnaspura": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ramnaspura\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 53 Doodh Bowli": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Doodh Bowli\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Two Arrested in Hyderabad for Defrauding Chennai Senior Citizen of ₹62.26 Lakh",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMko5Q2xGNEMtVHBEVmhnLWVmM2pFMWlSU3ZTOV84UmZmQ2UyT1RjWXlVZGxNQXNjeHVzN0xPWEozOWpkWUJ0dDY4UE80LVR3aDNiTFozdEdfZkZfZ0tvamtvZ1hxVXprLWtDMDdVT0lOaHFGUEhxRFUyQXNzeTRzV0dnQQ?oc=5",
           "date": "2026-10-10T07:00:00.000Z",
-          "source": "The420"
+          "source": "The 420.in"
         }
       ]
     },
     "Ward 33 Moghalpura": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Moghalpura\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 52 Puranapool": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Puranapool\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 32 Patthergatti": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Patthergatti\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 49 Ghansi Bazar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ghansi Bazar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 94 Shaikpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Shaikpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1231,7 +1243,7 @@
       ]
     },
     "Ward 76 Mallepally": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mallepally\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1261,9 +1273,21 @@
       ]
     },
     "Ward 63 Mangalhat": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mangalhat\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad police arrest two for illegal sale of bodybuilding drugs; seize 259 injections, 250 tablet",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdRZXVIcGRIYU12dG16SEI3UENadk0tMlNlUWpPdlRPX2FUWUlJdHljMWF2aDNYRllNbkw1SV83UVpRUDA3bmVSLW9sODBXZ3VsNHkzMjFVcDNGZDBXNVkyMTNuempMaV9nNmJVUmgyX255cEZEXzh0b1VGMEc4VHN4SkU4NlE?oc=5",
+          "date": "2026-12-13T13:53:09.000Z",
+          "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Chinese Manja Seized In Hyderabad, Mangalhat Man Arrested",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnNtZDdJazRSWFg3TEF0WWRVVEQ1MldEUEswWG9LcHhydnAwUUdjU3FFQ20wT2UxczRjaVVvZ0NORm9ZNTY3OGg4RGN1V2J5MHY0RlVfQXp6MHI3UzZTd2UwcV9uZzJXb3FnQ3N2YlFIV3F5enZTVXg4dkNFQjh3VW1UQVk?oc=5",
+          "date": "2026-11-29T08:00:00.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "Hyderabad police arrest Abid Bin Khalid, seize knife and bike",
           "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVzJqaERLRzRLbkhGTDVmZjk4RFlDdUk2TVVXcXNLRUt3NkphV2lmTEQyQWFlVVRlWk1sWjFpYVdfTENTWlB1RjNuNHlURlNxTmR0czFyRWR6UzE0RlVBam83VXUtT2R5STVfazE1V2w4MGJSb29IM3lYMU5pbi1sdWRR?oc=5",
@@ -1275,35 +1299,16 @@
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZVVxWXJpTXVJN2hOd3AyRERPM0VWVEo0X0dKVUpIZlRQYVRTTHF5bWRZekR3dlUybHpzTlhSM05IQUpMSExqYmtyR1Z6T1l2Q1doZTZIcFhBZXlWX2VKU0UzTXZ4MW45SVpnVk1XX3ROOG9tNURVbHNyWkNmQ1RKZ25BWEZ0Zkx2UGk3aFN3U0QzeXM2bGfSAZsBQVVfeXFMUGk5b3ZzbkJIM3l2Nm5zVFJ4eXpkNExxU3FxZ0N4akNZaHpvNHI4RnFZalBZcEROcWQ5NEhiU3Bkb0JvSWllSEhNa1Z3aEhkWnRIZlZWU2p4VkFNbVIzMzhJNE9lNVVyREFhT1dfcUxZZlcxZml4NmRQWmRWeE92ZHBrcS1kTko3REIyeTdyV2haSFJzamdLMzQ2amc?oc=5",
           "date": "2026-10-17T07:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "Mangalhat police arrest rowdy-sheeter, seize knife",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSHVIRVBOMGZjQnlNNjAyel94d0dZV3ZUQkhvMFFGUGwyaE5BM1pjYlE2d1dmejM4Wm5GUERyUjNQSlNTQXR4RTVNWHJqOEpIYVlpbEN1NEs1bEg3eVp2M0Exa2YwOHRSMVVER29mNEFuUmhhZVYxN2FTamxKWXFVZ2ZzRV82T1phYkRXbWJYSQ?oc=5",
-          "date": "2026-10-03T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Hyderabad: Mangalhat police arrest rowdy-sheeter with knife",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0ZjTXd5TE9GaEJrV3RYUmpFZC1kcWJRa25RRTJ3UUFPN0VYQWk5X3pYTV9KWkZ2NVZBOThrVGhmM2F3bHR1Sk9BWmJyZzZYUXhRZl93Wld0R0phX0ZWR3BwWVlKMGFYSVdqQ1pRY0N0SVBUWmM2SFVKbExkc2huUmJHSGZoLTAzZlkyZ1BHRVJRaThZ0gGaAUFVX3lxTE01VXloQXgxTC01WDdGQlh2QlVyQXNDeFNmWXZCdFI3YWtqMm9odF9vTjNYbVFUUXlidk1Kc1l3eEhwNFBpZmgtdVBCekVGaVdRVjZKbnNNTEk2bXg5YXVxNFl3cHZpWVc5NGN3QkRzUHpyNWJGeWp2d1ljQXk0aXJ4YzdTdnN1VGt1RE56S0ViQVFUM1ZpREkxNmc?oc=5",
-          "date": "2026-10-03T07:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 64 Dattatreya Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Dattatreya Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Dattatreya Nagar furniture godowns gutted in massive fire",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNmd0c1RMZkpxTWdxYTM4RTdBZXFzdE01ZWloaGwzcHRBZ25na0VvYnhhaFBhUFF5cnZIV1k5WW56UUV6QXYzS25pb19ucENsNmhTMXdUM0dFOGhWODhTWE9QVkdCbVd1cW90a0pzVkIxc0FKWUpvaTl4ZUpnanRpb05B?oc=5",
-          "date": "2026-10-13T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        }
-      ]
+      "items": []
     },
     "Ward 73 Vijay Nagar Colony": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Vijay Nagar Colony\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1315,7 +1320,7 @@
       ]
     },
     "Ward 72 Asif Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Asif Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1339,9 +1344,21 @@
       ]
     },
     "Ward 70 Mehdipatnam": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mehdipatnam\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad police invoke PD Act against rowdy-sheeter Salman Khan",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWt4RFBVbFNWMnZreFFnR2NTSEh6UklqdnBJYXpSaFhOOG5FaWVXNzl4eElHVGpraHFfMWFjdnlTYndKNFFhT2lBSjNrTDRlOEN4QThkWHlvTUxvQm04MFNXUkEyWTZ2akdNS2pZcVp6WG9Ra2ZVMmxYTVpPbDhMWHF3?oc=5",
+          "date": "2026-12-12T15:33:48.000Z",
+          "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Hyderabad Police declare Salman Khan rowdy-sheeter, invoke PD Act",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTVsT09hdzctaXdwNDdiZ19FNHU3U2hZU092R1hIWFdvVktKODVyc0xSU2NYeDE1bk9jdG5rSTNzOE1PVEgxRE45MlFLY2puR2tNY3dyOGZqN1NLVVBMT24zOUFxUUlUWUhzZWpiVGRxazNNdFU1UDcyZl83eTNoZzV6TU5FNGVIQlFkdzNqYlhhZk0xM2NPMWhRTlZiTWPSAaQBQVVfeXFMTzVOUVNOazdpZzAyOVlOYlZGblZ1UDBqbXlhMENPWm1pcWptSzVqMzRjdkVsenVzSHJlUld0UGhPZjFzdF8ySGVGX1hEYlRhRXRnR1hIczhwbUhVRl9MNE14c21MOUIxQzZTNnJsTUtmemtBT1NnZHpZcXFvMVVfd1JfODRqZy1FeUhVY09xR3hVMWpPQlJkMC1rQVdWM0pPa1dNdjA?oc=5",
+          "date": "2026-12-12T14:51:42.000Z",
+          "source": "The Siasat Daily"
+        },
         {
           "title": "Hyderabad: Gym Coach Gets 20 Years' Jail Term In 2017 Sexual Assault Case",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON1Q5Q3owMG5VOUVLcExuY1R1VkVRX0ZHYTljcGk2VlFQNGdQR1hhaV81Sm9QQUFXRGdfRGZkeFhCUFEwZGMxaHVIWjV1NTVRYjI5R2pVSnozeFM5WHpDY244di1pRUwyZkFqRFNBOTR3eFlwbTAxOWZoVTdWV1NhT0ZzN0V2Ql9jVVVTcFpBTW1OQ1NfallMblhKWW55TjhGZ3ktd1JCYzFDRVU3S0lkQWIxVzJCT3JWREpKZUh2c0o3bU0tamdjMmt1R2tEODZuNWU5UUhsT190WHVEbFJHd3pSQdIB6AFBVV95cUxPSHJFT2xjWS1paVA4cG5VU3dPR09GZVc5T0RlNEtWVHBxUjlxUlVZU3liUnBvYXhUWUd5eFRUUndmN3VFdUVCLXpBbmxCckE0SlREMTBnNEVWOW51Rkt3NDNvcVl1ZGd2Wl9vNC01MllzME5KN0hBOVkyUXo3el8ySDdfUDJoS3liRGhBSU5TU1U1ZHdGa0VtNmpNdk53bVY1azJiOFFqeXBaWGxXWTRJS0o4M1luRER3VUlvYTUxU2hqLTdpdlNJbUlMWGI3UW91Mm1aTUExWGtITTNSVUEtVFRPV2ZqNFFP?oc=5",
@@ -1351,31 +1368,19 @@
         {
           "title": "Hyderabad Gym Coach Sentenced to 20 Years in Jail in Sexual Assault Case; Court Imposes ₹8,000 Fine",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNLWZ2R0FKTmE3c1dHOUxROWxOQmh6ZndJRV9pQnlNdDd2RkJSVFNhUEhMR2x6SlQ1QVJIc3UxZl8yMXZGSEx0Z19OSE5JSHVKOWRuYjlJRHlFZ2hVenVIbGxBMllud0kxRHJzUEVodldMNWx4d3RiZTB4Qm1qUmU5VGFBdnNxamZIbDBBY2F3?oc=5",
-          "date": "2026-11-28T05:13:00.000Z",
+          "date": "2026-11-28T08:00:00.000Z",
           "source": "theopenpress.in"
-        },
-        {
-          "title": "2 quintals of PDS rice seized during raid at Langer House park",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uWTAwTllWTXp2SWxXYkRlOERNdVA5S1IyNUlFZjlzMGNHVUR5NlhTaS03bWhURmpkSHFsdFdqLUFaczJoRFlxbXM2ZmxPV2JmMklCUzZjYjFmVnA4SGgxQmQ2bmlkdzlVZDlaRFBYVF9Hbk9sTWZ4T3U0TQ?oc=5",
-          "date": "2026-11-10T08:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Hyderabad Police Launch Zonal Investigation Branch in Golconda",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM25WSndmQVM1ck1HT01YbGN4X0dPYzNrNUdfcnJTcEV4QTdVamRtbThXUlMxdWFHeXN3blFZYmhIUkxSZ09BQm1uUi1sZnEzN2xjZTRQS25uZ1dvZmpBQWdTSHRuU3RIYTZfeVRmV2gwTlRYV1R1d2hnZVVNaXdld2QwZ21RUQ?oc=5",
-          "date": "2026-10-27T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 71 Gudimalkapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gudimalkapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Viral Video Leads To Arrest Of Four Dancing With Swords At Gudimalkapur Wedding Procession",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUkpId1V1ZTZYUXZxSnJ5RmlULTdrWmVUT0NUNkhrRlRINm0tR09rMWF1TVlVOExPczFSRjJyc3ZmUTZicmFTN0pEUU1Dc3ZiTEdqQWMyOElPY19KTGhGTjI0MTBOSnJ1S0YzSVZvQ1BhMXNPUjZlbnA1ZUttR25UOUJKNmNPQWw2TUJTQ0FIam02MTZ0eC12cGZQeFprbU1zRDVMZURFWU9wV1RkTGxxaFdaNjR2czAyTTljWFJoY0JmZw?oc=5",
-          "date": "2026-11-25T17:34:24.000Z",
+          "date": "2026-11-25T08:00:00.000Z",
           "source": "Telangana Tribune"
         },
         {
@@ -1393,13 +1398,13 @@
         {
           "title": "Gudimalkapur Police Arrest MBA Student Soban Ali Khan For Stealing Mahindra Thar Stepneys",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHpzLWJXdUdYeFh2aW5leURubUNCakVTdnh6UG44SXJqOWlhcDhES3FSSllqeUNSek52eE4xdkVma3QyMUFSV3I0TGhNeUVWVHo5OGU4NG4wTXgwV01GajVNVWdjbkdPZ05KN0Y3WEJkREJIZjdGVFpOOVg3U2xzdlFua3oybE5FRUFNejktcmM5NWRhcXRIaHh5bFZFOGZKYnFNZ2xmck8wczFDOFJnZnZYaEZIXzFya3V5MDFvWU4?oc=5",
-          "date": "2026-11-01T07:44:08.000Z",
+          "date": "2026-11-01T07:00:00.000Z",
           "source": "Telangana Tribune"
         }
       ]
     },
     "Ward 69 Nanal Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Nanal Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1415,21 +1420,21 @@
           "source": "NewsMeter"
         },
         {
-          "title": "Smoke Vault Raid: Task Force Seizes Banned E-Cigarettes Worth Rs 7 Lakh In Gudimalkapur",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEE0eHZUQmhvRFFvX0UwMUZRLXd3LVVzUHhIYy11QVNlZ1hndWpzd05VSFZKMTdaQUd1WlZBZ1hMQXdobHMyb21QUUJTTzdyUEdRYXM4VDFIa3dWY3RNN0ZMLVNNQ2lKdmZIUWxnWm9rZHBzTFFjNUxEVUphanVKQXhLeUxFbGtyU25uRF9XclAtbkUzeG1qOF9WSTI5Vlk4LVk0MlpEQTB6R0pFQW5HYkRpWUNKZDAzWmhDNw?oc=5",
-          "date": "2026-11-14T08:00:00.000Z",
-          "source": "Telangana Tribune"
-        },
-        {
           "title": "Dubai link exposed: Hyderabad police bust banned e-cigarette racket, seize stock worth ₹7 lakh",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZzV6bnUzQmpvMndSNzNLR08zc0Fvd0lmUGVXRklzOEJUNERZYmRySGxqaTktWlRrelBuMHNJSWR5NDhuU1hjOXZOb3VrWExxQWdIUndJU2Q0c1dETmlXamtZT09HbkNNbTVSVGhKWlhXUU1rZVBteVN5b1lYWVhlVzNBYUJZLUw0VDh5eVlRYlZkUHBFMWZ5cDd1NGZSd05GLTZmY0hzVS00LTdYZDlKcktWWWdxVndjSXBjSlFBZlJVQ2RwVy0tOEtXUTY2dw?oc=5",
           "date": "2026-11-14T08:00:00.000Z",
           "source": "NewsMeter"
+        },
+        {
+          "title": "Smoke Vault Raid: Task Force Seizes Banned E-Cigarettes Worth Rs 7 Lakh In Gudimalkapur",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMEE0eHZUQmhvRFFvX0UwMUZRLXd3LVVzUHhIYy11QVNlZ1hndWpzd05VSFZKMTdaQUd1WlZBZ1hMQXdobHMyb21QUUJTTzdyUEdRYXM4VDFIa3dWY3RNN0ZMLVNNQ2lKdmZIUWxnWm9rZHBzTFFjNUxEVUphanVKQXhLeUxFbGtyU25uRF9XclAtbkUzeG1qOF9WSTI5Vlk4LVk0MlpEQTB6R0pFQW5HYkRpWUNKZDAzWmhDNw?oc=5",
+          "date": "2026-11-14T08:00:00.000Z",
+          "source": "Telangana Tribune"
         }
       ]
     },
     "Ward 68 Tolichowki": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Tolichowki\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1439,16 +1444,16 @@
           "source": "INDToday"
         },
         {
-          "title": "Fire at Tolichowki restaurant, blaze reaches 6th floor",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXhsd29QdXRCWHRnT2ZkeUE5dTlWblNGbXA2VTZndC1za2U3Y1ZBT0RVUDVZWktJS0tEWmZSbWY5Mk9yQ0M5Rm5NWlpEYmYyNm8zLVRqRDBZWUh5dUt3M0NNTjREMG54Y2FnTFN6T1pBVXlhS0tCbmlUbkI1MWIyUUJtQWNvV1htVGxJZ0hB0gGTAUFVX3lxTE1IWUdDU3hrdXl0aTlYQ1VmZUZEaEtuckZiUGhXZEp0dkhibDNMb2dlVkJBVHFpRkpMQzlLUTFZWjZtQVYyeTZTUWRQV2xLN0FxTU9xUlFaWmlKTUdlU2xTMDZwTjdTeVBUdFBlSGpBWl9VVGFNNzJMV3dQR1cwS1JPMVlDOUlfcEtkZm05RkNKamdIbw?oc=5",
-          "date": "2026-11-16T08:00:00.000Z",
-          "source": "The Siasat Daily"
-        },
-        {
           "title": "Hyderabad: 8 apprehended as police crack POCSO, human trafficking case",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbWJQaFA1LXhKNmphdjlBYzk5NUFwci1Wc1FGcF9zNzRVQmQ1QXNJY21nSDlQQlVNX1FHcHJ3M2hVeDluT2tyLUVVeWNxcnhYSlA3eG1ZOGRvVWFqZmdNUDRvakJkNEU1NEI5NVdCaXJqUFROd191WTVoZ0wyY25WSDFuUkJhdS1IbjVSZlEtWkNXYThrM053b3o0d0s1RG83cHJlNkREckkwTTU1UFMtSXZUZmxTRndQbzBnTkx6T3RXeDhJTnJrMElLMWw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTmZJSTVnQmZpMmUxbHZISVhZZXNKdk9DOGtDelVQT3ZlNHJuTTlBNEpxaGhmZ2RhbXlUUHRCbGVVb3pjTk9iRXFWRHBaSnN0WHp6d0UxQjhEVWZ6bDhtbTBTeWE0eWgyRGhnSVpGcUVsa0M0cU8wN2ZSQkM3eXVMSzB3RGQ0YmQ0MGlGRkJXcExEUHl1cEFrYS04NzFwUkpTYldNNVhKZ01TZzdJZmZHTWdUb0F1ZURUVGhUZmNBaExsMl9hOE1mZ0dKVzlsUQ?oc=5",
           "date": "2026-10-11T07:00:00.000Z",
           "source": "ANI News"
+        },
+        {
+          "title": "Hyderabad police arrest eight in minor’s trafficking and prostitution case",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTUxhZEozTzZvSlpyNDE2aTBfUmt3LW92dGRQQWhfb3VnUTd2UEdSSlZRWmZhMkZWSEI0dkhSejN6b1QzT0pjUXhCdXdFOUZTWWw2UmZMZTdIMTZSc0tzQTBrS0djLWhVUnZWQk12RVVtNFdjbjAtMlJZX0ZaaXV1RzFkTWNpN1h4RHV0SkpIQXp3cWlyVnc5bGJkR2xMeFc1YjBrVUxyVUExZw?oc=5",
+          "date": "2026-10-11T07:00:00.000Z",
+          "source": "The News Mill"
         },
         {
           "title": "Tolichowki Police Arrest 8 Within 24 Hours in Trafficking Case",
@@ -1459,9 +1464,15 @@
       ]
     },
     "Ward 67 Golconda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Golconda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad police arrest two for illegal sale of bodybuilding drugs; seize 259 injections, 250 tablet",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcmdRZXVIcGRIYU12dG16SEI3UENadk0tMlNlUWpPdlRPX2FUWUlJdHljMWF2aDNYRllNbkw1SV83UVpRUDA3bmVSLW9sODBXZ3VsNHkzMjFVcDNGZDBXNVkyMTNuempMaV9nNmJVUmgyX255cEZEXzh0b1VGMEc4VHN4SkU4NlE?oc=5",
+          "date": "2026-12-13T13:53:09.000Z",
+          "source": "Hyderabad Mail"
+        },
         {
           "title": "Lallaguda police arrest three women over gold chain fraud",
           "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2JxbjVpSU5lT3Z3c2VXVTM5YlZsWFBCeW5CcWJMVzdremc5LXN2b2Q0UVhFLXcteUZISWV2YlcxV2dLb0RaV2V2OW8zdDJ5ZzhyaUpPN1pJWms0X1hDNnVxcnU4S2c1QmlBeTlyTWFscm1wUnA5QVA4OHNpRDdwb2t3U3JHZVVLdVZ0Rkt6elZ5UTA?oc=5",
@@ -1479,29 +1490,17 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWNOWFZJLVMyMkxQZ1JRQ2k5Vm82Nl9xek5Bb0hOaFVxVzhsSXRheHBUVmtXMUdpQmZGOTlrS0trNXhOVnRXTFVGd3dEVzdFTElLQ0N1aUo5YkpudkpUaHNKUmU1LXNCeE95eWhKTW9TaEhGSXZzZEdmNjZFQm9QTW1yNlpwTkpzWUxUWVFUNnk?oc=5",
           "date": "2026-10-30T07:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Police bust sex racket, arrest 3; rescue victim in Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVjRMN1VaWjFtVG5QUkJzM0hrcTFiVFFZNk5xdkd5VGpxM3lQa3VnaDJxemZWUTFVS19IVzZVY0x6X0xkVTl3MEQ5UUVvUGdUQ3pNaXBQb2gtQXhQN1dTOVlyeloxUGhRQVVUdnNPdnhwaEhZTzNTOVlaRjdoSmFfSjJVdEswa01LeVNmcER4MUYwQ3o00gGaAUFVX3lxTE5ra09ZOEotajFQM2t6THJCOVFlSXlycVNVQVhzaFNlXzIyZlozazUtclRELTdjSUZDOV95VG5DbW9kZE54OURSRnhwVHpCNWhkb3NreDU1cnVRM3Z6N3BfQ0paYmJiM1pUZlZibFpMOXc2bllkVlg2UlM4bElkX2RramZjNzNFN2xaZVNuX1J2dUlrNmY4bWd6d0E?oc=5",
-          "date": "2026-10-30T07:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 66 Langar Houz": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Langar Houz\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Hyderabad Parking Dispute: Two Stabbed, Langar Houz Police",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWFUyNXdoc2pIMl8zcmtNZFBGaVhrSUlIQ1psejhoeXg2TFA1VjF2VUFjdFBKOUVzZElkbWNRdk9ocDhWWmZ4enVXamF0SnZUWUhUSWJMTm02bm5YR25MWWVMUXB1b0tFbFlMMEE0bTEzMGxHQVd1T3d1d1BPRlh2aVdVV0M?oc=5",
-          "date": "2026-12-03T05:15:47.000Z",
-          "source": "INDToday"
-        },
-        {
           "title": "Rapido driver beaten with iron rods over theft suspicion in Langar Houz; 3 workers held",
           "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY19fZWJtTG15aXNJRnJzVmNka0VIcTBsZTRxNWE5ZV9oaVpTdVQzdWNJZ1FLVzhYSXlGMnJpazBTWV9PRVZNMWg2ZGdQaE44YU4yWEtTQ0V3M1U4MjVIZFVTMkV1NlZvV1RSZzJ4c1BiZ1Y0eWRYUUNtZmdUb1FMbEdqSHBRdWh2OWM2eklEX04xYXV4NTFGbkZhWE54Z082LXN4QW8zbnRvV0ZXNU5xeWRodGVxT255bTl4dA?oc=5",
-          "date": "2026-11-29T09:06:33.000Z",
+          "date": "2026-11-29T08:00:00.000Z",
           "source": "NewsMeter"
         },
         {
@@ -1509,11 +1508,17 @@
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTjRpQUhDOUJIcWFDaTVfRWEtVXVybE1GaUV6ZU1RODFIWVh1Z3hmSW5QSkZkZUFxTWRGY1hPSlpNRkYwRFAwd0VlM1BrV3h1Nlh0WFJjYndYZTlEekYzYmlMVWtrMndsck5vWkh1S0hFQzZaS0loTXRveVEzYVN1QWktODdNSDZidkRB?oc=5",
           "date": "2026-07-03T07:00:00.000Z",
           "source": "Telangana Today"
+        },
+        {
+          "title": "Murder or suicide: Young woman found dead in Hyderabad, police launch investigation",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHhkT3R2d211a3NwaXpNa1E1TjhvQUdOcHVWZzZQV3lNZVF4UV9zdGFSZmF1Y1Q0Z3FrMWxMd0JPMW1MbHJZeWtheHBia3pDZjVqc3o0VmlFcnJaQklZRWR5cHc3am9EMEIwWENLTHpCN2gtVWpFZkFvOExoSXp0TG9PUHFjR1NCNGNBM1lTMzNyb19UWG5fZ1dDX2Zzek9leG9BZjNNRHU4RE1nYVpEbEdYOGtTaDJCaFN4WVhFei1zOEZiVTZBWEl30gHPAUFVX3lxTE5XbHBTQW5WZ1VubkVIVWtGdVVOYThHZFRhODRpTmU1c1M5UU5xcjdZVnZnbmpEeDdmdHJPdVpMVHVtN3NkYTBZTXFRZ3ZDZjZHVW9vc1FyUEg1WDg4UGJmczV3TlhHWUV0OXZBT09JcVljcnNCc1VqclhuUXdSdHRJdDNrUGNzT0Zua0V4UXRxbXNaX2VnRVlFUTJreGhFcmUwX1g3QVNXekhYQ2ZtcWNDNjdCR2JuN3VicmdoWWc1bGFQd1Q1c1dTSkItZW1wOA?oc=5",
+          "date": "2026-07-03T07:00:00.000Z",
+          "source": "News9live"
         }
       ]
     },
     "Ward 100 Sanath Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Sanath Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1521,22 +1526,16 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNVNJeGpfMzdoTnd2RjFNZ3NJQ1l0XzZlOXYyelRxLVpFY3FPZ2RGbW9TbVBDVExxQ1dpQkwyS29PQ1RPXzlvVjFBU0xYckluTHlWeVJuNkVzVEsyQ3duclFrbVI4ZGgyZzZNZXVZOXdtQ0N1Y1lUZVRmdXdjV20tV0tjZjBjNFA0RDR4S2RjcFROVV9SNmJHLUdRRFZmYldMbXprYUJVWkFCcTlfNzdrS2FLdWpkajRMRWZIMDB3?oc=5",
           "date": "2026-06-26T07:00:00.000Z",
           "source": "NewsMeter"
-        },
-        {
-          "title": "Sanath Nagar pilot files harassment case against trainer",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUk5BUTdEZWNSY2pQRU5xT0hDTUFMamVpaWUzWEFXVlkyUG5TbmNQR1N4R1h3U1N1VG5BclpVQ0t0OVV5UVllVE9peWNEcXN1RTNHdEkzNDJNOXo5MUt2T0dUSllKQllsX1ZGM2ZmRndmeUFBeDMxWGtISjl6RUtIUldWZGw?oc=5",
-          "date": "2026-06-13T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 98 Ameerpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ameerpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "2 arrested in Hyderabad for Rs 29 lakh 'digital arrest' cyber fraud scheme",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1lYQ3k3ZXM0X2pJNVkxVzNsdERnajhHR3d5dTRaTHEtU2JENGRnZmZZMmdIZ0w5LXQwb1dEUThvQUk1WW1DeVFmSzdOX2tFNW5rTmpQZ0s5ZjRreWlmRldMTWlHSVBRMG4wdGlha25teVVrb1RfVS10MkxjTFE5Q3VvcjdlMkdiMFFsY3hWSjJmWmNkcVMxSm1faWFNc01oMGJDVURybjk3ckJzUVB6aEc3UG9MdTVkSkxaMTRLaHM3eXBvbjNqMjROWjBYWnRqcnc?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNX19sQm9CclRqUWE4OVdxd1BRdE9fRFhERHZ5ZlZ2UEJuLUx0V0IwZV9sZWN1dWUyeDNtRkkyaDk3OHNzNU5HSXVMX3NtQjRIZG56NUphNUtGSEtLZjRUMWZYMTkxaHpTOUtZT2g5c29ENWxDLWlVbzlGTkdmNC1fenlMTzFXamg1TlRUclpvdnhpLVNBbDVKVmZDTTVsZTY0UDlkSXh0czh1N0hrTm5nOFU5OWNXMEN4ZHdjd09fQW1aYjJkb2VkTFkzR09ubTZYa0FJ?oc=5",
           "date": "2026-10-19T07:00:00.000Z",
           "source": "ANI News"
         },
@@ -1561,7 +1560,7 @@
       ]
     },
     "Ward 97 Somajiguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Somajiguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1585,15 +1584,9 @@
       ]
     },
     "Ward 96 Yousufguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Yousufguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Hyderabad Task Force Seizes 13 kg Ganja, Arrests AC Technician",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUGk0OUtiWEdLajhaUnVTYmNKYmdZX21VSUZ1b3JlZmtDSURzNEFlLTFJVEJpV2JPaF8zbkp2NXRPV0RFdkhRbkNNZkw4YmU3UFNiamJfVUdXemdLT2xsVkNjTnpabXdMRXU1VzFzSWU1SHhZaHRNbVFJMTl1N2IyRVZoakVsLS1lVUlZYzRrWlB3UQ?oc=5",
-          "date": "2026-10-28T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
         {
           "title": "Hyderabad cop assaults wife amid row over alcohol consumption",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTnJ1NjdVWmJoZy1fd3M0OTJoSFJhLVBETVFjb2RlV2g1d01GWHBqMmUtUHlNZGt0YUVJNjUzdklIeGUyR01hZUQ3czBneDdTcHdwWWQ5QlNfcVd1ZlNMLVZKTVQxei01MmRMWll5dFU3MkpLTTlJRFpUakpGcmNHcml5WF9ERXJqSzV2V1RhRlZrV3NoZDMxb1p30gGfAUFVX3lxTE1YcjkwdnVPRFBzRFkyMHlGd0Y2Z0tYTkRuTUhVYlV0VzU1b2VzS2xLOWhJX0pWeUU1OUo2VFkzdl8wM2JvMlNzLUtHNkxKTUduemd6SHdZU0k1aGMtdzZmcGFrdUc2QzRWTlZYN19JQVVid3IzOWxxMzRHUG52VkJDMS1tZ3ZvR1MyQWdnUTl5Y3Q3QWNUNnFhLW5XWkhiWQ?oc=5",
@@ -1609,12 +1602,12 @@
       ]
     },
     "Ward 102 Rahmath Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Rahmath Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 101 Erragadda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Erragadda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1626,12 +1619,37 @@
       ]
     },
     "Ward 103 Borabanda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Borabanda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Baba Fasiuddin Murder Conspiracy: Hyderabad Police Arrest Five",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSjZqUjg0NFFhR1RQLVRFbnB0ZGRkOWUtLXMzeXNHNFJnanZVajlneEtBTzNrUVdJRjc2eWZxSEEzN3ZBQlhBNjY4VTVia1NNQzczblNhX1o0R3F1SzJIYnI4OVhYbXRVaUV6S1Z4NDNZelFWMUFGUUlVeG1LcWJ0RG9SNXdZM18tcXdV?oc=5",
+          "date": "2026-11-29T08:00:00.000Z",
+          "source": "INDToday"
+        },
+        {
+          "title": "Borabanda police foil murder plot against ex-GHMC deputy mayor Baba Fasiuddin, six held",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hRDlQMWFoNVI1cFhtcjVEaVFneHhVY3Vnb1o3SXUxUE5hQml1aWdfbHJxdGQ2U1F6M0U3WExFUG05ZmdUZ3FoMWhpQ01uTGZndXpWbm93ZW9LYTA0Vm9XWWJ5eXcyb25TWmJBZ1pRN3VMMm8?oc=5",
+          "date": "2026-11-28T08:00:00.000Z",
+          "source": "Telangana Today"
+        },
+        {
+          "title": "Lallaguda police arrest three women over gold chain fraud",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS2JxbjVpSU5lT3Z3c2VXVTM5YlZsWFBCeW5CcWJMVzdremc5LXN2b2Q0UVhFLXcteUZISWV2YlcxV2dLb0RaV2V2OW8zdDJ5ZzhyaUpPN1pJWms0X1hDNnVxcnU4S2c1QmlBeTlyTWFscm1wUnA5QVA4OHNpRDdwb2t3U3JHZVVLdVZ0Rkt6elZ5UTA?oc=5",
+          "date": "2026-11-15T08:00:00.000Z",
+          "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Broke in to steal silver, gold: Gachibowli police arrest man",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPamdEd3FNckdKXzlnUllfdlFXaWxLanpZc3R3RVV5YVh5UXM2bjQwZ1NJTEpyQ2RtQldzMWhhLXdFT3BUZDA4T2dCT2R0WWhaanZ1OE1qOTJPVnBaako3d1JjSkZTV2dFV1BpaHNXUzAyeU1OLWFZb0RmdHphZGtYZTkzRDdoZ2ZXX2hGSTV2NGFDVmtH0gGaAUFVX3lxTE5faV9UdjBnaHJOb09lNXlnU0ZCRWswMFVJUHhLclZtMm9VVEtsbjNsT25qeWZPX1JvMUFUY2dQSlNCcHhUc3J4eVVhRTNsc1lmVTVBVjBDdF9rOGRyX0NoQzdpbjg4SmREMl8yVDFwTGE5QzIyNlFLM3dxV3hXdlVLYm5KZ1FLUG5jRWM5LUNqOV8zQTh0Y2l5b3c?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "The Siasat Daily"
+        }
+      ]
     },
     "Ward 99 Vengal Rao Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Vengal Rao Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1639,12 +1657,6 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdFpNOTlHS2YxZkF1T3pXaHdFS3pCVm1sZWg5b0lxS2xhSElSdGFnZlVtWGFHdHdPajFDZHJJQUMyM1MyaWU0OFdhMmZHVFI1aEpVQ3MxS09tbW1fYVNfSm5EaVRJNmxxYjA3TFJrZk1rRmNxU0FtRHEzbjBBMHU4WDdtMVNaNkNfSWRoVW5TR2E5QWQtT3RlV182SdIBoAFBVV95cUxPVHhqRlFab3o3SnFPN1Z5Q1dwekgwUmlLMXBfdk5GRWJialVobUVWNjFrTHIyQW92WDFPczFwalNYYUJYN3c1Y2o3QU1ubEpsSjRHUzJfcGVrd0pHQWJDbFlTam50MlZuQVBYV1I2eFpKYWZnVHR1b0VDYTdOb3V3REIxV2k0eG9RbnlpUnpad2g3OUM1Y0ZGZWtyM3dKOVdu?oc=5",
           "date": "2026-11-18T08:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "GHMC Steps Up Firecracker Waste Clearance Across Hyderabad After Diwali",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWlhjYzNLanNzRGVKMlU0WU1aNzVGNTFaS01lTVVWNVh0a3Y0eG5SUFpBd0tjSmZOQjJTU3Z2TlhnRFNUVUlkUnh6Sm5oNmxCeWpubzM3Yk5QRlRLT21EUGJpX01zV2EyRkZPOWo2b1hUejFEVDJFNzhNOTYzU1QyaU93?oc=5",
-          "date": "2026-11-09T08:00:00.000Z",
-          "source": "Hyderabad Mail"
         },
         {
           "title": "TG SAFE raids at Hyderabad sweet shops and reveals expired goods and no licences",
@@ -1655,7 +1667,7 @@
       ]
     },
     "Ward 150 Monda Market": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Monda Market\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1667,7 +1679,7 @@
       ]
     },
     "Ward 148 Ramgopalpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ramgopalpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1679,9 +1691,21 @@
       ]
     },
     "Ward 149 Begumpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Begumpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Woman police constable dies by suicide in Hyderabad’s Begumpet",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYm1Jakw5WmZVZHVvaV9adkhmNU9acENaYjR4OTJYTFRGa1VUcWVJcG1xTUYtaWJ3cXV1clUyRXRVaGkwdXFvdE1KWnJoY2M2dThoQkM5TW9BS002b3ZGZnJBWlNsM0VVMkpVSFhka0tfTTNFWV9ESUFQVE9HTEhxdElEZF93NlJkRzRTSko3aXk4X0lQYlp1d9IBngFBVV95cUxNemIxLW5ZcTZWYk44RThvcXp1Nm1XeUtaZUttM0o5dnRobktyVUxEM2Q1U1M0M1JzSlhsdXF3UWI5N21xcG4yVDBoM0JGZE82OVZTVVpnb1RzLW1IWkYtYk9STFpJbENXWHVIWnNNRzFsWDVEWWdXR08zdjRId2EzTnJYQ0tkOGc1U2R5cFk2b3FTSjltb242d2ZDcG00dw?oc=5",
+          "date": "2026-12-13T08:01:40.000Z",
+          "source": "The Siasat Daily"
+        },
+        {
+          "title": "Hyderabad AR woman constable found dead at Begumpet residence",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXh3R3U2TUFBM1VJRk9EWWVCQWFWbFZQak5fQk8xMjNYbTk0RGxtdkpmZU83OGxsWG50dDlXM2FvNWhIalZ5Sm82N2hvc1pjWXJVbUc0WHdqZnFVVHZkSEhBQjA1RDAxMjcyY3lGeGRyWlI1T1hpOEV0eWdlYjRlOXpsMEQ?oc=5",
+          "date": "2026-12-13T05:26:58.000Z",
+          "source": "Hyderabad Mail"
+        },
         {
           "title": "Fake IDs and altered medical data: Hyderabad Police arrest Indira IVF staffer in egg donor racket",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMHV5Q09Hakd5MmRNenk1RXc0X19BQmdDZGFpN1RJUEZZQTQ2QTN0Rzl4NkctNk0tRnF1M2hWRGNVejRJZnVpeXAxQ0JOekxFckZFSjZiYUctaWV5NS1SYVZjRTVZckxYN1Y5UDdCMkU4MllLRUpCdTZ2RGp6NjU4bTZqOVpoQ1hmODREcXJlUC1LZ0JRa19KT1FIcGhSRDAwbjYybE1nZVdJcDhCdVNIQlo4V1oxbmwyUmEzNHFiMVFpRjIydFFtSGp1Wm5WdUk?oc=5",
@@ -1689,29 +1713,23 @@
           "source": "NewsMeter"
         },
         {
-          "title": "Prostitution raid exposes illegal egg racket in Hyderabad; 22 fertility, ART centres under scanner",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObUtBRDhWeGl1aTB1V2FKT3lrM3plc0JMb2JFdGwxQUdRaWZzNkpvNEtreDRlWEFHS0FwUm9TUE5FdHhlSXI0dGpGblJtUEx6SktJY1pVRDlXRVlldmEzakQ3dHFrcFB6VE9iQ3FGY1J6RTlzXzN5cG5rMW5WOTlNTGtSbHZjTmNXcE1DbGFpMHBQNjd0Tm5oNXMxVnpBcXBuQk1GSlNpUU5pYVp1Tl9jQm5Cd0pnbFNoUWJldzFMX1VnWk80UG84TkxQXy1teFU?oc=5",
-          "date": "2026-11-05T08:00:00.000Z",
-          "source": "NewsMeter"
-        },
-        {
-          "title": "Suspected fertility racket under probe after police raid at Hyderabad hostel",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUpZdDUzMlUyVWYwS0dOdXQ2dGgtQ1pOTWUtX0xRUXI1YkJNQ3FJN3NYczg5YVFiYTNYRWVwLXoyU2RsSFBTeHFsTzhWUktVMlZuNXNrWlRrSXFTdVB1ZWpGdW1iUDNyLWhmajF1ZmxzenBDVHJBVm1Kd0otdkNoOUppaEUzWU8waFVERmJmVGdLaDJlMzViaFdBRFIzM0FkaWFR0gGwAUFVX3lxTE8xdHFkbTdIMnJsXzJTYzdRcEp3SU83cDhpTmt6cDFnNDk1R1FLSGRxSDA1SjVnRG5hMXRjbl9LZDRwWDZqeHF2WE52VHJiZWpXdG1fQUo3VXVrSkdxQTBWQ2dDT3doUjQtcDZ5eFd2WnM1Q0I3Y1dVYUxwWGhGdGJqU2xwWnJEbkJjcHo4bVJNak04TkpXMVRpWS1UdzI4LUR5cm5Cdm5xd043SEx0VWJI?oc=5",
-          "date": "2026-10-31T07:00:00.000Z",
-          "source": "The Pioneer"
-        },
-        {
-          "title": "Hyderabad girls’ hostel raided over suspected egg racket",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY1g5YVc0V2JGdE1xZDBBQWJGa2Q5c2VtMi1zMVJjTW9ma0tkRE5wOTdmUzBORHdKc0psM2pKc0t5bGdFbVVPM0RIMVk4dkxvMTM1UDZwZ3VranA2emxJaWp6OXlleGw5SFdHUC00QnFkbVU3OVdfX0twOVJYU3ZqV2xPX010MU5EdHNDRkFYTUXSAZYBQVVfeXFMTnNVYTdWbk1oQmdobGtiZVdtZGN6OVNxZktjUVZDcWNLVHlBR1BQU0hTeF9NdktBZnIxT2F3TEsyZGtteUZ4RGdGRXN6czNwSnY1dmdlOEdlRFA3cGsxdDhMTDNEZHowd0JsckVvNUpjV21XaGI0cXRJVVRRNkpGU19MRHBBWUFBUnJ0ZlhheHBzMjNzcEV3?oc=5",
-          "date": "2026-10-31T07:00:00.000Z",
+          "title": "Hyderabad egg racket: Police raid Oasis Hospitals office, trace money trail",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnJwMkZZSHpTLVk0bGgyYy14eWJJeVA2U2NEeXpnTG1VZl8yZUtNNjlXU1l6OG01bENFa0c2X2l5cm1rN3ZkZXlPdkVybXlaUkthSWt5Mmt6MjVQc0F0OWZSQUF0X1lFUXlobHBzREJYekJid1UxNkJnaVlFbEJXYnZuOGRmeWFGSG80NW9oVkQxRnN4ckE0SzJrbThuSzZKVDM5MW9SNWrSAa4BQVVfeXFMT3EwRHpHMnRjVDFLVFJyTGlleDA4Rzh3OHNOS2hfZGE2YXBpa25kWTl6cEVPeHNIbkdKZVhsYXY0Sk5HZnl6VmhpMFFuVjNILS1vdlZXRkNCVnZtdFFLWlh2ZUFIU0RkVzVnNGh3Y19zN0p2MkxVVUNUMHNSV3dKNnZael8wUU1rNmNLaDl5SkEzVmFyYTY2WVdFbUhSSHVSWVByTXUyQk1RRWQwckFB?oc=5",
+          "date": "2026-11-28T08:00:00.000Z",
           "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 90 Kavadiguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kavadiguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Kavadiguda Murder: Elderly Man Beaten To Death",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaVQwRE1pTkZRdTR6NGpIaEhtYUotZGpPR3REVGNJN3JNQ2lhakxBWWFDMHRCTE56YlZnMXg3YWZBLU1UVGs2SUhfSUpkYS1vcC1wMGV0NndHcnh5eTJTdXN2Zm1jUG9hVlFaZjFFTVdnY2dzT1E?oc=5",
+          "date": "2026-11-01T07:00:00.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "Hyderabad horror: Unknown woman's charred body found in garbage dump fire",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNkVXTXdrMFRYWEFWZjBjaXZ4MlFTWDRSMk1vaHp6clQ4OVFMbDVzTlpMN0JTTGdEV3JQaDJMYWxsZVFjVE5TMWtxNTF4QW8yYURGMkRjSTFkY1VZSVNGdW5qVk5uZ3g3X1RIZHBSM3dBcFBzNEhnN0hVQjRYbVRnXzNGcUl0TDJ2cjZUdlU5ZmI3OGwxbTBXUS1pbk5aUDJLTHlYcWlLbGNqMExXdUZ6RXR2cXhjMzFCRHBzcVViTS12Z3BraWJqRGt0QmtEeFBoSUR3dzB3cTNhbFJudmZnX3FB0gHnAUFVX3lxTE95UWttRllrNXJZQ1JwR2xRUnhsNmJ4d1dyS2pjd2w3dkNkakRVbUszemhtQ21IUS1QMllVdmo0MmRSemZxOE5JMC1wTUFHeDVHNTgwdGRMRHFycEQ0Qmh3eW5LTGZmSy16RkJkQkx5QWNHV2w4UFNSem1SQWJzUTF4aDRtUXp3a3hMelRPU0I0a3hZakYtT3g1NGUzSE1uRFhRVnBMYmNhY3NMMWk4b0NIclM1NGo2RE1UZ1lLeUJ5MS1fMzBlNGU3dzVTdE51RGFVRTNXb3dCQVM5NGFSUC11LUFVclRvTQ?oc=5",
@@ -1721,7 +1739,7 @@
       ]
     },
     "Ward 117 Moosapet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Moosapet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1729,29 +1747,29 @@
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaGM0UUMxcXV1aUU4VUlSbUxXRFdMeFlBYnE4MHZicU5saVhKY1NveGZNaXg3SWtkVE1DNElCWWRCclZVekg1dEFNbmZIZFY4dDh1TTFkMl95N0JYSncwcWs3ZHRNcTNmV2VNaG0xVW54SUt2Y1RVaV9DbUZkYjM4N0tNVmFER1BldjB4Um05YW56a3NOb1NJVzBHcG9HQTM0NHJEWFkxanUxclVvVy0xRGoxbkc2N0xBTU94RFg0ZmRYcGFBcW1paE5GMUl0bDlkcjFZ?oc=5",
           "date": "2026-09-10T07:00:00.000Z",
           "source": "Odisha Barta"
-        },
-        {
-          "title": "Hyderabad: Fire at EV warehouse in Moosapet, no casualties",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWjI1TjJaT3QzZVdwUlliVkZjNE8tOVV4TEU3a1JHZUo4Z21BQkRoNTkybUoybHpiWi1RQ2JXejZxQmpUQ2hYMEpMc2s5MXQ2TXNXTkdRSTF6MzRBV2U3MDlKaU9RUDB5cHpla21YNVJJRzEtaXNjSU16RUd0TlNDUHhlOGdEZUx5UVZBdGxoRF9Md9IBlwFBVV95cUxPOEFHUmlYUmF2YWIycmtoZ2w1MDRoNUFueHBhLVBCR25uUFAxdUlPZmJieU1fdXRzVldqemFtT0toLWRLWjZ4cHV5UEhCa1JxMktqMnM3elY2MHFicUFxN2VyaWRNZ282Tk0yYzR1WDdfMGtRY0Z0aFBSN2JaeU1FSlJNWEoxX3k0cnBMa1QxTFJvb0ZWSnpB?oc=5",
-          "date": "2026-06-16T07:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 118 Fateh Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Fateh Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 127 Rangareddy Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Rangareddy Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 120 Balanagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Balanagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Balanagar police arrest two in four house burglary cases",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40cWJEUnM5Wlk1dHpOTm94NmVaZC1LUlVBcW5VVW1HT2JjSEZmY3R6Y09zMVhvNGM3Q1VjS1laUzNGTy1XODRIZ0swb0c5UQ?oc=5",
+          "date": "2026-12-09T14:16:10.000Z",
+          "source": "Telangana Today"
+        },
         {
           "title": "Balanagar police arrest alleged bike thief, recover four stolen motorcycles",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMl9CV25OeC1ydnJabEFSc3BFdEwwajhUemgyMUczXzlEYlNDZkpJUGJyeV9vSHA1N0FjdzhnZDRqU1BXRU5DTUVYVXdvNURlanc5SjRubk45V0hNal9YdWFROU1lLTJIdDRJT2JMSkI1R0ZndHVmTGVCcGJNb3ROVXZhU3RCU0ZzUTZKU2MwTXFCOXNJMjRXeGUyZnN6QkY1ckNj?oc=5",
@@ -1769,19 +1787,19 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUHZlTFAzNkNkV1NGenZHLVZpdXZUeC1lXzhQbFpyb1NPeFhhSmltS0RRZWxrSGc4MGlCRFVvaU5qd3p0YWtxS3NreDZnaGx1am4wMEdZT0FhR0lhcUZEd0ZkYWRnQm9lTks2LXkxWW84MjZyb2dDbWJockNsQzB5eXZ4S2FBeXM4QjVVNEFSdGHSAZYBQVVfeXFMTU5vLVJFMlplX25jSjFoZjBtVHhueXJGallSeDlzTHZxY29WRUdERkRmLXpwa3NDVVExVk5GQS1NNV9VbDM1MXFNUFRCLVZsMHdMdlM1T3ZRMTBId1dkRFhwNldLNklVTE9SSmh2NnVSUGVIQWtEaTg1WW53NzZpbVp5c1RiUUZmckp3aUxWZzlIcmxnSlB3?oc=5",
           "date": "2026-10-15T07:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "A Special Raksha Bandhan Gift: Balanagar Police Reunite 30 Owners With Lost Phones",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONXg0UFV2LWRPWkE5a0xtUDNBSmJ5Y1JYTW5YNlpnLXdpUnZUTW9FRFdaOG1HUEpfOHpBX0JFZmVnX0NoX0NlMmNxXzdTTkVMbmg5SVA2RVVISHhVUlc5d1EwT29IU2RuT21EVE05QW16dEYtRlRkdDFseWtDM3hhX0dRcXE0Tm9majFQZXNlazI?oc=5",
-          "date": "2026-08-28T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 121 Kukatpally": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kukatpally\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Apple Set To Opens Its First Hyderabad Store In Kukatpally On December 10",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX1VvdTZJdy1GLUwybkNqS1hwWXhEQ250YzhZajQ5VmJkdVhGVjdHdmI2Y0hVbzhmRGRpdnJiMWUzc1lIX0hZbHdWLUNXa01OUDNwbk4tR0VGX054YlZNbGRqblhGYm1fYlJzMFMxb3htdGdoZTRubVpGUENiWXhlcTFtYTV5ME85X1FfUy1CeXdxMDhNcTVxd3k3UDlSTURXNHc?oc=5",
+          "date": "2026-11-26T08:00:00.000Z",
+          "source": "Telangana Tribune"
+        },
         {
           "title": "Kukatpally Fire Accident: Huts Gutted, Two Injured",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTlLVGhlWXI3bFUxSGVSczlYZUZGZWw1Z0txNkNNZ0tmeHVfelZtdnltNmxudi01YndISHNsYlF3VDg4THNYekpCOEhPQk90dkprejk5eVlHQ3piT05YTUFHcHJsY2N0VXl1aTFDOUtjYjB6ZnNUdXV3RG53NTE2MGdDVQ?oc=5",
@@ -1795,12 +1813,6 @@
           "source": "Hindudayashankar"
         },
         {
-          "title": "Hyderabad police detain 10 in gambling raid",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRHd6TUhoRGlDWTUyb0xrTThBQU16VFZvLURsbHNlOEFpeFRCRWpiMDF0MUxCVlBYVG1URUd0SFZPOWtlbnF3dUliNk1kVzdYSmlpSld1Z2o3WkpSTHktU0lmX1RjVGpwcW5wUE55WTRXemhuSkxtSy1ib0JRSGx4OF9SM2R2ejBuMU1EcGdtZw?oc=5",
-          "date": "2026-09-29T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
           "title": "Madhapur Police Bust Alleged Prostitution Racket, Rescue Four Women",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMEEycDBubjAzMENObTFuMjRIWEplTHY3Y3k0YmVwcUJ3UFY4SUxaYW40Y1BnemZRUzZYU3U0T0xPYWl2eUd2SjdwMFZDX0hoTktib0NhU0N4UDNacS1CeGsxLWN5ZUU1V3U5OWFidl91TkxPQVJsWmY5MWlXQXlmeDRKcldPaUJ5aVhzSU5HU2hadw?oc=5",
           "date": "2026-09-29T07:00:00.000Z",
@@ -1809,24 +1821,17 @@
       ]
     },
     "Ward 123 Hydernagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Hydernagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 122 Vivekananda Nagar Colony": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Vivekananda Nagar Colony\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "United India Insurance told to pay ₹63 lakh to Hyderabad firm",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYnRFTEtWOHo2WDVsUUlaQUdWNjhySElCOGtva0ZERXo2bnlqeWhZTFRxNjVZYk0zTlI4NTF3UWxJWEw2N2hWOFpJMHhPMTdBUGdmR0s1UkhVMjJ3SUtYWXdCZjA2SmpqQmJOWVB5TG5JWTN2dWRBU3l1Vk1kU2RpeFB1UWpzVGJNdnFRZlhUMVBmSzFSZV9KRFE5QWxObGI0b29xSkZtQmo?oc=5",
-          "date": "2026-09-28T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        }
-      ]
+      "items": []
     },
     "Ward 119 Old Bowenpally": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Old Bowenpally\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1834,17 +1839,11 @@
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZ2tQQTdwV0xhR1dqNjMtYmVBNVJxWDVQZWNsaHFhTGtsN3pnalR4bmtma0FaRWhNSHFnZ3FSWXJ0OFlKZThoeWJUN255eV83QlBZVWZvY21id1c2eU9OOGJPMGFfMHRWOE8xY0FBdUh3OGJjcXJta2pYd2FrSDAxakFmTzN5TUxYWF9Jcg?oc=5",
           "date": "2026-09-27T07:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "EAGLE Force arrests 2 in Old Bowenpally for selling cigarettes to minors",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeG1vM2xjejBLOW9vTmlBaW5kUGlacDIwaVY1NnE4SHhPRVN0S1VBbXU2SGdHb1dtQ0ZlRFltb01DajJuS1hieXA5YUJSMVhMSDVIR3V5aVFLS2JBak5la09YLUJ2TzdLR0VmOTVxTUY5UDhXNG9GUHpNTGVrdUZYdEhGb3A0UWxtdlFUUi1IYmJ3OS1vZWttU1IxS0wtMk5meFdUSWJR?oc=5",
-          "date": "2026-08-30T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 135 Venkatapuram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Venkatapuram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1856,7 +1855,7 @@
       ]
     },
     "Ward 134 Alwal": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Alwal\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1868,7 +1867,7 @@
         {
           "title": "Alwal police crack three burglary cases, recover 12 tolas of gold",
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnRlcmtDSjNmNEo0XzlGMjdPMEZKeUxMN0NHQXBMOU03VnUzTFc1VC1BNk9RRnBTc19oNkJNQ1NZQ0daUFdOQkQxZ1kzWjgySVl6VmEwc2puWEUtSDl6MWlLNTcxbUFVcDB1STFxRWk2djNhTUhPY2xvamNhQ2ZBOEh1ZTRqNFlUZk1vZnFWLTJrbV90S0Rj?oc=5",
-          "date": "2026-11-28T16:20:59.000Z",
+          "date": "2026-11-28T08:00:00.000Z",
           "source": "Hyderabad Mail"
         },
         {
@@ -1878,15 +1877,15 @@
           "source": "Hyderabad Mail"
         },
         {
-          "title": "Alwal police secure 20-year jail term for accused in POCSO case",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPM0xCUDMwd3VTTTQ3cWlLdXdfZHlRWTJZblZYZVpwbTFURjlpanV6N2w1bWNIOEtEcFNFNmJ6R0RneU04MlFJNzl2R2ZPc1BudXlKd1pmYXdoSE5BaDhHY0JDVkJkWmlrN3RyNkFSRldsVjNtZGE2Um05OFM5YkFycjREVkRsaUd0X1JQSnhyc0ZDbTJZZ2c?oc=5",
-          "date": "2026-11-06T08:00:00.000Z",
-          "source": "Hyderabad Mail"
+          "title": "Husband and Wife Arrested in Illegal Defence Liquor Racket in Alwal",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUVnYVhrejdZd2hTQkZhbl9sSGlJakJQZzY1TXppeV96QjVKb2l3RmhLdWMzQ19EVWRIOUNPWndtNFlUWEUzeENtZGhRUElpTUItanpMenNIbTJkVFBCZUViem90YjVnRk9mamxlZVNacHVCbHBrTkkwdWdSY3lodHNkSFVHMHZJbUNtM2pxek52WUk?oc=5",
+          "date": "2026-11-07T08:00:00.000Z",
+          "source": "INDToday"
         }
       ]
     },
     "Ward 131 Quthbullapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Quthbullapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1916,7 +1915,7 @@
       ]
     },
     "Ward 115 Balaji Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Balaji Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1924,12 +1923,6 @@
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdURxRmR5b05YSE1HeXMzXzZheVhDNHV4WWxrZllJalp4YWh2TXpMU2dUSHFxdkE5Ymt6LUpJUGl3WlV3N1RTNXlNczdjbjhwNkZTWWtCc1dlSnhNNjFQcENpUzFXRWVFbHV5MGFMbzVGNng3Y3ZCRUJHTmhpeFBzTDZoSEk2ZFd0SkE?oc=5",
           "date": "2026-10-03T07:00:00.000Z",
           "source": "INDToday"
-        },
-        {
-          "title": "Jawaharnagar police hold 66-year-old with 7 kg cannabis chocolates in Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa1pQRGFIM21ha0hPUVQtWmVkal9KSkVWenhoSlhmWnF5VFYwUk1vaktBYTk1VWo1aUIwQ0c3VkRjajVYUHR6YVZpVUN2ZHZCeTFDNWhuV3VZWFpRYzcwY3RubWwwV0tvakZmZ1pWV2NuYnRfMzl3Y1A3NDRWNjB0b2FzSjFRQkFaaXQwY3F1bVJkOVRnMVFubDN3?oc=5",
-          "date": "2026-10-03T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         },
         {
           "title": "Former Army Havaldar arrested in Bolarum arms theft case; he spent about an hour breaking open ammunition chamber",
@@ -1940,7 +1933,7 @@
       ]
     },
     "Ward 143 Tarnaka": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Tarnaka\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1970,7 +1963,7 @@
       ]
     },
     "Ward 144 Mettuguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Mettuguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -1982,7 +1975,7 @@
       ]
     },
     "Ward 138 Moula Ali": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Moula Ali\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2000,17 +1993,17 @@
       ]
     },
     "Ward 142 Addagutta": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Addagutta\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 141 Gautham Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gautham Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 137 Vinayak Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Vinayak Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2022,7 +2015,7 @@
       ]
     },
     "Ward 140 Malkajgiri": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Malkajgiri\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2044,15 +2037,15 @@
           "source": "Hyderabad Mail"
         },
         {
-          "title": "Hyderabad egg racket: Police raid Oasis Hospitals office, trace money trail",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnJwMkZZSHpTLVk0bGgyYy14eWJJeVA2U2NEeXpnTG1VZl8yZUtNNjlXU1l6OG01bENFa0c2X2l5cm1rN3ZkZXlPdkVybXlaUkthSWt5Mmt6MjVQc0F0OWZSQUF0X1lFUXlobHBzREJYekJid1UxNkJnaVlFbEJXYnZuOGRmeWFGSG80NW9oVkQxRnN4ckE0SzJrbThuSzZKVDM5MW9SNWrSAa4BQVVfeXFMT3EwRHpHMnRjVDFLVFJyTGlleDA4Rzh3OHNOS2hfZGE2YXBpa25kWTl6cEVPeHNIbkdKZVhsYXY0Sk5HZnl6VmhpMFFuVjNILS1vdlZXRkNCVnZtdFFLWlh2ZUFIU0RkVzVnNGh3Y19zN0p2MkxVVUNUMHNSV3dKNnZael8wUU1rNmNLaDl5SkEzVmFyYTY2WVdFbUhSSHVSWVByTXUyQk1RRWQwckFB?oc=5",
-          "date": "2026-11-28T03:08:01.000Z",
-          "source": "The Siasat Daily"
+          "title": "Malkajgiri police arrest two Oasis Fertility executives in oocyte trafficking case",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlNSZXgtanMxLW00SlFadTFNWF9YWVpwWkJiZTlkTnlEYi1SSW1SNlJaRlAwdDZ0X3BYUUgwOFZGNTdkSzV0Z3BBeDQ2emo4V0JqZmpyVFRZWHRtb2xOUjFkbDlCR0x2NEhUNThBdUg3WDlsS2xTcWhuWlBfelpfeEJYVlUzQzNGXy1qaGlQUHZQRm9GTzlVei1YQQ?oc=5",
+          "date": "2026-11-28T11:20:27.000Z",
+          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 23 Gaddiannaram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Gaddiannaram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2060,6 +2053,12 @@
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1JxaUxQdW1MY3loMkR2SVU3SzdTNVV5d3lEc2IyUk14WkhZQ2lmNld1RllITWlMeXI3eHVGakVRc3BQRHNyMHZ1TndzNWV0YWdaYl9mTERLT3VnbnJtNEZ6WlRqbUdyN3lhWjhuMkNVdEg5c2hwTnZ0LU9adjM4RUFYRWlzX1JiQS1rLVc3cjhRZw?oc=5",
           "date": "2026-11-03T08:00:00.000Z",
           "source": "Hyderabad Mail"
+        },
+        {
+          "title": "Three arrested for stabbing woman, robbery in Hyderabad’s Malakpet",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdHlKLXdfc0pxTDNnTEtkSGFRZWVXeFhDdmNlY3Z5V3Y2UmtxVmctblh3LXFyM0pUdzdZc2ZOVk5UY0tmMGtiQ05hNmNXNzhZMV9abERsSElCSElmWDE1S0JVWWNGdHg0YkRkNVlxSTlvOEhZQlJabXkxMzVfY3VlekQ4RXNRUzVkLWJlN012OHZYeUZaNWpaYXVwbmlOeXVvdzBYaEdGamtCR2hSX0sya2poRzR3MmlKQkc1SllKeF9xTGszQkozZUVxTdIB0gFBVV95cUxNSVllblBFVl8yRXF1Vml3dUV5U3prX1Jzd0hqYUs3VzI4OXpYVGYteEFCOU9VLWxZSnZxZkRINEhkLVhhQzNGOU1hUjJ1ZVFIQUhKT09QVDRsTzJ3djZoZjZpcjM1UzAwSzNBMlY1b1FHUWdxRWJzNUlvWTNfZnRiTE9veVVXZjR5RzlPS2VJUHlyTGZEZWZsQ3NwVXVrUDdlRG5fS0FZYjA2bFJKQzlVU1R2UlZpSW9LRVQ5ZzdZS25Fc2theDNDeEZLem42dEdFZHc?oc=5",
+          "date": "2026-11-03T08:00:00.000Z",
+          "source": "The Hindu"
         },
         {
           "title": "3 held for mobile phone robbery in Malakpet, 23 phones recovered",
@@ -2072,35 +2071,41 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWtQZzdzNE1uUzZGa3FWN25zOXdMeW5tZC1rNzB4RlNWOEJPSWZ4bWxob0hDZFJud3psdk9fb1R2dkFwWEZFQVZZYk5nMGFJeUJYR1c2dF9RalplYXp1eVBYcmt4em9BRVRfeElQT20wcTktcllTcjdkVGh6TVVCSjFRZ1AyU0MtSGRLVVpKWVN6OEFI?oc=5",
           "date": "2026-11-02T08:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Hyderabad police arrest chain snatcher, Rs 3.5L property seized",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTUdSSEFMXy0tLTFrVlluLVF2eUE2eXBFREZZa3RLNTlmTXYyb3BiYzZNQVdwaW1UTVpWbHdTTkZHZFJmMjFjb3lzdHNTaU5XSl95bE9RZThUcFpZSGhsZ0xLTEN0ck5IWGVQY2pXSENyX1I5ZW5nMGZ3dkxYTWppdHZEaE9iVGZkRW5kbW1KUDAyT0Uzd2pXcWR30gGfAUFVX3lxTE83VFdOUDJ5VVQ1cnh5d25raGx3dkxsV0hYTFlQVXZ1LVFTekxCTnUzZnFCaWtXUGVEZWpTWGZLd3NuTjg1cy1WQ2t3SEp3WFNBQjQ1Z3Bwb1c0TC1RVEZVRldpeDBzZFJPOV93VWpkUTdoREw1NXhVVS04N0JHTkNsNzVTNzcxSGw5ZUtiTkFDLUxCdlppcnVoazFjdHFXOA?oc=5",
-          "date": "2026-11-02T08:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 22 Chaitanyapuri": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chaitanyapuri\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad Class 10 Student Dies of Cardiac Arrest After Bei…",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPT1RjTkNweWVJWk5McXB6eVdUOG9hZWViVHlQbGtMMDZMQk1CMFRJaVd5SWtjZVFHaUF1bzIzR0NTVlZEbUF1akdfUGlBZW05MnVKRkFIdDRyRFF5N0RPckdPLVAzemNzcTNTS1RHSzhud0pEUW9ERW5xeUx4ci1qNEY5eHdWakF2N1liSXRvcWpfSWF6clE4MGlyeWxWVTd3RjEzRTY3TG1xRzE5S01GNVJhUmxYUkRlUnBVWWhNbkdqTld4Z0RsOEdDZU92STlKejRadDQ4Y3E4UEtPVE5peEUtczFzQlBxX255ZXBvbERfU2Mw?oc=5",
+          "date": "2026-12-12T06:19:48.000Z",
+          "source": "Gujarat Samachar"
+        },
+        {
+          "title": "Gudimalkapur Police Arrest MBA Student Soban Ali Khan For Stealing Mahindra Thar Stepneys",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSHpzLWJXdUdYeFh2aW5leURubUNCakVTdnh6UG44SXJqOWlhcDhES3FSSllqeUNSek52eE4xdkVma3QyMUFSV3I0TGhNeUVWVHo5OGU4NG4wTXgwV01GajVNVWdjbkdPZ05KN0Y3WEJkREJIZjdGVFpOOVg3U2xzdlFua3oybE5FRUFNejktcmM5NWRhcXRIaHh5bFZFOGZKYnFNZ2xmck8wczFDOFJnZnZYaEZIXzFya3V5MDFvWU4?oc=5",
+          "date": "2026-11-01T07:00:00.000Z",
+          "source": "Telangana Tribune"
+        },
+        {
+          "title": "Sainikpuri E-Cigarette Raid: 39 Seized, Two Held As Schoolchildren Face Risk",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTWxWNGdFX3lsMVlHY0FJajVWM08wOTRpOU9adEFpbVlwdEs5cHptYzk1Vjc2ODhkWW5zaFRyLXhuSndheS1VRmg2aTVqeWVRMXhOZV9QMkJocWxIYzFEbVRBWk1abzBkclhvc3JLczVEdjZERlVBRXZfU2xsX1NSdl9ycWxrMk9aN2xyWHBuN3IycC02YVNvZGRWTjVuTjhCRGdiUEtNcXhvZmxr?oc=5",
+          "date": "2026-10-27T07:00:00.000Z",
+          "source": "Telangana Tribune"
+        },
         {
           "title": "Dilsukhnagar temple incident: Engineer arrested for throwing sticks at deity",
           "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObERWRFVoem5WdkdzSWRUZU15eTd5LWlqUzFQVUNnLURqWEl6TFV1RllKajJpeUdReXpxQ08xSEpaSExWenZiQ0t4NDVSOXJRc3ZmLVM0MDhjdjlhQ1BtTk1hVGRMVG5Rb1R5VXFkUU5yZUR0cnRiZDdCeU5GM0ttNm1tQXJUVlJ1QkdTcmN0Zw?oc=5",
           "date": "2026-10-03T07:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Chaitanyapuri police seize DJ equipment, two vehicles",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORWxoQlBURHl6MzZ2M0JwTmNCV0ZuU05qcGhuTFNuNXNaajNROTY5RkJ2OWNRTU9IOXNZcjRrSFV2UlItY1BrYWpjbEJLQUswa19LTVptSlo1Y1l6bVRTYjd4djQ4cGZGSXotdVFQaVI1UEdUcFFOdEg3SkE1RjFhQUFNbC1rVWpyZUFnUw?oc=5",
-          "date": "2026-09-07T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 19 Saroornagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Saroornagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2130,14 +2135,20 @@
       ]
     },
     "Ward 18 Lingojiguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Lingojiguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 38 IS Sadan": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"IS Sadan\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Hyderabad police conduct midnight hotel checks amid bomb threat alert",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1pQk5mOTRmTmZKYkxsUXpGSmNBQUdIdkl5bWVJNjlkX2R4TGh4amw0azVXcHo1THJLRzBvZVNTZXpVb2VkTGxSWG1XVWlTb2Fua2Q3d0NhTUFMZTJwdmVuNXhnd29ncDVUXzRHcmktNW05VGJjdVljMzI1Q0o?oc=5",
+          "date": "2026-11-24T08:00:00.000Z",
+          "source": "Telangana Today"
+        },
         {
           "title": "Hyderabad Woman Arrested in Rs 4.5 Crore Property Fraud Case",
           "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRVJsMDd3dUpzS0J0Ykx3WERHaDhzZEM1MmY5VTRQVlhTUFlBSUV3SmlSajlELWN6SVB4ckdEVDVBZ20tV0xaLWJoS3FhbU1KRkVIRUhkaWtDRTY1MmRjLUlCMlNhc1dEcjhWVmtWdWwyOUFYV2JDSUIyNmp4eS1GT1V0NUVvTEhnbWc?oc=5",
@@ -2159,7 +2170,7 @@
       ]
     },
     "Ward 17 Champapet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Champapet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2171,12 +2182,12 @@
       ]
     },
     "Ward 27 Akbarbagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Akbarbagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 24 Saidabad": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Saidabad\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2206,12 +2217,19 @@
       ]
     },
     "Ward 25 Moosarambagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Moosarambagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Hyderabad constable dies by suicide after telling woman on video call about his plan",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemdqNTFQYjhpMHVvdlNaTHZNWjc3ZzlhWl9fdWxodnJWNC03ZEJtazdyRnlsYXdCb2x6VUpaakpLbWhCWkFDUWlJZEljaGgzZi1QUDNTRVdNZWxrLWpXY2tXVWlVV05zWWhwaGd0MjcwSjJHWHhkM0tRWlVfZEFOeTVIdC1WXzdxSnppMmdzVXdnOVlxLU9aajUycUFRWk9lOWI2TTE4MzVPS0h6NDhGY0o4enh5NktNOUE?oc=5",
+          "date": "2026-09-21T07:00:00.000Z",
+          "source": "NewsMeter"
+        }
+      ]
     },
     "Ward 26 Old Malakpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Old Malakpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2223,7 +2241,7 @@
       ]
     },
     "Ward 28 Azampura": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Azampura\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2253,20 +2271,14 @@
       ]
     },
     "Ward 29 Chawni": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Chawni\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 37 Rein Bazar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Rein Bazar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "CEIR helps Rein Bazar police recover 11 missing phones",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSGRLTGZVUUVfMUZOMWNnY243QXVScGVxQWs3TzdwQlp3cXZ2WU8wV0hVaUEyWU9JWHJnX29UZUUwWGx3dUNZdGk3Tl9kLWd0VWJiVVdsSl8xY3BhZUtvZ2NKWGF3X0ZzbWFkd3NtazZIamtLLWEzb01EVUdYUHhpdW1oV3BJUGk4ZjN5b3dBSXEtaVAwSlpEZnJmb2VoaEFfMVBJeDFwMnJ2TVFMNGhhMG5tNA?oc=5",
-          "date": "2026-08-22T07:00:00.000Z",
-          "source": "The Hans India"
-        },
         {
           "title": "Task Force, Rein Bazar police arrest two in Yakutpura ganja case",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNLTBBVWFfTlh4emtOTW9JNk1NQm9MQm1yOVhDenFFUHp2WEZMWDFCSlBEUUMzSjZrNHAtYnJEeVRlenQ0dnlSNnMzeUNqb1NtZG9MQ3hzc1g0UHMxdDg5ZHY0VWV0bG55VlJHQlFGeDZZQUVmUmQ1cG1leWZxcExpZA?oc=5",
@@ -2276,14 +2288,20 @@
       ]
     },
     "Ward 37 Kurmaguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kurmaguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 39 Santhosh Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Santhosh Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "TGCSB arrests 2 Kurnool students, unearths organised movie piracy network",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVlRzd2hRQWpmUy1BRjB1b2dCcUxzYUpBbl9sM0NWS3ZySjYtXzVwdWcyTUVEa0YyTFhIWUQybW1vOGFIYnk3LUpnVEN2b0xYM2pLMkU0LVRYVi00VmFvUTRMV2hRUVBfeDhyZUk3a3RSbUtvb1F0cVhlQXh4bXZNdklYYjF4S01sRWpGb2dpc1dyMGxVU19lMnRtMmRQaU1oMFFVdHktOVhDa3JWTHRON1dHS19za3BrMnAzblYzU1BQTHd3TEV0Yi03Sk9fR0xURW9sMDdCMzlodi1Wd0hORVpXQdIB6AFBVV95cUxQUExsZ1pwcklIVXdJczJGSTh4RUM3a29DNWtzVmNkVGZETWE1OFZlNDlaX1lrblp5TEZtUFNHVGIwTDZ5clNBb2VFZGF4UHQwUU5ncDJiMDJhTkNFUDcxLTAzOW9yUDZhbTZQQjM5LVNqbHNCWkdqdGprXzRLajlTYlIwMXE3UlBVUFp5dkNsM1ZVODRqQ3NHcm4zSUJaQS1zMjNlWU9SeG5zM2pMNUg5eEY5Z3hNTGdNbFNFSURxYXB0SnFmdkQ4cmJWRGhMeDRERGlUZjdwOG5RWGRTVnREbUNYVEtNRTZE?oc=5",
+          "date": "2026-11-22T08:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Hyderabad Raid Uncovers Pakistani Beauty Products Worth ₹7 Lakh",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlVndTFBVENkMEFWTUhpOVBQSU15QXFaMVZLYWRXbFV2V0Fkd0FmcTJrZThDMkR2WUhRWl9aeXpISFRJcEluYTBQa3hMUmtQWS1JLUdlREZxMmpydnZvaGRXVmxESHRvcXJYU2NmNUl0WlVFN3VWN1FlaTRzamg2Mjd4V0xuTk1lTkhvSkdlTGdNd0U0ZG4zcDBrZktGTTRUVVpvVFdjZlNMd2NLU2RWOQ?oc=5",
@@ -2305,7 +2323,7 @@
       ]
     },
     "Ward 41 Kanchanbagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kanchanbagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2335,25 +2353,12 @@
       ]
     },
     "Ward 75 Red Hills": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Red Hills\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Hyderabad Police arrest two brothers, recover 1 kg gold",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOajRrclQ0OWFfTXVHV2V2Skx4N2tPVk9xUVdVYmR1SW5OOGRVZFZVbDAwSXZtR2JlSU5MZVZUMDUycUFtNmpOZUZNUExGNV9qVGdMal9XUUZMakxtNUtnZnNwOXp3R1h5ZmFnTFh3UndzNHdjMGpsUnFoZGxJX2wtd0dnR0tJZHpfQXZMVUFJLXZ3c0VIVUE?oc=5",
-          "date": "2026-07-22T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Hyderabad: Nampally Police intensify hunt for two suspects in advocate murder case",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZTc1bWY3dUhFSmNBeDRyOGtXRGpfT2FGT0JzNm1qODVaby1nRFJ5bGJZaWoxNldoUmpqaEVlZEZqNGtjelBUM1N1bjRvUnZ2QmoxdzhQQXFCLTRBT0hKXzh1WXB1bkNWVXl2OXoyZTJIQXM1Qm9mS0VCeXFfdzdBcklybjRVOW9WQ0NTY2xrT2VjZ0pkSDE3by1oLUNyWE5xend2TEpkOVppc2FX?oc=5",
-          "date": "2026-06-16T07:00:00.000Z",
-          "source": "Telangana Today"
-        }
-      ]
+      "items": []
     },
     "Ward 77 Jambagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Jambagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2365,9 +2370,15 @@
       ]
     },
     "Ward 50 Begum Bazar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Begum Bazar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Four Arrested In Hyderabad For Black Marketing India vs West Indies T20 Tickets",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNLXJJUnRWN1F2c1ZjY09xTDZBMXFLaTlpUWZER0ZKZDlWTnJaSFhnWWZpOXFGeEVlYVRGUmZBU2xkcXd4VkxsamFNdDZrOWVPeFRRQmlQLVROUE9GOTI4UDdNWWlwN1EtMU14eHBjU3VzY3ZhMTlvYm5rMXc2UHpqU1ZDaHlrbWNRZHB5bUJXY0xjSzBBVVlhelQzek9YSWV1V19n?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "INDToday"
+        },
         {
           "title": "Watch mechanic arrested in ₹9.5 lakh Begum Bazar robbery case",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd0k5U0NLdDhNM0dCcmlWTS0tMnhPSjRlVVloRWVfRC1DSGJkVHUtNUpoR0hqc2dYemNpSFJXLXNmRXZ5VWNmeWR5NzFvb3E4QkZfWTZwbmdRd1cwbDJpWjNaOV9YY251V0pKN2NIZHBwZEhTRVF6UlB2dXA4X3J4dkZGREJhUnc?oc=5",
@@ -2385,17 +2396,11 @@
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGFjd1ktUFBpV2k2dUxRNG43alBBbWFBSmRDa01zM2Z5V0hpR2JoWGpERVI2a0FNXzg4ZmpaSjJwZjZGRHd0SkQzb2h1NU0zVWxpLU5FZWZOYWU5Tld4TkNjVVFEdWxZTXM2aUhrdUQ1cmcwRzl5MUNMTkVkWmR5eURQTFJod0k?oc=5",
           "date": "2026-09-18T07:00:00.000Z",
           "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Three women among four held for attempt to murder in Hyderabad",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejNHOEM4UnF4WWlneEIzY2JJbU1XeDhGTVZEdzBzQVozVzUwVmdqUXRMUk1OSjFBc1ZNcXoxVV9ONWYzZjlIbmZxVVpRODNidU5Fc1RwX214ZXN0ck1mSTdRMUt0TGFLQXprWlIxRk9MYzZkY1V0RVA4Y2RrTkhoYXdnTzdWZjJFOHZvOFduUFBZSjVTR1NZTlpR0gGfAUFVX3lxTFBBNElYdHVma283ekMzZWNEbzJHb1R2WlNLUmVHQkwxZUhoUktFZEd3azR3aHVsMm9kd2RhUkRlaElfbW52QXN2emRKWmtGYTRwejZMNEF2eXgyelczWk5CWk9Jc3ZEM19MaEZlUVBIWXY4YlhEWkNNbmJ0SHl2eHhBQ0tyeFZDWlhhTkxPbzJYbHJNN1BrT0plelRGSjZ5dw?oc=5",
-          "date": "2026-09-18T07:00:00.000Z",
-          "source": "The Siasat Daily"
         }
       ]
     },
     "Ward 51 Goshamahal": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Goshamahal\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2425,7 +2430,7 @@
       ]
     },
     "Ward 62 Ziaguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ziaguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2437,24 +2442,24 @@
       ]
     },
     "Ward 65 Karwan": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Karwan\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Women in Hyderabad’s crime networks: Police cite cases of extortion and trespass",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxakJTeGRDd083eVJZYXNtTXMzZkJQaDVwVHktdEwtQV82bFFaM1VKajlPMk9XLW1vbmdqSlRqR294UTBvcnV1Rm9yejNFZGNuLVFEbUdVcE0yX2dIOUFHek0wZkFpMWFZR2JR?oc=5",
-          "date": "2026-11-22T11:35:30.000Z",
+          "date": "2026-11-22T08:00:00.000Z",
           "source": "Telangana Today"
         }
       ]
     },
     "Ward 34 Talab Chanchalam": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Talab Chanchalam\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 83 Amberpet": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Amberpet\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2462,23 +2467,11 @@
           "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQUFwQkEzbUh3bGUwX0VpeXpudnRyZlBVbDhjejhGcTM4endPVWNJUjI3Ql9RMEhCcGtQWWVlTlRHMkUwVXY1WlN3SDVRaFRVc2JmWVFnR0V6LWRReWhlU3VoR3E4YmZWb2xEbVA0V3pYaC0xY3YzLV9uWEoyVnRMaHVmbDd3Zw?oc=5",
           "date": "2026-09-15T07:00:00.000Z",
           "source": "INDToday"
-        },
-        {
-          "title": "Amberpet Shankar back on police radar as rowdy sheet reopened",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XYWFwaTBoRU05WDdkU3JrZDdmcnlmWVRLRnNsVmEtcjUzRlVMdVlZdUlYbEstTHk2TFVDekM5VnZ6Y1NwM1RYUEE2M1VnTjBuZXJ6RkFrenpxNWc0dEpXbEVSTEtIMnJqaTVaMHdIX0pQaUZ4bDdnOTQ2bGhLLTA?oc=5",
-          "date": "2026-09-15T07:00:00.000Z",
-          "source": "Hyderabad Mail"
-        },
-        {
-          "title": "Amberpet Shankar Among Seven Named in Police Case",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPY0JkQnZVaEZkWHlxY2xpWGp0dmRmSHJ0X0RVYlFxS0NyM1h2R3hOQUdFaHdQaFdwcExYczNzT3JPMXhXY1NlWEQxM1ZzZGg4dmlyTGVZRC1NUzFJUXVXa2tzbTBrYnh6U2RNUFBpaXh5cEtUVFg4LXhXSVZPMVlIZnVKSEwwelVKTW1fNTNabUI2NVU?oc=5",
-          "date": "2026-06-10T07:00:00.000Z",
-          "source": "Hyderabad Mail"
         }
       ]
     },
     "Ward 82 Golnaka": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Golnaka\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2490,9 +2483,15 @@
       ]
     },
     "Ward 80 Kachiguda": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kachiguda\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Bomb alert: Hyderabad cyber crime cops dismiss email threat as hoax, find sender used ‘disposable’ mail I",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOTkEtekQ4Z0c1YlIxRGJXWFhVMHYtdmVMd3VGLVpJemVIMmd2Y05rNTAzSFVvel9Ia0N2RnBrb1RnR1dRSGUzRXFJZVZERmRSTy1JcENRdXBkUFZ1UG05S2FQQUdoM3NaMXZlaEs0akh3WHZEaXFlUTMwbzhQZFQwbFBBSlhQSUhaWklfTGd2RVBUMGh0VmtaMzVlcHFfZkdIOE9BZTFhY2d0UWVZa2ZtWFA4YWdvUHpYeWRuOHRsdWFuQUh4aUxUd1dCNWNHa1psa3dWOHB3WWYtNWRkWHlGN215Nm1HWUhPYXhUamg0R1puM0RwelRZNXA0Mzg1bXNTdjJkSWtFbUNkVFHSAZACQVVfeXFMTm9PWWczNW95XzFIVW52Ymo0RmRUNDJkWl9uRmp2UGxaTEU1dWdDLV85WlJOdlQzY2RFQjRjaWxXRVlkUjVfNWVFNXJubDZHdGtfazdiLVFyNUxZdnNWbVJrNXlMSllONGJSbUxwdjZNYVZiVS1ZbkVBcXF3OXFXMXg1MEZmQXVFeTFiYmpicE83YmE0aFc2M2dHVUJ1OVJOZzJPMW1Idi0zcVdlYmdtM2xkdmNlbk9fX3ViNW1rSFltdjVDTElHc2wxc01NVkQyTHl0aWNpZm1xOTBVMXFpQW5QM2hvZTRBTlVOWjRnNXdWWUV0WUhnTU1hcXoyQjV5b2Jvb2NFOU1MbmhZUWt5dDU?oc=5",
+          "date": "2026-11-23T08:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "RPF constable saves father-daughter duo from being mowed by train at Kachiguda",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQejR3LWdLTzRsb0lqbTNCOG1mT0ZfaW42bEp1ckV1SFlmeG1wekhKLTJnWUpRb2FNSVVENkhaQ2REVWlXNWFuWFh2Z1ZaUUVRNTRSaW5MNVZIZ1A1YkJLOWxCb1kzQmhGUTBMNE9XTFYydlZ0S3hEcGNvN19TY28wOUI2V2VNczFyLWtiZkNPZVR1aEJGdWt6bUg3Y3ZzeXpGemUwbk51eHdjVHNxWDF2dGNB?oc=5",
@@ -2510,22 +2509,16 @@
           "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaTNYVzU4eVRTRmd2bnFqSlV1c1Jid2tNX3ZaclZsVmprUGhuLUZxUnMyczlPX3E5X3VPTXZfX1lkR3Vqalk4dkFhX2ZiWmJUdE9wbS1SRExRbDVkbllHZ3Z6bTh3REdZMmdsbjJFYXFkYWhXNGRVWEEzVDFpbG1TdnlpOGJfSjNNS0RIeFBXN3DSAZYBQVVfeXFMUDZNMzRleldaTEZGb3lhM1lJS0xxem5vdlF1ZVUwR1Z5d3JRQi03cnZjSFNYTWhtRWNlRUJDbUY2VE92M3dSNnhENVhmRjU0RUtvR3dNaEs2bmZteV9TakVHeGlENzlZUmYwaWlSRTEzOEFLSWpKaVgzOGZQTU1saUVKLUE5OE5IcDZPaWV5X1QwOWlMekFn?oc=5",
           "date": "2026-09-12T07:00:00.000Z",
           "source": "The Siasat Daily"
-        },
-        {
-          "title": "Hyderabad techie arrested for abusive Instagram posts targeting woman",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOFEza1lVVXlZdVptRThaTVBEUjNGTEhwM3Q0QmNWZ3hNUEpKTmxZRWprcTVvMGgzZ05FRjhBUGFzNWI0MFVDTmVFU1JMWncxSVZUMHJ2ZGFSTGI5RktYbWdERFRkSzdsZDR3ekVYWGVyU2ZpYWU0eWRBRUdmZDdMTjdoVWxFaUREUzNCcWZaSkFHRVNOTUZmMjlGZ0M?oc=5",
-          "date": "2026-08-23T07:00:00.000Z",
-          "source": "Telangana Today"
         }
       ]
     },
     "Ward 58 Shastripuram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Shastripuram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 57 Suleman Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Suleman Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2537,19 +2530,19 @@
       ]
     },
     "Ward 56 Kishanbagh": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Kishanbagh\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Friend turns killer; 11 held for murder of ex-rowdy-sheeter in Hyderabad",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQi0zVHdtRXQxSkkyTnVNekVMSGNzU2JRNjhnUE91ek9wX0d2Tk5ocVNVckNfVk0zSi1SdWZ1Rkl4YTZtT245MVdrejVjUlBTVVB6QWhIb2hXTzg2MzY2M0szQzhuckZpNFdhMEI4UjZHN1FDbExBTS1LZWcxeTUtdkhtemtMYVFmRWFGVTU3T1l3SGpBT3R2S0hySEVEMmZ3aVlvNEZBOG02Y1pFXzlJcUJjVmxKVy1qT20wdno1TjgzWlR4a1QxeXExQ3Vad9IB2wFBVV95cUxNSm8xNWl5RFhZMVZEZ3VPcUExRUQ4NFRlMkpGTUNGUVhrbzRqOWxHUHdoUlJyaFN4RE1jbzV0MlZNOHpyVFNhcGFtbGhvdGgtd1JwS3N3OExveXhYNnN3eGJCUnduMTNfLWV1VS05OU0zTExOUWtsQVNLWXJxaVFoN0JzWWdTMXFROUZGcjZvNUw1NndRc19LdFlTX01qX1ZPd1VYbks1bE41NzNYTHdsaFdqUkdxbE1wcjJmRWItUm1Kd1kxYjZvVUdmdF9DYVNqbHlJMjlFdWV6VzQ?oc=5",
-          "date": "2026-12-01T01:42:30.000Z",
+          "date": "2026-12-01T08:00:00.000Z",
           "source": "The New Indian Express"
         }
       ]
     },
     "Ward 61 Attapur": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Attapur\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2579,7 +2572,7 @@
       ]
     },
     "Ward 112 Ramachandrapuram": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ramachandrapuram\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2609,17 +2602,17 @@
       ]
     },
     "Ward 111 Bharati Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Bharati Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 30 Dabeerpura": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Dabeerpura\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ward 42 Barkas": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Barkas\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -2639,11 +2632,17 @@
           "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON3pCUXEyUnB4ZWYwa21kejhkMFdYalNKLVU1TDRveE5fSXJGYUdaVXlZVnZVUHVicDVFcm5PTmV0eGdXUEhMWnpaaktla1NZM3NrODVNLTFiWnBOdjdwcjgtRWlNMkdIS0w5eXBMMnNVV2o3amNBck5WMEE5TGtYSmRXMEEyYmx1bTA2TXBLQjd6TEFyVWVZ0gGcAUFVX3lxTFBoeEtkTUJDcEZSWlQybTFnaVZic0dQbkxHR0pjWmJQT0xaVGJObDBqNjk2SndYNEVKdU4zSXJUTlVKR3Rka01LeTRWd3lPYTBjVFFZZDYzNzh5OC16Z3phVWdVb0JmYV9FRDR6YjdXNWlPcVlmWFp2VWhpRktNWGdQNjFGdHFuRlVMNUQ1MVR2M2EyaWFOYUdYazk2Yw?oc=5",
           "date": "2026-09-30T07:00:00.000Z",
           "source": "The Siasat Daily"
+        },
+        {
+          "title": "Hyderabad Man Stabbed to Death in Barkas Mariyam Colony",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOGxXa1A3T2pfSE8wVW9VUzBIamVTRlB2QXhoRjgxZ1JOaU5OV0x3VXM3anFJa2FCQW9GOGhkVUFKb1R5U0M2QXh6Nl9jRzhGbjYxaE82bWxURF9udWtJU2ZSdWFsT254RmNHTHlpY0hBTkdKeExUT0luUVRFNkp6SWdpSQ?oc=5",
+          "date": "2026-07-06T07:00:00.000Z",
+          "source": "INDToday"
         }
       ]
     },
     "Ward 74 Ahmed Nagar": {
-      "cachedAt": "2026-12-06T13:11:43.707Z",
+      "cachedAt": "2026-12-13T19:06:17.753Z",
       "query": "\"Ahmed Nagar\" Hyderabad (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

@@ -1,9 +1,9 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-06T13:39:23.873Z",
+  "scrapedAt": "2026-12-13T19:32:52.805Z",
   "wards": {
     "9994": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gole\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -11,36 +11,18 @@
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUkJPZFZzajFzaFZTYlN1Y0hFZTlXY3p3TFBvajdmUmNxUFNwTjBvaDJ1MGkwaHpNYTJiZS1rU2ZpelpIMU9BcG1mTm51STFyNG5Gdkk3aHU0RVR2UDJfNUd3M29ZUEFaTVBRUjc4OS1tQnF6TEFUbUJnS212S05oRkU2YkZIakxxa2JfODJQZVgtYktT0gGYAUFVX3lxTE1HNzRvSGFQaWxPVXYyODM1V1NQdk5ybFhKTXFwU1BHRlA2d19JcFAtSU11eVNCeEJFdXNZUlB1VzRibmVKMllzeTVjbFhRLWE2UFZZRlozM1BMaUNITHRNUWNmTVFjS2cwZWt3eUlfaWlDd1FoWW0yVWJtcFUzZno0MjFIVF9tTkU4YXlGSlZvSEZ3QWt4ZUNy?oc=5",
           "date": "2026-08-18T07:00:00.000Z",
           "source": "Daily Excelsior"
-        },
-        {
-          "title": "Crime Branch, Jammu registers case in Modular Kitchen Fraud",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1JpNGFCX3pVLUh5NGZBWG82THBHNEs5R2dmeUNGSEtEU2JMX2hzazN2VFdUZFdJVFVxNjF2aDZPcWt0TFRmeVVqTEFoVG5zcmNITTRGZ0xhMmxVanhBMTlIOGNPanU1T1JLVXE1R1ZvNnlBZUlYUktnYzQ3WDZVT1BQNVMyWlYxenF2V2hqRlE0SEstME04Wm5CbmthYjU0ZzJ6d2lYRQ?oc=5",
-          "date": "2026-08-18T00:09:00.000Z",
-          "source": "Cross Town News"
         }
       ]
     },
     "9995": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sidhra\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "CBK arrests educational consultancy owner for cheating",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXY0LWRUdVJsNnhHbXhWazAzM1AyakZtYmxOQUdSaTZtcjRhc2JsTW9uUEN5SXBNSVZNdHBoWjlGckdEVV9ZXzEweXlNWjlBcGJJRlkxVHdSaXo0LUNsS2ZHM2NkdFlrWVo0YXFwS2lQTC05ckR1ZWxxbzNuY1EyNlZkR0kwaVlLUV9GazQzRGtqdWfSAZMBQVVfeXFMTzV2NC1kVHVSbDZ4R214VmswMzNQMmpGbWJsTkFHUmk2bXI0YXNibE1vblBDeUlwTUlWTXRwaFo5RnJHRFVfWV8xMHl5TVo5QXBiSUZZMVR3Uml6NC1DbEtmRzNjZHRZa1laNGFxcEtpUEwtOXJEdWVscW8zbmNRMjZWZEdJMGlZS1FfRms0M0RranVn?oc=5",
-          "date": "2026-12-04T22:34:22.000Z",
-          "source": "Daily Excelsior"
-        },
         {
           "title": "EOW arrests man in Rs 36 lakh MBBS admission fraud case",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakZpVmxncjhpQ203aFpnZFFQZEd0eE9YY3VEblRyb2dMcnNIOFJPWGoxWHBIay1KNTRxVzNOdGlyT1psX0Y0UFp3VHd1b2Q0NHFhTnRGNnUwSXNESzJyZ2ZiUTBJbVNiZ05JclQwSU56U3B1eG1jN3dLTkdPUV9JaDV3Zjc3U0FVWll4Y1lCVEpRbTV5dE0zRlRUeWdGUVpRbElKTE9jVDkwQ0xwNVBoSGtGRXo?oc=5",
           "date": "2026-12-04T15:43:33.000Z",
           "source": "Kashmir News Observer"
-        },
-        {
-          "title": "Fraudster Arrested in Jammu and Kashmir for Promising MBBS Seat for Money",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSk94U05HeEJmWHkxQlE3M3liN3E3alpVc2tDWElFamoxT2FoTF9DZXo0Y015LXBZazRoV0FwQlhSNW5TVUYyc2V4NmV5VE5kZzNxdGtsTTJYYWJIS3lBRDVIX3ZXS2N2MllFdktsMVhuWDRsZlVlcnhMLWtNdktTcy1CQnJBT2Y4MU9uT3VIWm1kck01SkhvSDJGYU5iYW1Qdmhqc1l4SnhPN2ZrMWJpd2J0N2hab052aEHSAb8BQVVfeXFMTkJKblRBZ0M5blNWYmRQeS1vVExlZzRJN2wzRWw3MnphZnJaU0pUelY1eTVTcTA1YTNKUFkxclpIa24wUUdVUmV2ekZhZ1JRaUpZLXc1Z2tBMTdLaTlzX3FFNWRkWmFQUXBCOHg0V0Vvck1MSzU1V2FsY0k0Wko1akdOZFF5QnM3ejFtSXNobFVINE9PNm1yVF9SUnZieXozQjRaajBVdW9sS24wNlhmZ3d4RXZnVTJtNmRDYUw4OUE?oc=5",
-          "date": "2026-12-04T15:20:24.000Z",
-          "source": "Lokmat Times"
         },
         {
           "title": "EOW Arrests Shopian Man in Rs 36 Lakh MBBS Admission Fraud Case",
@@ -51,7 +33,7 @@
       ]
     },
     "9996": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gujjar Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -63,78 +45,73 @@
       ]
     },
     "9997": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Paloura Top\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "9998": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Dogra Hall\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "9999": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sarwal\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
-    },
-    "10000": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
-      "query": "\"Paloura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
-    },
-    "10001": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
-      "query": "\"Janipura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Top 257 police officers to monitor one Police Station each in J&K",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM3Fqb1ZmQjRlb0JHbExxU1hZampGZ0F6NEQ0cXRuZXNVS3ppZEtJTkc2azRxazR5X3ZwTjlTSU5fNW04ZWV5MFhTbWJHTGNiWEdmeHNQTnBSU043d2V5alpkMkdYYlNGOEpPUEdaYzhuODVpeUxoOGRVV1pidnViZE1TRDJGLTg2SjYwUGx5R3c1QWE5U2JwZEhacF_SAaABQVVfeXFMTUs3T0FJYUw4cHEyYUFEYUpBZi1maDVFbkhkdFFBZTlzajN1RmJmbDhtY1dSNXZfdWNYbUZhRmJPR05aaTJ3bkZQMnZZY1BScHc1Vmh2UjRyMWFqVWtZWlZPOUJxWFRPNkdSQ3RMdXRsNFlrc09mU0RVemVEYzlvR1JIVnlLaW5ZX2dHX3ZFTGN6ZEV5NkVrQnFGaF80Q25ZVQ?oc=5",
-          "date": "2026-06-11T07:00:00.000Z",
+          "title": "Four drug peddlers arrested in Jammu, Samba with heroin, cash",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2VzQ2N3MUpOcHVxQVBiZ21Vb1cwSWV1ZUtPWm5UNjZLd29LYWw0MUpoN1YzbTVudVd2bjlhMURuNlFBTWx4cWFNQVRzV1BsbXU5YnRiV2xmVVFSeENsdWVmUF9WcmhMb1prbUUtdkZUdmc0TWhZeGRuUnIyOGVIaW40SXUybWlXU1prbko5Z0FUcS02Z3fSAZoBQVVfeXFMUEdCMHFRRDFrNTFmaDZlQzVONDgxTEhCZmd0OXZFekJOcnNvTXV3eFY4ZVJ3Ni1iLTRRNGx1VGJCNXFvRTh2QjBieGVQNGNXY2RiblcyRkY2dC1ITXc0bDNGa19nNWdON1FDeDJURzdFb2xuNm80blR0ejd6bkJEcmYxSDZtU1NuMmRhc0xQQzZFYmtyeHNXTlNDZw?oc=5",
+          "date": "2026-06-18T07:00:00.000Z",
           "source": "Daily Excelsior"
         }
       ]
     },
+    "10000": {
+      "cachedAt": "2026-12-13T19:31:41.591Z",
+      "query": "\"Paloura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
+      "items": [
+        {
+          "title": "Four drug peddlers arrested in Jammu, Samba with heroin, cash",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2VzQ2N3MUpOcHVxQVBiZ21Vb1cwSWV1ZUtPWm5UNjZLd29LYWw0MUpoN1YzbTVudVd2bjlhMURuNlFBTWx4cWFNQVRzV1BsbXU5YnRiV2xmVVFSeENsdWVmUF9WcmhMb1prbUUtdkZUdmc0TWhZeGRuUnIyOGVIaW40SXUybWlXU1prbko5Z0FUcS02Z3fSAZoBQVVfeXFMUEdCMHFRRDFrNTFmaDZlQzVONDgxTEhCZmd0OXZFekJOcnNvTXV3eFY4ZVJ3Ni1iLTRRNGx1VGJCNXFvRTh2QjBieGVQNGNXY2RiblcyRkY2dC1ITXc0bDNGa19nNWdON1FDeDJURzdFb2xuNm80blR0ejd6bkJEcmYxSDZtU1NuMmRhc0xQQzZFYmtyeHNXTlNDZw?oc=5",
+          "date": "2026-06-18T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        }
+      ]
+    },
+    "10001": {
+      "cachedAt": "2026-12-13T19:31:41.591Z",
+      "query": "\"Janipura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
+      "items": []
+    },
     "10002": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Talab Tillo\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10003": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Upper Muthi\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10004": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Rajpura Mangotrian\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10005": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Jullaka Mohalla\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10006": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bhabrian\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10007": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Pacca Danga\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Crime Branch’s EOW files chargesheet in Rs 50 lakh loan settlement fraud",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRFJTZWljQXV3NlVva2VsS0ZWbUVHQlNnNHMxelZGV3IxN2RSX3I0ZlhOdUVPcEU3RFFQWmF1RGhGc21YUEFvNmdrR2lBYzNGWW9pRVlnbWpETTNPLWNfNVMyZWNYMmRfaXdid1UwRC1XcXdCRWQ2MjFoYlNPZ2lhcUgxV0FDLW55Z21pMDgwUG1BaXUwdVBxd1lUcmpNY0V3S195Mm1lVnJZZ9IBqgFBVV95cUxNRFJTZWljQXV3NlVva2VsS0ZWbUVHQlNnNHMxelZGV3IxN2RSX3I0ZlhOdUVPcEU3RFFQWmF1RGhGc21YUEFvNmdrR2lBYzNGWW9pRVlnbWpETTNPLWNfNVMyZWNYMmRfaXdid1UwRC1XcXdCRWQ2MjFoYlNPZ2lhcUgxV0FDLW55Z21pMDgwUG1BaXUwdVBxd1lUcmpNY0V3S195Mm1lVnJZZw?oc=5",
-          "date": "2026-12-03T22:17:47.000Z",
-          "source": "Daily Excelsior"
-        },
-        {
-          "title": "Rs 50 Lakh Loan Fraud: Kashmir Man Chargesheeted by Jammu Crime Branch",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkxKc25QZDFtNzBTUUdadjk3aGhYQ2lmWlRqZXowVnJuOW9WZnFMdkI3N3ZlZ0syUV8tYkZIM2I1TndmckYwc0hwWnV0UjF3Ymp1WnJzS2RPV1dEMURQRmE2RHFTYWpvM0RkanZ1T21SLVg3MlJ1UXZWaVowa29TVmhJMmdST09mSFUtUmE3WkFxZnJLdjB6WVo0aWRUYmc5dDlB?oc=5",
-          "date": "2026-12-03T17:32:56.000Z",
-          "source": "Kashmir Life"
-        },
         {
           "title": "Jammu Crime Branch Files Chargesheet In Loan Settlement Fraud Case",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWlLQmRqZ0xsYlNhSFVnRFN3WERYTlphUklleFBSaHRybjAyV3R2Zy1ra3lzVW9lU01ST0gwM2VESDdtYTdfQzN4NE11N3ZBbktET2w5SE0wZ0x1b3QxU24wSGhKejlMRGJhOGhPVndNcjUtY3lzQUlkZXVVVVYyaWFjQjBmVkxKUkxOWm56b01zRDlQbkNGbkJuU3FabzDSAaMBQVVfeXFMTWt6LTg0SEZLY29tcF8tV1B0UjlZeU56ZEZVWmhGNXFvX1RNd083T2dwTnFtS1F0LUQ1bTZlb21JZEhRRFNldjctV1ktQm16ZmN5MDVjclZLS3ZkYkd2T3AwSlcxQW1HTWY2Njg2dGFPT1Rab29kQmVWTzVWTU5QRDhRRUJTWF9tMktoYVRMTnFCZnQyQjBUU1FqazNZRWpEeEtEMA?oc=5",
@@ -142,47 +119,53 @@
           "source": "Daily Excelsior"
         },
         {
-          "title": "Jammu cardiologist files Police complaint against PDP president",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVTJEQ2YxQ2xsVXYyamd1bUV4X2Z0M2ZONUZSVHN6T0tDYlRLSTA0S2JaeFBmeXVTZnptQ2EwODJILVdMWGI1ZkpMbW1SLS00aHJhMlFGUzM5UmttWDNQQ2R5eUJ6ME9iWjFiclVHdHktUW9rWkF3VFp6QkVMZzlLaUxST2IwUGRYM1I1TXp0UTAwUjFBSFdaQWVESnItMFlrNEFfTjZSRk1aSzRXemfSAbMBQVVfeXFMTVNEeDJVXzRWVXA2c1kzSHRZWEhGcVpFWDI3b3pqT0t3YVRUTzRDMkFzRjhJV25nU1h1dTFidHZ4WjlSaXY0azhrdzVHZjlqZ05samItZXB0d0ViQk9hZlZyNFJwSlQzamotS0pmdWFFbWJLTDlBTGFHZXc5VmdZTVVWaVFpRW8wVm50b1FSZ2dGdHhjZUQ4czZNakJ1MElOVC11eXBYcnJLQmNnM1JNM01Oa2c?oc=5",
-          "date": "2026-08-05T07:00:00.000Z",
-          "source": "Greater Kashmir"
+          "title": "House theft case solved, gold worth Rs 7 lakh recovered",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbS1SbENkdEQ3cmVKcFJCODRBdFpiREFROUlwRTlicEUtZ2NXRnhnR1o2cjZ6TEx1ZDRDNXlQWUFPUGpBZ3hFZFkzWjBQRFBocVZLby1HNUJIc1lqbV83Slc4LTc3d3RvUl8wdEJ5VDUtWXFOWGM4MVV3bC1EMVhmSlB2OGM2d2tfclo3ME1aVdIBkwFBVV95cUxQOWZvb01mS2t1bFNMQ0RCTU9XOUtGQzJiQk9JQ2lLd256ODVPRWlHNm9FM3YtYXBJUEtqUXJqd2pJLVk5aldJamhkNXNVVVdxTndQenllMElRUjhod1RiYlRGR0VrUFR6aHlxcHVlX1BZTTY3UlV1WlJ1SnNwOEVVcXBmeWdVV1JOcnhxTFNBQnZ5Y1k?oc=5",
+          "date": "2026-10-05T07:00:00.000Z",
+          "source": "Daily Excelsior"
         }
       ]
     },
     "10008": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Mast Garh\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10009": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bohri\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10010": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Moh. Malhotrian\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10011": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Lower Muthi\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10012": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Poonch House\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10013": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Toph Sherkhania\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10014": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Shiv Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Miscreants who duped telecom companies arrested in Kota: Police recover 3 costly devices and seize the car ...",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaXhESG81ZVVNdFlEVldnbE1Ec2Rlbm9TRWhZZHAwYnhvS0N3a1plaFZQZU1HNmlyN0wzU2p0cWY5Z3NOUFdfLXRrSGNDT1d0Y3doLXhwbk5lMEg0QWlPNWw0U0lMemhJUHZ0NHZDVWF0NnQ0Q0EzSDFHQ1lIcmRMb2tIeEtIQjBzbktrbmNYQ0tSeVpnSGdRR1ZYRy1HdElQeXJrajRmVFllSnVaYWNKQzhTdUVYMm1qYk4tYzlaSkV1bnpibl9iSlRfRWjSAdIBQVVfeXFMTWp3SWtYRHdwV3cteXVPQ29BbU9FUGRzWnpTOG1VdGFpTW5vVW43SVZ2RV9ZZW5HOUZhVFRkQ01VSTJRSXFZc0lpNWdsSWZwLXJQS2tOaTdUdWVKbU1FeWhGRWg0WGFoM1pqUmRzMS04UWQ5MFhjaHdkZ3AwdGZmM2JHdlJ0dnFMdm4yRVlHOWZ2RE9vQlR1cUJLYWVLZkpRRjhyMG9TeVRuNG5qSlI2YnBfUTAxTVRZeDNWTEtlYjVsZklna09VTlg3MXBvN2lXdUVn?oc=5",
+          "date": "2026-12-11T02:17:45.000Z",
+          "source": "Bhaskar English"
+        },
         {
           "title": "Dhakoli Police arrest man, son for decapitating UP youth",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOVhoUkU3WThmMFdpYTg1ZFdOODNfQTR6NzM3YlVsREk1NWhLS2hwNVUzMmJrQ2R6UUdQX1puSmYzYUlDRkdRblJlbk04REltYnN3LWVtV1BzVnNRTTRYSWU3MHpQdG9ranRYb1RsTEQ2RWtTanN4S2RKaWIyaVpoald6WE1vLWdVWmJqUHdhdHBTbEVqWWJRdkl1aXJzZTFtbDJ30gGnAUFVX3lxTE1CSUxVUlkxWHRhdXN5Vl9mQ001aktjRDh6bEw0b3pUaC1IVWFlN2h1bTlVTExjVjVNZ3FoU1d0azJ6SUdoVC1qakVWTU9HWmhGT1I1MTBoUEtYU3BGMlV6akh0ejBTWVViYjJzOC1CR1NiN3I5ZkswQVc0MGpxYXk5YUNjVFV5MHc0dzJCNjNIQkl5MEU0ZzBDd0tOSnJUOE1fRDZyMC1j?oc=5",
@@ -192,23 +175,23 @@
       ]
     },
     "10015": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Kanji House\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10016": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Panjtirthi\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "NCB Busts Cross-Border Heroin Cartel In Jammu; Mastermind Among 3 Arrested With 5.16 Kg Heroin",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnhobExGUlpFVWhvMDdWb0ZBb24yTHVQZElqWEhlZ2JBOEdQdGF2WWcyRXYtUUZMc09HMlA3dFg3S3BrZFB3bjlIVDVkdlhzd1gwdm5DYUt3MjV0RzFNWnJiOGthZ254OVFzRnFQajhMVFcwbG1tckdNcTBaMlVqdEExY2J3QkpEVjBjbEpTWlF2R2V6eS1hSWU5c1ZfU0RSX19BRWJ2RXpsbVo0OVFuamowQ00wVE9IenNRTmJ3ZlJFTDTSAccBQVVfeXFMUFVHTl9GSmtJQm1VbGFMbk11R0Nvc3NoVGc1MWs3MU5sVkx3bXhLUE14YXRMYnEzdnN3RTRVVHhzV2RXRW9hVW5jeTFUQk40TUZQZTJjSkJDMUJvM3M4TVpBb0g0OVUwRkdyWlVma2VnaHFYSDdlb2R6Y2RtRm03NkFNUXRUd1pHRkZCSGVMd0RBbldBdE9OS0Z2bzBjdmpuOUFNNEpCdVhOMGUtSEVNSGt5U1p3TFZWZ3gxdG1ZdGRudzJKaHJLRQ?oc=5",
-          "date": "2026-08-26T07:00:00.000Z",
-          "source": "Daily Excelsior"
+          "title": "Drug peddler escapes from NCB custody – 4 days after arrest in high-profile J&K operation",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWmM2X2F6Tk9YcVNEd2VQT2tvSTNXWS1kUWpRX2JUUzhLdllyWGFyaF9qLVdxckFzWFk5WGVxb3NpUXhVeUhRZ3d4YVpObEJpMTQ3cmczMDhCMEZDRjFJbVNCSlpmeUs4RU9GX3pGVi15LU0yUUEzNEdKUTBLdHJYX1ktbFRDUzdSNjh0M2pfYkQtcWE1aXBmT0lGZU1XcktNMk52MkNMd1pRWGYtNy1QWHVR0gG4AUFVX3lxTE9vX29PaGd0bEdLSWc4S3AtSVJDNFFxakd6NG82TzZjR25ZQ3Q5UXY0SW5jWjFIU1ZuSFY1ZmdBa2dfU3NkY0RJZDMwTXpuS3VERFloMVRmbERkVHZ2SVJSZFZrelBlTUtxNEhuU2FONkxKcHA5U3lfXzMxUVVUUGs0b0NvZTVaZmlJU19KSC1MNVZxZHhyOEREMTN5b21VOVNVX3JoUDhVOEM2UFczMmhMSzhYc0hpX1o?oc=5",
+          "date": "2026-09-07T07:00:00.000Z",
+          "source": "The Indian Express"
         },
         {
-          "title": "5.160 Kg heroin seized, 3 arrested as NCB busts Jammu drug cartel",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFYyVXFVNnBEZEpiWXZ5S0pyOHY0LXhVdk1tQ0MtN1AzeWFwdDI3TDdsT2tIZFFsZ1FKYXo2Znh0WDF1bzZrOFNJSlI2d0RkX2ZkcEZmQlQ3MWJ4UFRWY01URFg5cjBfMWdVaUx5eXYxZ2plcnRFSmlBVTYxRGEzVmFJMHVOS05IMTJTbnlxSlRnak9Jd0NmdFBmN1TSAaABQVVfeXFMUHNmVExURU4wYldkRGNDRElmRXgwdDc2TG94OXNrWF9xbjJJTmpQWE83REk2RVdYLU5wWjFtLTRObGVaV242WHRLaGJxQy1sUEdsdEd3OXNna0t3Mkh1TkRpak9rQ194aWFNSG9DdDAzTDhyUWNPNjNEaU9yNExUQnlnYVVoclBzcjUtWTVuVjhpOTduOEpMSUtoOXVDczBSQg?oc=5",
+          "title": "NCB Busts Cross-Border Heroin Cartel In Jammu; Mastermind Among 3 Arrested With 5.16 Kg Heroin",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnhobExGUlpFVWhvMDdWb0ZBb24yTHVQZElqWEhlZ2JBOEdQdGF2WWcyRXYtUUZMc09HMlA3dFg3S3BrZFB3bjlIVDVkdlhzd1gwdm5DYUt3MjV0RzFNWnJiOGthZ254OVFzRnFQajhMVFcwbG1tckdNcTBaMlVqdEExY2J3QkpEVjBjbEpTWlF2R2V6eS1hSWU5c1ZfU0RSX19BRWJ2RXpsbVo0OVFuamowQ00wVE9IenNRTmJ3ZlJFTDTSAccBQVVfeXFMUFVHTl9GSmtJQm1VbGFMbk11R0Nvc3NoVGc1MWs3MU5sVkx3bXhLUE14YXRMYnEzdnN3RTRVVHhzV2RXRW9hVW5jeTFUQk40TUZQZTJjSkJDMUJvM3M4TVpBb0g0OVUwRkdyWlVma2VnaHFYSDdlb2R6Y2RtRm03NkFNUXRUd1pHRkZCSGVMd0RBbldBdE9OS0Z2bzBjdmpuOUFNNEpCdVhOMGUtSEVNSGt5U1p3TFZWZ3gxdG1ZdGRudzJKaHJLRQ?oc=5",
           "date": "2026-08-26T07:00:00.000Z",
           "source": "Daily Excelsior"
         },
@@ -219,49 +202,55 @@
           "source": "The Statesman"
         },
         {
-          "title": "J&K Congress Leaders Detained During Protest Against Rahul Gandhi’s Arrest",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZUNoNWs5LTBQTHllc1p4YkdKUTZFcm9fM2tHN3hyMmxfT0g1cHdQelZ3RjR5Q0hfT1NKNUEwOUN2eTZHcHdSQkpoYWNlZDRFWTljVjIyQXBkZ0R5RWZjeGRJdjJTNTI3NXJwZ0t6cUYxU3NkOElMRVE0SzNnMVBUdzVLMEpqWlNTT0h1Tk9mZnc4c183MkRWRg?oc=5",
-          "date": "2026-07-22T07:00:00.000Z",
-          "source": "10net.in"
+          "title": "5.160 Kg heroin seized, 3 arrested as NCB busts Jammu drug cartel",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFYyVXFVNnBEZEpiWXZ5S0pyOHY0LXhVdk1tQ0MtN1AzeWFwdDI3TDdsT2tIZFFsZ1FKYXo2Znh0WDF1bzZrOFNJSlI2d0RkX2ZkcEZmQlQ3MWJ4UFRWY01URFg5cjBfMWdVaUx5eXYxZ2plcnRFSmlBVTYxRGEzVmFJMHVOS05IMTJTbnlxSlRnak9Jd0NmdFBmN1TSAaABQVVfeXFMUHNmVExURU4wYldkRGNDRElmRXgwdDc2TG94OXNrWF9xbjJJTmpQWE83REk2RVdYLU5wWjFtLTRObGVaV242WHRLaGJxQy1sUEdsdEd3OXNna0t3Mkh1TkRpak9rQ194aWFNSG9DdDAzTDhyUWNPNjNEaU9yNExUQnlnYVVoclBzcjUtWTVuVjhpOTduOEpMSUtoOXVDczBSQg?oc=5",
+          "date": "2026-08-26T07:00:00.000Z",
+          "source": "Daily Excelsior"
         }
       ]
     },
     "10017": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Pratap Ghar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10018": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bhour Gadigarh\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10019": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Digiana\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Gunfire exchange in Jammu ends with arrest of Gataru murder accused",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRTVtYWowNUNZZ3htWDJyMGNnekRNUThhbUVZLTl2YlJZdWFzd01tYjNDYkRET1RTQW5PUFZINkZrVVBEVWgzYThUVUJxaWtfV0o2VzQxMUlySm5taDlMV1Nyb0ZRN3MwVUJrR1VpbmlMNVROVzNhN2J2YVhwWmFLWHh1NGZTSkQ1dGhIMXA5YmVKcERnRHBFdEZZSUZYT01hUGRxTFgycWJsOFc4bTREcTV1YUQtNEZCZVRHV0szUHA3eTJE?oc=5",
-          "date": "2026-12-03T15:45:02.000Z",
-          "source": "Kashmir News Observer"
-        },
-        {
           "title": "J&K Police arrest murder accused after encounter in Jammu",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjRSbVJZREF4MVAwNGNGY3RveXFpUjFRZkxFeXZ3TVloV20wNzlhS3hWVnE4VlhUdXRUdEVZRUZCYmkyQldXN0RaalA3Qm1JOHVPYmFyYmRQOUdwTngxZnd4TkE3OGFYZVpXTEVLbmd5NGdYWVpsbWJZWTFBQTFNX2FaRm1aVkl1ZGNhOU40YWU3ZG5yS3A5UEthYVVmckpBbUx2WkQ1V3ZZakY0RnhDUGcwYlIxVXd3?oc=5",
-          "date": "2026-12-03T06:52:45.000Z",
-          "source": "The Hawk"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF9leFFhOE9EcUpzQUhIdkpUSzBDdnJkZl8wZGxOOUxDWERBLTlBMUhRcWpNZTFGZUkzR05ZajZRV2IzbWVIQXN3bnQ4VXRaQXNjMTJoSlBWWmNuWl8zam9sRDlyNXBXWFJmbmxabHRmamhQSXBDbmcyZlRmdktoWkV1N2Q2d3V2d0txSUtHdjlZSW80ZlFaTTRkb9IBmwFBVV95cUxQaF9leFFhOE9EcUpzQUhIdkpUSzBDdnJkZl8wZGxOOUxDWERBLTlBMUhRcWpNZTFGZUkzR05ZajZRV2IzbWVIQXN3bnQ4VXRaQXNjMTJoSlBWWmNuWl8zam9sRDlyNXBXWFJmbmxabHRmamhQSXBDbmcyZlRmdktoWkV1N2Q2d3V2d0txSUtHdjlZSW80ZlFaTTRkbw?oc=5",
+          "date": "2026-12-03T18:45:07.000Z",
+          "source": "Social News XYZ"
         },
         {
-          "title": "Crime Branch EOW Jammu Files Chargesheet in Alleged Australian Visa Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGNHS1BwN1pUNnltSGRCWkpBV0pkVlAtXzlTRThWcl9ZeTMtek1iM3YxWWVGLWJtdi1FSXNMQWJWempwV2VvU2lvNy14bnRfeVc2allrNTNVc1h0VkFmX3g4OW5sMTRidjBteUJkVFg0SVBrSi1ZNy1wNzdzNHBpRENRTXNOS2MxdU5OU3VLcXNKcGU1YkNpb3ZYMkNQZDNsY1F1VmJ3MmZlUjYxYU9v?oc=5",
-          "date": "2026-10-08T07:00:00.000Z",
+          "title": "Murder Accused Injured In Shootout With Police In Jammu Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmFCZEdmTjNELWQyaGV4Y1BqMzNtc3VBYzIwWTFVTmk1UXBUaTFMem9FV0JGMHE4VkNfSEJCLVRhV014S3ZISDlxRHlfdUxubHd4SE9WcExlV0JhQ1FLLXR5enlDeFNGcGZ1NTdZYTFLZ0t4RjBnRnZ1dHNCR3pLUV9sdFZIZGc0dzBnRURrRnlCYVV6NUxwOUFXdE9oNmFsdTRCVWl1b2hneEN4cFZjMjBHc9IBuAFBVV95cUxNbkVmZjcwZFFpVDVvMC04dE9LMFg1TU11dE1jTU5YRmJCcjdYQ3ZZRnZpc1ZLemlydTVXUklLOVU5NTRYU3dQeng3c1dqUU9rbGd4V0dWbkgwdEpEQlJOa0NOcWhuSHpPbXV6cXRDN243VHR2cmNEbUg1WUh3WnlTMDMzUnpwUXF1Y05jMWk5cVNHblZEUDd0SUxkcEFWRmtTX256eWpENHZmWWFXZE1CcDh4Ui1Fd2ZU?oc=5",
+          "date": "2026-12-03T08:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "One Arrested After Exchange of Fire in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa192T2R3a1JWMlFsZzAxTUhZVXVFNTdEQVFhTkRCLTJMMVd0cEg5ZmZoSDhQMU1vTzd2dldkb1VlZ3hmRWlKTDhVM29hUExJVXgtNVhFaWc1V09ydGdLb2tnSHVzeUVqUkgwUUdsMjRpdjdJVjhPX0d4WGxWMHhpaG53?oc=5",
+          "date": "2026-12-03T05:43:06.000Z",
           "source": "Kashmir Life"
+        },
+        {
+          "title": "Crime Branch EOW Jammu files chargesheet against Consultancy Owners",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGRYeFNzaUp5YlQ0XzZoQ3BMODZsaFZmdk9UdW9lSWp5c2VVYjY4S01tNTJZWHdDN1lMMFlFX0FnY2JJMU9la1Bod09BOWRfNkxqYy1PSEZjNkZmYVRKbXA2M29rVUw2MlRmRHA2bnhRZTlHQV9OQkN0WFNxMXNQN0hrUVJsemktTkNvaGgwcWx3V0FFV0dYYllwdVh2UnJGVHd6TDQ1QU8xYk9vOHFWQ213QQ?oc=5",
+          "date": "2026-10-08T10:29:55.000Z",
+          "source": "Cross Town News"
         }
       ]
     },
     "10020": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Shastri Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -273,15 +262,9 @@
       ]
     },
     "10021": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Nai Basti\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Crime Branch files chargesheets in two major fraud cases involving nearly ₹1 crore",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZFJIVnBZaTRRQmZCSXlIc0psM0hBU19vdU05MTRtb0kwUnJxTmJzdlF2WmRnZlRzYlZPd3lJaWhYcGJBZUhZc0tRUEJIYzBRUlByUmF1T1d0TF9oZ0U3amREdWl1cjRVNUQyMlZDMU9YVzVlNHpla25NRU1pUjlhWC1PN1huVzBaWkFXLTBEVE1LMjBqM0tXYjF2NDFNdVNSV2xINFhsZHVKeGtMREZ0Sm5zU3o3ZVJickFpdjBldElwTG45NmdDQkdKbw?oc=5",
-          "date": "2026-10-05T07:00:00.000Z",
-          "source": "thekashmirimages.com"
-        },
         {
           "title": "Crime Branch Files Chargesheet in ₹37.94 Lakh Canada Visa Fraud Case",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMlhQT0E1UGotTFpQX2hKWkNYSWJSbW84QlBCemthYWNjTUhCRGtkSlhLYkhjRzJtY2JncVFHUG4tTng0MEpWX0p1V05IRmpyWWk2ME0tRG5YZkRkR2xCRFZ5SDlFVlJjZUstVXZsR216Rlp0UjVQajl5cGNHUjBHVFJRZEVKRWs?oc=5",
@@ -289,21 +272,21 @@
           "source": "The 420.in"
         },
         {
-          "title": "SCW Crime Branch Jammu Files Charge-Sheet in Visa Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmw1MjQxVS0yeHNnMlZWNWQ5NnY1NlJiQVhRTzI4M2gzV2doRlJLWVFWdEFYMm15UDJGd3c3SjJTVmhRQ1hQeEc5OXBsQjRiaE9XWFgtUHRyRVpwSEY5VzA5MTJZdWN3bkROM2hRdFU2T184c1Q2b0lLY25rYnhDbzdXTQ?oc=5",
-          "date": "2026-10-04T07:00:00.000Z",
-          "source": "The Earth News Network"
-        },
-        {
           "title": "Jammu: Crime branch files chargesheet against consultant in visa fraud case",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFlTM0NNSWlqTjlOU3c1RWRkRnA5dlNVRGRwMFQyYUNrOWFXMWFFdXJKNTdXakpzMWdDSmVtaFdZR2l1dWtWbF9oZlRKbWxVTWhVZ29kUGdxX2RITzVPWUFaUHBMMU5JY0V4dUpIQmZYeVpkMHJDdWIyOEpPcjlTZno4Q202Qm1GNWhPa3hXaXZManhtQnNKWHpIdDhESGt5RnhDdjdUbUVvM28tRlHSAbMBQVVfeXFMT3FpeGlNbjBIdmh1SlNVeXpOOWc0WVZGTXh2MkVKSzM2ZG4xYWJoTnh6TUF3YlpzbHA0NnE2SVVrTmFwUDFOSjhPVmF6amVkdnRESEtPV0ViOGpxX1ljVDBYb054ZjNYeUtadXRGckRzaTQtLTZ6STRzY1F0VklkcjVBOWYxSzF5VE1tUVhDYWNacjM5Y3JaQ2xCZllKR1l5Z2F5dkNoRjJodnFDbUoxTXAxZlk?oc=5",
           "date": "2026-10-04T07:00:00.000Z",
           "source": "ThePrint"
+        },
+        {
+          "title": "NIA raids 10 J&K locations in LeT terror conspiracy case, probes local support network",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd091TG94aHh0dTdKdUNLdVlhWFFoS3BtSkhrZ2xMRTZxaEowME9URkt0d1VQMzBESXZYTjVKeVlIV1J3Y0hLc0JFYmhIYV9RVDVFdkZjMk1NMzc5TkthQ3VNNGNxS0prQ1hYSW9mYzM0X2NXbWN3VEpFQXlEajFIbUp0cy1jbHB4N3NETksyTTYtS084YlVWMjQyWjNiYTA0QjE2bkFoQ1BtTVZzcjlfQ1p4UVQ0NV8tTjYzMjdmT3I1bFFvSDQ1RDlQUEJwckU4Zmp0a2M2QmjSAd4BQVVfeXFMT3ZZQm1JNENFR2FWa180UmNkWFREQ21UQ3EyVWk4ZncwZnAyYkQ5bjZscUV6SWlYaEpXTmVCSkx4cFlvcDNWaGZUUUU2b3pQaGktSUJ3bHVDdVFORnRwTk1xTnlUNDlPYy0wcHgzYVM0MGU1RDhRcG1qSEpfT252NnhmZWJvdVlrNVduVzQ0bVo2cWlCZXhjbGVpWHA0QzJQdTNCLXBHT3BpSTlheDljb2VSR21lN2ZMZnFzamlvWUR0SGFha0dHNF83YmV1TWpnbEVWS3k5TGRleWV1Y293?oc=5",
+          "date": "2026-09-12T07:00:00.000Z",
+          "source": "Livemint"
         }
       ]
     },
     "10022": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gandhi Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -333,7 +316,7 @@
       ]
     },
     "10023": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gandhi Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -363,59 +346,52 @@
       ]
     },
     "10024": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Digiana\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Gunfire exchange in Jammu ends with arrest of Gataru murder accused",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRTVtYWowNUNZZ3htWDJyMGNnekRNUThhbUVZLTl2YlJZdWFzd01tYjNDYkRET1RTQW5PUFZINkZrVVBEVWgzYThUVUJxaWtfV0o2VzQxMUlySm5taDlMV1Nyb0ZRN3MwVUJrR1VpbmlMNVROVzNhN2J2YVhwWmFLWHh1NGZTSkQ1dGhIMXA5YmVKcERnRHBFdEZZSUZYT01hUGRxTFgycWJsOFc4bTREcTV1YUQtNEZCZVRHV0szUHA3eTJE?oc=5",
-          "date": "2026-12-03T15:45:02.000Z",
-          "source": "Kashmir News Observer"
-        },
-        {
           "title": "J&K Police arrest murder accused after encounter in Jammu",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjRSbVJZREF4MVAwNGNGY3RveXFpUjFRZkxFeXZ3TVloV20wNzlhS3hWVnE4VlhUdXRUdEVZRUZCYmkyQldXN0RaalA3Qm1JOHVPYmFyYmRQOUdwTngxZnd4TkE3OGFYZVpXTEVLbmd5NGdYWVpsbWJZWTFBQTFNX2FaRm1aVkl1ZGNhOU40YWU3ZG5yS3A5UEthYVVmckpBbUx2WkQ1V3ZZakY0RnhDUGcwYlIxVXd3?oc=5",
-          "date": "2026-12-03T06:52:45.000Z",
-          "source": "The Hawk"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaF9leFFhOE9EcUpzQUhIdkpUSzBDdnJkZl8wZGxOOUxDWERBLTlBMUhRcWpNZTFGZUkzR05ZajZRV2IzbWVIQXN3bnQ4VXRaQXNjMTJoSlBWWmNuWl8zam9sRDlyNXBXWFJmbmxabHRmamhQSXBDbmcyZlRmdktoWkV1N2Q2d3V2d0txSUtHdjlZSW80ZlFaTTRkb9IBmwFBVV95cUxQaF9leFFhOE9EcUpzQUhIdkpUSzBDdnJkZl8wZGxOOUxDWERBLTlBMUhRcWpNZTFGZUkzR05ZajZRV2IzbWVIQXN3bnQ4VXRaQXNjMTJoSlBWWmNuWl8zam9sRDlyNXBXWFJmbmxabHRmamhQSXBDbmcyZlRmdktoWkV1N2Q2d3V2d0txSUtHdjlZSW80ZlFaTTRkbw?oc=5",
+          "date": "2026-12-03T18:45:07.000Z",
+          "source": "Social News XYZ"
         },
         {
-          "title": "Crime Branch EOW Jammu Files Chargesheet in Alleged Australian Visa Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGNHS1BwN1pUNnltSGRCWkpBV0pkVlAtXzlTRThWcl9ZeTMtek1iM3YxWWVGLWJtdi1FSXNMQWJWempwV2VvU2lvNy14bnRfeVc2allrNTNVc1h0VkFmX3g4OW5sMTRidjBteUJkVFg0SVBrSi1ZNy1wNzdzNHBpRENRTXNOS2MxdU5OU3VLcXNKcGU1YkNpb3ZYMkNQZDNsY1F1VmJ3MmZlUjYxYU9v?oc=5",
-          "date": "2026-10-08T07:00:00.000Z",
+          "title": "Murder Accused Injured In Shootout With Police In Jammu Kashmir",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYmFCZEdmTjNELWQyaGV4Y1BqMzNtc3VBYzIwWTFVTmk1UXBUaTFMem9FV0JGMHE4VkNfSEJCLVRhV014S3ZISDlxRHlfdUxubHd4SE9WcExlV0JhQ1FLLXR5enlDeFNGcGZ1NTdZYTFLZ0t4RjBnRnZ1dHNCR3pLUV9sdFZIZGc0dzBnRURrRnlCYVV6NUxwOUFXdE9oNmFsdTRCVWl1b2hneEN4cFZjMjBHc9IBuAFBVV95cUxNbkVmZjcwZFFpVDVvMC04dE9LMFg1TU11dE1jTU5YRmJCcjdYQ3ZZRnZpc1ZLemlydTVXUklLOVU5NTRYU3dQeng3c1dqUU9rbGd4V0dWbkgwdEpEQlJOa0NOcWhuSHpPbXV6cXRDN243VHR2cmNEbUg1WUh3WnlTMDMzUnpwUXF1Y05jMWk5cVNHblZEUDd0SUxkcEFWRmtTX256eWpENHZmWWFXZE1CcDh4Ui1Fd2ZU?oc=5",
+          "date": "2026-12-03T08:00:00.000Z",
+          "source": "ETV Bharat"
+        },
+        {
+          "title": "One Arrested After Exchange of Fire in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa192T2R3a1JWMlFsZzAxTUhZVXVFNTdEQVFhTkRCLTJMMVd0cEg5ZmZoSDhQMU1vTzd2dldkb1VlZ3hmRWlKTDhVM29hUExJVXgtNVhFaWc1V09ydGdLb2tnSHVzeUVqUkgwUUdsMjRpdjdJVjhPX0d4WGxWMHhpaG53?oc=5",
+          "date": "2026-12-03T05:43:06.000Z",
           "source": "Kashmir Life"
+        },
+        {
+          "title": "Crime Branch EOW Jammu files chargesheet against Consultancy Owners",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUGRYeFNzaUp5YlQ0XzZoQ3BMODZsaFZmdk9UdW9lSWp5c2VVYjY4S01tNTJZWHdDN1lMMFlFX0FnY2JJMU9la1Bod09BOWRfNkxqYy1PSEZjNkZmYVRKbXA2M29rVUw2MlRmRHA2bnhRZTlHQV9OQkN0WFNxMXNQN0hrUVJsemktTkNvaGgwcWx3V0FFV0dYYllwdVh2UnJGVHd6TDQ1QU8xYk9vOHFWQ213QQ?oc=5",
+          "date": "2026-10-08T10:29:55.000Z",
+          "source": "Cross Town News"
         }
       ]
     },
     "10025": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Channi Himmat\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Court issues bailable warrant against IO in Channi Himmat firing case",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQ1NBdTFoQ0JkUW02aDVxb29FVEV2cEtvcmFpRExrY2JvY3NmRHZsbzBaYlNfRWp3LUlwNlIzNExYWmR5WWNnRlhvXzRtdjhtemF6Z0g3ZkRha2x0cmhSbk5QTTVqRW1jbHZYTTRXS0I0YkoxWDRYY1BtSmZHdlZOcG5uZTNFMlVXMmVfRVc5VVRBUjBUTXVkQnhFWWp3UmZYWFBz0gGnAUFVX3lxTE5CVGZoVlN0S2JIM0g2NjE5cTRvalNCbVl0X2lYRTFmRFBPZ0VJWVRXX3J6dWk1RFBmVTc1LTYxaU5VUnEycF9DazJkaEVYWndTX3BCdE5KeG5BMWcxNEIxcS1yNVdBclpreGlfZFZnaVVibE5rYUlWc2VINXNWdllXVkxBMWdNQkc4XzUzT2VwT2NOTkNNX1J3cEFFWWtOUHRJYmdEdUNz?oc=5",
-          "date": "2026-10-04T07:00:00.000Z",
-          "source": "Daily Excelsior"
-        },
-        {
-          "title": "Crime Branch conducts raid in Rs 3.75 cr property fraud case",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRktwaV8tVDMzSkxaLUJBRkVRSnpmaEJCN2ZZV2NKV2t1X1pvMDBnSGRTejhBSC14NUdGazdUTnBXeWd6UVRWZEdPVl9PcFBEcmRCZUtpaFI5RExSYzFRa01IaGxjQ0RWN1FQMEJIa1BKYjliQVRGdVRZQzdvbmtzV3ducENiZFAzbDFVZXNoamdmZEtmelpB0gGbAUFVX3lxTFBuazhmTDhVVG0yazhjOWlkMWNQWktCQWI0c0duNXZVZkZ3b3gyR244QWtNYmJpcXRQNFZVMG9wNURPNk9xaThaX3R3OElxRldYYjdpdnpSZFBHbW1mdlNQaFphMTgzWGMyWnZadW1YMTJQYXM2bXBERkVaamRqcllVVFEzYy00ZWNHaHI5TVJmck4wV0xiY2VLbkd3?oc=5",
-          "date": "2026-07-17T07:00:00.000Z",
-          "source": "Daily Excelsior"
-        }
-      ]
+      "items": []
     },
     "10026": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Rama Trikuta Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10027": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Channi Himmat Thanger\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10028": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Resham Ghar Colony\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -427,19 +403,25 @@
       ]
     },
     "10029": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Channi Biza\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10030": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Narwal Bala\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10031": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Nanak Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Budgam Police unearth Rs 2 crore fake job, subsidy scam",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWwtdVk2bGFuU0otMWtFRW9sNk1yVUpSVXJFMXhyN01wMEhUVWdyZ2xXVWszRVd2SDFsd1N1amg3dTdseGc4NkRQRXJDR0FxeWEyTHpINVhhZFFxV0FZRDRwMnFJZkpDWWs1Qmxvc0hVdzJNZFZ1UFhQVlR5RDd2TjY1anZoeGRrd3REZkpOOTdlTWFvcHVfbmJwbDNuazQwZk91ZGdXUklZOWRzSnFxaXVYZw?oc=5",
+          "date": "2026-10-05T07:00:00.000Z",
+          "source": "Kashmir News Observer"
+        },
         {
           "title": "Woman murdered in Nanak Nagar",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGdndkTjJ3WkxHb3dUaWo0N3RXRUh2cTBybk42UHczeDdLd0VfbU5YQXdJcWZ3SmxtNzJsNTJZeEQ0eHdBdldrUWxSdTNHeWV4TjY1MlFYRmZCMlNxcnEzZFBvX2x5bnEyaUF0eE130gFyQVVfeXFMTkxELVBlaHlsTkQzVGlxYU5Eck9XdFZwRzlIZEJWZnNKZk9YQno0WU4wWWV6ZzNZTk1EdGw5REVnM3VzNWpKckVLZGlYSy1icXROUUljM2pNdV9NS1ZiUExhSWFBUXRXalFOZEtieG0xV253?oc=5",
@@ -449,7 +431,7 @@
       ]
     },
     "10032": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gangyal\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -457,29 +439,29 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdmlNS0pWb3BYSDFJS1VLb0hIMC1qRUppTDRzc3dzTUd3cGpXcGc5NXF5VVF1ZjYzN295QTN0ay1ZSnQ2RzNEUDg2X1Y2LTYtRnFscktoa2VJZDgyVDhiOHc2YnlWRVZiRlJZZTUtU2Zqam5GdmVuRlBOMGl0d2sxSGFzeHRBbnpFaFVCZzBDX3lkQjRHZjJ6Z014c9IBqAFBVV95cUxOZ1J2MkdCeExFZGZwREpnaS1FSHU0RWZaWkpnSmF6SjRueUlJX2xDdTJNWnNhVDdWUTVEUy1nYThkZ09QZFB6TGs5UGlEdVNzT2dfWlM0VXVYWTNTTzFzcEVfa096OHUzWUdYZ3JZVXVJWEFVelpKUjhUbzZDT1Mya3VXM2ljVVRuRzlaZXJadTZ0U0VsVE51MVlRRnQ4NGF2OXNwR3N2NVc?oc=5",
           "date": "2026-06-18T07:00:00.000Z",
           "source": "The Pioneer"
+        },
+        {
+          "title": "PP raids sharp-shooter’s residences in Sunderbani, Jammu",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZFJjMmJHRWlmX0RGSk9DWmpIZ0oxRXRfd2hCX2dvdWRIQWpmMzMzeFpvNno5SWpOUlpyaDhvcTI1RC1UaTBDT0hFR055dE90QTBFVmNXYmxVaU9FQXVSTUdlY1lkT3p0VlpXS3M4UGhhTXlfb1A2dDdSNEVBM3k0ZVJuaU5kM2VUY0JnSk11VdIBkwFBVV95cUxPZ0dVZXAtdXRReVVMOU9YakFhLTUtVnlON1BUM0p1dGIzY0dOYUhiQXJSejNsVjQ5T0VyZXVOOXVRX05PTFYtQ3VXLXdHNlN5QS15VW1zSXYwWUZvZ21vd3BSMUMyOU1lcUxpaG4xbmc1OU9IZlhBNHFhUXVGd25HZnJ5XzBhVXF2X3pVWm9Vc0lGcXM?oc=5",
+          "date": "2026-06-17T07:00:00.000Z",
+          "source": "Daily Excelsior"
         }
       ]
     },
     "10033": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gangyal-2\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10034": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Deeli\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "ACB registers FIR against former ACR Jammu, four private beneficiaries",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNV3lGcHllRm1kVlBVbm1FdUF1Q3N5em16NkNyZGpUSzFmUVF2UjZGcFYtdDNkRWhkTWdqblhFaTZseWdBdE0ya2x3NmJaSVBJOWVIUU5raWZ2VGtaVmNYT1QtR0NrbkgyNE5QbUFwNzRPNjJMcENnM2tVVnYtRExGRVJjS0RWR3Z2ZGxLSVlvUm52U3dRSHFmNTczNmtxQk1ZTy1F?oc=5",
-          "date": "2026-09-15T07:00:00.000Z",
-          "source": "Kashmir Patriot"
-        },
-        {
-          "title": "Crime Branch cracks Rs 3.75 crore property cheating case in Jammu",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1RwSTBLQUhubUdrUF9ZVzNYWENqT01seTZNRFdLTXF1cW82M29IZDlrSWUtMjBobV81YXg2Mko0djhITVE2TzB1c0h2dGpLeGN3c0dSS0lmWktSTkhRbUNCZ1ZDeXEwOFpQZS01NU5VN1lMckpiTGMzWV9hQ0FHRlRRMFBpaHA4QjRrRWRGS1BpSWZwVW9XTUpHMk5CTEY3bUhXemI5T1hIYWZ5cEo40gG0AUFVX3lxTE0xRjhNU1ZNanQydndyZlBrVnZBc2t1ZVVITEFOdnF6bTBuTi00Q3BRSV8zQmE5MUw3VGo5TUpRRTByaW02MGE5WFFMMUM4OWJ1ZW1rT2cxU0lfcU9ZMFdzb0pMNVdYa0IxdUs1MjhTUkNDR0tkd2l5SDZHUVJDc1FqTzJncDNLVW9LNFV4RzhKQkc5bDlZbWdBN1pZQ0RQdHBDOEo4aEVFRnR2UGs4UmFXUkZwMg?oc=5",
-          "date": "2026-08-12T07:00:00.000Z",
-          "source": "Greater Kashmir"
+          "title": "Crime Branch’s EOW cracks Rs 3.75 cr cheating case",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSy1yQUludjB5OEZjRjdpcW45NlNfRXpaNkViRFdpVGF0RTdyVXRLeW8xTlJSYUk1OUNHZURHNGVsM3BPSUFoemZFaE1qeXpqV2YzUWJIOUhuWU9rN3k0NmNlTVpKUFdkVnRiRmJpNHpac09xWnhPYVlkWGZUUW5FTWp3VUtmT3Uy0gGMAUFVX3lxTE9wTHVha2dNVXlKclRWVzBLSkcwVENlY0xjWjBSU3N1bUVzR1drNURnaFlOTDJqbExkMEg3VDRBVHdZQzF2MzlaN3VFU01mNDVLV3J4cVZfNzcyV0VtaEwyM1hCSWc0bngzZkQ3elY3VktTVE1Ua2Nmd2ZpcVB4WEVOTU9LMlpJb2tKa095?oc=5",
+          "date": "2026-08-13T07:00:00.000Z",
+          "source": "Daily Excelsior"
         },
         {
           "title": "Crime Branch Cracks Rs 3.75 Crore Property Cheating Case In Jammu",
@@ -488,80 +470,93 @@
           "source": "Daily Excelsior"
         },
         {
-          "title": "EOW conducts raids at Channi Deeli, Jammu",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSjRja0E1MmJzcWdVUTRwSVVXNTRldHFtT0MzRGFZVEpELVdRdi1naFBkNHY0dnNIOGdyYV96TmFvbWNGLXlOMlh2RS1rcVYzc1RFUmF0RnpYeUNEUWE2ZUlFbkpoWXRXcjQyR21WSWhiN2o1ZTNLek9TaExZb0U5al9fejZTT2hyMHlUX09EZw?oc=5",
-          "date": "2026-07-16T10:14:31.000Z",
-          "source": "Cross Town News"
+          "title": "Crime Branch cracks Rs 3.75 crore property cheating case in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQ1RwSTBLQUhubUdrUF9ZVzNYWENqT01seTZNRFdLTXF1cW82M29IZDlrSWUtMjBobV81YXg2Mko0djhITVE2TzB1c0h2dGpLeGN3c0dSS0lmWktSTkhRbUNCZ1ZDeXEwOFpQZS01NU5VN1lMckpiTGMzWV9hQ0FHRlRRMFBpaHA4QjRrRWRGS1BpSWZwVW9XTUpHMk5CTEY3bUhXemI5T1hIYWZ5cEo40gG0AUFVX3lxTE0xRjhNU1ZNanQydndyZlBrVnZBc2t1ZVVITEFOdnF6bTBuTi00Q3BRSV8zQmE5MUw3VGo5TUpRRTByaW02MGE5WFFMMUM4OWJ1ZW1rT2cxU0lfcU9ZMFdzb0pMNVdYa0IxdUs1MjhTUkNDR0tkd2l5SDZHUVJDc1FqTzJncDNLVW9LNFV4RzhKQkc5bDlZbWdBN1pZQ0RQdHBDOEo4aEVFRnR2UGs4UmFXUkZwMg?oc=5",
+          "date": "2026-08-12T07:00:00.000Z",
+          "source": "Greater Kashmir"
+        },
+        {
+          "title": "Crime Branch conducts raid in Rs 3.75 cr property fraud case",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRktwaV8tVDMzSkxaLUJBRkVRSnpmaEJCN2ZZV2NKV2t1X1pvMDBnSGRTejhBSC14NUdGazdUTnBXeWd6UVRWZEdPVl9PcFBEcmRCZUtpaFI5RExSYzFRa01IaGxjQ0RWN1FQMEJIa1BKYjliQVRGdVRZQzdvbmtzV3ducENiZFAzbDFVZXNoamdmZEtmelpB0gGbAUFVX3lxTFBuazhmTDhVVG0yazhjOWlkMWNQWktCQWI0c0duNXZVZkZ3b3gyR244QWtNYmJpcXRQNFZVMG9wNURPNk9xaThaX3R3OElxRldYYjdpdnpSZFBHbW1mdlNQaFphMTgzWGMyWnZadW1YMTJQYXM2bXBERkVaamRqcllVVFEzYy00ZWNHaHI5TVJmck4wV0xiY2VLbkd3?oc=5",
+          "date": "2026-07-17T07:00:00.000Z",
+          "source": "Daily Excelsior"
         }
       ]
     },
     "10035": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Greater Kaillash\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10036": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Channi Biza\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10037": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sainik Colony-1\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10038": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Akalpur\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10039": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Shazadpur\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10040": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Barnai\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10041": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Chinora Keran-2\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10042": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Chak Changerwan\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10043": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Paloura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Four drug peddlers arrested in Jammu, Samba with heroin, cash",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2VzQ2N3MUpOcHVxQVBiZ21Vb1cwSWV1ZUtPWm5UNjZLd29LYWw0MUpoN1YzbTVudVd2bjlhMURuNlFBTWx4cWFNQVRzV1BsbXU5YnRiV2xmVVFSeENsdWVmUF9WcmhMb1prbUUtdkZUdmc0TWhZeGRuUnIyOGVIaW40SXUybWlXU1prbko5Z0FUcS02Z3fSAZoBQVVfeXFMUEdCMHFRRDFrNTFmaDZlQzVONDgxTEhCZmd0OXZFekJOcnNvTXV3eFY4ZVJ3Ni1iLTRRNGx1VGJCNXFvRTh2QjBieGVQNGNXY2RiblcyRkY2dC1ITXc0bDNGa19nNWdON1FDeDJURzdFb2xuNm80blR0ejd6bkJEcmYxSDZtU1NuMmRhc0xQQzZFYmtyeHNXTlNDZw?oc=5",
+          "date": "2026-06-18T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        }
+      ]
     },
     "10044": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Jannipur\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10045": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Chinora Keran-1\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10046": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Mohalla Ustad\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10047": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Chand Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10048": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Rehari Colony\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -583,15 +578,15 @@
           "source": "Hindustan Times"
         },
         {
-          "title": "SIA Kashmir arrests absconding narco-terror operative",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzNkNGlVUGthbU9aMmo2ZVhjMUZ4Tm1WZ0tiNDZzSlo0cmJRdFJ4VHF6NHVfRXBORWV6N3g2TmR4Rmt2MnNDNUdGZjJpcGJBRFVNX3VNMi1oRWpmUExnOHlTTS1sTWdiOE9NV09jZGxJcTBhTmJFU2ZSQW9aY1JRcmpWZTlOblJYeFNkLV9iWEFKclZLZXc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
-          "source": "Kashmir Reader"
+          "title": "SIA Kashmir Arrests Absconding Narco-Terror Operative in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNHlZRHBTM2hHeUVUSTRUWWdKRE9HYVFkMGppRnFBeWJzMWZpcHdGdWtVQ3h1REpnSzVHZldfU3EzSDVqVGp3amlZWGVFWFRkN3lrQ3JKWGVSUk53Znp1LS1aamhodFRwRGEydVVkZGJ5bm9NakxyalhfQUV1SFJBNldqcnE1N3BsZVVHaW9kTDRFbDNrVlZ3SzZiSGJ0OHk3cklRbQ?oc=5",
+          "date": "2026-08-17T07:00:00.000Z",
+          "source": "Kashmir Observer"
         }
       ]
     },
     "10049": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bhagwati Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -601,26 +596,26 @@
           "source": "Kashmir Life"
         },
         {
-          "title": "Crime Branch files chargesheet against property dealer in Jammu land fraud case",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzBwRThNZnlaU3FpNkI2VEJiQUVDbm1iN0x6RXJ4VWt4WlpLN1VEel9obndzQndlQTVpTmhpbTRrYkRZTWh4T0xKNTVjZ0hzdzNySkxyLUtfWUx2MzdsZnZtb0oyMDVwR1I0V0lUTWZWRjc5UnBYanhEUlJESkg0NWVTcXhMT2JJX085VmlpLUZodHd0OTJlSDRPLTV5c3dQZDQ5dmhBOA?oc=5",
-          "date": "2026-11-20T08:00:00.000Z",
-          "source": "Kashmir Independent Media Service"
-        },
-        {
           "title": "Crime Branch Jammu Files Charge-Sheet Against Property Dealer In Land Fraud Case",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbnJGYzJBcTlFUnhNMUhBU3JMNUNhREppM2xVRTVoM3NKU0dOSjY2eUQyYVhSaVpHT0s1UXpCc0VPLXpFS3hONGF3bi1SSFhERFp4MTNlN093Rk9NV0NUcmE0R3lJdm12V2hLS1pFUk9CT0pOQzdWZ3dNYjl6ZGhVM1lQcWw2NzNkQ2RqY2ZqVjEzUDZTLWIxdHJ4cC1lc2dEUWo2cXJvMGtFVzFSS2p6V05n0gG2AUFVX3lxTFBIMTRsUnhpRHB6N1llejlXaVNuTlR2RzhSR2NXWl80N2hoRTRKWm5YT1JrN0pUS052V1hvc1FZRXY5NXVTNDhFeEdJbnhUZFBNX2RnM1NWU0FSZ3pHdnE5SWFfb2FjeWZUTzJPY2VCTVVuUWlxTVNqeWhuNWxER2RLdGM5ZXZSanU5Qmg0WERGRkVqWlBHU3NlVlBvcjF4RUtOaFRhUWtLWWYwY0JVSEZpOXh3eFJB?oc=5",
           "date": "2026-11-20T08:00:00.000Z",
           "source": "Daily Excelsior"
+        },
+        {
+          "title": "Crime Branch files chargesheet against property dealer in Jammu land fraud case",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbzBwRThNZnlaU3FpNkI2VEJiQUVDbm1iN0x6RXJ4VWt4WlpLN1VEel9obndzQndlQTVpTmhpbTRrYkRZTWh4T0xKNTVjZ0hzdzNySkxyLUtfWUx2MzdsZnZtb0oyMDVwR1I0V0lUTWZWRjc5UnBYanhEUlJESkg0NWVTcXhMT2JJX085VmlpLUZodHd0OTJlSDRPLTV5c3dQZDQ5dmhBOA?oc=5",
+          "date": "2026-11-20T08:00:00.000Z",
+          "source": "kimskashmir.com"
         }
       ]
     },
     "10050": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Talab Tillo\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10051": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Janipur\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -630,39 +625,58 @@
           "source": "Cross Town News"
         },
         {
+          "title": "Crime Branch EOW Jammu Files Chargesheet in Alleged Australian Visa Fraud Case",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMGNHS1BwN1pUNnltSGRCWkpBV0pkVlAtXzlTRThWcl9ZeTMtek1iM3YxWWVGLWJtdi1FSXNMQWJWempwV2VvU2lvNy14bnRfeVc2allrNTNVc1h0VkFmX3g4OW5sMTRidjBteUJkVFg0SVBrSi1ZNy1wNzdzNHBpRENRTXNOS2MxdU5OU3VLcXNKcGU1YkNpb3ZYMkNQZDNsY1F1VmJ3MmZlUjYxYU9v?oc=5",
+          "date": "2026-10-08T07:00:00.000Z",
+          "source": "Kashmir Life"
+        },
+        {
+          "title": "Crime Branch Files Chargesheet In Visa Fraud Case Against Consultancy Owners In Jammu",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPa1lnVTVNa1VrNnB6WDFWV2djaVFLeVA4UjlTMkI1NHA4am9iSWc3ZTFSQ0pLMmlfUkxSTlVGVERkYlZWMDF4NFF5NjlXS2NlMzFvMTZfTG5MVnFsb0prZ3g4TVNuRTBuSWpMcUczZm1LWVg4YUdZVWc2eW1vblptRmR1WTNVTXprMF9EcVRqZGprVkhMbm0wXzczRlRyREZZWklMNUxEXzQzZktfVXh1T3hmS05rVTJy0gG8AUFVX3lxTE1MdFU4d0dSMzZXUFhmQ1JBZlU1M2RHenV6eW51VGZqNDAtaHJxMHJodjZ3anBWdHJDY3Uwa3J2M21ZMU15S3l0MVl0WWdTdy1CM0NjZUNWM0hiZTlRdUg3RE5MV1p3b3dsbWpQTGpkZWxXQk1RTXNNNDJld2FGRVdWdmh5N2lacEJrSWNhaWtMSTllLVJjWjZCSmhFVVFJRHNsdU5neVFUMzRDQV8zbDk0S3lpOVk4dUtyNWVU?oc=5",
+          "date": "2026-10-08T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        },
+        {
           "title": "EOW Kashmir Arrests Man Wanted in Multi-Crore Fraud Cases After Years of Absconding",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHY0b1gtTUFZLVdZOEpXT3NuT0hWZG03OVp0QmJ4Z2ZuZFhlYk9HQ21CQ2gtS1ZKem83WU84ckp5RXlONUVfb2R1eE1XOGV2RDdIWml0TjBFVEdlNWFlbDdPNUFxdDU5YzY4UlE0SzFCUXJkSWNHaDhnLVRpU0ZnQ1FrLUpHT1VwQmt3ZmdheGZxMFJtWGktdTZrczlydUhtS0pQYzNfMWpCOEVkQl9IUA?oc=5",
           "date": "2026-09-27T07:00:00.000Z",
           "source": "Brighter Kashmir"
-        },
-        {
-          "title": "Jammu Kashmir Police Nabs Long-Absconding Accused In Kashmiri Pandit Land Fraud Cases",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXpiUENhUU9VaHlWcGF4YkdFTnRtbzRpZ2dTdFE5UXlTbjU0ZW9FYWR4UzZkbVU0bDZ1S0hfQWFNUTVXemVYcDVFSG1tWnk3bjc5MUlCVzcwRVN4Yk80ZmJQWlZJcjdzQUtDczN5OVROTkZidktUeXRxS0JUcENTQ05XbEd1MmV3WWFreEpCSnFPd1psRTN6YlNOeDREMm5PNG1XLVR2cVlSaWNHd2R0WnRqc3JiRV8xeHFYX0ZlZDJYSW1QMkxJRFNIU0JQQTU20gHWAUFVX3lxTE44TjVTTTNYTHo1bzJ6VnlTcko1QnllY0lOaTZWcGpfeEpGSkVPSERuTGgxNXRBRDRTS01QY3dHb0FtWXV2SHFYTzBIaG1aSE8xNVh6MGhpMTJlQU9mU1VlNGlyRGcyRmEyZGxjU1RMOFBKbHMyaGVVS05tQ0RvRUtpQnF3dGxkMkxuYWpSRTJNZmNWalpMYXpnZWp5RHRjUnNwV2JjQkhVMEp5Rzh3V3JSYzlGNHp4Mm41OXBTWDV5V0lDNFN5STBuUDNDRXE3ZDZzMWYxclE?oc=5",
-          "date": "2026-09-27T07:00:00.000Z",
-          "source": "ETV Bharat"
-        },
-        {
-          "title": "Janipur graft case: Arrested PSI, Head Constable suspended",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWl90cGVIU2lhTW5Dak9lVE9NTnFrQlN1OWowZTVuc2Zwa3Y3QW5hcWZMRUs5RUxoLXdPVGEyc1BSWDFiM3Q1WWRXUzd3SUZOSVp2ZWRkei1hdl9LcFRfZWtabnVZaTZ1RE93bmg0OWhOeHRNS2xJdkJ4MnZ4RFhnbzhiSll2am15aEhPQ1FiTEZQUdIBlgFBVV95cUxNbXdzSHlKQkVXWktTb2Z2VU4zM3Jzdm83cDJrZy1uZUtkSVlFemxkUWl2eHJVM01RTk1qZ3B0MFhfbzU3dGE5ZTY0OS00NkRoMHhpbjBNT3JvZnFjRzhYZ1FkWm1HellsZU9CMDJ0WVJBV2h1WVZIMzNmd2hJeFg1ME1fbjdUR0l4bFMwT201TzAwRUh2M0E?oc=5",
-          "date": "2026-08-20T07:00:00.000Z",
-          "source": "Daily Excelsior"
         }
       ]
     },
     "10052": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sanjay Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Randhawa assures firm intervention to resolve public grievances",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdWZqWjR1ejNVeHJOMlJWUmFGX3ZJZGpoMi1wMlhVemJ5WTBETHJselREOFJOSXgtU3VUTEVQR01BeFpKcWNNWTZCLUpQZzBZVFh2c3F3eS03QmN2VnBqOWVUemowQno0SlBjdUhhM092cVFvY19QVWtqU2JxQlpZazIxMGVsZWliSy1N?oc=5",
+          "date": "2026-12-09T18:30:44.000Z",
+          "source": "Early Times"
+        },
+        {
+          "title": "Samba police arrests 3 drug peddlers, seizes 10.06 grams of heroin",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOS1FTUdCbEMtMmIzVmlVdmFnZk41eVJXWnlGYUF2VmVjSmJuRHRRanFlLUJLbDJ3aER2emR5UzB3UmVfV0xGNEp3cmI1TWZ2TzdpaThMcEJYNHFPdnNRdEN0UE80ZVRkMTJwUy12amNWTlZUbGpnMkkxTVFWN0RFalFtTmlIOUtsS0NabDlEQUVMTXJxVE9mSVE1Qkdud9IBogFBVV95cUxOR21mLTFTTzJsb3h1NGp1dGppYmZGamhhNHRPeXVOR2lyZlNPMjUxZVVJamk5VFFkWE8zWHFoR2lRR0RFWWxxYnV2Q2NmWURPUThDMjNvWjVRM3ZYWlNkODRMVERuMlJiYnN3SDc4Q2kyWjlBUFl0SGJmR0FwcmtlekszSGl2cVhEUkxlQng0SUJtZ2tBeFNMMERjS0hjZ1VuQ0E?oc=5",
+          "date": "2026-10-22T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        }
+      ]
     },
     "10053": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Jullakha Moh.\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10054": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Nanak Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Budgam Police unearth Rs 2 crore fake job, subsidy scam",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWwtdVk2bGFuU0otMWtFRW9sNk1yVUpSVXJFMXhyN01wMEhUVWdyZ2xXVWszRVd2SDFsd1N1amg3dTdseGc4NkRQRXJDR0FxeWEyTHpINVhhZFFxV0FZRDRwMnFJZkpDWWs1Qmxvc0hVdzJNZFZ1UFhQVlR5RDd2TjY1anZoeGRrd3REZkpOOTdlTWFvcHVfbmJwbDNuazQwZk91ZGdXUklZOWRzSnFxaXVYZw?oc=5",
+          "date": "2026-10-05T07:00:00.000Z",
+          "source": "Kashmir News Observer"
+        },
         {
           "title": "Woman murdered in Nanak Nagar",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGdndkTjJ3WkxHb3dUaWo0N3RXRUh2cTBybk42UHczeDdLd0VfbU5YQXdJcWZ3SmxtNzJsNTJZeEQ0eHdBdldrUWxSdTNHeWV4TjY1MlFYRmZCMlNxcnEzZFBvX2x5bnEyaUF0eE130gFyQVVfeXFMTkxELVBlaHlsTkQzVGlxYU5Eck9XdFZwRzlIZEJWZnNKZk9YQno0WU4wWWV6ZzNZTk1EdGw5REVnM3VzNWpKckVLZGlYSy1icXROUUljM2pNdV9NS1ZiUExhSWFBUXRXalFOZEtieG0xV253?oc=5",
@@ -672,15 +686,9 @@
       ]
     },
     "10055": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bakshi Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "DGP orders major police reshuffle across J&K, 136 DSPs transferred",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0d3TlM0eEVUNjdoVkVSSlBRc3VvRHd0ekxZaUtlQ24xR0NNekVWU0lNeWk4X1o0WGxFX3VxUDFzQXozN0o5ZFBrWllnLUtlX19VRHJVYVpGZUgtMkdRY2hORG9BMW1tbG41UXp0OU5HMWV4b3NobF9xNW5OSi0zN3dKY2djbS1MQUg4cE9kZl9zN2RBNkYzQm45aVZ1Wko5anRwYW4xek8?oc=5",
-          "date": "2026-11-12T08:00:00.000Z",
-          "source": "Good Morning Kashmir"
-        },
         {
           "title": "Jammu Kashmir Police Bust Narco-Terror Network With Arrest Of Hizb Operative",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUFE2LVQ3bGpXR1MzVkFSWEVRNnNBUXVWeS10blBoVzFsX19VUEdGTVZSWXQ1WkVqQnN0SThvcHNxa1JHN3RjVjlSbmpfVWJfMzllMlNaRU9IMmJ2S0txV0xWRHJEaU9WaFpxeWdacWZaLXZVR0ZoWWlMWm95cDkyd3c2SmtJQ0JJb3hqTVFGTTJVallDWndMTF9jSFJ0U2VRZG81by1GNlM3ek0yWnk0UkwtQ2tBZHJmTXR4NEtHRS10QWVv0gHKAUFVX3lxTFBORHVBVFdDalVWUmYxdnRsdjRsZWxScG15Z1pJZXNfLWVCalpZSGV5bV9EY0lxeE9GXzlsdmJjMmZCcUxmZHFBTTNMXzhDREZwWTR2VlpEWV96alVlVlJ0QUx5am5WeGRYcW5BNWdsVmY5UUp5RkpZOXQ2cURPZXBmdldya3R4WlpwbkVtRHBQVzdNMjQ2blVWaFFKT3hmVDRSTjV5UXd0R0dQTDZtdUdJS3FJRjBLZzdfVnkyMXVnRGNZMTgyTHBJRHc?oc=5",
@@ -698,11 +706,17 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNHlZRHBTM2hHeUVUSTRUWWdKRE9HYVFkMGppRnFBeWJzMWZpcHdGdWtVQ3h1REpnSzVHZldfU3EzSDVqVGp3amlZWGVFWFRkN3lrQ3JKWGVSUk53Znp1LS1aamhodFRwRGEydVVkZGJ5bm9NakxyalhfQUV1SFJBNldqcnE1N3BsZVVHaW9kTDRFbDNrVlZ3SzZiSGJ0OHk3cklRbQ?oc=5",
           "date": "2026-08-17T07:00:00.000Z",
           "source": "Kashmir Observer"
+        },
+        {
+          "title": "SIA Kashmir arrests absconding narco-terror operative in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNM2kzdS1SNVM0MHNhc0VIRzJ4M29LZncyMThKdmZzbTFZV21hWlRTd1dDT2VXS29XMy10djFndlR1RTZ5TlFsRU5NX3dINFpRdm9TWkp5SERYVVlmTUg4clBlVWpKdDlNZFVRcW5NSnBkZUV1SG5VTVVJWmJpenBsZThtMGFUWG1ScjJPWXRWUE8xc1dzOFNoR1lWSk0zbVFuR1pEX2Z4dWZ3WjF6OTBhSUNDaWR5VmfSAbwBQVVfeXFMUFhtd04wWkZHekJEblpWZ1lIQjZGbVVaNEZWZngzcHA2emdrTTd6NWtaSkRWTkgtNE1hN3FOQ1djMmxYbDJUYzkwLUhKZE5YNndodGZmN241SHlDR1JWSS1ZWFhhdGo4QWtKRGN6S1dNTUUtYU1BNEV2MU12YUUzazUyN1VqTHZWckVlZUJQamlQMlN6VFFyZXZ5UllHUVJkVjUyRmZEbnBCR1VmT2lLSHZMVWFNdl83YkVpT0I?oc=5",
+          "date": "2026-08-17T07:00:00.000Z",
+          "source": "Greater Kashmir"
         }
       ]
     },
     "10056": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Krishna Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -714,17 +728,24 @@
       ]
     },
     "10057": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Gurah Bakshi Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10058": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Amphalla\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Casual probe in rape case draws court’s ire",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnb1Y4emQwalZXUy1GN0xta1RTNlBqaDJQQWUyZXNzcHNueHRPTzFMMTFJemJWeER5NXhDVXpLc0dUV29haWNWaDlPTkNtV2UybHRMdUxvM0RxSjVHT3dDaEZSbmoxUWtPdlVqMXBXV1hvU3pkVi1JTm1UVWhQX3fSAYMBQVVfeXFMTUY0b3phSVJpTTRnVEV1Wk1uaGJ3U1VpRUxsa0d6aWw5N0pBZ1pLMDBKZkNQRnZLN0FpOW1IVWJ6aHNXT3dLY1ZPbFZZTlc3TzVETk9lMTdoekRtMWlpRGVOVTVidVBlRHgwb2hfVS0wdmluUDhMbWstRDhCSktZd2JHd3c?oc=5",
+          "date": "2026-08-11T07:00:00.000Z",
+          "source": "Daily Excelsior"
+        }
+      ]
     },
     "10059": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Channi Himmat\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -742,52 +763,52 @@
       ]
     },
     "10060": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bahu\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Jammu Police Arrest 6 Chhattisgarh Smugglers with 31.49 Kg Ganja Under Operation Sanjeevani",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzY5aGxvNjZTbWREd2VDcXVBNGNnMExiWWlmUlJSbWxEakw2b1lIRGRoeWlOTjRjUndZTUJQRi1YUjBvNzAybV8zTDRJSmJIb3J2Z2NtLTlPXzNRWmlGbmQyUzJVa2k3OU1kUU5IY1VVZkthUG00aFI1VDlUWkkwQ2poTXhCSnpPMTJvRVIyejVYNmVaTDk2bw?oc=5",
-          "date": "2026-11-27T06:58:19.000Z",
+          "date": "2026-11-27T08:00:00.000Z",
           "source": "CGKhabar"
-        },
-        {
-          "title": "Jammu Kashmir Police Team In UP To Take 'Fidayeen Attack' Plotter In Custody",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGRHdnVHTkFydi1lcFl2VVQyeVRoYlpQS1phY0Jaa1pfX0E1N2RfU0k3S2M1RkJVYld4RFFFSURmazZEV2JscFNiMVU4WkI3MUk2QUs0U19pb0VnNS1LLUFMcTN5cW02cDFJX09GRGw0cXNXYnRESnhRVjFKRDlxdUJFUGdyc3JsWEhEUmlWeUh4eTRZY2lWRU9DaFFzTnZobF9MM3BUUFFRTVQ0Q2NCVWxWNUh4b2pWUWQ5N3prd2NiVm11R28zMHFJbFZJeV9oOUQ40gHYAUFVX3lxTE9rYU9NWEwzVzVSRG1fODNhUms5NjBjbW8wSjktZ1ZzSDVzaGN0VlJOTEZBTV9VR1RsZVhZcER0OWhwd3dZOFJhZVBpNXNwclhUcGpBbWtUeHlGY3Z4OWtUWVpCRnV5blViVVpJYWg0Z2J1R1QwQkdSU0ljWl9fcXpsOTBsNl8yMmlhNnFXeWVmUXI0a2pPVU93ZmJiNUdWTC1iQlN4NDNzSnZCUTg2Uzhwb0NJSHEtb1BGYlFPTTAxWks0M1B1MnVZNW1SdnBlM3VmSkRUZmJkYw?oc=5",
-          "date": "2026-11-25T11:44:52.000Z",
-          "source": "ETV Bharat"
-        },
-        {
-          "title": "Uzaid Qureshi Arrest: What Is Session, The Encrypted App Linked To Terrorist Recruitment?",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQelVmcDhIOGhEMnVtZzRLWVdxdW50UDBiSF9RWDJmbGtMY0F6MWFQWXRqYnVORWhRZkV1aGZ5cUtpSFl1MnF3WWFYOUw5SEZtRVBaTFVrRzVSc3QxTTBxR1Z0VERhZFotbVlzTUJKbGdpU3FtT0lqck9vbndncW1DcGQzOF9qblRMd2VoVDhRR29hUnNwSkoxUVR1QVJodkY0WWpKa1JDV1h2NjlVUU43ZGxSd1FrY29GaGtrcEFlMmdmUzlrS2hKblpaU2zSAdoBQVVfeXFMTVdCRXgyUGF5Y25DbnBKMVRMMlJSTjNtMWxLaW5kdEpOZ3Z0OE1JYkdMcmIzVDlVWktIcXdUOVZqRWR1c2QyS214T2ZBeUVVdldhZkpxY0tCQjk2MnZxRG1GWnpuREgtN2VQYVJmclhVbTdZbE5vOUpSN2p4RWNqQ0c2bF9hRXJxWlBnRDZHOFJyazJfU0VTVG5BZmVRUVViYmRuWk9EZk9sOE03RTBORjdyV2xhMmlSeTdXZ1BXb1JFS3RGVUVPMXpmM0tNQ3Y3SDBGQXQ3eThwNVE?oc=5",
-          "date": "2026-11-25T10:11:23.000Z",
-          "source": "Outlook India"
         },
         {
           "title": "Jammu Crime Branch Files Chargesheet in Rs 1.41 Crore Investment Fraud",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1BfaVAtRVBOMlpya1kwV1kxY2huMms4MVhSUXlKOHpfV1JqeThqUnV4QmlFdHpyd0hWeVRESW1LRF9VY2pNMm5Vc2N5OHFHdjEweGNPNThlMXFLVmtDdVMxcHMtYnEyZnlTU3hhUnVmN0dUbm9NMUhjQXFIcnJ0c013MXRqVGxsVEtWdmhoMGJORVlGZXU0TnZWRVdRdUhSWGxVWmpHQjlfUVlZOUE?oc=5",
           "date": "2026-11-25T09:58:07.000Z",
           "source": "The Chenab Times"
+        },
+        {
+          "title": "Meerut Police arrest 22-year-old man for plotting to carry out suicide attacks on Army camp",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQXJlY3FsZmUwNHNvYmRfQWFTck9rTlllNEFVdjRoNUdzblRBdFBZeUVrTEpwUFo4WG5SV0dXZmNZdXJvVlVGY1lhZ0V4czRMbXM2S0tJV3RsWkMyZC1JaUVpTEhNRDhIX2c5RWVxVk1rUzZLWkZ0U3duVjY1MXNaTURWV2Nya0I4aDdzY1VNeEVRSkFWT2FMZEJGa0tFZ21tRVZfbFpSN2FxTmdmVVBDcjNUUXFwdUdQcTdqN2NCY25zRHlqbU1ERGJrWVRlYWdiODNWQjJXNGtvbUpENklfZFJHRWp5RXRzdjhzaXFZQmU5MGx3eWRN0gH-AUFVX3lxTE5iYjZhZlRfNWVKWmRLZTJLMlJRRWxWN2k5cVhGeDRubTZGZ3VHRmgxQm9mZ1RsNk5XSF9lRkpyN2x6SGFfcFlHYUlxSUpnakxEa000Q0VBY2tZUHQycFM3M205eVdwRjlJdXIyUEJHLVhHQm9JYjJvb01EeThoMEJsbTkzZ0pMUWVuYjZmaldhMVQxZzl5TS1fZzFTMkFmU2VzcW1yR0Npc0dvT1dEa2FfMHdldUFoYlQ2VmNRNUI4U3lPVUV0M0U0c3VzSUd6bHNnZVlBNzJ1LUd5V3BkRi1MXzluV3I3M0xwN1lsUlJlRTVlbjgxbDY1YjRHdXNB?oc=5",
+          "date": "2026-11-25T08:00:00.000Z",
+          "source": "The Hindu"
+        },
+        {
+          "title": "22-yr-old held in Meerut for ‘plotting’ attack on armed forces, a year after associate’s Jammu arrest",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzVXYzYyYVcxSU45Z3dKb0dfMzZHcEQ3aDRQb3dvMUNZdmw4NzFHQVk2cS1vUm1DdDRxYm9SU1VZa3A5VzVqTmM4VFFHWGl5OWNPTEdXWFA2aFhGdUJFTmJ6NmtQRFNIdmlZaW5GQ2RTcEFRNWprSjZQamZGenBBbEkzdFlQY1lEb2k0MzAtc2pTdHAwNzhFYWJVMlhuMTRfTWZrVVRVOXBHbk5yZmNMdkZraHB4b2RERmlzdXdKZUdUNFNUWmxvamp2cHnSAdIBQVVfeXFMTUlQdzBBN0F2b0VQazBHZVMwZG9zbVdwSEZkYTEtdWp3OHplbUR3NXhabm4zX0hPT0tJdmxzQ1JCOWZVOE9DekxHN0dHY3dZbWdsUGstdXBjYTA2aEFXU0JOdThzVHlFSVBkYVVfNlJ2cDlKd0dJdG0wNmNoRGxVOUp6OTFneFBOWExvWnNSWW5YWXVmYTlkYWxMeTBCeGppSHlLN0RIU3JZM0lqV3d2MHBqa3BycU9GSW1sSXF6YmVlLW9mWFBpemZiam5maWlqaWhB?oc=5",
+          "date": "2026-11-25T08:00:00.000Z",
+          "source": "ThePrint"
         }
       ]
     },
     "10061": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Patta Paloura\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10062": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Subash Nagar\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10063": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Talab Khatikan\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10064": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Rehari Colony\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -809,60 +830,60 @@
           "source": "Hindustan Times"
         },
         {
-          "title": "SIA Kashmir arrests absconding narco-terror operative",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdzNkNGlVUGthbU9aMmo2ZVhjMUZ4Tm1WZ0tiNDZzSlo0cmJRdFJ4VHF6NHVfRXBORWV6N3g2TmR4Rmt2MnNDNUdGZjJpcGJBRFVNX3VNMi1oRWpmUExnOHlTTS1sTWdiOE9NV09jZGxJcTBhTmJFU2ZSQW9aY1JRcmpWZTlOblJYeFNkLV9iWEFKclZLZXc?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
-          "source": "Kashmir Reader"
+          "title": "SIA Kashmir Arrests Absconding Narco-Terror Operative in Jammu",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNHlZRHBTM2hHeUVUSTRUWWdKRE9HYVFkMGppRnFBeWJzMWZpcHdGdWtVQ3h1REpnSzVHZldfU3EzSDVqVGp3amlZWGVFWFRkN3lrQ3JKWGVSUk53Znp1LS1aamhodFRwRGEydVVkZGJ5bm9NakxyalhfQUV1SFJBNldqcnE1N3BsZVVHaW9kTDRFbDNrVlZ3SzZiSGJ0OHk3cklRbQ?oc=5",
+          "date": "2026-08-17T07:00:00.000Z",
+          "source": "Kashmir Observer"
         }
       ]
     },
     "10065": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sunjwan\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10066": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Jannipur\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10067": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Bahu\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Jammu Police Arrest 6 Chhattisgarh Smugglers with 31.49 Kg Ganja Under Operation Sanjeevani",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSzY5aGxvNjZTbWREd2VDcXVBNGNnMExiWWlmUlJSbWxEakw2b1lIRGRoeWlOTjRjUndZTUJQRi1YUjBvNzAybV8zTDRJSmJIb3J2Z2NtLTlPXzNRWmlGbmQyUzJVa2k3OU1kUU5IY1VVZkthUG00aFI1VDlUWkkwQ2poTXhCSnpPMTJvRVIyejVYNmVaTDk2bw?oc=5",
-          "date": "2026-11-27T06:58:19.000Z",
+          "date": "2026-11-27T08:00:00.000Z",
           "source": "CGKhabar"
-        },
-        {
-          "title": "Jammu Kashmir Police Team In UP To Take 'Fidayeen Attack' Plotter In Custody",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaGRHdnVHTkFydi1lcFl2VVQyeVRoYlpQS1phY0Jaa1pfX0E1N2RfU0k3S2M1RkJVYld4RFFFSURmazZEV2JscFNiMVU4WkI3MUk2QUs0U19pb0VnNS1LLUFMcTN5cW02cDFJX09GRGw0cXNXYnRESnhRVjFKRDlxdUJFUGdyc3JsWEhEUmlWeUh4eTRZY2lWRU9DaFFzTnZobF9MM3BUUFFRTVQ0Q2NCVWxWNUh4b2pWUWQ5N3prd2NiVm11R28zMHFJbFZJeV9oOUQ40gHYAUFVX3lxTE9rYU9NWEwzVzVSRG1fODNhUms5NjBjbW8wSjktZ1ZzSDVzaGN0VlJOTEZBTV9VR1RsZVhZcER0OWhwd3dZOFJhZVBpNXNwclhUcGpBbWtUeHlGY3Z4OWtUWVpCRnV5blViVVpJYWg0Z2J1R1QwQkdSU0ljWl9fcXpsOTBsNl8yMmlhNnFXeWVmUXI0a2pPVU93ZmJiNUdWTC1iQlN4NDNzSnZCUTg2Uzhwb0NJSHEtb1BGYlFPTTAxWks0M1B1MnVZNW1SdnBlM3VmSkRUZmJkYw?oc=5",
-          "date": "2026-11-25T11:44:52.000Z",
-          "source": "ETV Bharat"
-        },
-        {
-          "title": "Uzaid Qureshi Arrest: What Is Session, The Encrypted App Linked To Terrorist Recruitment?",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQelVmcDhIOGhEMnVtZzRLWVdxdW50UDBiSF9RWDJmbGtMY0F6MWFQWXRqYnVORWhRZkV1aGZ5cUtpSFl1MnF3WWFYOUw5SEZtRVBaTFVrRzVSc3QxTTBxR1Z0VERhZFotbVlzTUJKbGdpU3FtT0lqck9vbndncW1DcGQzOF9qblRMd2VoVDhRR29hUnNwSkoxUVR1QVJodkY0WWpKa1JDV1h2NjlVUU43ZGxSd1FrY29GaGtrcEFlMmdmUzlrS2hKblpaU2zSAdoBQVVfeXFMTVdCRXgyUGF5Y25DbnBKMVRMMlJSTjNtMWxLaW5kdEpOZ3Z0OE1JYkdMcmIzVDlVWktIcXdUOVZqRWR1c2QyS214T2ZBeUVVdldhZkpxY0tCQjk2MnZxRG1GWnpuREgtN2VQYVJmclhVbTdZbE5vOUpSN2p4RWNqQ0c2bF9hRXJxWlBnRDZHOFJyazJfU0VTVG5BZmVRUVViYmRuWk9EZk9sOE03RTBORjdyV2xhMmlSeTdXZ1BXb1JFS3RGVUVPMXpmM0tNQ3Y3SDBGQXQ3eThwNVE?oc=5",
-          "date": "2026-11-25T10:11:23.000Z",
-          "source": "Outlook India"
         },
         {
           "title": "Jammu Crime Branch Files Chargesheet in Rs 1.41 Crore Investment Fraud",
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1BfaVAtRVBOMlpya1kwV1kxY2huMms4MVhSUXlKOHpfV1JqeThqUnV4QmlFdHpyd0hWeVRESW1LRF9VY2pNMm5Vc2N5OHFHdjEweGNPNThlMXFLVmtDdVMxcHMtYnEyZnlTU3hhUnVmN0dUbm9NMUhjQXFIcnJ0c013MXRqVGxsVEtWdmhoMGJORVlGZXU0TnZWRVdRdUhSWGxVWmpHQjlfUVlZOUE?oc=5",
           "date": "2026-11-25T09:58:07.000Z",
           "source": "The Chenab Times"
+        },
+        {
+          "title": "Meerut Police arrest 22-year-old man for plotting to carry out suicide attacks on Army camp",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQXJlY3FsZmUwNHNvYmRfQWFTck9rTlllNEFVdjRoNUdzblRBdFBZeUVrTEpwUFo4WG5SV0dXZmNZdXJvVlVGY1lhZ0V4czRMbXM2S0tJV3RsWkMyZC1JaUVpTEhNRDhIX2c5RWVxVk1rUzZLWkZ0U3duVjY1MXNaTURWV2Nya0I4aDdzY1VNeEVRSkFWT2FMZEJGa0tFZ21tRVZfbFpSN2FxTmdmVVBDcjNUUXFwdUdQcTdqN2NCY25zRHlqbU1ERGJrWVRlYWdiODNWQjJXNGtvbUpENklfZFJHRWp5RXRzdjhzaXFZQmU5MGx3eWRN0gH-AUFVX3lxTE5iYjZhZlRfNWVKWmRLZTJLMlJRRWxWN2k5cVhGeDRubTZGZ3VHRmgxQm9mZ1RsNk5XSF9lRkpyN2x6SGFfcFlHYUlxSUpnakxEa000Q0VBY2tZUHQycFM3M205eVdwRjlJdXIyUEJHLVhHQm9JYjJvb01EeThoMEJsbTkzZ0pMUWVuYjZmaldhMVQxZzl5TS1fZzFTMkFmU2VzcW1yR0Npc0dvT1dEa2FfMHdldUFoYlQ2VmNRNUI4U3lPVUV0M0U0c3VzSUd6bHNnZVlBNzJ1LUd5V3BkRi1MXzluV3I3M0xwN1lsUlJlRTVlbjgxbDY1YjRHdXNB?oc=5",
+          "date": "2026-11-25T08:00:00.000Z",
+          "source": "The Hindu"
+        },
+        {
+          "title": "22-yr-old held in Meerut for ‘plotting’ attack on armed forces, a year after associate’s Jammu arrest",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzVXYzYyYVcxSU45Z3dKb0dfMzZHcEQ3aDRQb3dvMUNZdmw4NzFHQVk2cS1vUm1DdDRxYm9SU1VZa3A5VzVqTmM4VFFHWGl5OWNPTEdXWFA2aFhGdUJFTmJ6NmtQRFNIdmlZaW5GQ2RTcEFRNWprSjZQamZGenBBbEkzdFlQY1lEb2k0MzAtc2pTdHAwNzhFYWJVMlhuMTRfTWZrVVRVOXBHbk5yZmNMdkZraHB4b2RERmlzdXdKZUdUNFNUWmxvamp2cHnSAdIBQVVfeXFMTUlQdzBBN0F2b0VQazBHZVMwZG9zbVdwSEZkYTEtdWp3OHplbUR3NXhabm4zX0hPT0tJdmxzQ1JCOWZVOE9DekxHN0dHY3dZbWdsUGstdXBjYTA2aEFXU0JOdThzVHlFSVBkYVVfNlJ2cDlKd0dJdG0wNmNoRGxVOUp6OTFneFBOWExvWnNSWW5YWXVmYTlkYWxMeTBCeGppSHlLN0RIU3JZM0lqV3d2MHBqa3BycU9GSW1sSXF6YmVlLW9mWFBpemZiam5maWlqaWhB?oc=5",
+          "date": "2026-11-25T08:00:00.000Z",
+          "source": "ThePrint"
         }
       ]
     },
     "12644": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sainik Colony-2\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12645": {
-      "cachedAt": "2026-12-06T13:38:11.142Z",
+      "cachedAt": "2026-12-13T19:31:41.591Z",
       "query": "\"Sunjwan\" Jammu (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }
