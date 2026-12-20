@@ -1,11 +1,23 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-13T18:54:42.110Z",
+  "scrapedAt": "2026-12-20T09:58:33.833Z",
   "wards": {
     "A": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Colaba\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Mumbai’s 100-year-old Bagdadi, Colaba’s iconic Crystal shut after FDA raids",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQU0JPb0JjUXlaMVFkT2RYQnAwMlpaN05Ic3ZZNUlVS0pRc3ZfM3RiWHZBR3V1TkhsQlA3eGxYa1ZfTWxrS0NEWExqSWh5cC1aSEtjc0haM2VaQ0FLZjlpMmtMRXZ2LXVJck1nSlVIV0lrblRnQWR0eUFXQk44VU14ODBTcmRFSHpWdzkxbVd5bTE2NVdjMHZ1dWUyMW1URFdlZ0h2QTZqZlJoQzA0Z2pKaWQxTTExUGFkUkZxTklzbUg5TGhrSDNyatIBzwFBVV95cUxNMWtzVDlGb2ctdjlPTVdKYXNVbzlBZkEtcnRPZjMtbHlIbUlqV0tkcmEzNE96cnh3SUVCOVp3eG42TUlWa2UwSWQ3SURvd21RY25zR0owT2pPVF9XVjFZa21tMDhOdmdYZnhDWUgtWUFiTVpfd2N0ZHR5M0hSdzRUVEYza3dGNjREQUNlNlFLUzkwOVNlVnJHOTNTTVZkWVctaEZMZEI5UHVkdHJOdWFOX2dyUDZ3LUlfaWNDRE9mRDhYcnJveWxtRzBfWXUwYlE?oc=5",
+          "date": "2026-12-18T13:53:08.000Z",
+          "source": "The Indian Express"
+        },
+        {
+          "title": "Mumbai Police Arrest Fake Cops For Allegedly Robbing Two Foreign Nationals Of ₹97.5 Lakh Near Metro Cinema",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVEJJV3JpUThZUzRrQzBXeVk0eUF1b01iZE1oXzY4Z2J2ZnlrMUZnQmZuRjkzRlJ3MklTZDEtV1pBVjRaWWJoWFVRaWhJZ0psSlpTWmxxTjhSbF9WWjJHREJCSWVVbFFZekJaZldZWG5xcFVCTmpGT21zQncxTmI0Q2F3blp0X3NzZWQ3eHZja0JxUV9hN1dyTDFmdDNWNnZuWVhyN1VqMzFsMlJRd3RpSTROY2RhbUtOSWZzZUNET0xZV1hMdzRfbGdPaHdnSWVONmFKY1pCOTMxZ3fSAeABQVVfeXFMTWwxSUxkZTE1MEpDUHNqTHBkTUYwSTk0aF9TLXB3dFd0SW1USUREQkJCcV85X2RRbm11N182Vm1meGh4Y3I5MVhNUVNIWjNNTFVOWklwZE1uUmNzQU1Na29nbWFOVVVVVHF0QWtLV1U1MkpJYjJKWW1aWU5zUV9aTkJXZUR0cmFsOG9pT0ZZNVpOTHdockRQTmxEelJWUU5KOHVCaDVsaHpUOFVqblZSRTduTzU0STN6anFacFBlTW5NNHdlTlkzWXBzT0JoenlsZGlJNmlpSzBWTElzR3JQODA?oc=5",
+          "date": "2026-11-23T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Mumbai Crime: 21-Year-Old Naval Dockyard Apprentice Arrested For Sharing Sensitive Photos, Videos; Pakistan",
           "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWXJsUkVWekZXeVBRbUpKMzlweWp4NDQ2RTA1WDdUWkhhVDhiNUpoY3NHM2Q1Sjd6ZjU4eWQxU1BfN29LWk5LelVDYVpXcEU3RUR2Y3hRd0hBTWRydkFPYVpSaUFncGVHUzJJdW9rR0ktSEUxdWdrSGVRUElwSXJ4TGJ6UXNJOUF1RjllazVoOGFaNExfZERRX2l2UDEzNDRDeDVaeDI4Rl9xdTVyT0U0N3VHemlfVDluUS1TZ2RlOVh5emQ1U2E0MzRidVFjaU94UVFDRE96Vmh2OVFwUXItVFRMN2VLM1d3aGpuTjgzTdIB9AFBVV95cUxPcFNEVkpCSGVDQ3doSVRsTmNfVHJhRV94NWIxbU5XQ0J0T3JrV2Rmc2N3R2pBWk1QUFN6OW0xSWx5R2J4ekRQTUlwNG0wWVdsbGRoVU5GeTJhcnZ1YTRROW1nUUMyaEYyeG5wM2ZJbEJnNVNJZXFCR0Y1V1pwRi1LRlRuN2FSano5WVk4ZFhoUkMxOElkM2lTWGlUMXdWYnpTSHBXelFMN2JCeDJOUTB1RDBOVEpBcS02WjNwTGh3bmRXLTdHLWNFX2w5cXFDc1gyUUp5Ykw3bWt3WEY3WHphN3lwZUM1dnhFZkN4ZzFiajBaRVZF?oc=5",
@@ -13,29 +25,23 @@
           "source": "Free Press Journal"
         },
         {
-          "title": "Cafe Mondegar's Licence Scrapped: Photos Show What FDA Raid At The Colaba Eatery Uncovered",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdklKZUVVbzRqX2Y1bmxfYXZJSk91TV9TYmUwOXh1VzJMcnpqdW45UWZMUzhMVnROYXFMNUpvdldDU09jcEVrdk9oQXMwSUVFMVY1Sk14anBfcHJkMWx1alZ5d2NyUnRMQmlZRjZ0Q3d0YjdUTXlUZzlEMDgtRVRHVC1YdktSaE9NM1doQUVTTFYzY291MXFJUlJpUHQyTVAtUDZyVjBqVkowSy1MaDFhdFlmamUwQnlGWmtqYmRDQWI0OGZfbTZTLUlwVi1GWUMyUV9XUFdjRklBVmJmb3luR1NWaw?oc=5",
-          "date": "2026-09-16T07:00:00.000Z",
-          "source": "NDTV Profit"
-        },
-        {
-          "title": "67-year-old woman cheated of ₹30.5 lakh in ‘digital arrest’",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNelIxeUZoMHVpUVBEQkx5MmhRbUs3OThaYTJ0WW9jbU9vMHdQTHNWcnFtN1BwaTRZZTQ1TXVsa1hfajFwaEZ1WVFpT0E0dmJOdWxHSWtNc0VkSGMwMFVJZ2ZUQy0zSnZ0V3hFQm05b25BM2Jrd2RQM3FSWjVOeUkybmFPUzBWY2VGdDVqTWFGdjg4TENsd19SYWFLR0NLc0R4VXQ5bmppalRUYnQ1SnFNWnZxdVNUOUJVT2xfQmZ1em9MQlN1YU1aQ9IBzgFBVV95cUxPeGJYUzdJSGVhdGNhZnNUY0VYT2JWb1F2cGRCRnczUTVJNmtYVUJSN3RVTGgyV05xSkdoSTR1ZXpSUXRWNURjbzdNRDJiRlRrbjFIZWN3SHYzWWR5SHhmc3RfZDYyaXdCZjRVUzR2QjdrNWVJYUpFeEJtZ0s1MVZWOVJNek5kTkVjTjJuR0d6MmZEVGp4MWd5dk1HM25CeURaSWlFdmxhU0FnbTFQSURwaV9hY2hwME40X1Q5NGRMQnJtcjdtekxxRHJ2VlNDQQ?oc=5",
-          "date": "2026-09-03T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Retired bank manager from Mumbai duped of Rs 3.8 crore in digital arrest fraud",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNUdBTW9wMVlSQTZWUmc2WUJiOUVQeldqQVRhTWRGcTJ5M09qdVJGUk9iQlhlYkJHaVRTLTZqeU9JWDhwTVNnR0pQb3NaNEVsaHFVWm9QQWhleFBVZzVfMEtYLS1lWTV4cjN5NXJOWHQyMjFLaWkxYTl6Y1BJRjlkOEd2X041NElzVkdxeUNNc3NzZXlQNXFYbmF0VEN2dFdMRk84Nmw0NWpWMUVBWkdOVlZORlpwWWVNMEFTd3hnaF8wNW9QMFh6QXFJR1VnMkpnQnAxb3kyMWFiWkxwb2FmWFZWUUQ5UVHSAewBQVVfeXFMTUNjUFZrZ2JKWTJwQ1VtaGtkZkxvQ3ZsLWpHOEFqWmtydzNHVlpxWHp5WmhSTTZtQWk0NFBvLTZuUW84UXlBcXZ1dmpIOXZwNEE5Uzc5YXMxVWUyQVlfOVl3UW1nNzM2NFhkSHRQUUJfMm9XQzVPZUVyYmwxNFNiN1NxeW5EUWNfWmFJZjJ3dktWcFNMTzB0bXRtTWQ0MFR1eDVYcUhqSWp3VERxLXU5YXNXRTY4ZTg2ekM0MTBHbG1VOWhHOG40dVF0QnZ5Q2p5WERZM2hkS2tKZ1h4NmMwMDFka2xGODVKbGJoU3g?oc=5",
-          "date": "2026-08-27T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "Mumbai Naval Dockyard Driver Arrested in Attempted Theft of 50 Kg of Brass Material",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85bTJyM0JsUTYtMklFYmVsM0stWXQyQjBFWWxxNGNyN1FMZm5iMXNwZTBzLTR3RUFTZkJGSTNUV1hEbXQ5WUI0UmZzdGxVeGlaT2ZMY3F3UDVzWWlTRmdrVzN3LTRhcklmUGpR?oc=5",
+          "date": "2026-11-19T08:00:00.000Z",
+          "source": "The 420.in"
         }
       ]
     },
     "B": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Dongri\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Mumbai Diwali 2026 Fire Incidents Surge: 200 Firecracker-Related Cases Reported, Rockets And Aerial Fireworks",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMHRBcmdSeGdReE5XMUdmRFdIV19vRTdNaElrTmFoTmJlcDZkZTZPcVpzTXJKRm9HZnFGN3UzTzNkR3dxeWdmZDA3QThUUWJWUV9pTnFmZGFYWVBoTjRVVG9xR0xrc1JuRU44T2N3bzR5YmJjNFBEWExjRmh0UzNXcndiOWhDTUdYLUJFRWhhaWNHSnY2YTlsRWdFS2pudXZFeFAwcXdqN3pmRXdqS3cwNFNnckdOWUllWUFDeXBHLWxqOGZMSHFnNThsTWpnSjQwUldrbktlcngwNTBTRU9KRUpTSVpWTzBm0gHuAUFVX3lxTE9kQ3dhVHk1NFY4NklYMGN1SDlTb09YcGdPNjI0d2pyRWZEbGVVajYwUkpYQUJFQm9RUHFiV2JUdE1XeUsxdHk1dEJGSjZSZ08xcjZkd1V4bWh0MTl3enpGUTk5MUw4djNvSUVSUklnU2NkWm9VNThIOW5IN2dmWW5CWlBIS1JISmJiSEtqTVVSY1lYd0NXWWwxaE9xTGJ5MV9iV3RVNTBnTEx2WXkxX1IzYlRzbnZ6MnBzTU9Qc3JNVld4ZFdXdThkd1NGenVocFh3WS10end1M2duR19ZR2x0LWJrV0t0eFRYLVE5a1E?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Mumbai Crime: Anti-Narcotics Cell Arrests 2 Men In Dongri With 3.563 Kg Of Hydroponic Cannabis Worth ₹1.24",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeWZmQkVKSXZWeGg1UUl6OGMtWmpFcVF4V3RFMWJzSWtHRnA0NXNrZ1c5eDRxT0tkMS10M3FNQXp5R2d4Y1lmMF9ocXo4b241c2hBczczRjRKUm9RWDVJTnlNLW5SQng5aEhLWktUMWNsZEJCZkQydGJnREJqb0lnQXlxVV9CV3J2OGRTNTcwQmVTM1liN3VmVnhCVFp5TWpCM0d5elVlOGFTWVFYVGw4cXRnNTNtSXpGOUx5aldCV2FRZ0x5RTFodkxYRlFIS2FqYTBvelB1MXViMkdtXzlYTtIB5gFBVV95cUxOSWRPX1c3bmdPYWd1YXhlbXhENVkzdkxYV3VuQ2R3Zk1SNzlUMm9IdXhveDlla29tYzUxN2UwSG8yYUp4TnBSX3FzYll4VEpCOEhMS1Y4al82Ynd5eDNYT3FaTVROdWVHOXJiVWVCeEh5NUU3amQxMm83Z25Ra09jazlfYnZCXzhRNGJlN2hTY3dMRy1ZQ01KUGhUQWl4Zy1LOVhYVzdpVmN3Mk1QdmdCLUFKMUMydmk5aTJQY1JuTXhVUlZ0bzFIT2JvUjNENEN3X1VlZ2VqeWNUd2pGazJEazMwb3lhUQ?oc=5",
@@ -53,47 +59,23 @@
           "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPN1hfQkNEM3kxdlJWMmMyNENuOVBvY1ozWXNNZGIyUlZKX1dhV1l0WXg1bklJSXlaRDZHNTU3aFJfYnNQVG5VQnlvYTh0RVl0eHpNTmNIUTlXamZ4SmFvVGxieWVQLXBSYVJJMi1ZX2lvRGk1eDFnRHdQMEc1SUpmQ0lzWW1HNWdHN2hBUTJTbkpaTmY4cUtESmNDc2FJUFhaTkJKQjNTMTdITm5USTRFS0MyX1F1dmwzWTBoYkQ1WEtWNDFzaUNYY3EtR19menRKSThIbnBNQ0hWMHlJMFFnbVBla1RRVDZzNGtHSy10VVpwQnNV?oc=5",
           "date": "2026-10-28T07:00:00.000Z",
           "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai Drug Trafficking Case: ED Files Complaint Against Dongri Couple Over Alleged 80 Kg Monthly Mephedrone Supply",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmZvMk92VVUyZXdWcGNuWGFFWDJOWXV6a2FVMld0bTBhdE9LTUhKWk82X3plTHVWTlVadEJfWGxWRW1iS0I5SllMaGlqSGt5UnFFTHBoeGstSmFhZGhiV2JKaks0UEpqMFVWTGhXelcwX3Jjc1I5SXVOVzdJNktiTkZpeERpYVhPNkRldm1TNkZvLTk1OFZCVFoyVzNlX2FrNEIxTUhic1JjY1pWZG9aOGJIUHdBSUJOdnpQMjFfUnM5QjNsSm1lUzFiM0xBNTRFN1VwcXJMa3REQWVkRUVwSDl6aXVjYVh3?oc=5",
-          "date": "2026-10-10T07:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "C": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Marine Lines\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Read Bundel Miyan Par Baba Bankar ₹1.26 Crore Ki Thagi Ka Aarop, Navi Mumbai Police Ne Kiya Arrest.",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSjVBc1NCMXpPRGt1dHdUYjVCbUtjanpXbXJFQUh0ZVc2RTQ1c0NIQUxucEQ1eDBKOHB0ZXN6c2VQYnlHVm5jZEo0d19VYmRSRHd0aW9DZ215MjEydGVWc1RZalF3SW02dUhBamxaejdJR2l6bm9PdHoxYjNwVkVVaktNOTk3ME14eXE1TkwxLWNwWUJVM04yNXpXbEVHVlpLaFBIbFlzSFowcXpUNVFNVE9EaWwxdVRhcmtMOFpvTWU?oc=5",
-          "date": "2026-12-08T11:07:30.000Z",
-          "source": "Gallinews"
-        },
-        {
-          "title": "Mumbai: Multi-vehicle accident on Coastal Road, SUV catches fire, no injuries reported - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQb1piUVBlZHRqQktQNmlWWXFZR0d3QlFEa3RXTkpBbnIzMkUwaGV6VVY5RlM2NVd0ZzlyU1JBbktZZDBPcHloVm9QTVRibzZFRl92QVVFVWhud292UTNyQmFIWVlLZkw3dDRkTFFVTEE1X2JRalJFTWVPY1BUQnR5VW5SWWxmSjg2U3o5cTB1U0cxVnh4cVFVd2JJU3ZzRHFCc1VjbmhLa0pkZ1dRSUJpaXBDUWVyaF9yZ3dlRHpydGt5TVZzTXdJQzBtN25iejRBRXlRa3V2SlpPSFU?oc=5",
-          "date": "2026-11-14T08:00:00.000Z",
-          "source": "Mid-Day"
-        },
         {
           "title": "Bombay High Court Awards Rs 5 Lakh For Illegal Arrest, Orders Action Against Police, Magistrate",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSzVMZEdIM2gxQzhnNjUzVC1Xd1VHYlJ3UFZqRnhKY1ZyMmdlcW9EVHpnVi1VQUlzQ3pVX0hhZ3VVVnprMDJJWXFlSF8waXFVRThTaGpVTDRST2NxTEdOdlBhcnBpeEVQWUdZVXVaZWt2dk9XbkZXUC1GTGVHQ0M3Sw?oc=5",
           "date": "2026-10-23T07:00:00.000Z",
           "source": "LawChakra"
-        },
-        {
-          "title": "Read Gujarat Police arrest three men from Mumbai in Rs 1.10 crore investment fraud case",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGgwSmktVXVVeVJvQ0RJMzUxTm8wdXVSVy1fVk9FYkoyZnVYdkxHMTA1Z21yNGZvSTRrTE1mRXZUaGdxWjdwcnBfMDZVZ3dheE9LcUVJWGcxQmx2QTRWcVVGalRzTGxQSGZoMFg0VHNHaU9BNE42dE9jR1pCa2NkSGlUMzJsOTNIT3F5MGxPekZ4cE9uUHFleFFUSk5UNnI1eVlCLTZ0NHI?oc=5",
-          "date": "2026-09-29T07:00:00.000Z",
-          "source": "Gallinews"
         }
       ]
     },
     "D": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Malabar Hill\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -123,14 +105,14 @@
       ]
     },
     "E": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Byculla\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai Crime Branch Arrests 36-Year-Old BTech Dropout Over 2,805 Malicious APKs Linked To ₹15.75-Crore Cyber",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMGlsdUJaT2l5QW42Y3JfdHR3UXM1SzFBUWtBaUJWa2N5bVBJMjNZRGlGTU1lOTRyZXViZnRNV1RtTVBFYW02VHhDcVdTT0NRbGxjSGdzaUFwNU4temg4RW9oektWZXhsTGI1ZGVaMi1XQU5qSUtYbzFfVUgwMi1iVXlfcWczUVVsQnlIRUlRY2hTUk1CNWtwQW1HcW9qSEI4Z0NPTHlaQXlIZzh1SEtFb01jN2dnTlV1WFVIY2dOVHYzYTVSa09BQmk3VlIxQ2N2TmxZYTdxQVZJb0dXYVE5NURkNTXSAeoBQVVfeXFMTWRKS1gwaENkLXYyNTR2aE1XbFZQV2ZhNUxsb1JkSUJpSWZKQ1hvMHNnOV9NblFTQ3lKd2cxaU9XZWpMTEVyNWhSMTZsc3pyLXJPenJWOWxlVDk0Q25YUTJVbTMwb2F5NmkwMTRwQ2FMbjlaaXhLeFlnUm96c1I5RDdERnFLZkhSWk9aYi1KcHpxbkNtcktOVWtmc0RwYlBhUi1OSUxqNW81MlBDNlc0c3k4R1RBTnFuT0pQVUw3d2xhZFdVNDdReTBjQzdfeVhybEZ6eFFxS2wwdWZlUHdQN2ZfTzUwb2ZHMXBR?oc=5",
-          "date": "2026-10-05T07:00:00.000Z",
-          "source": "Free Press Journal"
+          "title": "Byculla Jail-Lodged Owner of Mumbai Film Production Company on Special Cell's Radar in DU Professor's Digital Arrest Case",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOVEhTYlh0WFltSnF6R1lUMnR1OWQ2RGhTS3p5SGY5bFpEWHpqTjFhU1hvVFVVZjUtcWVWZFNUNW9CbFRqZVdXLVp1Yk82Mlh3Y1hzeE9vajh0NGFFQjlOaUJOY3ota2xGN215OVZ2UHVqTVdzUFd0N3p1SkZScFpLRDlwQWhhXzJqeWdtbXR2c2NiS1FGQ2lFNnZkVm50UnJyVGU5LWR4cFR0bVVFdUhvVlhtOVcyRF9xV01QSlY1UGJLdGlfbVdJZnN0Rk5uRkVMY01QN1hqdXhEQXZuU2lpMHlhMDdLREZocThfbVk0TmszMVRBQ2FkZUQ1d3ZOTEdLWkIwcmFB0gGLAkFVX3lxTE1ncEVDeUNSNXFuVTJrSzNBQWdieE5nYjc5ajNSdndSR3pRRFp4Q3dreHA4OUpqbUpjdXVibGZHN3dfbDRFdlJyNGMyYlYxRmNzSVo4ei1vSkpHM2k2Mk9VZWhaNjZMMDJHMVByMjY1WGR6eDJWWjdvTTdObmQyaEpDOWdRMW9VaHl4bkNyOVY0WkV5UGIyRWZQVzc3TzI4YnNpMzlxR3lNZFUzRGtpVFNQQ3pUMDhMUDRGdTJ6YzF1b1JaWDFQZkRteTdyOGk5aWxDU3M0ZW9kNGdXQW5Kb2lCYnV2cU1YOFVJWmtvMEFlT1hFb3JORnpSQTRBS3p5V0JNZnlTbkxKYllfVQ?oc=5",
+          "date": "2026-12-17T17:50:06.000Z",
+          "source": "Republic World"
         },
         {
           "title": "Mumbai Police Arrest 22-Yr-Old Man Named Danish Sher Khan For Allegedly Throwing Eggs At Mazgaoncha Morya",
@@ -153,20 +135,20 @@
       ]
     },
     "F/S": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Parel\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Mumbai Tragedy: 53-Year-Old Pedestrian Killed After Being Hit By Crane In Lower Parel; Driver Arrested",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSnFaNXhMQkhTSWdWWDVHRi10U2t6RDJuV1FqNndtNXpQajRUdG5uQkYyUWt0WWdMRkwyNm5wbFI5Vzd0a0FoSVp4QnJnSE9CQUNEUzdDZ1NhV2hNYlE2WFlFQ25Ra3Q4UGkyV3A3Rm5rdkdWdXloUm1MdXFhekVndjJfNkhjRGxOWnpvR3BhQThuUWwwWTZWS0xZSFRRSW1MS18tQWR0RVd1OTB3NFRWYU05bklaUE8xYTdnQ2RkRFJzbEZ1M055MzRLTkJ3V2xWZWxldjNR0gHbAUFVX3lxTE1aS195VEZEUE5zWlNCek5Ibkp2NlNfMXk1bXo3NzlyNV92a0hJc095a2Z6bXA4VkNMUEFtLWtFNFgySnhVNVQxTThzUjlOWUFyVUNmaDBXX0VPR2VxNUg4MEp5N1hJRWkwM3Y5eVlOTE5PaHN2TVAyMExJbGFVaDhzVm9aeWNIWHBMM29LTEZoYW10TkhhRi1QaUhjaE5Nd3Nlc3JDXzU3TlhvdVNPaUVuZmltaUtEaVhkU0EtZms5QUp6NE5fY1NFeWNCWGl6Q09fMDJNT3E2RXR1Zw?oc=5",
+          "date": "2026-12-09T08:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Mumbai Crime: Conman Posing As Political Party Office-Bearer Dupes 54-Year-Old Central Bank Of India Clerk Of",
           "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNaGcyc3A1X2MzTGJJWTJTZk9RbERrcl9keTBiQmV5em9yNERHeXdMZnluM3ZNTXAzM2lfS01zUWt3c1BjNFVOd2JrSHVfRUhZdXJFY3BBbXRXZUVHUHc0U2k1LTF6ZmVuOXk1U0RRMXA4SzYzelFVWGVDYTRhelYyaHFIN0dJeklVNWU2TV9vS1VzZ1h4SFYyR0l5elQxcXZpQnNNbkZ5Rzdqb3JZTi1JbHRUSnZkVmY2S2VXVm5pUUlhUEwyOU9NRUJYdGtobVNTNUtNSW9CcldFdGJibVhEYVA2bmFIak11dVd5c1dLbTFmX1NwdE5EWVBCMWg3Sl9RWEpFbFZlNGEwbGpwM25YX2dnN0pXUkF5X2RJ0gGgAkFVX3lxTFA3Nkk1THJ4amI5akdaSHFIeDZaTDdDWVJHTXZYbTJhejNHdWpXYUN6bU90TnZ6Y2xkODdpQTJuRW5DRl9Ob0hIajdFaWgwWDZHUVFsbkd6bk1JSUY1MmFFVUQyQVZrWWRtWngzOXVFVGNrQUdMYWJrTXNCOFYzbkFJTjZFb1Z4WmE5RXBXQUx0VEx6bUFYbF9OamlxMWF5Q0FvS3BuZTQyYV9FS2NHTkg1eHc4UnBtMXM3YlRadDRnQXRZZTU3Yl9vcWFkYzFjdDFfUDFkT25nU0gzbGpXbVotVlQtczdKS0hOMW5CeWZUYXU0aFJ0WDRrVVVURDRyY2VyWmF1bGpVU0FSMWg4ZHZwMVphMy05YnF2MFB3bWhTYg?oc=5",
           "date": "2026-11-19T08:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Amroha Farmhouse Gangrape Case: 4 Security Personnel Arrested After Woman Allegedly Lured On Religious Trip",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZlFxUzdyQllodTI3Vzh4SUpVRS1CdlREQnJPZTVpeDhRXzlfbHgzNms3X1hmU1NZZ1FqUDJieHUxYzFiMFlobHB2dWN3aEJFOG1MTEJHbmhCc0I4Y0QwSm1ReWxZMWZ3d3RBak4tNFktOWV1WkpXb0htMUtsZkpJMkVTYUN1Z3FrLTBMRGh0Mnh2aHcxZC12S0E4R2xaVzlQMlFNX0E2OW5pWVpweFp4dklZWEMtYlR2Qk5wS2RZeW1qZGZtTEJWYUY5VFdEQmVYdTdOTXlLV19hd9IB3wFBVV95cUxPV0t0ems0cnVnUnFjTks4S1VHQzA4MEpXeWo5SS0tWHdrMERFcG5DSjlkemdQLWhLcUNnOWdHYTB4Nl81MDVBMEtENFdsVjljUktTenZqdVlhRTkzVmVicW52azRHLWNMNWNzLUw1ZEhlN3JHcUtwZVA2OUdseEtvcVNfd0xzYUdzRmV3TVltVjJETUFETlhwamhFelJZUUVMOXhfUEhNeHNRNUdwZEhpbFNLbUx5UUwySFhSNXhFaWVQbUhNZldyell1bHlFQlFQMmJqU05zbHV1dFRTZmxv?oc=5",
-          "date": "2026-09-24T07:00:00.000Z",
-          "source": "Afternoon Voice"
         },
         {
           "title": "Parel clash: Mumbai Police step up tight security after alleged sloganeering, stone-pelting; three booked - Mid",
@@ -175,15 +157,15 @@
           "source": "Mid-Day"
         },
         {
-          "title": "Mumbai Crime: 48 Hours After Mayank Lohar Murder In Local Train, Another Man Stabbed Outside Mahim Station",
-          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMVpUaldpRVJYdU5iSE1HZGVxT1N1N2E2b2NKN3BOaUV1d2M0ZEJDakZjaE4za2NIM2JtZlJXblBycGVURVliVThVZ3VTQmN5YmdENzBueHJ4U1ZPWlU3eGpMSkRuWTVJQWtLWjNZYUVaXzVMeFpOOGw5dHVTX1ozaUpfenZwUVVyNFBJSzVpZmMzQVZvMzdXbmZza254N0xfbFRmLVFUbkJNWlN4bDVza3BLRWozNTBuQVlNY2l4Z0Q4Z2RGTEdBRFdxR1U3WWpRMWdmcWlPTERvYk0wVFFoRWxOakRkeEJGVzNMbE4wMnNUczJwWXhJ0gH8AUFVX3lxTE9iMzA5OWFKMEUxYXNhTF9tc0lONTE4Q2Jnb29nN2ZCN0V2WHQ3cTY3SnlfR2ZJWXFrcWpqSGYwM2pwb0Z0bWd3UjZnV2g5ZVcya2wxbHZUS3RwcWdaVkFvMjVPVl9Td0tDQ1FfUFk5RGRRcUlINEdPeVdtaTV6a1hGMVk3MUJUNjJWVkZ5ZlNKZWlQLXRkSXJEMjM4VWVvRXhxdVdka0J3LXVHNjVfVnRJaExnY3VLYkF5U2NsdzNMY3E4Y1R6M2dNRDRUMHh6Q2hWZk9lSjNQcUFuSTl0NUltb3NEei1yMTlPOEV0ME5Fak1tQ0g5QWM2SWIzeg?oc=5",
-          "date": "2026-06-27T07:00:00.000Z",
+          "title": "Mumbai Eid Milad Procession Violence: Stone Pelting, Clashes Reported Between 2 Groups In Parel; Banners",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNODBLYkRiUVhKYkRHUTk0RXZKS0UyYUpHTUxTUVdYeVlnb0d1SXA4SWk4R29iTV9XMUNOVjdjSHkwOGcwbFlmeTNWVEszSUtRSkpna3E0bXZJR2YyVWNIM3ZnOUxab3pRelh4UUhBXzhlenJObFdDUGx0dEJmeVQzQkxFRm1kdnFKZmh1NjR4eVBvRTlkWkY5SmlMdVZzLUN0YjlRQi1wdlgybjhvM1IwZ2dvODJocVBFSnY5bzVCb093Ym4tM3FvTmFDeUFMZEVBWlM1S3o4RnlRUmk3Tk1nSFVCY0JLR1VxdzBwYlhreVB3NTdsOThWb0FKSFpFNXU5bHlPNGEwbm13VHgwdjRCVWZLVTc2UkZxczE1YklrNGR6Ymx2QmVKbmd30gGvAkFVX3lxTE5FeWUwMnpYa2tvUG1ESlYtZnNrWkRrSktlNS01djczY2w2TmliT1E4UUE4VVhkUVl6c1pWZ3dTSEcyR0V3eU9uVEtETzhxZzBGZXl4elVJR3c4R3dPWEt0ZC0yWER6bVFyclc3Wkh1UmppUjltclBKemJvUjRWelpVM21TckJWMFpWcDd5V3J3a0dGdGEtY1Z3V09jVUl0dVV5cXpITGV4SlVaSnRkT2w2YVF5TW5RNnlPSFREZml3ZkxxZ05uSEtlZmowN01BampTYThTemZjWHlxSG5HYlhjU21EWE83ZDVnNHllZWsxanpsVWlvdzNhbVpKMjJLOUUtWFRhYS05WXYtNGJXR3VsM1lSUTdJMGRuUFVoOWFKZXQ3S1JnczlZNjJoNTc4Yw?oc=5",
+          "date": "2026-08-27T07:00:00.000Z",
           "source": "Free Press Journal"
         }
       ]
     },
     "F/N": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Matunga\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -213,9 +195,15 @@
       ]
     },
     "G/S": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Worli\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Two arrested with charas worth ₹12.20 crore at Lokmanya Tilak Terminus in Mumbai",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSUN4SXR2NE5zam5QZzZ4T3dHZTd0cmlHcVE1LXlob0VjVTJVMVJWZjNKcmt6TTVSRG5UWVBVSWtEWkx5WmJoQkF5Tk1Ed0toeVhVSld1TlRiLW9HWUYyd09YNkxqLVFianVlTW5uRm9BblRzREFXeU1WYUhWbFc2TV9FVzl5eU9fQ2VSWDdnaDlWdTdYOS01bEZyTkRnYjROYmhUUkxHUERJbVZ4SC1RTC1IN1ZCZmZzZjJuVFBsWVAzQkstUHpfc21rU1ozUHBla3VaM1hjbXRsZ9IB4AFBVV95cUxNWkpkbUM0QklodDhpVXNLbVFEenMyXzdfc2ZDcHhBSGE4ODBCbnNvbXc0OU9pY0MtdU9PSHNuVk9TNjU2cTk5akF3QWM2R2RKR015RzJPckZaUmtiMTRJYnBWY1lLa0hNbXlVMHM4Qmw1NnBJMllvODVtVVV0d2dXUFFXS1NHanpLaUV5aE5BNmJXZmJER2JERHBlUWtTMGF3a3FHdzRjNW9Eb2I1WV9YTUJTNElKZDBpTHB1b0hvTFdUUHp1cWRneDNLUG1yaDZqbFo5OFpkQ3NXa0xJWFItdw?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "source": "The Hindu"
+        },
         {
           "title": "Mumbai: Worli Anti-Narcotics Unit seize drug contraband worth Rs 1.22 crore at LTT, two arrested - Mid",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPaG8zM1ZaSC11OEdPVlZkMUR4VFpST01GVmhMZFd0eGUyXzJWSTl0aVBvUFRxSW5JQ3Atc3J1UjNXSXpaYXNSWEtRYjR6dWlNWkpUTzRQaVRTOVYyekNlQzIycEg4aS1EY0NPbHlfS1czS3MyTnJtWVZZZVNON3ROX3FRcTJNVDctOEd4bFhSeWJRWEYxZ3RMZ2o3ZEVock94OFdPOExUMzFEVUNkbjF0al9fbU5JeHc3TUV4cjZMbkFJWlRlcTZENWNQSElOMU5JSDRBa1RBZVkyMUtHVVNwUWlFX1paU3l3TGc?oc=5",
@@ -223,27 +211,21 @@
           "source": "Mid-Day"
         },
         {
+          "title": "Mumbai Police seize Charas worth Rs 12.20 Crore at Lokmanya Tilak Terminus, arrest two",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNLXpLcjc2UzE0QWdRVG9aZ2hfa00tOWxhY09YUGZjYXQxOGtVMkFVOXhsZm81bXpaN3UtMEx5UE9LQzJPUFJPczh2dHpXWU9QcldNTl9pNTVhczhMVWZaOHVkX1RYZjZxMHVDUmxvQlJpX28tWW5vcWxITkc3TjZVTjN0ZFE0Vk5CUnotekNnY0JMaVJGY1p0NWhfRUlHR2hJOUVDMjdid2I?oc=5",
+          "date": "2026-11-27T08:00:00.000Z",
+          "source": "tennews.in"
+        },
+        {
           "title": "Mumbai Drug Bust: Worli Anti-Narcotics Unit Seizes 12.2 Kg Charas Worth ₹1.22 Crore At LTT, 2 Arrested",
           "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPeEdFVXE2WjRUaVdpMTJkdWFNcGJQdWtTNkFoVE51UnU0TWk0Sl9KQi1lOTNNZWVwY09JdW4wZnJOWmd5b1VaQmZWSGlBcTNDSzMyRWctMVE5Q3lNV050SC1rRVhmdklnTWtWa2ZGZy03Zzk1ZGZLRkxHbV9nZ1FiZjJvVEVUeUpkVzFRXzhCVHVST0t2dlhMV2pSakdxV3VnVGQ3aTZpVE1VcWtEaEhHRHdlTzFtMjRQQnpsanhhWGxSTV95QWV0clZwSkJDYV8xZVBKSjZmbXdHNWlTUXUzLUZB0gHnAUFVX3lxTE9qWW9USUphYVhqOHhCSk80SHdPQW5hZDZ6MG03b01lNG9WWGE5ajhtMGhIa2RPX2QzXzNzQlZGVmpXelNOM0gyX01mTmpDNlh1cW9RaTVLNUR2Rm14bmVjZU1fZ2FWNzB6VTVjSDVXVE9wdWx4dEJaTnpxMk14bUNMZXlvcktka1AwSXlpTldsN2JJU3VGdjJJTGNsVlB6blZ2YXNLRGFkVzRLdTNQbXRqWWJRclZtNFRZbGhFRW9xdWdWR3Z0OGxHcGNHNFpmTk41ei1XX01pVHI2LVFQMW5OM3B4eUZibw?oc=5",
           "date": "2026-11-27T08:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "India's first AI-enabled drug-testing van deployed at Worli Racecourse concert in Mumbai",
-          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeFkxSUxDV1ItUldwOGxjblh5RDVjd1l0NmpMZHdDTGlwNEYyNl9zeDNsMk9LQnI2T1V3MW15RTBMay02bl9FeGotU0VONUVtQ2JVblE3SmJGQlY2SWI3bWtQSGRKN2JCUFFlQnBkRDd5dElCTEZoWWF6am1BWDQ0bnRYREduNFdES0hDM3Y0SWwwX1d4eWpFcDI2ZDhhUU1zZ3FjWFJZaDU1NlBWWUcwREVIZWFJb2VDTmVyLVkzUGpRTjQ4ZDdZOXdMU2wyVmc4M1RCMmFRRTlqajZXWUlqU0VZR2NJdWhKV2oyQllEWjdUQ3fSAfgBQVVfeXFMT2pZalhscWF5d2NjSVp5ejdtcDZSMno3R1pKWWFudFhpMWgzWWxFdmFVQnpLZlUyRVdjTGpDYlk1OGZ5NF91N3BVVVNLdDc3SmdDUTRnOWFQM3pHNEdUa3pyZldzbWNGbFZ1OVhpNjFHb0hxdXhoYUJkd0JOcG9yQThJdWtBSUNNc3hkcThFMmVMOFViaWJDaTMwNjBlcE1aRUJ6N1daZlh0REhsUi1JTklUOExRaGtkRVhKUm5nazg5WkIyNzhEMGJEa3kwLTFsbmk2ZTRmRXBLUm5TQTF2dk93TEtwQlZtb19MMW9oZHJMMGtUa29pQlk?oc=5",
-          "date": "2026-11-24T08:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Mumbai Police raid: ANC seizes over 9,000 psychotropic tablets worth Rs 2.53 crore after raid in Govandi; one held - Mid",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNbHJLcnJaNF9scElyOWhnLWd3ZUY1dGVOUVNIRXFQT1RWX016OUxGazFwYldqRnZLN1MyYVFWT2ZKVVdSd2RMLUlmbURiNGp1Zl95cjZYb3VHaUd6NllmajNCLTN4d1Y0eWVaVDlKeUxoWXZhZXhBWi1mWFRnb0gzTEVscVpONUxHMEoxMXhuQUhlVm1EYXZnX2xjZkpfQzFZOFlmQlhqTXN5cVFPWks5cnNlXzdqdURtMXlwT3F6ellOdTMtRmh5R2N2THRMRS1lRnlXYkxPS2dLRzhxQXFYM2FvREFyVm51LVE0VVNsTGNMMFJERzRRSUx6QmhnckFhMGxYcnZQNXI?oc=5",
-          "date": "2026-10-07T07:00:00.000Z",
-          "source": "Mid-Day"
         }
       ]
     },
     "G/N": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Dadar\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -273,9 +255,15 @@
       ]
     },
     "H/E": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Bandra East\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Imtiyaz Khatri Threat Case: Court Rejects Mumbai Crime Branch’s Plea For Police Custody, Remands Accused In",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQV0FXekFWemFieXBKc25LQUpIZWtScFZEekxYQy1jekl5dExIdVg2cDkycUt4cmYwbkFkX0xOOVhmOTN3dkVjdUdjLU93X0lEYVdPV0M4NXVQMVdScVVWbk9aR3lZZElrNGtLYWpLVjQ1dnZCM2RoeE1BeF9CLWd5NGFYYlZDT3YzUXdnaHJoaC1RN2ZQVXQ1bVhQSWJ6emlINF9uZHZLQVBBOVNpNS1HQkw4M3JSdWZGUGRkY0RaY3hWckFzelBVY3RPelFUUDd5Z0lJem9zb1p0OGptY1hSSWhDS3dvRG1iYlFKcFUyQ3prZVU1WHJELS1XallSS3VHcWJsZTI2VVPSAY4CQVVfeXFMUHpzdGUtb2UwdDIxVl9TVU9HRXRPeklOcFdNZWhPdkJPclR3ZFdRSTlnZTFRMjdPQk5sM0RCa0lCeEg0ZHkyMUVBSTZwQzBYbFhTUUpEbjE0VW9TNWhQYVBRTE41bVZvbUl2b29OODBYdDhFZ3FDbklfeGozb1VZWDBCQmtxc29ESnZPQ3VHWkdTdjBvYnIxVGUyc1RRSE5GcW5DNFBEUC0yTU9jNkhjald5NEUtaV9RQWV3RGJ0Y3lSU1pXOXpOa1ExcXhDSjVLbnkzcGFJWFV3V1A5dXJnTlRzNTlTOE1UMU5UTnhSMk1JUzB2azc1ejA5azB0RlVMa2xLVjlIei1CWktCc1B3?oc=5",
+          "date": "2026-10-15T07:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Nimit Goyal IPS Profile: Meet The 2014-Batch Officer Leading Mumbai West Zone I With Technology-Driven Crime",
           "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdmxqd29rMWlIOVRzdnBLOW9EMDRwLXNiUENBb1hBTDA0dmFreF80aXp2S2o0dVozVUNXYlRRaUN5M0JWWU0xRkhvbHJEdzkxSGplZW5tRjA4OUdaaTh6bUpoMHlWWTB0bHZmWFBiZkFKU3g0VTZEazk0cEJVNjFJaXVTdk03Wk9VcEpzR1ZEbE5RMDRtYjI1djkwU3RRbUwxV09wU0dsbERZQktZNmRwdkQydnRCWmh2M05vMnBWQjcxZm5pQk1aSXpXT0paNlFsWDNkN2s2SzFqRnhmMXp2NjdpelE1TzEwbS040gHwAUFVX3lxTE8yckNoSmJzcUtCNmFsYWdLbkMzNnlWWUY5WjRlUkk1TVd1bU0zcjUtZGFzV1dXbTZYMFVxcHNieVBmTkdQd0lFZWsyb1o3VXVlQ0w0S0JyUmtLdTV5Ym1kMzNoUWlobW1YemZKb2tpVXM4Nnd5NmFtckpodUVPTUdRTGNTc3U1UmJrSDFYVmppUDZXY0lmMzVRM2hNeEpzRmtFdFpleElaSWhKRndfX1RPby10VEVwMk9zU0hDa3hvZWxlQ3JHLXVuTm1Oc0R1ZG03VHdheUk2SElEdE8xWXM2SU5zRzBaMEJMLWsyVjVhcA?oc=5",
@@ -293,23 +281,17 @@
           "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNcUNyemE4R3JLVTBCM0VNY0Uyc1pRa082NThMdEs3NUgzSkM5RThzSnJSTUlWMHFhdTBNcXd3bmZ3R2RtZ2Y1alZiQk03MjBldnZ0T1dVVGxYVlZ0Mi1VVUI1MnNtT2NSNlhtem5vU2tnZS1hMFlEdl9VX0VJM2Fla1FncHE1anlkQ0VOVTRuNXBabnp0ZW4wQ3NHS3hqUnFnQnNJY3dRRVBua3BuNmwxNnUybmRSV1NBMDZ3TWJ5RDhtQ0dydmhQcEk3Tm9KTnNEQm5OSmFkc2N2dG01NFJaTVpkMmN1RkpYc0oycXRpOUPSAfYBQVVfeXFMTmNQMlAyWXJoZGJxUWVENXFYT0EwSHMtZnFKa1RwNTNrTzZHS2VickRXb0xfOWxlTEFyZlhhN1VQQ3hjdTZZSnZ5MEZ3blpwSjVwMVJWTm5CY0VNc3otT1g4dFVHdnhibVVWS2dKMmgycHRrMV9LZnNsc28zU0VKMGZfMS1OZDFJMVNLOFVlbXo2X0k3Z3BiWTlfZDRReGRWcTZ6OEtpTUJ6c0J4VUt6NndhRjZEQW9MaHVCSzBEXzJGZC1ZNzZXRUZkTUdLdUtuT3pBc0VqWVNDQzA1UDdkMnRMZ1dhcC1YNklpY05rRkFvdklSc1VR?oc=5",
           "date": "2026-09-10T07:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Mumbai Crime: Khar Police Arrest Man Allegedly Evading Court For 21 Years In 2005 Theft Case",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMXM0VmJUaDhiNjFJUUEzR193UUJPYjA0M1hQNy1aSktxdUEyWTFDaUgzWGRXc0lXVWdpNGs0TGZaOWhiV1lSbjNiQVR3ZzFjNXpQWjg2OS0tR1J4Q0hCWUF4T1oyeWpHQVd5RlMzT2pIMHZrM2xZREhyV18tODB1WndiRi02VC01UzJ6b2g5VExoLUFfTjdxcEZiRXdDNzNHSE1IY3llMWRfRXM5LU5GX2k1MDJObXZpREpGSXR0dkZvSjZUWHEtMmtR0gHPAUFVX3lxTE5udWwyRjUxZ0I5QkE2MzJJQllVVUxPYnVhblVKZllQbXVXX19jUlBtZURYUHhQbF9Rc29NVTRzaVZnVXo4RVdLUjZKV3k0Z0dsWkREQ2tEemVsUTFBdHp6VHlqTzlOZGZtSkZScFVMdnpqaDRwOW1NenpOcU56UjFCaXJRbWVsY2FlV1VacnFJQmlxZF96Zy1LWVZWUmFBLTV5REgycURWMGlkM084V0NRdjRuOE9NdkFLeW0zVXptLWhnNjhZNEszSTRLQnJ0QQ?oc=5",
-          "date": "2026-09-09T07:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "H/W": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Bandra West\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Mumbai Crime: Bandra Traffic Cops Unmask Fake CBI Officer Driving Fortuner With Amber Beacon",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbm03eXRSc1NkZEJUc2pvc1FmeGRQc2FQdDhQaURoeF9RN0pBM3RTbGlLY1ZzTGNHSnVCaXBYVlJrRHcxUVVKOXMwTlplYmNGd1N4R2d4NUZJTWxLZDlFdWZCMHQyZnZmRUpjWmFzMTAzMXJqNlY3NUhxVl90em8wMExJSi05N3ZQb3BiZEo1TklvVzJKRmt5WmhEZm9wWVhVRF9NLXAydW5SUjJENUt1YUR2MXRaU3gyOGlWcTY1M2RZSnEtVlZ5dkFR0gHPAUFVX3lxTE1NR3NjenFkNk1xalhkdjBtQkhSRWFFdTdtUGMzMjk3VlJHN0d6bFJ6aE9TVUs0ZF9zQ1lpOUZJSmF5cVV4S2pZMVB2YVozc1BxTUl0TG5pY0tfMHNIWGN0SjVQd0pyMlMybGVKMGtwZTRlT3pUdUZtbmZDY19BU21haXNZd1phTzNIc0dGYmRjWThVNWNja3hWRk1vX1NQWXRQc1Z5eWhkWVlGdl95dzh3X2g4aXpoSnpjbV8zYVlsVk5obDB5NTZWQWRzR3VuOA?oc=5",
-          "date": "2026-12-02T15:19:35.000Z",
+          "date": "2026-12-02T08:00:00.000Z",
           "source": "Free Press Journal"
         },
         {
@@ -333,159 +315,171 @@
       ]
     },
     "K/E": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Andheri East\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Read Mumbai Crime Branch ki badi karwai: Marol mein ₹48.51 crore ki ketamine drugs seize, ek shakhs giraftar.",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOHh5NHUtSDhFN2NrclhyeHFlR1BpOWpzY0FnekxHMFFwSXNjRE1GZFhqV09OUl9oMDc4bFpsYVZ2ZWp4bU5hbW4wbzVHV0dRRUZtWDFla1dWZjlQdlpBOWVTaEVLb0ZmMkVjSXJNQ01QbzR6bmJkWjlVWEdRb25JMnM4ZmhFb2dzaWtuZDVkdElScnpjanU4M3NoM2Q3QzFjci1OR05iY3k1NG9aTzNNTTRUcEpuVFIzenhRa2JwXzREaThKeEZxcUZuT0k?oc=5",
-          "date": "2026-12-07T06:52:00.000Z",
-          "source": "Gallinews"
+          "title": "Police arrest dumper driver after fatal motorcycle collision in Andheri East",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaFJKZ2dGUDJkTmZ0OER1UzJ5M1YzMzk5Ql9aQkNhQ2ZFTmxBR19fWGQyeFVPNHpIWmgxcDJsT3FycUNXUkJJYTB4ZEhrQ3hlY0UwS0tWdXpjYU93XzNHcmxlQ1pfLWdyb3FOMkgzSVc0Tkkteklkb29FMEdRbE9SNm5walltWHNEbV9JYlhUMGt2bnB3TDJBZk1kVzdzbjZaT2pJ?oc=5",
+          "date": "2026-12-20T02:21:10.000Z",
+          "source": "NYOOOZ"
         },
         {
-          "title": "Mumbai Police Arrest 42-Year-Old Man In Sakinaka After He Remained Absconding For 24 Years In 2002 Theft Case",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNmVRVVJBUXNBX0NTRVpiVE4wUWRPT1BrU09kSm94Vjh6NTA1MXA5Y3JHbmhCbTJ4djNUR2pFYlVfX2dDZ0ZxUWdLaVZoZ0VPdGJ2TlZYcGtYNS1XcVJFVi1hNWUxV21hbURWNjVYeTVqbFVtRFU3UnRCWUpRLWlSczZ1OXpzbTFTZG8xVmFzNXc3OGFMelBZYlFKNEk5OU84d21VU2drNk9GU2p2cHpGX1RUUzBQTVd1ZHZzaFhFX0JoSnZiUDRkaGJhU2tVb2NMbkk4WVhtUlN2NC1ieWFUdTFn0gHnAUFVX3lxTE5Rc28wZ0RjRlBtZmpjaVBNOTdhbEZCOF8tbm5RUk8wczhSSkt5QUpQRDROOXdqUEt0TVZxNHNNajY5TE9sbEZCQ0RCMFlkYlpwX013TlRGTU9CTjNRUW1GcVFnWFpSbU1IdE1FaUZTdkpMWG5FZmtSZUtuS09RZ1BoMWtxenFqYXZGaEJ3S0MzeE1PLV9pNkNYd0VudXhHOU1LYlpfemViV2s2TXJCa0NwY0RBdWQxbXIyeC1JSi1Oa0Jab2ZNc3J1S3h3MDlNeUU5amlSdXhzN0tsSTFpRmdYcHVSeTRKNA?oc=5",
-          "date": "2026-12-06T12:55:12.000Z",
-          "source": "Free Press Journal"
+          "title": "Murder accused from Howrah nabbed at CSMT",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX05Ya0Rock51cGxtLW5tWmFQS29fMlduZzJ5TndNZ0g3Z3Brek80cTJFY2VYMDNmdkNxbEwtc2toLVFMSXhGOGJGRmtPcUZxS013TF8xNUZTLUhSUG9xNkxpaXNiM0RUcGdyV25DdE5LTlNBeVJramRMU0MyY2dhdnNvSkF5S0N4QU5WSw?oc=5",
+          "date": "2026-12-19T01:46:54.000Z",
+          "source": "Mumbai Mirror"
+        },
+        {
+          "title": "Assam: ED freezes Rs 49 lakh in digital arrest fraud case, searches Mumbai firm",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWW1uUTkxRHhqVVhxdXIxcE9kcXdKNzl0RVhRQWN1R212WU44czNYa05oZUF0dF9uaE9mYWJOU3hMMjcyZXdsVUpOT190WjBJemkyUTMyUHZwdjlYVmQ2am5OUWU2QjNJZkg5aGVDS1pSS3hNYnZncXFkWXlnR25IaDdTR1Fpc0RxOURHY2M3S1VoeUFJOFNpblV4YkZzalBEWXBuaDM5Y3ZUeEJNenpIbVpQREczV2xfeUR6dWVhVjMzbzJsV3Ew0gHMAUFVX3lxTFBnNHRqb3VMT2lzbV9taVp3UmVOb1VONmFQZGJrMXVsVm1YY21iNTc5blhESGYzOVdiUTRSWWxXNFNCR1E5b2E0Qk50ZjFSTU1OVEhSWXdWWTJfM184QUJFRXJOV3NhVnhOclRpeW05dmhRSEJZcUJickx5SDZiS1RBU3lpeVROUjVXSVB1cXJtaHdTUTlMYWhDRVFQX1BiMm5FYV9KRjF1dHN4c3BiMU90aEtSa3Y5V0VrZ0FTMElCbGptdFFJYmtrZkN4dA?oc=5",
+          "date": "2026-12-15T15:24:21.000Z",
+          "source": "The Hans India"
         },
         {
           "title": "Mumbai: Ketamine worth Rs 48.51 crore seized in Andheri, one arrested - Mid",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT0NQdWc4azU5eFZqQ0pQS2liQjhndzBYSHNFMU1id2gxbk5pZXBFNWNGQXZPSmpNYVdvZ2VJdkhjT195YW13YlJsTWx0V20zeUYwYTJ5QlJiUFZLSUVTUFhxQ1I3OXNEc0lfOUlmQ0ZJc2plVVFhREdNQnFBUURNWHYzbGJMOUQzcXVfeHN0LUY1WWdZUGdRZTFSdllLUFljcUsxekVfcE5halNRTXR6M1IzeDBJVHQ2cnlhMHNMVTlRUWV6S0psNlJEVm1DZw?oc=5",
-          "date": "2026-12-06T02:22:00.000Z",
+          "date": "2026-12-06T08:00:00.000Z",
           "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai Drug Bust: MIDC Police Arrest 51-Year-Old Man With 56 Grams Of Heroin Worth Rs 11.20 Lakh In Andheri",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMHVYdFBtMEVsNWdNLWczNHJ3cEtGMXBiT1E0RGdkWGVPeUlsSmF6LW9ScjBRV0o3YzBkX1JjTUJfNVBYcW41OHJVeHgxZW9Lc09WRnMxTXVsZk9rR1RxeUtVU2JONlBVZHI4N1g4VGpHUy1pTWFKd0tfWkRZY3VuN2JWUHpDZHRMZU1pczBfUFJvOVl1YVFBMzFDMHBvMnI4SFF6RzQ5cHpSSmJfLU1vV0RMMTZJQ1g1cFZQZmFkczdKamtZMnZIQlIyU1dLd0xMN2xvMzg3MS1KTHJBeTFiUHQ3Y9IB6AFBVV95cUxNek1fSkpYVXhwMl9XQzRob0RuQ2RlRGhjb0phV1h6c29mQ0xCVHhfd0FpVFowVVlrTjJLcDVzbDBqYTY3ZUVMVmY1ckZmU0pVTVFYelUzZVNOM0Zqc3RHcENaUGhsY0ZHdW8teWZTeUZKU3ozeGwtOWY2NTVFeTkwZlZTSjZHNkk4MXNWWENlNVd1NWJxdUJWY3Jxc3NROHBhQTRFS1FqaXRzckJMMEx1UGpNT3RMdlBZYUJiY2JyRHo2SVlUUjk1VGdReFFJV2xvOHJ0bFRQaGZOZy1FczVxUXNBSnd4Zkh1?oc=5",
-          "date": "2026-11-25T08:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "K/W": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Andheri West\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai Police Arrest Alleged Arms Supplier Linked To Aspiring Actress Anjali Verma, Pakistani Mobile Numbers",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTWlWUU9sOG1jU19YU2JlWlk4cGtvVVBCb0VoLVBxNDJ5T1NraDJHRERPZE5TcGRNb0lrZjhtNVh2QjR3d3FWSkdMaUQwYXhSdTRJWTRTQmhQemVfRElKcWFHcVZoWWtfUktfbnlQc0hWc0E2amprV2Z6dmVYWi1oZEZfdWRSSExwRGhlMl9nQUZOMlhhNURWZXhmcWtTcHFVTmdsWURCR193ZW1ZLVI4dEluN2dYUmxGMkZSSTFGYnRJbnA2ajhmcUJNcFNDQ2lWZkVDNWVmSlAxbVV5cGlHamxJZzk3RTdPWFVQNVFWZnlxUXVXeDhlbFRscHp5Vm_SAYQCQVVfeXFMTXp6ODdtdjhtdENCcGhRdHM3REJZZEJhSUxqVU1hZ0Z2VHRRdTVjWVRreEprYmEyM081SmQxWUJaNDhpcjVmTnlqT2ZodEN0NmhJTFBjdklBYW81Z1lCTk1KNW5ERWhfWjU1U0h0SWtHaTQ0WDFqMV9jbXBuU05GX1JBMV9ySFpYc256RTVWMUl5YUxYLTE3RnZ5YkxQMnhsTkFJc2tmN2Q4dlp0MGRwZ0g3Z0xHZ3U0ZE5LZmgxTnF6X1dnSEIzNmxXRjlDN0tjbFRUVEhCZWh6WHBjZTBVTldCSUJzZUthSjY1LWFCcXo1VThwbDBtRHBSZ1BuSVkzaFRvZ24?oc=5",
-          "date": "2026-12-08T18:30:31.000Z",
-          "source": "Free Press Journal"
+          "title": "Balaji Telefilms Firing: Mumbai Police Arrest Third Accused As Probe Widens",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE15LXJRQUhBYXRFellNaDNFRlpLdHVLUmJUTWd2OVBrV3Rwam8xYmlMV2J1U0lpSUN6VXRXZjY3OGljYjlQTGxpZE1Fa2szRmZoSGRHVjBKOElBdl84WlNwaXcwcGFNUHg0b3JXZ3U2S0FJN0djeWNodjdxWEM?oc=5",
+          "date": "2026-12-18T07:56:57.000Z",
+          "source": "The Logical Indian"
         },
         {
-          "title": "Punjab Woman Arrested After Mumbai Andheri Arms Seizure; Police Probe Possible Link to Sewri Pistol Haul",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdlRPWHcwVnZmNWhHVDZiZC14MEJFS0EyLVliUUxOM1R4bjdUaEJFUWEyQ04wR29LRTFkX0ZrWEFkVWhiMHhTV2JIeGxBanlONnVvc3J5eU5GMzlTem45bFItN2swQjdfVlNON0JKV2p0T0EyYldXbUZOOEZBcXdsdTlYSmVqZjN2OVlUNFlja3BBSmtoc3ZlTEdvZ09WekJnbDdWOTBHdw?oc=5",
-          "date": "2026-12-07T22:30:00.000Z",
-          "source": "Mumbai Mirror"
+          "title": "Ekta Kapoor Office Firing Case: Tushar Khokriya Arrested in Jaipur, Another Accused Held in Chittorgarh",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQ1M2Sll0TE5HdlN6N0FxTlVGbm1iY2FpRUpmR3FQWlBUYkNwcjlWXzVHT1hwcU5pWkRISzhSWTgwOVluMU5rVFJxdHJzdERvSTZjZjZDRV92OG54czcxVFhNOEp6T1RkTE05VEpoaTJ2Qm9YR3lxNFJybGZyZGpMRlhQb2JJTHd6OFhpNi1Pbw?oc=5",
+          "date": "2026-12-17T16:18:00.000Z",
+          "source": "theopenpress.in"
         },
         {
-          "title": "Police Seize Illegal Firearm And Ammunition Worth ₹1.40 Lakh In Andheri West, Arrest Punjab Resident And",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPdWVsQUZvMGR5Mk0xalh2LXdVa2VzUUZQSloyXy05N3BKbGZpOXRCZXpvejBJN1RXeXdDT3UzVkZzb25JeFB1bG13S3BpNnRDZzlGdzlWLXNvMGxmbGE2WFRKVVFfY3h1Q1ZCVzFOMVBOVFZ1QlZNWkp0Yy1ncndlQlByMFozRXNudHVrbDk5UnlNYzJMZlZDRUZZUkpEWVg4VUJwbnhicG9NcjdYWXI5RkdhUVRDR2xGdTF3WGlCQjNUNk5EeEpfbERRWlRrZUJMT09lazFVNFRMOFc4ZWRTQzVtZWRsLVlu0gHuAUFVX3lxTE1Da2dDbUhoaGNmdmdoY285S0k0WnlzUE8wYXNwNXgwZ2JySTd0ZzlONEdvY00wSmZpQ19MQ2VWYjltR21zaGRPOFc0V2I5NGxHLWI5TXRiY0VfOGhTeFJ3VEctNW00NkxydENvM3VxV1UwZ0d1bE5KWUpwRXZ3TzZRVU5SanFIQnFfLVJwNl9PT295UTlqa2t6QWNBN3FpUE5RSENzLVo5UjUxU25xYWZLRklqbkhyZEtoN0pfc2E3Y3VyOG1KREVWdHBISFd2VkVuMlROVHUxUE9sNW1QQUVQd0UtbUtQanRyekYyV2c?oc=5",
-          "date": "2026-12-07T20:17:17.000Z",
-          "source": "Free Press Journal"
+          "title": "Gunshots outside Balaji House in Andheri West! Crime Branch traces suspect via Rajasthan",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaU44NUdjQnhFeDRhNjB4WXVVbU1pV25FTU1yamowLVhfOGk0ZWRfcWRJcTlTYzhhRHNFR1JlYkh4UGNxS3RPVk5uSV8weHlRS0I0b1FtVkJHcEdRaVgtcnI2X3dkS0R0eHc0bHlIVEhhRjZBMVBjNzd0MlNRLUFqakZ0WDg2NGhuQUxBWDRTa00td2VJRi1CQ09OUHBFUXN0allCVEI5Y3d4SW5ycmYycm1UUDRGZUZXc183T3BsbTRlSG84a3B0UGNhbVg1SXRpMFpNWS1ibnBuXzBSdHRlRnJWOXJYNVZaSnNrYlNjaEYzYlNSaEFMQ3RDaDB6ekkyV1RHTWU2MVlncThKa0E?oc=5",
+          "date": "2026-12-17T09:24:00.000Z",
+          "source": "Dailyhunt"
         },
         {
-          "title": "Mumbai: Two held with MD drugs worth Rs 7.75 lakh after police raid Andheri hotel - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdGhsRm9OYml5MDhGWWdwVnRFRUsxYlhaX2s1cjYzUU9neFZLTXRTVENaWVNveTRIMG1DY1A4c2F6OVJQSFZwUTdkNnZjR1NDQ3N1VFA4NUNIeFlfR0pUZVlNOTlFVDRjaEtaNnNnc3R6M0hFSUpJTUdjUG84WkQ5U0lnYnZqbWx2TVVpOTZGZFRGVTV1Nm5HTHhLZGpZVi04SFpDSXFqWi03VEZ1aDU3ZTNNUUNxOVV2LTVXUEY2SkZDWF9kOFZaN3loZmE1dElQeXZEeWd5UjR0TW1yLW05Qw?oc=5",
-          "date": "2026-11-03T08:00:00.000Z",
-          "source": "Mid-Day"
+          "title": "Balaji Telefilms firing case: Mumbai Crime Branch takes one accused into custody from Jaipur",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS19IdTZySUgxNHhWQjNOOU9sZDJXNnRqbFkzRTZIRTFzZzJTZ01TbVJUVUVBYlRCcUhUZVp4Zkt6V3BXa3NKMXVjUVNWN3ROVzYyMTQxN0lldzA0YVNxckhTV2VndkFHWTk3d00xalg1bWtERXhvQlVHU2dUS0x2clZYQnUwN0ZzdWwzVXAwTDFsdTBvdXI2M0dsNFBfaTIxLVJJZldKZ2lsZzdMUU1FV1djTVBxZXFXZ3lXRWl1aGE2QURtMmcwRUxOT182ekdRNE1fc01ZM1hneVI5WUs0b3dXUzFpUWVrRE1oaA?oc=5",
+          "date": "2026-12-17T07:34:00.000Z",
+          "source": "ANI News"
         }
       ]
     },
     "L": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Kurla\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai rape case: One mother seeks daughter’s killer, another awaits a son lost to 16 years in jail",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjdZOGxTVzJXWHZNcUcyM1VUTkhjMlZnUTY2UGxwTkhnSVpzNDBKUGtHdmNLVDIzaHZFQ2llcHNYYmZvMmtaMU5kWklrYTFZQ2ktTGRJUnNwdl9RcE5rMW1WR1BDWHhZQVdkZTNkemQ4dGR3Vl8wYndGbmRKQ0lFcklHU1VBcW5GazBzQklwZnVZN285MlZjS3lidnN1QzRUZ3RpMGRreU5qS25hMEcyX3VyV3ZFWFBNOFZGYTNQOXhIVGlxVEsxWUpCN0NlRHBFOXBlbtIB2wFBVV95cUxNLVRwd1RKVWxJZGZISFhTYzlrYmJIakJpXzBLRk5wZTZXbWlfNGdpckNmMWJKQlB5ZEU1dVozekNFMFAzQk9qY1ZBUjdkUllaMnIxcXF4YmY4b0xZTjh3MjZONnFZd1dDLWRfTXp6bWsxMUJlUTV5eXhpZmVQZW9qV1dZdHFXa1drYXR5dGxEVnV0aVprT0hDcHlJWFlTTEdsd1lPVDM4dnV2MHAwSUJBaEx3SkNwWnZJWk45RFNFN0VMSUZIUWNiamR1a1JTN3VYejRzUUF2MUNUS28?oc=5",
-          "date": "2026-12-10T02:45:56.000Z",
-          "source": "The Indian Express"
+          "title": "Mumbai: Sessions court acquits man as prosecution fails to examine a single witness in rape case - Mid",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVjcyODVhcmMtNVpaZUZNejNtRVJ4LXdsWVVNNW5mMVJ2d3FQdmM1eV8yXzlaV3ZSLU1RSmFSQ1lwV0dYcFNIR05KakdiNVJ2QmJDZ1JNQUEwTWFJcnUxOGQ3eFBFLTRCaUd2VTJpaWF5M01FUFliNW5xXzRvclJwMUFPMHVLVGhDTlQ4bjFxSEQ3Y29LQWxsY2UyMW5wMzNGYjBXejlSeWVGOFpHbDdrU01vUzBhVnFkNklGTENfZ2REZGhrd3g0eVBoWlYwY0Q0c1pMNzB4SW1iNHVqNmUtVlplU2FUUTBEd2c?oc=5",
+          "date": "2026-12-18T03:11:00.000Z",
+          "source": "Mid-Day"
         },
         {
-          "title": "He was 19 when arrested in Mumbai rape-murder case. 16 years later, SC says evidence doubtful",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbUNTOHFJckZOYmZTblJnZEo5Vnd4ekZTdjJZdTRhcHI0NG1SU1hCVnNZckFCcEZKakQwcGh6NXBaM1NiS1BDTDN1OE5sZDNoMWlaWHp3OC1BdHBvcERDM0FfTlBiUk40NUFKY2ZBWFBRa3lPakZITDZucVJTejA1VWh0MjhXX0hWWWNKYWo0bkdXSWFqbWpvUnRrMTdkb1pvalNNUXUtNzd2Y0d4LWdFN1UyLTJRZ01uTGJabmJzRUpuYlgydmV5bUZUeDR1NjFuY3Q2RHgwdFQ0RHRuMnNRalNJd9IB6gFBVV95cUxOZzZGcjlEMmhjVkJISVBlMmtvR2w2UDVJeks3VU9TZDBGWlU2UjAzcEpOT2pzYkxhSVM1WEtoTDdPbncxcjZQa3paUS01aF9uZjNpVkxkT1prQ3o1MFY4WXVQbGdub3lpeHotZ2l3MzZQTlRKZm9oQ2hFUzhXT1BGWDkxcjRrRTdnQzRENWI5Uzl4bHFQMkd0cHJpWjFhTUhFZmlrNjhURDBxcmJPYXdoTkpGdmhPMEdqVzRwV05USnhhUm56aVYtd0xZU2dPdjZ1Zmx0TXEyTjRuU2FhNTBEdHZLYVZCd2Q5Y3c?oc=5",
-          "date": "2026-12-09T02:30:17.000Z",
-          "source": "The Indian Express"
-        },
-        {
-          "title": "Supreme Court Sets Aside Conviction, Life Sentence Of Man Accused In 2010 Kurla Rape & Murder Case",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbUVzTURyaG56ZVJwZ3RsV3JXNHhhaXU2eUdxVVhOczRraGprRy10TlYtREhpcXNJeHNaVXBnNkYxVi0tZ1FSeE9Mc19rMXMzeG5uWHg3ZU95RmQ3QlJQZlBQSTI4dEFYTk5NUGM2aXJrb1JqRlU5MW5HdEZvd0NqOVU2a1g1SmsydElGalFxZkRUWWV1NkJDeHNwckRjTlJubVJPWlhLV21OVVhQLThTWHM4YVRlZUJEMnRfcmxDS3dmTnV1R0FtckJhdDQ1TjTSAdQBQVVfeXFMUGVRV1UtUTFKVmJWTzVja3lHN0JVYjZKbVJGMmJSeS1GWmVNeWs1bkNrQTJadWpnQU1kVC1wS0tWcWtGMVhseGlkSGctaktvc1RLcWlDaXEtd0xmOEU4QlhQUzNsaVVuUEdXMjJBN3dDelpQNnl0QmVSc2Y3b3NSdGdJNDJGUUkyajhEdklVRXVQa3A0Sk5JZ3BqZlNNNF9MOUJoVVd6Y21ESi1DWG9mX3RTaUpDWldkbzZ1aXNWdHo2N250R2F6YnJWT3dDUWF0Z01RODc?oc=5",
-          "date": "2026-12-08T09:34:39.000Z",
+          "title": "Mumbai Crime: Kurla Police Arrest Man With 80 Grams Of MD; Probe Suspected Links With Influencer Nagma Shaikh",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMU1IZjl2Z1lBbXFYR2hFVkNzZGJsMHp5Nkc4cGg1MkdmSnlvWWhRdmFLa1NPaDFCMHhiM0N5SEs3SDd5R3owNFpnN3ZlMHRJQUtkUlJwcE04bDE1Z2RsQmQ4c041N2FDY3hQSUx5SGhCYS1aX2FlVG12Y3pVZHMxa2FHZEg2Y3JlSTF4YUhGQzFNUmtaMnl0UVNQV3ZMemdvOVFSS1N1UWd0ZUtnS3lXUUNOMGg5QkhPaWhKYTVCMkRwLTU0Mk1feGdOMlZrQ3hJaG9IY0phbFEtSWpMNFlJ0gHkAUFVX3lxTFBvaGtQQllSZDFYekFwbjRMOGpVM2dobzc0Ul9Eam04emlabS11dTlia1RaYl9mU1ZMcUU4bVVRQWJMQlE0RnVhV3JPWEhQRjQzNEtuUU5oa19NQldWQllhc3pTWE81MDhSVkZfektOdDN1eTNHRVd4cEdYMTJNMk9wSUVVblVSU01ZejlUbWctMDlnaFp1VUZ6dk5tdV9PWVJSaEJDdU9DeDc2UDE2azV2SkQ1V2l4SWlzUUJwWDlaVHNkTThRdDRhOFZPSFptZVFVeGNiNnVBWXg3c3JHaU40akVkQw?oc=5",
+          "date": "2026-12-16T17:58:41.000Z",
           "source": "Free Press Journal"
         },
         {
-          "title": "News - SC Sets Aside Conviction, Life Sentence Of Man In 2010 Kurla Rape-Murder Case",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzczYlZEQzU3N0hlQ3lpelpqTVVrbi1vT0dLM3FNRU15VHU0YThBNG9HbTh1b1JXR0NOWFdmbnpoY1FXM2VDemlzTU53T1AtaGdHRGRURHFjcTB2SndCVDROSDBnd01oOWd1Y2NTTUpkWXAtalZFTGVmalcta1lpOFFkc29oTEM2ZnlveXJoMHVBWE1vbXl0Wjc4NFVKX1lmMFJfTTZ0MnF0dHpVS0hn?oc=5",
-          "date": "2026-12-08T08:46:48.000Z",
-          "source": "The Law Advice"
+          "title": "Mumbai Police arrest social media influencer Nagma Shaikh for selling drugs under the guise of making Ins",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaXRRWUNCR05mdGk5d1luM2VnRkNyYW9aY1R0MXZGcEFpdEtEWnprZ1Q1a0NybTNfWmQtRE5JT3hBd185VjlrQ2lWMXpXYlZxWU4yLTR1dFVKN3NPOFI4S1ROMWExTGctWkNsTUZnbEFvUzc5QVNMV0tVSWsyUG9GeWNwakVybjdwU01sbEFGb3pibnN5UHdLdDVtenJhUWVSWkxzVWN5TVNkS1BfUzB1QTlWajc1d0pMRnM5TWZJRzNsdTNYLUpyc1lTVklvX09NMU8wWlY5WUhDVlp6aUJOSWxYalhVa2ZzV3VxREVHRzhybkwxQVBXTU9acG1EVk80cDIw0gGIAkFVX3lxTE13QV9tcUJ3RVN1T1p3dldweUZ0a2lReVY5TUpvRGJRNVdIdjdaQXpkaGEtaGlaTFFyZUl3a2ZUcUNRc0RnNFVJbWxFZXVMaU8zaThQSEd6TWU0SGg3UDFsa1RPSndiLXhnWVFTdTdQaDJlalFZbzYtRGxlU29McHllckRzby1JYm1TWlNwVDduV3dmVWx1MUhqVVEtWGhFYTJuRm9ZUWdEUVNQVENEMjg0YVFOWDUxREVCUFJQdXR2SFRxY1VQWF9pOTR0M3pxNVFqMnppc1JVSWpCemFyai1yWGVhS3JSVW03Rl9XT1FNSEZIMEw2YTcySm5pbWVWaVE2bUdrR1pBLQ?oc=5",
+          "date": "2026-12-15T17:29:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Mumbai rape case: One mother seeks daughter’s killer, another awaits a son lost to 16 years in jail",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbjdZOGxTVzJXWHZNcUcyM1VUTkhjMlZnUTY2UGxwTkhnSVpzNDBKUGtHdmNLVDIzaHZFQ2llcHNYYmZvMmtaMU5kWklrYTFZQ2ktTGRJUnNwdl9RcE5rMW1WR1BDWHhZQVdkZTNkemQ4dGR3Vl8wYndGbmRKQ0lFcklHU1VBcW5GazBzQklwZnVZN285MlZjS3lidnN1QzRUZ3RpMGRreU5qS25hMEcyX3VyV3ZFWFBNOFZGYTNQOXhIVGlxVEsxWUpCN0NlRHBFOXBlbtIB2wFBVV95cUxNLVRwd1RKVWxJZGZISFhTYzlrYmJIakJpXzBLRk5wZTZXbWlfNGdpckNmMWJKQlB5ZEU1dVozekNFMFAzQk9qY1ZBUjdkUllaMnIxcXF4YmY4b0xZTjh3MjZONnFZd1dDLWRfTXp6bWsxMUJlUTV5eXhpZmVQZW9qV1dZdHFXa1drYXR5dGxEVnV0aVprT0hDcHlJWFlTTEdsd1lPVDM4dnV2MHAwSUJBaEx3SkNwWnZJWk45RFNFN0VMSUZIUWNiamR1a1JTN3VYejRzUUF2MUNUS28?oc=5",
+          "date": "2026-12-10T08:00:00.000Z",
+          "source": "The Indian Express"
         }
       ]
     },
     "M/E": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Govandi\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "Mumbai Police Invoke MCOCA Against Woman Gang Leader Papa, 10 Associates Of Sahil 69 Gang For Terrorising",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbDNyUXcwQU9tTTdvTWZ5WEN1Ykw5RnprOWR5Q29ldmg4MElYTDJVLWRpOFZ1dlBvQ3MxREwtWk1oVkU2M25CdUxTRnVEdDJvUG1BNlRiNzZVblRJbXlUTGxBQ1BLazRYcy1qVlg1ZzgwQVVueUpjNkIwbl9aQXphWjZTdFhNS3ZrbGZ2djhxT2Q4U1ZvQXgyWnhRMUF2bWRaaW9wTG9nZUhYU3hFSDBaVVg0YzE5MUxicUpzcmpiTkNCNC1manltUkFSQzlCSUdqdHpzRDhuQmg0LUZoa1kxb2tVOHIxLWhHdVl0S0pSNjFuVENTZVc2Q2h30gH_AUFVX3lxTFBORmZhOG9FZTVsVENlWWVmMHdQejk5bUtUNVIzaDF5eFQzNFNvUG1Ed2NGNEhNWUlIdnUweko5d25FbW15QXRtdC01Q0xJTjlLajZBNG5LMVZrbnBISmxITnFjclozR1NhU0c1NUtKQnF5T1ZxN3lSeVc3UHFIOGJpTGt4VGYxMUZ4WDV3THl3UzVJeWdOb1pHUVB5RmFvWEt3elRDVjFsMEhROEtjTmtiSnEwMms0YkRGbVFNVTQ3RFlmdHUwbm5yQy0zYU1qYUhIQkFNWnNaQVFnZW9NTU9MOGNhUzNLVFlqcnRsZDdQdjJJZVlvWTN0T09ZUldVbw?oc=5",
+          "date": "2026-12-13T18:27:35.000Z",
+          "source": "Free Press Journal"
+        },
+        {
           "title": "Mumbai Police seize heroin worth Rs 1.06 crore from Govandi man's home, probe underway - Mid",
           "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMENuUWswYTF3a24wdURhZURmX0NRQzlxS0RnaV9kT05MbjkzRVg2dlcxU0l5V0NZTjNxRjNCQU5IZzR5UVNFM2VsRFItVzdmUUtfLVN2MVN1cWVDaWgtTUFlcjBWSnhFSWc1LWQzUzh4WjBGUVhIS3ZWRGFVYzQxVXlyYVc4Smx3Y3FKRnNXYzZsMUl0SmxJYUIyNGVNOEpIM1NnSl90YzVZa1dmVURzVklNLWRfbHBNbkhsN3NJck5DQ3J2NkpObDkzSkhCc0pMX0ZSX0hGSUhoR3RuT09KLTZlZnZzN1h4ZUlFSDRfTlBPNkN1MzMtZXpGQk1DOWM?oc=5",
-          "date": "2026-12-07T13:51:00.000Z",
+          "date": "2026-12-07T08:00:00.000Z",
           "source": "Mid-Day"
+        },
+        {
+          "title": "Mumbai Police Bust Alleged Aadhaar Address Update Racket In Govandi, Four Booked For Using Forged Documents",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc0VuVjJDQ19lWGxBY2lYX0VfelB4OWd5UlJpaGowYzVYVVAxMnd1bjlCTUtXWkJPR1paSHo5bGM2N2ZnNjlSWmQwektSRDBxMHdiVG5PSXJSNEhVOHVIUldIRnZNRzF6aFN1TDhnT0c1M2RUY0JxMnZmTXNzc2MwVmprWVFfOTByTC1EZjMya2JtTldEMTd5ZHVjQWcwR0VTTjVVcUtBYzFKUjRINFN2U2FKT2hoLU5IM09udlA3eWQtZHBxWlVXbE9fVWlMM3I1S281VkEyVXh1TnhsOE80WWpiNU1CM2ZxRjJhcDBxQ01wYy03U2R1RNIB_gFBVV95cUxOOWNQclNsU1NCMnExd1N3Si1LdHJrekVxR2NSSzJQclozaktSUjlhdFZ5UGhyZVE1XzE5TWM3RFNnVTAwWE1Pdzg1dDlzNERSVmlxeHhmbVY4SzdRUEhPM0R5UzNKTzBhWmR2R1dTNVZRcEI5OHB2OHk0Vm03NUtEWGZmWDJiR202czQwOUdJb0gzRFlzYXdpRkRTVEQxYUoyQTZSam5KR09NMktPQnBEbHl1bTdNUU91enZQNjBsU3VDcDRLNDExd0lXVlRhMHJIME1waDNmUXdUaFJ4SmxOQUlOQlROdm8zNWY2Y3Bmd0tlNVRsd21PY0JFYTIxUQ?oc=5",
+          "date": "2026-12-05T08:00:00.000Z",
+          "source": "Free Press Journal"
         },
         {
           "title": "Mumbai Crime: 2 Guns Stolen From Cash Van In Deonar; 3 Suspects Detained From Govandi",
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkxISjZpUmZoemlvR3lXdUlXS2FZMzdyM1JYcklsUUVndEl3dHRPbFVZLUxJbldPcUVvOUtHSFRQU1hPQ3pwVHBkbTNVdlRZWTN5eFdoZkRuSXlqRFIxbTRFM01yOTRfQlJuTmFhQUozWFpYZ3VzODM1YVFoQ20wT1hxck9nMDRyblBZNDNRNk5NbFR4NjhUZmRUYmNXR0JSc1N3d3JndlpnbmY4bUJIWEZwQmFlVU1xNlNDYkJ2a9IBxAFBVV95cUxPNllRQ2lhLVlXczVxYTliRHVLVmdYU2l6WFE3YmFMRFpsekdMZGJ6d3JTNldkeXlaMk9mc2NVVkx1Q2VNQ0RJczBvTkRfdkZqN3kydktFSHltSXY3ekVielByazZZTncyWnpTYXJsRTlWZV9uSGQ5cXEzaDBsTVNjWmdWNWZra3pjY2ItaGkxSk5CdDVfRzFHVVI3WWgzdjgteURNNWZfWURNYnNZY3RKY3ozRmwtcDNlY0JJeEVUWi1Fakhq?oc=5",
           "date": "2026-12-01T08:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Mumbai crime: Food bill argument escalates into assault, robbery and vehicle vandalism - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQ2JUUVo0RlB4Wk4tLWNMTk83MkZrUnMtb3lySzEwQnQyd1UtOUhMLXd5V29icG13b0Y0UmVaWTNLanBZbE5PQ3NVZHBmRVJqb0FfeVljSFV4cVVMR01VZlc4OVpGeE5PVFctWHNvd0lpYi1qMUxONjBmWEktRmR1VHNkVlRxTDl3aENlSEN2VlV5YWRWWHdXVzlxeHBTWUZwYzRyUjA0SDF4TUdQZU9iRG1WWHp2YldzWWJRYU41MXlwWGlkQmxGVVRsMklUb2pxUDFZOV9GMXBoR2FES0pZNkJqRkJBcWlVRXZqNGs2REQxYkhDR0E?oc=5",
-          "date": "2026-11-14T08:00:00.000Z",
-          "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai crime: Two cases registered after violent clash between rival groups in Govandi - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWXY1cXpOaVhzaFc0RURwVFRSYzloRW43UmF1eVdycFpVeTh6eGlzY1ZsQ2l5anJvMDUxa1NvLUp2TmI0cUtpWXR3NU13Q1V4am5XRUtsdEp1eUdIWXl3VTVOTDgzcHBLMHUzUkRtclhhdmtDdngzS2FMaTlyV1V4NTJMOUVRMWN2U3dBZzNPaWFrTjV1NG1RU2tpdjk0MHVCSVN3dVRvVVVwSUEyTFVWSFgtS0dfcGFHdXliNl9jMmNzamJpcXY4TmlNYlozeXVnZzg2aXFhd3h1STJ1eXNQQVNFRnlMUQ?oc=5",
-          "date": "2026-11-13T08:00:00.000Z",
-          "source": "Mid-Day"
         }
       ]
     },
     "M/W": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Chembur\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai Crime: Fake FDA Officials Target Doctors With Arrest Threats To Extort Money; 3 Held In Chembur, Tilak",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbF90Q01SV3Y2cEx3eU9SVTNLdWRKUHRtTHdsVFQ4VnhsS0szNTRmOVpidUZncDhQTzNoLVl1LWxkU0NyODRVVDExcGR6ZzdrVDcxWi1lbjJGYktLb2pIYmpFZkdjS2VwLTZmMEIyOUN6VnRLS25GY0EwYWU1OTlZSHVlMDNEdTgtUkNnTVVQWFplZHBYajNCNnBKb3UxQ2lISXkyMUJLYzJuc1ZpZHpfUENQMnFZUnpZdUpvMG90OUNlTHVCSnAwWllCT3o2em5PdjZTSVN3SFc5eGpGOGVYdmZFLVBnd9IB6wFBVV95cUxQSndNdmtfZkw1NXB0NExYYTI0bjVuMDN0aFdfaG9rVndFaXIxUC1ZQjd2dndRajZPYjd6ZVBJMWNwa2VGY2VnaHp3Z1JVYkREeFNRcXRlWG1ycXNBSzFhZ1lfUlI5Y0c0R1ZOMDlyMHlkZW15UkVwNWRmaTdLNUpYN3JUQUh2Nm85TFQ1ZUZjdHFWRllYM0k2ODQzVldOcW1LQWQtU1ViYWJuR0luWmVOeUJZWDlkYVJxQ2JIVUNzU1ZDbEpTN2NXTkZfS284YlU0TmJPNmE0a2JGd3hGdXlMTkFvUnRwUUt4b2dB?oc=5",
-          "date": "2026-12-10T19:17:18.000Z",
+          "title": "Chembur resident arrested for growing ganja at his friend's house using advanced technology",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSGFQcEJGX1o0WHdSVUlzQ3RZaHNyQUdiNmVYV0lHcnUxUVlCcTZ2blRsN1FRbFUzNkpBYXJEbS12dUFvOGJmQ0t1NXBTSW45U0pBMTVXSjVZaEw2RXpPUDVhb01wY2kyeE84VzdmNGZkaG94WXNsMUZqM3lHdmVjaWZGQm5DY2ROb1M3S1dmb3JpZ3VEUkEyVG9QN3djUm5GZEg5ZmN0VFJkbDM0QmxOUEh5TWFTLVZXdEJzdVFXRW1PNVF6UllpZ1RzNURPaUU?oc=5",
+          "date": "2026-12-19T22:45:00.000Z",
+          "source": "Mumbai Mirror"
+        },
+        {
+          "title": "Mumbai Cyber Fraud: 65-Year-Old Chembur Woman Duped Of ₹61.30 Lakh In ‘Digital Arrest’ Scam; FIR",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUzdUUWVpUkJYTTFYQVBtQlltSjdPWmJsNGU0alZGSTBiWmFUZHoybWdob2pFNFN3MDFwZ3JQX3pNOGRyZmxqTEtjRFVaY1RGTGpYUmhMRlVuWnRaZXNiZVZHZFFYdlpWNVhrUUhnbjBMckw0R1VkYmtrUXlJY0dmY2I4ZzFMSGpwWTloWXFwelFLT2lENFVwczZFRGEtdkRrcFVQMU1MQlM4em92N2FzMW5LMFV6eGcwU19FOU5oSDFxQU9aeGw3SE50dldpWEszNW1HZ2l6Z9IB3AFBVV95cUxPNzNlNE1DZnRTdWFkRjF6U1pKUnM5ZWtFN3VtekgxZFF2ZnM2aHV1dFozdVFuQ2RMeFFhcGZ2Ti1udThreGVIZHRfZXRVUUlTbTBkazFUWTFQTXBBaHUyaU01dFBHLUptdkxBY3IzUXhSNzIyMTNFRlRXTG1SeHQzMFRMV3FjTy15UEdXakk4cjk3blFTZjFVNWpZdFlSWWU1XzlxVGlYTDhUOFp1eTlMNVNaMmJWZkd4TmRXTXgxMWdHMTBxc3pPTmhSMWVYaVd1VUNacXZwSjMzckxM?oc=5",
+          "date": "2026-12-19T15:27:11.000Z",
           "source": "Free Press Journal"
         },
         {
           "title": "Mumbai Police Bust Alleged Poker Den In Chembur After Residents Alert, 9 Booked & Hookah Found Inside Flat",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRmpUODR5UlJzdktBMWJLZmJqXzYzaS1ndEFXVm42ZXRwamFMa2MwTTdnVkFjcnFBVHQ3Q2FEQkhYcjhuU2hPeFVKbGhheFZOYk11VURPUTdsZlV4dXRCaThyR2oybjl0Z0hMQ3d4SmZxdF9heHFQQ204TXV0Z21YbmVobGVoSU1XWmszbFozUDdYemY1WEdncGZqVV9HV3M1Znd1Nk1aRkdLMmhvTHNKbGRmLXFIb01xaUxLY0N5MU01SkJ3MGdsTWRGb0cxTDJ4dkRkUXptM1Y1UdIB3wFBVV95cUxPZ3RQcnB5eXVURnFhRkxPLXFLQnotTGRfdWVYYzRnTjRNbHZwNkZoemdyUkVlZHZLTlo5bDNMbThhVE4ySFpvWXNwalE4M293ZWRNS1Jmd0FIVlJYQ0E2dllzdjlURm53eWxrNkJjYXhQSUc3NDVxa0RoS3VwRUQ0Rmc1Ym5ZczdWQnJTZGN5YVNaZjdqSDFZUUxQZjBJUzBPTnU2THJldHVsck9lSXNZb2ZNSHZ6TnJfc215YVJ6aWM3LVRybHlMNEdrY243akhFZkJkNjR1SXpNUFlWd01B?oc=5",
-          "date": "2026-12-10T17:26:30.000Z",
+          "date": "2026-12-11T08:00:00.000Z",
           "source": "Free Press Journal"
         },
         {
-          "title": "Fake FDA officers target Mumbai doctor; three held for extorting Rs 50,000 in Chembur - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQTTJxRFhmQTZLV1NZS2ZyOU9hVTRSNzJFcUd6cHU5QUs4cHRNczdxeF9qeVFiRkRvS3JaTHQ0TGhNMEUtdUMwOEV5LW5WTEFtdE9NY0VTbEdYcFgtaWI2OEVhamNrdlpDMjdNQm8yM083bVZ3Qkx5OFFlT0dGSDQtN1J2YWpKVXNwSnNVd2hiWTZaNk8yV2hxQUxKSUg3cU00QWt0a1UzQXVzWEJwVkhDUEhNMzB2STVlT1dDdi1qQUFSc19lMWNZV2N1akNnMFJPUHNYQTQyd0lxbVRhbDREUENueGY3blUtRVRGak5mUUJ1NnVCcHVvUTBTSQ?oc=5",
-          "date": "2026-12-10T15:03:00.000Z",
-          "source": "Mid-Day"
-        },
-        {
-          "title": "'Arrest Professor Doolla, Hold IIT Bombay Director Accountable’: AIISCA Burns Effigies in Mumbai and Nagpur Over Sahil Wakode Case",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRHRoeWNfV0lVS25NRndYZlYzOVpZeExIZGhueDlqX0dJMnlSZTZFR25VQzlsYUozQnExeE1fMW5JYklRM1BmelBGdnZfTF9SQXM4QzZLUHc2UGh0QjlPRWhlZzVwWW5FXzhJTFFLOEcxa3Y0TDNhT2N4THFzTUlSVkQ5bVQyZ09KRkpNMzNVaUdEUF96UHpGRUptb0FMS29hWW5Zb181NlljbTNVNTVqZ3ZFeXU0cjdLODdaVEF2VzZCX0NaYkhWMUtpY1pRX0JXcHVMUjJsdEJJVE9sZUhmc3lSZGxUa0taNTNhR1VtazZiV1B2LUtVMdIBhgJBVV95cUxPRlRfZ2plTmdwOWZ4ak13VVFRVlNvNjVrNDF1MDRQMG9sbjdlbjdKc0k1Y1J3eGt1SS1Lc1c2T1BfVHY5LWd2cEZlSENSQmpQWWE2Nmx5eVJaQ3pRZndBRFlWTTVjb09JclRXZm1CWlFyb1pudERRSWdSUXhDZURiQjd1N2xDRGF3XzhGa1lfOWI3YS1kZ0VVQVRCMWNrSmdEV2xLaGlmZFEtMExCelJLVmlNclo2MGw1cTJjek9LYXdSTmZBLUpxaFNIUnhqaFl4b0RUUFJfdWp3RWF3WFloYUpUYWYzR3BRZG4tdzJlTXgyN1ZiR2h1djhwRHFZaEtwS05iQUt3?oc=5",
-          "date": "2026-11-28T22:00:00.000Z",
-          "source": "The Mooknayak English"
+          "title": "Mumbai Crime: Fake FDA Officials Target Doctors With Arrest Threats To Extort Money; 3 Held In Chembur, Tilak",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQbF90Q01SV3Y2cEx3eU9SVTNLdWRKUHRtTHdsVFQ4VnhsS0szNTRmOVpidUZncDhQTzNoLVl1LWxkU0NyODRVVDExcGR6ZzdrVDcxWi1lbjJGYktLb2pIYmpFZkdjS2VwLTZmMEIyOUN6VnRLS25GY0EwYWU1OTlZSHVlMDNEdTgtUkNnTVVQWFplZHBYajNCNnBKb3UxQ2lISXkyMUJLYzJuc1ZpZHpfUENQMnFZUnpZdUpvMG90OUNlTHVCSnAwWllCT3o2em5PdjZTSVN3SFc5eGpGOGVYdmZFLVBnd9IB6wFBVV95cUxQSndNdmtfZkw1NXB0NExYYTI0bjVuMDN0aFdfaG9rVndFaXIxUC1ZQjd2dndRajZPYjd6ZVBJMWNwa2VGY2VnaHp3Z1JVYkREeFNRcXRlWG1ycXNBSzFhZ1lfUlI5Y0c0R1ZOMDlyMHlkZW15UkVwNWRmaTdLNUpYN3JUQUh2Nm85TFQ1ZUZjdHFWRllYM0k2ODQzVldOcW1LQWQtU1ViYWJuR0luWmVOeUJZWDlkYVJxQ2JIVUNzU1ZDbEpTN2NXTkZfS284YlU0TmJPNmE0a2JGd3hGdXlMTkFvUnRwUUt4b2dB?oc=5",
+          "date": "2026-12-10T19:17:18.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "N": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Ghatkopar\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Mumbai: Ghatkopar cops arrest 19-year-old chain-snatcher trying to flee to UP - Mid",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcW1XMmJMaXNDU3pJc3U0dUhRQk5rZ3l1V28wREQ0ODJZYnpkR3FkeFF2bDlwWXBWZTZSREJtTHJiYTZNSXE3ejN6YWFWVlpNRWxKTFZ5d0lfMTA5N0xXV0V4bmFJSHVNTWpXUTlWcF9rbm5IRXVnME1RbFhKa0hvS21xUWpURXItRk9aQ3Rjbm0ycGNuTi10Z3FkakN6anduSVU5dzlMY05CTzBJSVB3RFNEQUpuM01vVjk2YzNKTnJ2b2Jib0RRRlpsWE43dw?oc=5",
+          "date": "2026-12-19T19:16:57.000Z",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "After Ghatkopar rape, station toilets to get CCTV, some to be locked at night | Mumbai news",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSU9BQ1ZoMnFreF84Qk83ZE9zd3ZoWTFDZjFVMjhFTWs3MzBpZ2lSVzBvODRnMXJvYXotOTRkbVFJazFHTEtYTGd3SXpsRkZodEkxYXVZRWFVQXZ0bV80dG0wXzRhVkJQVHhxWjZrSXFPNTA5WTh2QnE2UVlwamc0cmY2V1F1U0M3WUd4a3AtQTE4eWJ3dWxIeGtwZVRYR0c3cXI0RmVISnZfTUMwaGhvckNDRDlWeWprMEZIbWlITWtNT0NKM0J1WGZLM1pFY21INVZnOHo2MjhyMVpzam400gHkAUFVX3lxTE1ZV2FnOTRvQllKaU1BVVJXNXFKT3JqLXVLYS1HdHJXa0d0dXJlSHNpa1dPNTVDWTlMT3kxOUxleTB1RlVUR201d3VvUGFMZE8zSVpndExCUjRndkRKTjR1RXNJWnVfMlEzMTd4dDVjWHpqaHBHeDlja3ZVcHUtdnM1SF9La2RuRjMwTEN2aVBVaEZZcnk3R0JJbVUwUEs5S2lIenNiY1VmVUFFMkx4cXRGRjJ6cU00Zy1uYUVJR2t0T3Z4d1pSZ3RfQkF4RmNlQXh2NkJYNjBaVURrd2FWNVltWVUtRQ?oc=5",
+          "date": "2026-12-18T02:01:30.000Z",
+          "source": "Hindustan Times"
+        },
         {
           "title": "After Ghatkopar rape, CR tells stations not to lock toilets | Mumbai news",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdV8xcEFGeW94N0pZWExKRlduLXhxbTJvT2ZRSkhIRENYSV9oejRfMVBFQmV5LUZPbGRmQlBOb0xxUlpWajFhd2RKdEl4SXdJR1czNV95Z3ZBRGpsS25aZ1lDVTNVblZrbzFHVFQ3UE9qRUhiMVZuenp1QVFCajlRU2VFa1dicVMxT2dIRGczQWp0QUdNazR0Z1dmdHRSUklKMXVKUVdhc01iOHlERGJqY1JyVEdQN0dyd2xtZ3Q1RVk3R1Q1TE82etIBzgFBVV95cUxQSlNzMUNoQ3ZVSW9TVGtTaWFYczJiRHZPanNwX3FqZ2w1VU0wQzZHYlhacGZNMlkxSWhxM3dWR2hFQWJSdWxfZkJOalh3N09uZHNpemc0QnBVdThNazlhdTB4TlB3M1E2WHZ1cWtkUUJ2WEFvX2JfMmZRWlJTOTNpYzhGdjFLUUJYQUo4amxsY2w0Q1A5cjF4UEJyVDhCUGtKcnJFUmNNd3o4dDhuc3dFX3lUcXNQYUc4WUJxN0Q4dFRLU1dYQnNmeWh2QjBIZw?oc=5",
@@ -493,33 +487,21 @@
           "source": "Hindustan Times"
         },
         {
-          "title": "Mumbai Crime: 60-Year-Old Woman Allegedly Raped Inside Ghat…",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDSGVhZGhvSzhhQktydEVYUnRwMWpDM1RCVG5UOExEQXhhUmVLWEJiRGdOWmFHVHYzU3FqcHkxVHNIbnA4RDhMZVNKQXVWQ2szYlFwSHRmVmhHTkhsX0dKQlBJYmNCMjR2TGgwOW1aUm5PNlJKSWc?oc=5",
-          "date": "2026-11-29T08:00:00.000Z",
-          "source": "theopenpress.in"
-        },
-        {
-          "title": "Ghatkopar Fake Police Officer Arrested: Vaibhav Narkar Posed as 2015-Batch PSI, Fake Documents Found",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQmJMbzRtc0JwRTNvRl90MTVNd0plNnBVak9ic3RJNFlnd0JpanA4blczZGszOXJhXzlKcklfc3RyczhDZGR5Ti1lQW9JV2UxOXNyRnR1QksxWmJkZ29vekx3bmhwQ29nT3dKUjhHLVZOTVRCZ2ljTXBQTk80Vm84alBlYm1ET0h2b3hxd3p3?oc=5",
-          "date": "2026-11-29T08:00:00.000Z",
-          "source": "theopenpress.in"
-        },
-        {
-          "title": "Stalked, raped and locked in station loo",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd3lsc1FzUHZaX1lQMzVDbFloNS1HTXJSZjRrcEZDd3ZUWWJPeXJuQkhZUW5NNW5NMVRJZ3A1Sk0tbWtqY1JoN0kyQklLdHBCYklnTlZTRFlkb1hSR1F0UjI5X3M3X0F4bk5ZeEstdWxDRHY4T1NPN0dIM1lLTVVuOWJTZGVqVk11M0tv?oc=5",
-          "date": "2026-11-28T08:00:00.000Z",
-          "source": "Mumbai Mirror"
+          "title": "Ghatkopar Station Horror: 60-Year-Old Woman Raped in Washroom, Accused Arrested From Asalpha",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUGEyX25YamFQWmNGbnNOYXhCa3UzY2JOa3c5SkhMRGl2UmJrWEd6VWk4WG1rLWhWb0MwQXZxOVcySl9mR3lMemdXQWlSWVFJY282THVDa3V1eVoyZnpsbFoxOVRxa2VleFhVQ2VsWXdhcGItLUc5VEtWZnk0SWphMVNfR2hqaXY4ZWZ0cFRYa1htM2FWREN5elVn0gGfAUFVX3lxTFBQLU5CMjhfbUctbEdrUWZMRzVyRGl3cUMzRVhWX0hXU1YtV092QlVrbTg5d1JmQzhkcXMxUFlTM3hacE95d3Njcl9lbHdCUHhQcjZrcFpkeThMVmtPUHBXeFpnTGhSWTBmSzhDUzRmYmhXTlhHZ2ZSZ3hxcEV5UU1uWkJFT1N4eHdlWWlZcmZDQXFTemNCMkNjYkt1cFpnOA?oc=5",
+          "date": "2026-11-30T08:00:00.000Z",
+          "source": "Mumbai Live"
         }
       ]
     },
     "P/N": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Malad\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Mumbai: Former Firestar International executive held over alleged mortgage document forgery - Mid",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUWtObHpFWE4ybE8xb2RwMkJGY3VwZjM0S2lOYUV6ckkwQUZ4MG14TDJnUDNZRVlSenlkcDg0WHpra01SQjY3M2hQWE8taGVSZWkxOVBOSmdxYmIwN3J6Rk1SaFBwWE5MZXFWNWpfUk03a0ZlTDFxY0JxMWpMNTZMaFdwUXhGY2MyUk1RdHp0UHoxWklkNG1tb1U5V2VlOUhuS0NYS093dzF5SDRRT0J0ZlZiYVlVUkV1c1FQdVhRbzVabUhtYzhKWnhKV0pPLXhRV2t0R1VqVXpncGRvQkNpVnZHWmt3ZzlsTndFUg?oc=5",
-          "date": "2026-12-11T03:15:00.000Z",
+          "date": "2026-12-11T08:00:00.000Z",
           "source": "Mid-Day"
         },
         {
@@ -529,35 +511,23 @@
           "source": "Mid-Day"
         },
         {
-          "title": "Mahim Firing: Shooters Flee Towards Gujarat Via Highway After Getting Off Train At Malad; Case Transferred To",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQmxuZzFPQnJveE5vbS1IZ3k3dVBzNFNLekNkSldLekdsZjZGdFVYMzl6dkE0WGJmaE5XRF9SN3hUOUM2Vzc4VUZqdmZVNFh2VmZnNXVnLXZrN1FwX3B2V3lFQXk5V2lNd29Hc3plalVSa0lja1doUW1ZNU9RM04taFZxZUFwd0dkMm9HUGJUQmViaDlveC1VT3N5S09sV3BPWUx4Z3Z2eF80SlZkdVpZOTRMdEc5cE5pYmxWWlF0OGJqUFU2QlVlbzV6eVFVVkFUUVFYNm9QSF9jQVJBSUpzZlFrMlIxbXBvQ1VxY2gtWWPSAfYBQVVfeXFMT1VWdldIRThuVzd6NlpEckVXTUZldTJBR1BDSnQ3aF9XMHBzNmc5NXJtMDR3UDBoSDRPdDJYRjNWalByT21QQ1VfQ0lXUzhqOEFSMk1wOGhTRy00RWxYRGp5Rk01NFk2Yk5LdkppbExmR2VWREtFYWMwUmQycDVhSks1QUVPRDMtMENKTmQ5QUFwSk1IMi0tMWxCaS1rUnZmVzdCQXRVOFJDWWt2X0xVTFFaaHk4a09va1YydnBhRm93Um1hZzUzdHpPdk5ETVgtLXlfSXAyenJYcnZibnVsczBzSUhNMUkySEhlYVV4eDJCWFN1RnZn?oc=5",
-          "date": "2026-11-27T08:00:00.000Z",
-          "source": "Free Press Journal"
+          "title": "Maharashtra Cyber arrests 49-year-old Malad man for possessing over 20,000 child sexual abuse images and videos - Mid",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOXzFGaUJpNThTRUxicjdlbWZLaHJyLUJQQk5qSy1zTE5mU1diNUg2cGw0bUI2VEhJeWxDVjBpbWc1SjByN1E5MWlZcEVDUUsyQjlvNE5iOE9mZmJqN1B3VENUeU5UbEE3eDFkWGY5MXRXT042RGY5QlpBV1B5Ump5XzhTRXJZdnBmY3BubVY4R0diVDJ2cmUxNUpfU1dvdjVEVWU1bG0yeDVDa0Nvd3N0TUF2RzNXa3VTbGhuR29SVkNUaVI0Z0RhMG54Q3BiTWhzeVVzUEFJSUlDZFZxdzFrQThrXzloZm1PM2VDcGJEWlg0SDhLUlJ0UHF2N2VUeTQtZjVvSk9iVQ?oc=5",
+          "date": "2026-11-07T08:00:00.000Z",
+          "source": "Mid-Day"
         },
         {
-          "title": "Mumbai: Cyber police arrest two Chembur youths for duping Malad woman of Rs 1.55 crore - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWmVuMzRmUUpwZUpPcU52UVpJNWJRalNDQ21RMFVYdUcxbEV4WWJyZWdLZDV6QkxwMUlPMlNTMi1HUmtqWk8wYUFLaEtKYkE3ZDhxNlNDSUV4XzUxa1ZFWEhMdzRtaC0wSWppeVlMNnItOGhGbEg5ODlqX3lVemF1TEE2dHZYVjNOcl8wVUs3WERTVnRXWkhsTWdEY1N0enF5dWlqTkozdWNFRmFwbnRTeXR5ZUg1bmZQZjRKWktxbW5qUVJIeUNZWGh4U2w3cS14dGpoemlQSEZYa052bmYwTndVU01adHdfeHZJN0ZKNHBVR1RmM3FHLUxR?oc=5",
-          "date": "2026-11-04T08:00:00.000Z",
-          "source": "Mid-Day"
+          "title": "Mumbai man arrested with 20,000 child sexual abuse images, videos on phone",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZFdiMEw3UDM0aVZqLXdDZzd3SHJqeDBGUGNRWmp2SkpjamVnekpOZmFaMjJOam9veHRPaEVRNXZfMm4tajZBUXBZRGZTVHhWaDM3SldvSlJBYlVEaDlQb2pHc2ZEYjBuQjc2RVpnQjEyaEp4UUdVOUVqbEUxbkZPMHNwc0Zja0JjLTVIeUhGWG52TU1xLWdPei1KMWQwTDZ1ektTUkZGbHlqbmRlaE5KQmRBemdOa203ekJueFMxLXFoM3liWWlfTDNfS1hmRUFPbnFz0gHYAUFVX3lxTE9ZcXRSOGVHZXlRbm9McWRQQl94cDZucnVLb0dzYWROaUJYQ3FEdDd1UlpHUlZpUUYwSEZHQlJYZXptNGtHR3h4Q0JRcXJaQjFGMm5CMmpkanNYT3ZPdjZjekx0dmtPektoRWFsb0JraGg5YnlhWG53Q2YxWWtfVTE2c19LZzI0cmVrdEFHN2xfOEdUYVZydkZzOUNOMFotYVNPR29GNUJ5UFFsVXEtZXJ4SnVYZlZvRi10U1pkcHJTcjgtZnZXVUN2RG1KZDdpZFFwZTczSlVNWQ?oc=5",
+          "date": "2026-11-07T08:00:00.000Z",
+          "source": "India Today"
         }
       ]
     },
     "P/S": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Goregaon\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Mumbai Crime: MNS Leader Sonali Patil Booked After Alleged …",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXZzaWpYa2htU29SQU54b20zbjVhUjBMYkRETmFaTFljNm1SRlcxdmZYZUpKRjR1azRZNWRiY3dkMjItT05HeUlEWTkwS0VpM0lZN1Bmc3pkcmFUU3VkSDRfRWdfOE54czFpa1BobW5qSE1YalI1MlNqbEVZM0VDN3oxTWUxTTMwdU9rZA?oc=5",
-          "date": "2026-12-07T03:03:00.000Z",
-          "source": "theopenpress.in"
-        },
-        {
-          "title": "Amul butter counterfeit racket busted in Mumbai as Crime Branch seizes 2,740 kg of fake butter, arrests 5",
-          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNb01razlZUXF0Y2pwdUUwRGczdWpVblVMU0R2U014NUF0VXJYMW9PR1ZIanE0OW9xSmExSnFWdlM0b2VXbG5RQk1EOU9ydDEtSEl2dlJPdWNkc2ZyYm1kZC1XVXR1N1h4ZTdaT1k1Vm40a3dJNnN1OU5hNV9nTUtDazI5Yy1aRk9NWDQyX2lEeTNDZGJxcHYtRjdaRlRtb0FsbUhhOUFsQlBFOWRtSk00eXFFbHJMblpPa3ZtVkstXzBOZVZQblVoNFFtRlphVWdHa2MyU09qVXp1T293SnQxdDdGM1NtQVYwV29nTDdlRUJuWlVWbV9zZXo1aGlSMDRBLVp2c1hHdkcyMldrMkMtekMyc3jSAZoCQVVfeXFMUEpnLVVvOTBqMGs3czdiZWRiVy1aSWd1S2lfX0pvNW5tV2NRX2tVaktMMGdXbWkzZkZSemhnT2hTZXA2SVY3VmpISnlabGJqa01XeHg5ak5ZZzJmNU9RZnhiT25FN2hwd3FOMHdaYVU0eW9sUlp5V2F1NlRqUWJGTC04eFFuOVhoLXBraG5WTk9QTGh1N1ZWS0MzUXhNSGQyQkpLd0VVNElBempWYXBDVF9TQ2FQUWZiREtVM0RkdWxXMWN6d1c4RWNlb1lsMUdCSk5RUl93VmNVSFZPNWpRbTlUZXNBM3ZEQ08xZG1uZFBscGdiRTBLUGhLbUJkNDI5VnNyMTJ6RWFEVlhMQndRV2wwekZqRllGSXN3?oc=5",
-          "date": "2026-12-05T14:28:06.000Z",
-          "source": "The Economic Times"
-        },
         {
           "title": "Mumbai Crime Branch busts fake Amul butter manufacturing racket; five arrested, 2,740 kg seized",
           "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZmlhaENHQ2EwX183MWlYbXhyZklESmhVV05IQWVkVG95Z2JGdmFxT2NPMklxcFNBcmEzQmJLMkNucW5yY0RKVnFYSWM3amN6ZUNhMzRHZXpQS01lbG1GRDJfamJrRkEtRE1sZ3FkclFCRjBja2xLaldsdEFIWkFaelZ0d2FnUmtvd1pZZmlUYnlzR3lPNHpKdS1Od3l5MG5rWXE5TmRxNUFudW1Pd28zMjNycmFOLXJxNmhSSXlBME9Xb0pwV0dYUUNOc2lZMk9BaEpLZmxHQks0OTNqcmdEXzE3YTFKamprSFN4ZdIB8wFBVV95cUxNNjN2eXZSdmljTmt2bVVxdHFESF9CSVVjME53bDJyenRkX2YxQWU2R1Vub0F1ekVqU2lvb2FYVko5eDdSR2haX2tsRzlCV1VLY0xXM0ZHMUV1Q0lwMGdmeWk3Z0JFdmprNnBlV091d1d0QXFZYWNlSWRKNUhISTFJWVV1M0dpT2dvZVNvT0JhMjRZRWFWN3R2Qm9YalZaeU9GRnVwb3FVeGpIZ2ZpeXBVLUIwQ0NtbGJsN00tODBfVFAzRlI1a2tVMU1lenlvVTRvR1M1T0hyeDBYYmtzdEhYYzgxMHU3QmJRS0duLWxBSXMwNzQ?oc=5",
@@ -565,77 +535,101 @@
           "source": "The Hindu"
         },
         {
+          "title": "Amul butter counterfeit racket busted in Mumbai as Crime Branch seizes 2,740 kg of fake butter, arrests 5 after raids",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNb01razlZUXF0Y2pwdUUwRGczdWpVblVMU0R2U014NUF0VXJYMW9PR1ZIanE0OW9xSmExSnFWdlM0b2VXbG5RQk1EOU9ydDEtSEl2dlJPdWNkc2ZyYm1kZC1XVXR1N1h4ZTdaT1k1Vm40a3dJNnN1OU5hNV9nTUtDazI5Yy1aRk9NWDQyX2lEeTNDZGJxcHYtRjdaRlRtb0FsbUhhOUFsQlBFOWRtSk00eXFFbHJMblpPa3ZtVkstXzBOZVZQblVoNFFtRlphVWdHa2MyU09qVXp1T293SnQxdDdGM1NtQVYwV29nTDdlRUJuWlVWbV9zZXo1aGlSMDRBLVp2c1hHdkcyMldrMkMtekMyc3g?oc=5",
+          "date": "2026-12-05T08:00:00.000Z",
+          "source": "The Economic Times"
+        },
+        {
           "title": "Mumbai Police Bust Fake Amul Butter Racket In Goregaon, Mumbra; 2,740 Kg Seized, 5 Arrested",
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMzVEdUFpZFRvZlR2bkVJSURQUFJYYk9UbmRWb25BVTJKWWF3ZHNydmxVblZjVUNvRDR6TkIzOXlEdXo3NGFjc3VQb1VMVFRWQUJwR0dzLUZSX1VpanhSc1U5SjFpcDVfczBzSjktRmNOWE5jenBpRXJLQnhNbmRHR1czUlJ1d1dkZ3pYNTlrYy1zaF9BZjcxd3pJVlRqMXJscHYwcUtnZnFJYmtseGh4RDl1Qlp3WC1DcFNwd2hqYWlEMXpfblVzdWR3?oc=5",
-          "date": "2026-12-04T13:57:45.000Z",
+          "date": "2026-12-04T08:00:00.000Z",
           "source": "NDTV Profit"
+        },
+        {
+          "title": "2,740kg fake Amul butter seized in Mumbai, Crime Branch arrests 5 after raids in Goregaon and Thane's Mum",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPUHQ2WGtzSHpVRXFPNHRocWE3SEIwNnUySDBqblFRS21ETlBWa1hFU1FKVnVpSkFOUTViMVRpV09aQnlpY3FEN3NYbW9qaTZKbUVYOGttQ2pmU1dfcjAyWl9hdHdGUzJQVGRUaEQtV2g2d3Q4VVBRdks1ajdJbmlTc0N3Y1VEdFJhVVRaVGN4ak1hc24ySGpvNm1UeTA3aTlVSVJEeWhSbVRYOHdlVnZIeHVTeVZtcWZHdnpTNlZnaHo4YmoyRHU0MVdRMHVRSHNzY2tnVmthNXFjYUViT1pRdFBmRlppRzJ5b1AtYWdBN195UUd5YVo1cHcyOUtqc2NwNmNQRElHRTJXUWfSAZACQVVfeXFMUEVyc0NaVTJLdFFadTFxRGtDY29BYmg1cko0STd1bHR0Q09JY29rZ1QtZXRKVHNDOUFMdF92ZG9EN1dWREpRNXgwZDN6eTdvRkZsZUdzUENiQnFCZjFkWXVOaldLc2xlSW1LODhKYXoycC1NQUdPa0JkdHFyMzUwbHFHYjVIMkpmNEJVRzFBa2Q4QVJIelNlQUh5Mm1TR2thbDA1QVRhMmEwMjc3UlhGUkZYRV9aMlAtakttUEpiclBiUTVxcmkzT2lKYTJIaTVrcDQzWHpDdklGY0c5V0lxM1ZrdE1jS19NMThOLUowN2pqUkpLN1VKYW5DTTJaSXlyOFY4eXhiTTNaelBzZkpINVM?oc=5",
+          "date": "2026-12-04T08:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "R/C": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Borivali\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai Crime: 3 Delivery Boys Booked For Using Different Scooter Number Plates In Borivali; 9.5-Inch Knife",
-          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdE1WTV9tLVhCcVZjQmE1SHczaF9jMDJsVUU3VHNuR3M4ek1xVC1Xa29fODRtY2VMSjlubzVMQTdBZ09jeHZzei14Y016UTRGeVd5TG1yYUlZTjVEbFM4NXNzMTg2M3dTMVhCc1VCM2Y4MUk3Wlp5cmVuTy14d2ZucWRGYzltX1o5X2p4VnVxNEZZckYtZWhEN0NJNW5nZ0VzajJKNWVKQ0ZRel9NUGhXN3Jfb0VyM0oxMXo0QW12ZnFwMG5oS3hvRXBwRm5zZTgzcDY0bm56ZXlUR1YxcGNzUldIVGpKdFpZQU1N0gHwAUFVX3lxTE9EdVh6RWp4NFAwLUpGS25DdGdQcFI2N2dLd19OY0RPV1d4OEFCYnJ1SWZxR1J1QUNTRVpPbk1HYzVnUFBPN1ZkNjFwaHBmX0xpN2s1U2hMUXFPbWQ0VVBKMkRXT3FuSUFaNnpHX251Z24zcHdwQUF3ckhaRFNUSVNhdS1XUDlnYlllTk42aExaOGNRQVlqeERzV2dxX2FKb1VVY0FFa2E2ZF9PZS1hNmYzMVkzbHh0eU9JY3NKaUJYM3Z2a1lRaVRuMFNPVzJyeXZGLWJLbHZqV3NFRUN1cURkeUtNajE2REhiZ19GUVNBdg?oc=5",
-          "date": "2026-12-07T17:22:10.000Z",
+          "title": "Mumbai Fake Birth Certificate Scam: BSc IT Dropout Arrested for Using AI - Mid",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQndMRHh6ZzgxLW5Db0NKOE9oOHdLMFdHekdPeENOeDdkdGpheTlRVVRzTVM2YXB3bVY4QmNjbk45RmV2MElVckF6X1lyRnYwUTNNRXlseWU0akVNaHVTbmRMRE9tMk5uOG9wYkN6dkI1S3p4QmQyOEFvRHFKVHpQNTA0SG4zVk5qLUl4Sm1odUJFNFVQMDJzRG9hSzRSLW1DaWRtb05aenRaaXBxM3lDS0ZnaVBlN1Y0eWdQY2ZTa1JUMFZsQjM1UVBncTJTeWxEakhDc0tBWmFTdWV6?oc=5",
+          "date": "2026-12-19T15:02:05.000Z",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "Mumbai Dating App Sextortion Scam: 19-Year-Old Arrested For Defrauding INR 4.63 Lakh from Borivali Man",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlNacGpCNEE2MGVhUGdtM183S1VkN1l5c2VyTXVyY1llSW1JVDk5SXNxUzlvUzNHbld0SlFMajFEVERTc1ZaNENtQ3NiOUx3MDBCSDNIb1hzZzdMLTJYdjdVdkhzaEJXcVZpa0VwLXgxbWhvTmZ2LXNaaTIyWnpRVFBJLWtCR0xzcldnZkdfVDRYYVhMc2xaTFMwT2pfQzJhQ0k2QWpRSWc5b3ZHMlHSAbMBQVVfeXFMUERFbnNYMmdWTzhzYTdvbXZfcTFJZk9ZeWRQel9yR0VyVnFpU1AwLU45Wk56bW1OMkRnQzk4X0hDakpNd0ozclBaR0ZHXzNpdzUzY0xmaktYUEFXdTktN0NHY01Tb3ZXaGJ0U2E4bE9jQ092bHRfX3d6TlY4eVFnQ1JDWTBUR3oyTjN5dWRwOTBKUHdqYlFPcEFJZDJsazVYbW5oRTh6VzVmSF9VUTBkdVBnUXc?oc=5",
+          "date": "2026-12-18T10:10:34.000Z",
+          "source": "Mumbai Live"
+        },
+        {
+          "title": "Borivali Police Arrest 19-Year-Old From West Bengal For Allegedly Extorting ₹4.63 Lakh In Dating App Scam",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxORkl5enRqcGVpM0ZvZng5UWRsRm05eVFTbUNtNDl1ZzdJLTlDWTFieG9xQWxFcDZRdjA2aDBJRzBZX284ZDduQVk2a2RocExiSUtlaHNoUW9TS0k4Z0ZOU09KTC1maWluX3Q0RVE5SDhxZnRQWm95WVRlSUVVY0hfNlZrM21pODFIMElfOHNfdGpfX0xLYmlrTjFtSmFsNlRfS2pqRmZiT09oTlhtV3E4d3hINFRVMndfdHhidjIzNU1Kcmt0cndOczFONGF2c3JSUmRVemxXYVhzZ9IB3wFBVV95cUxQWjRfUEhjaEJQbC1GOXhXWFptSzNGdE54NmpjbEtRdWN2dVY2b3dWRlA4SXhmTmlqR2JOTkRaNXhKNTdhU3VUZnlxNkxCOFpWMTN4VjlVN1VpaTRJYmFyUDZPem00ckxxS2lKaFZDWVdwSUNNTFZlUHJoVXIxU21FZmZrdk9DcHlDYjR5WTgxNkt4OE51MXB6Rmd4dVJ1RTBFYUlpNmhRZGFGNUVQOUItM08yZ29UV0ZXRFhfM3l0a0ltSEZId2pzYUwzem1yS3BjOGZDX2J1RmJWcm1uazNB?oc=5",
+          "date": "2026-12-17T14:56:16.000Z",
           "source": "Free Press Journal"
         },
         {
-          "title": "Mumbai theft: Restaurant cook held for stealing cash and co-worker's phone - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWDNaQUZHQk9VcFgwT2JVdU5NTVM0ZElrQlotNEwxSFktb25qVng4Yk5FbjI1OTBWRHJtRlY5VHg4MG9neHIwTGRpZTU2QVZhd3Jrd0p3RkFIZHhmaVp4WC04Ulg0N2x4cXFGYll3bzk5c1ZfUm1VMHFuanV1NVc4aDEzR0MxTXdUUVU0Yl9FZ2s1bnRJeHZqLU9rbFo4N3AxMTdvMk1QNEp2a3RxOUJEYm1xaUhEeXdlX0ZLZlhLbFFFczlLY0JaSVJWRFd0SkxzQnlxLQ?oc=5",
-          "date": "2026-12-06T08:37:00.000Z",
-          "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai: Borivali police recover 26 stolen mobile phones, arrest 30-year-old accused - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQXk0aG5wMEZmSDNKVElMak9qVE9qX3NIMW1tSUZMWDN5YzNQc2FPek52TnZYby0yeEhhM3p4YnlPNno2V1l2eXV3cl9NdzR4bVBfNGh3RkNNcTN3YkVJb3otekN6V0doTHlzUG9COFpMNktjTFdnOWVKRGYyQTd3VC1LRkdrTXZYTGx4bnBMaHFaR1dIR2twdHI1OW5wc1pOTThWbnNfRVdSblFEaTk1ZUNNMFM2OFB6NThObzJXYy1CYWR2amgzclQ4dHVXTU1QYVRJclIycw?oc=5",
-          "date": "2026-12-02T08:00:00.000Z",
-          "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai Police detain Bangladeshi man allegedly living in India without documents for 15 years - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObjYzeGNwU1Fxb1NIbTJKbG93dUw5LWZLUndRMU9yTjZWLW5ueFF2U3lJYVQxV2hQWklpOFU3WlkwajBWdGREaFExTGt2RjdFNlVySnVCV3p3d25Qb0MzSmFVYTRjMEdNOXlEZlFQVUlLQ0MtaV80eXV6SENPQjJ6UjhiOHdtb2h2WFFIRFZqX0Y5NkFYMjNMMHZXOGVHRFhEQlVzT2RfMmo3N24xaXllWEJuMnZEemVZb0wtRXcxTTd6Yms1dXNOWXhTZ1JWN3hkNDhsM2xlNjZVaDh0Y2xZb2t5dDVob3doRjI3MG5sVHk?oc=5",
-          "date": "2026-11-16T08:00:00.000Z",
-          "source": "Mid-Day"
+          "title": "Mumbai Crime: 3 Delivery Boys Booked For Using Different Scooter Number Plates In Borivali; 9.5-Inch Knife",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdE1WTV9tLVhCcVZjQmE1SHczaF9jMDJsVUU3VHNuR3M4ek1xVC1Xa29fODRtY2VMSjlubzVMQTdBZ09jeHZzei14Y016UTRGeVd5TG1yYUlZTjVEbFM4NXNzMTg2M3dTMVhCc1VCM2Y4MUk3Wlp5cmVuTy14d2ZucWRGYzltX1o5X2p4VnVxNEZZckYtZWhEN0NJNW5nZ0VzajJKNWVKQ0ZRel9NUGhXN3Jfb0VyM0oxMXo0QW12ZnFwMG5oS3hvRXBwRm5zZTgzcDY0bm56ZXlUR1YxcGNzUldIVGpKdFpZQU1N0gHwAUFVX3lxTE9EdVh6RWp4NFAwLUpGS25DdGdQcFI2N2dLd19OY0RPV1d4OEFCYnJ1SWZxR1J1QUNTRVpPbk1HYzVnUFBPN1ZkNjFwaHBmX0xpN2s1U2hMUXFPbWQ0VVBKMkRXT3FuSUFaNnpHX251Z24zcHdwQUF3ckhaRFNUSVNhdS1XUDlnYlllTk42aExaOGNRQVlqeERzV2dxX2FKb1VVY0FFa2E2ZF9PZS1hNmYzMVkzbHh0eU9JY3NKaUJYM3Z2a1lRaVRuMFNPVzJyeXZGLWJLbHZqV3NFRUN1cURkeUtNajE2REhiZ19GUVNBdg?oc=5",
+          "date": "2026-12-07T08:00:00.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "R/N": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Dahisar\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
+          "title": "EXCLUSIVE: Balaji Telefilms firing | From Mira Road bike sale to Dahisar escape, timeline of the investigation - Mid",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNTFlOd29QblRuY3BoYUNCd19LS2d6YXJleGJ4QnhzQktXd0ZlbVlsaDFrZHo2NUZrR2NOdUNsYjdub2ZUMTdaWnhiZkNEdnlmcDZoWlU3aEs0SkRIb1hiSkplcHNkamJCUDNmMnlBY2YxZUJPUVZVMnF2U3NMWkUySHdZUnNqYjZ1ZnhrTkxMR2xxWExEZnlWTDBJYXBFTFVlMXROcHhkTnF3UmprckhRdHpIOGc1cFp4RUU4YjJlREtjUmlWbmNNVXdkV2hEaHlGLXRMTXV3N1poOGZfbGFFUThoX0hCNEk5TUNDNXpJZkdKU2doaVMxRHMwaEJ6WHRMeGdaM3JfUlVNOThmMzM5cjBn?oc=5",
+          "date": "2026-12-17T00:26:00.000Z",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "Dahisar police arrest three after senior couple reports ₹6.38 crore fraud",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnQzNFBGa3FhR2F6S2RzSjU0ckpmV0NuVmZzQS1BSTdFVERLNWN0dVhlVWp2bl9UcDhUeklsLWpSVVRfSC1SOS1IWHBHVUIwUjdkX0ZfMS1vMU1VVVVFRG1nN0s2cThCWF9PTk1DX1ljU1NJWTNDVVJiZzlEaWZrV1RxeWpGSUREQ21QakdrU3FCLXhHYkxNWGZPamJ3MVNf?oc=5",
+          "date": "2026-12-15T11:05:03.000Z",
+          "source": "NYOOOZ"
+        },
+        {
+          "title": "Mumbai: Dahisar police arrest three in Rs 6.38 crore supernatural fraud case - Mid",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWm01dnpUUFBnRktvdm9xYUNvWHN5MmpNRGVfZ1I3Z2FHbnhZU3JBcWtKbThZbm5IUzZiXzItdmtHOTN3T0dnanBXQkx6WTFIRG5URFdnZnhpNUY4ZGUwaVlmbVdKOUxIRVNIQU5wNlNwQzJtQVU5YlhWVkwwN3RXWmZtM2J3NnZ0bTRxdzhKX2x3R2JVblVMTHJTVDVLS1ZVQ1ktSEtCbjlNV2JBSm1paHhxYmVteU44YmU1a25TZS1MQWpQaTJjWm53eUhXSGMzbW10RE5ub2JOa3dnX0M4Y2ZRN1ZRcVNmeXAxSF9ZeUVRdm9lMVZoX2tmLWNLUQ?oc=5",
+          "date": "2026-12-15T02:43:00.000Z",
+          "source": "Mid-Day"
+        },
+        {
           "title": "Mumbai Police Bust Drug Trafficking Operation In Dahisar, Seize 13.27 Kg Ketamine Worth Nearly Rs 40 Crore",
           "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTllSRGJObE1RSXZmak51OWNNX3hjWDl5SXp3Yl9LYjAxZUZhbkphcUxib2FFQ05SSDY4cHYxLUdsLTBUV3dyNGRFdVJMWWNKa3F0eVcwZFZUTnVYZjlVbmU2RW1QTzFvQmdHNHRZa1JxWUlLMTloZVRoWk9hNE9JRlJGMDMwNXFuMlU5ZWk4YWF6dEt4dlliaWRCYWlHVHNjVExVYjlTcG5xQl9LM2ZZX3cwREFQeldWLUdXaUhGYTRyS3I0T3FHdUQwc21EM1hUWWg0QktGZHpiN1A0R2dWTg?oc=5",
-          "date": "2026-12-07T12:18:07.000Z",
+          "date": "2026-12-07T08:00:00.000Z",
           "source": "NDTV Profit"
-        },
-        {
-          "title": "Mumbai Crime Branch Busts ₹39.81 Crore Ketamine Consignment Near Dahisar Toll Naka, Arrests 57-Year-Old",
-          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNV0gteHBqTWhIZTUzSWpNMGdWUlJHOGc4ZzBJSlNSX0gyZ2dvemRzWFQxWnhiYnI0NTdVV2tZTnZmWlZMcXlsbFBUZUpSN3EzZkZKdzlENkVITEZ0aTBia2ZVNFh0RmlQMEpib2JXWFl3TV9na19oSUlORTJwb1VVOW5ZWG5XQ2h3aUFOcVVISnZtcS1UZkFSaF8xcFg2cDRxMkFRRzBNNmgzWm9oZ01qLWJ5aXdVOWFVLUFQZnlPTHQ5dWJRaTlxdkpTdWxoVmxhMlJEV0FwYnl6anVSMjRaVVg3WlZsbzBJTnfSAe8BQVVfeXFMTmdHaGVGU3c1ZTNMTjBVVjZnTzlFNWxHbUM5Y2tuMWctWl9KY1oxTmttT3RtckZ4QWlwWlVmR0M1Qk1kQU91Nkk1aThzNU9xNjFmLUs4cUJ6akxEYmtzemlMOUliaUtieUg4UEZqR0hpdnloc0NoS1Fwc0pnMW5ScHU2MWRWeTM1TVJwcWJOWDgwbjVQc3RVX3RuNGhJel9ZUjBoOGk4RTRMWGc3d0Y3VW90SEEwLXVhTHhhcWNfdE15QTFhdTJXbjJyNkFFNURLNlQ1WkotcEhLXzRHaURTMzBUS2doV1hERGcwRFFudnM?oc=5",
-          "date": "2026-12-06T16:34:48.000Z",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "Mumbai Crime Branch Foils Second Ketamine Smuggling Bid In Two Days",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTGlKMUtFQS1MV1hSLUZrMm0wdEJQN1B0c2FZTzFkWkZEWlhrTVl2UlpsS2dzakhkOFo5dzFkWEtzMWdZVHZLd01Ja08zSDJRZTl6Q3pNSlY0NjdUb2tCUFQxdElhSFBQR0xNb1dtMGJLc2VUdExoakJxQXFUWGhxSTZiQ2k1TTVYQWRnQ3pCRnRpMjdtTmV3WlhvRmhZUdIBoAFBVV95cUxOdWVrdzBPWXBRXzl1NGhyZW81UFZndDFsNWxVMS11SDFXNHkxSDhldXZhQnhYcGs1UWhNSmtsdTJ5MGZRRzFuaEtCVmJhcllnVDJmaFhIbmxZbXRrUm1yc21NQVlaMU5hWDlDMlpoR1dHeFlWY1pmVjZWYVh2SzRYVmdxQjVNR1hNSllSOVhqWDFqX1FOeXJTT09ENW1GQ1No?oc=5",
-          "date": "2026-12-06T14:51:02.000Z",
-          "source": "Rediff.com"
-        },
-        {
-          "title": "Mumbai Crime: Dahisar Woman Alleges Theft Of Cosmetics And Medicines Worth ₹25,000 During Flight From Canada",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTVFXMnd5akNBNk9LZXVRb2ZpTlFpMFBFanpVeURzVzhscEo3a0hLUFlTOUx2emJJSUw5QXpZdzh4VnM2R2tkS1h6YXpYMzI0bnZ5ZGExWHFSSFpXeW9ONVJobENmQjNJS1pqa0FxTFJXWHhwYUE1d19XMU5FTF9WdFBGY3JhcnBFLXpMc2tJa2NvUU10YVlMRmNqVk5EWHdHR0kzS0hHamhsNjJzODVudW1jYV92NjZKYkRNWHJDS2w2S3RDNjRRU1N0eU1FX1ZJSWk4NEFPajMwUER60gHiAUFVX3lxTE51ZUZjYTU5UlZMY3N6eC1BbjJjdFNtdmxUREM3T2ZSNXk1dVgzSTc0TV9COUh5cm12X19SQ2VTX01idUlIV2hCWW8zUVd3b2FCZEg3ampMWkltZF9XMDlrcDJELWM0aU5NdkxmVlJtSlZneXJyV0dUWjVoZTFYUWQ2bFM5czlZTHYwVHg1ZHp5M1Bid25tbHpoOVl5WHZtclZCR05oSkpEMW1BQUZvRC1TRml2dnhWaWNwa3VybmVDaE5QNEY0eV9ZZy12ZzVnRnZVZ0ZWcmVsaDRoYlNrc01OMlE?oc=5",
-          "date": "2026-11-23T08:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "R/S": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Kandivali\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Criminal on the run arrested after 2 decades",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNDRCZm9sY0hqNDFKakgwNkdHcXdpYUh6S0c4cjRGZTlNR3pZV0k5LWNvZEczSTlkbDQzeGsxNU4tVExqbUJsM0Z3YXZQS2RuXzhxb3ZrV3YwdHZsWHpWQjAyWTNqdjJ6YjVfRlhuODhyTWNkeWV1cklQckktUXlDNXlSTkdWLUw1cmVXWm5qVHk?oc=5",
+          "date": "2026-12-18T22:32:19.000Z",
+          "source": "Mumbai Mirror"
+        },
+        {
+          "title": "Mumbai: Borivali police arrest man after theft at construction site, recover 26 stolen phones - Mid",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYUpxeHdhend0eldydXVyb3kyMUpRZjRVRG1NVXdZSzlYSU9PdzVlbmpGUTV3ZE9qdUswUjZEbkwxXzBkS01jNF9JXzltWFNmdXRoaWNKSWtxajJDRW95cmNzSTlIcTRad2lVdE9aR2k4NG1VRHJYUFAtQVl5dEh5eWdjRUhYWkUyNlUyc3ZwQUpldVBwZGM2Q1BCeFp2RlFZSk9FSEk3cVVFMUFKdTJYVzI3Tk9UQmVHdG1oYkhLM2VweW5EN3Iyd0pfQjZoMHdvVm5JNUZTYmNZMjlJY2R6c2FnZGZzVVRFMnNmZ1VyMVM1S3FfeVpNUWJRMUhKVU9zNVNSS1ZB?oc=5",
+          "date": "2026-12-01T08:00:00.000Z",
+          "source": "Mid-Day"
+        },
         {
           "title": "Mumbai crime: Retired armyman stabbed in chest for confronting two men abusing his son - Mid",
           "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNlNEOUtGdXlTQUdLT25QV29yMlRhcjgxVFQyajdRejYzanVBZnlpamt3ZVBTb29uQkl3dk1rZUwtRGwwbWNoTGN6cXU4OVphVUhQNEpJcHNidXJxVGl0LTVyUFBoQlc1cW5xdUl5WUt4NlRnVzJ5YnQ3TXZaeTU4WDk3TXp3cXZfYlk1M2V6YTRPWjJZR0Z2ekgwYVhMMDl1Qlc3Wno4RXA3WEo5eTBNbUY3NW5uOGVpeFlNNklKeWpqODR0aE9ndUFvWGtRbEQ0cS1Tb1pOb0hqOVNvZW1BX0F3RXMzQQ?oc=5",
@@ -643,34 +637,28 @@
           "source": "Mid-Day"
         },
         {
-          "title": "Mumbai: GRP Registers FIR Over AI-Generated Terrorist Video At Kandivali Railway Station",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmtDc1QwcFFtQVlwUVE3a0FXeXp4ZndKMnVoM0pDVjBaRnp0TlFZWHdyc2F0TkU3VmMtS3VsejlfcjE1RUVkeFRJS3l3MFZ1X0NHR04yUkt0dV9OZTE5R0ttelRNelhrRkdtMGJvdkdQRUkwNFIxR1FnR3ktSk1za0ZPMi0wZDdvV0VGdGtXdnU2UzBiTGVzaXhDZDdCMHZFSnJmaXl2OWtocGNteGNNbVFQU01QaFM0cHlRUlFlX0xQY3J20gHKAUFVX3lxTE0zUzd4Q1VidU9SUzhFZGlUZGVwcElwaWNSYmRiNkNTMnotNkdOXy05YzZfRHFZSHEycnloMi1nVmtJSl9ZX3VTNzBoemZ4bDZqMVdRMUlRX0xlOGNqaWpZaWlpdU9HSXN4bFNNNS14eFlWWk1Rd3Z5QmhWdW1uZzh0bUR3bGEzNHZhNHpaUFlEUE5XN09PQy1yRWxzQXZMMGxXSDJBUHRDVTQyeFNkd2RFVjhOa2U5T29YSmd3bTBLSk0zZkM1S0NKNlE?oc=5",
-          "date": "2026-11-18T08:00:00.000Z",
-          "source": "Free Press Journal"
-        },
-        {
           "title": "Mumbai Crime: 14-Year-Old Girl Allegedly Sexually Assaulted In Kandivali After Accused Threaten To Leak",
           "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdWNrTENuak5jMDFzRGsza0V6QUgzQmxrQnFoa3ZZSkRaOGd6WHpwT0dCY1p1bkxvMVQzVERlOUtGcE5fS1NWVWRjdUw3cU9hdFhVajZ0QUY4c245SHZfamp6Njk1N2p2ek5JdHpWQkZra0xtamdXWTIxaU9RVWRBUkdfSXU3TmtWNnZGMjBRMXdMLVNCdjJjbHVEQ3lZWk93d0w0STV6dHJ4VkJyU0V3OFpZWE5ORGdKMTR3Y1dLckRrNkVldTUzdUVzUHdIVXM0R1k1Y3FKVEVveF9QSzA3Tk9pa0M2bzVDdXlNTVdRaDBxYmg4TEJwUVNuekk1SGNVbGgyY0gwZFhadFkzSC1WM0lLaHE4UUJzQXFpbTFR0gGjAkFVX3lxTE1HRFpNM0pjeXpjOEJOUTJTY1FYYjVLTl9qc3A0S3hVLTROS2QtNHVocXgyZFNCRTBsc1YwaTB2OXRsQTRQTW14dmUwR3hCQTdMSDA1bzFoWFJud2pSc0lZZjJVdnM5VUZEd3VDS2tNdWgzcWNFVHVSUGRZNWZTSzE0OUsyRXFlOG9CdWlJX2dIdEhpdTBrYW5uZUxyd1I1emRDeTUyZjMtOGNXWVRPVEt3eFN3MWhrSUtwal9ZTUdUOWhHblpiSlFDaUJVaTlKMDE5WFl6d3BhMXppSmIxWnZhbUdibWZZTjExRWFhdmdrN1l0UVpUb25Iemh1RGZGWkNEZGhaWUlFeEh1LTF6WmFRUzJvYTRqdERsenZ3LTN4b3RFOA?oc=5",
           "date": "2026-11-14T08:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Kandivali Police Arrest Two for Snatching Gold Chain From Elderly Woman",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdm9CaFBXZm1IVFFBaklyWFhNZG1UX2UtbDk0d3VUaml3RDdoTENESVVUUThITFRTYUdCYWIzLWdaQ0w0dlQ5WVZVOXBqaTJtMndKWEpDMHc1TTF4YUtpQ1pmb0wxWnlxdnBFc0pMYjY5RDhXZW5fUG1wbFFhZF9xNHdSQ1pNRFdWTzZRWHItd1FpekFIUHc0V3NFdy1OYlRqd2JrcDRNcHluSURaVURXeHczQ0IwcC1NWU01anRQVVZOTjFhb2daQXNXcUxIcm9wNTREdXR3TkVfNndFcVHSAeMBQVVfeXFMTnNZcW1wU1IxR2k1d29GempFVjdUdU5BekxkOVVrQnZSaWhlY3o3RGN4NkZFNkVhdTVtV1lLTEUyUk9LQ1Z4YlFjU0dBM3Q2Z1BIWjMySzVvZVQ1czkzTGN0T1F2dEtHXzBtSkZrTnhDdU9tVTg0dXB6WEtOREswR0RQUmEyTHUyX3FibHR2NEp2OVVjMHhSckxEVVFiSDdvbEhBRGU3U0g3UUlZTm5PSmxTSEFjOXdYaHp2MnJWenQ1MkhMQm5uVUEzZnhCUzh0eXBVRTJTLWoxSF9VRXNrdlpzVDA?oc=5",
-          "date": "2026-11-12T08:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "S": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Bhandup\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "17-yr-old stabbed to death outside school in Bhandup",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeml4QWVHVW8xa2F5Ymk4Mk14NEYwRVdhSEZvek1hZ0RyVV9naUlMWGRETTBqWEREdWdRekdwQktyRDljTkVERm5zWjdKSDNxSFo3N3Nzam9EVFdjb0Q5UENBWEp4Rnc1R0I2ZGF1R1pFSldjRHVsRXI0RlBDa1JTSVdma0k5NWZ1N3lpN2JzMlZCRjMwYTVMdGpBOHk?oc=5",
-          "date": "2026-12-12T22:34:02.000Z",
-          "source": "Mumbai Mirror"
+          "title": "Mumbai: Two arrested after woman found with injuries near Bhandup drain - Mid",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQXzdlUFUtSnUtTWhJM3E1akloUWE4eVkzekpOanJ3c0VGZHVRak9OT2ZyYzZ3LVdmbEdfYmprRDFoMGdpcjNoYXlhYmtiVHNfLTU2b0pmQlk2Z3A3dU9mNGhwWUxLTU1qVGtWTDNXWUhCMEJFMWF4c0FsQzhZbFhGN1FOMXRxYU5oSTVobFJ1SDVnS2lRazFhWEdmS0ZtR2hmbGlkRzNySC11MExhNXNEMzZqZHUtY20xdG9Hem83NldOdlpHYWdPcmtBanlsbGtkNmc?oc=5",
+          "date": "2026-11-30T08:00:00.000Z",
+          "source": "Mid-Day"
+        },
+        {
+          "title": "Mumbai Crime: Two Arrested For Killing 50-Year-Old Woman In Bhandup",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdjJvYVpvSmU2SjdfM2JvcnJJaHp3bFVkcHJiSnZUSTRCOFNMSjZkUXYyS3JZTmRlSHhZOTFWSGM0RDBnYXd1UFZYNlN6Y3VwQlBNS3Bia2dNelZST0VIS1FLWUdTYTBKTEc0QlV5WFBmaVMwYnNwMXFWRW5PNmFVU19PeE84eVA5dnlYcUo1T2hvWEJEU1JNWFhIUWtnWG1EVXFjMm1ZLXhCRVnSAbABQVVfeXFMUDJ0c3ZKNF9CUEhNQ0dQbW1Gcjh0VXhOQUlNNkRzcERwdURjU3dEWlJvcTI3LURsNl93UnNYa2d0ZUlReTN5RU5tR0FocWQxYW15WmxuWmctckdMTmJ0OEY2eWEtWkppNWZqaUk5OG5tWXJ2YV80cU90MjF4UWhhV0FXT0RiRTVrWUNUUkx0Vk4zXzBpTjBBYURVcmU5bWxvU0J0eGQ0NGZBZWs4cTl2WjE?oc=5",
+          "date": "2026-11-30T08:00:00.000Z",
+          "source": "Lokmat Times"
         },
         {
           "title": "Mumbai Police Arrest Two In Bhandup Murder Case",
@@ -683,24 +671,24 @@
           "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQUHBLNlpQaWQ0X2JrcDh4Q0syLU5EazNaUTJRZ2xaNXR5NFdFWkNFNmFfdS1WZ2lEUlNma1E2UEhYRThrMHVmbmtBZUg0OGxJS1ZpZlNCcmlhZ2RiT3kyczRfRGIxSDRKTnkzY0xfNGloOWV4dEhUNDhUOUNMenFXdF9hVlJBTDktSWlab3JaMU1VdjBfcVVFRS1GVlhhSTZzUWgzbEh2NXFULTdFSHhJWFhrSGpoTTF6elFzaEc5LVVvSE92TWRlMUZTZlpDYm5WTG1GZ1VLWXdQbWp4OHUyWmxDMzhtRHFKRkdXU05panZEVW5zNjlSVWVIa1Zma1FKZ0I2WTh3SQ?oc=5",
           "date": "2026-11-29T08:00:00.000Z",
           "source": "Mid-Day"
-        },
-        {
-          "title": "Mumbai: Minor boy booked under POCSO Act for alleged assault on five-year-old girl - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZWgtZ2tfeGVkamJhZi1tQjVZcnVnaFpSZm1NZFAyVEE2clBnS25mRzdiYlViVEFaaXlaQUs1YVZiUnp1OVR4QzF5am5qWG5rLVJZUnByV05tRUJ5X2YtVElvYUJULU5lRzhkelNWb2JHX2ptY3RSc0EwS1JKcXJMenF1N1lkWUd6ZkJrRS1OOGFzS2FONTlSVGQxMGc2UE1LVEVtZlZQVERnVWhYMS1JeldZdnlrd3piMnk5T0dHZFoyNnlCYmJYQVAxSTZQRjFQb3MxREhvSXRMODdMVm5hQw?oc=5",
-          "date": "2026-11-27T17:52:00.000Z",
-          "source": "Mid-Day"
         }
       ]
     },
     "T": {
-      "cachedAt": "2026-12-13T18:54:14.805Z",
+      "cachedAt": "2026-12-20T09:58:06.756Z",
       "query": "\"Mulund\" Mumbai (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Mumbai Man Loses Rs 15 Lakh In Digital Arrest Scam After Fraudster Poses As CBI Officer",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLWVsVVQ1a2Z2N1dQX3d6M0RoYWdBeVdyNHVmQ001X3djSjlXajFOdk0xcHFVR1d5Y3lId2pzVjRZMUp0NDRBREtIeFJ5SnZlUXdRMTBLaEk0YlhzVHlKMFNYN3o2M18wMkNjcm9hbUZpMnd6NDM4U2Nha01xbXlWOG5kdDNGMXFCb0s1X1pjczkteXE4UWtqQjBFYUoySFBBTEJPNHpOTy03MjFtZWI2alRCWFRTdm1BUlFTdEg0d0NkT0ExTDRVdA?oc=5",
-          "date": "2026-11-13T08:00:00.000Z",
-          "source": "News Mobile"
+          "title": "Two Arrested From Mulund For Allegedly Stealing ₹15,000 From 62-Year-Old Woman On Hughes Road",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOUdhOHpuRTJUYU1McEFKb2lSckhzMXI0X25CSFZ2OGl5N2hzVFNtOGljaXczNmd1T2ZxdFpuaGdITXI0ZTdjZnRfTHVKZm9TX0Fqb2xPR0I1ZWc1My1XUGdsOEVFY0FwakVPZURCand0OXJXbFhMOTR4SlBYRWM4cmI0eVNNa2tRSU1nN2pLT3k0eGZHam5TdWN3Nkl5YkhQSHY1MkxRZEdVSzhHLThUOXZ0ODlmRFR6R1l5c3N5cHRScDk2RU1HSjNB0gHPAUFVX3lxTE1uSWF2dnExZ2tpVVk0dHFmSGc1bGFrNkVDU1VBZ3Vaa3czMW1qZlcxWldUSTFDcS1WdnJ4OWJPSkVRSnNoNld6amtST1g0WUY1Q2hTS1J4R1J1Sm9tb0VqVFJYdGFsQVAxT1hVSG13MGFBN2dodW1EdWhFZ0hjWGxFZGhpcW92QUVzZ1k1LUd6Zkg0M1FoNmRlQ3VMT3ZFcXcwQ1NrOXhxdkFmdEg3bUFKaDF3M2JCN3NvN2xIYWNoSGgzRS1GcUNub1BlMnpwaw?oc=5",
+          "date": "2026-12-13T15:35:51.000Z",
+          "source": "Free Press Journal"
+        },
+        {
+          "title": "Mumbai Cyber Police register fraud case after senior citizen loses Rs 15 lakh in digital arrest",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQc043cjdPTW1OcWkyRnlrMzB4U01wc1huTWczYkNTTWtSbjVDeWdBX3BVU1NoaFk0VlpKUnNUZEV5N21td2tDM1k3a2Vad21EVWc2eFdwUlp6Y3lsNWtTcHJ0UmpFS2RzOTVSRWdjTzBla1dIUmhmLXd1OTlPN1hOY1lSS2VhVUhrSDd1NEdjRzNCd1V5SG5MOXlhTV9mOEp5cmRia1ZVVjlrSmM4OEhfYVJ4VGYwNUwwTGtyVDRmMW5Tb2xsTEd2MFJKLXhLZklWSWNISHRNZWJ2a2hWSUIyQXpPRWxaM1FKQ2szX1otc2x3VzVxYThZLUpVNWtQd9IBgwJBVV95cUxNalFkZ1d1TlJXV0lkUy1WbWpXMTk5WWVGYkhnekd5bE1hWkFPeGFONmhfNnFoeTUxQWI2dGtJdTVxLUNzSDBKUU5Rdms4OFI4Z0FXenh0U3F3YVpzWFNuWnJnSnRtWm5YNEFIU1R6cjAwS1FXbTVWdUdpa2h1MzRPRlRLSUh4dVJjaHlNX0d4OVpSMVBtSUptOXB6SmR3WUhuM0xxTW56RDFDN252bDllQk9VNmgwRkI3SWlrQ0Q5ZzFNWU4yVTlEbzRGWGo1a0dUeE5qTHo5VlNocWdMWFNsX2FnRFJId0NDMWc0ZnBOYU4taVFDazZBbmUtZE5pMy12bmlv?oc=5",
+          "date": "2026-11-11T08:00:00.000Z",
+          "source": "The Times of India"
         },
         {
           "title": "Mumbai Cyber Fraud: 69-Year-Old Retired Mazagon Dock Employee Duped Of ₹15 Lakh In Digital Arrest Scam; 2",
@@ -713,12 +701,6 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMVVRblJad0o5MjFYcDhvamVITzU2OXhheVVYR2JMcllmel9ja1lVYVB0cHhqeE41b0xIaTNCRkVTM0txMEZBX1FEVEFHdkZIUlJUWTZJUFNHMEVrMGRpc01yQmhOWWgzWF8xemtHbUpOTWt5Y2ljQjNpYkY0MnVlRmVKR1FScHJ6Z1E1TGdqajVpTzBEXzhLdEJQRkZNWUIwbExuU2NKUmE5cHBXYVBNZHBVQkUyRHdQR2xTbWZ0Y9IBxAFBVV95cUxOZGl6OVFrQzdMV2tqSzdWWDNOdWc5ck1Jc2ljLVpWQnBQcDB5Q1VHdDc3WE1sODE0YWtpTUIzdmt2N0VZTWVtaXRwOHIwdWk0aDRLWnhnY2pJWWRRY055TjZzc1N6TFpQSU5IYV9Ha1lJSHZGZDZCMkhHbXR0X1B4ZmUyUGdUWWw0cFliVC1QVi1XS0VxRmMwc0Z4ZUlZdHpDMUc4cURzV0l0U2VvV0x4bTRqOUpYbzF5elJHYnlVcEg0WjYx?oc=5",
           "date": "2026-10-30T07:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Mumbai: Mulund Police bust major cyber fraud gang; 255 cases detected, six held - Mid",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOdURqY29PYm1NbG5CMm16YnQ1S291Z2xDSTRndmJ4Ql9oQ1EzUmFhOGFlc18zTFVEdzUwbWxHeGUwMDVLMG43aFR1Q1RIUi1yOVFidXJvS0FaVFlYU2tyd2JRMFo0SDZrVEZ2V1RQS2FTV3c3Ym9rNi1QX21RTzJtVDM1TEdfNEY4cFNVOXJfZHlSbzUxOWxrM19yQklvSExWYjBRY2p3VzZXcjlYVXd4aWZ2dEZpeEZ2VEIyWVk5bWVBa0dJY0IyNGIwN3U3VUNIYUhUZWFaV3FCOG9EZlk1dUxKZjNzSkZuNmJlSDJDdG9qX1FnS000NmZ4YTRnUQ?oc=5",
-          "date": "2026-10-29T07:00:00.000Z",
-          "source": "Mid-Day"
         }
       ]
     }

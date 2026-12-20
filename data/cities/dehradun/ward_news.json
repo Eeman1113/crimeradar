@@ -1,11 +1,17 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-13T19:25:02.973Z",
+  "scrapedAt": "2026-12-20T10:28:58.757Z",
   "wards": {
     "277": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Vasant Vihar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Three thefts reported at Vasant Vihar office; employee threatened with weapon",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUktTzNjVGphcF9FMkdHU1NmS2ZQZ3pvak9lMEJBOG5xWld4ZVVTNGZmZjBxSFRpeDdaejdUa0ZXbHBZaUpqNmFFZ1FjcDB1UTU2VnhqemNadURELW5MVk8wWHNuV3ZhZEdGSWlUM0hpbzY5OG00aDA1aGU1eWpraFI3UVBrWWdCcE9JaVRjM3p4MF9pcVEyYmthR0ZtZkZ0NEE?oc=5",
+          "date": "2026-12-17T15:21:31.000Z",
+          "source": "Pioneer Edge"
+        },
         {
           "title": "Notorious Gangster Injured In Dehradun Police Encounter Over Cow Slaughter Case",
           "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLUVOVXpvVmNfZW9jREZjT0pXZURlSGkxd3YzcDU4V01SRnZwMnlIaUtwQXVvR1ZEMmJWLUJYUW9QMUNqaWxMZWJDQnM0MTZ2MzhMNHk5NFFRSUZFV253cHhPTGZEUHJaQWtJQjY4ZnRMd2Y1c2ZtZWg1endlLTM1TFRacG43NGNHYm1IVFJQTTk0aDViSXIwUUJZSDlBUHpybXRoQVdrUG9MX1BUdDZQckRpOTl4MXV3Mzlj0gG-AUFVX3lxTE8tc2I1RTA2eTAtT3VPRjJNLV96TVotdzBnMC1QSWljZjdUdHo2bjZiOTNpek9NcVZpOGMzeFZ6SVVRY2dVanVzSHFRVEY1bWlia0NLRGpDb1pwQkNBQ3RFZGVzQjFjWEdGZ3lQaERxT1NqRXYxVW9rOWwxUGZsRXFBT0h3SHZISG9nd3k5NzZfa1dpbWFUNU9wSEdiWVVjYkJwamxBX0tsWFVNTmNQNzhmMXBENGp0U2wzdlZIYkE?oc=5",
@@ -23,17 +29,11 @@
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZURLM2VTNDRvWlExVVFuSzhNRzJmMlB1NERNNlV5aEtMb3luaUZCdmcydThzUzRVX1lVMU92ZmV4dWk5d3REVjIxbHRZUWZkV2N6WlJxZFE3QWhXNk9vZ0xtZXdvX1JlNXBWVW9sR29TUUMtaU9ha0tPNlF4c0pvVzNXMGd3d2dhWWtzbjloUWYxREkzOFdXQ2J2V25sX01BQnZnWXh3dE56YWtMdlRnWjlENy15VXdiSlg4MTlXLUg?oc=5",
           "date": "2026-11-25T08:00:00.000Z",
           "source": "Prashant News"
-        },
-        {
-          "title": "Man arrested for molestation, threatening woman to withdraw rape case",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUDdtQXlsWU1Oa3l3ejJVMWFiLW1vVHBQdmI2WWZuM2JFNE1Ea3ZoUWpYVjVMbGpQSlJFcndSVzZOTk4wdnBVV0E5R3ZBeWVqQVdsblNKVWVHaWJwUWNoTXdtQmN5TU5wb2tvVUdieWduT09CMm9Wcmc4RnNGS3l3QzRXYmdQY1NBekgzWVowQi15MG1FMXZv?oc=5",
-          "date": "2026-10-27T07:00:00.000Z",
-          "source": "Pioneer Edge"
         }
       ]
     },
     "278": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Indira Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -49,51 +49,58 @@
           "source": "NDTV"
         },
         {
-          "title": "CBI arrests Dehradun bank manager, two aides for bribe against loan",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2JsenFUNHNGaE9sTWNCMkZCVXVoaDM2ODUtdWptUFpEOTNCNGV4NV9uWFYwU29lbnhCT0ZvSjJLdFczWXIzeDFOM2s3dVlvaXNBNG5VODIwZ3ctZzJMRHpWZDRmMVlZZHNka1hHOU5zUFg2dDd4SjVLM25naE1ybnRhR0ZBcGRlY185aE9EaDViVGh2WDdpTG5yam5Sa01XcDhvc2ZGbE_SAagBQVVfeXFMTVNibHpxVDRzRmhPbE1jQjJGQlV1aGgzNjg1LXVqbVBaRDkzQjRleDVfblhWMFNvZW54Qk9Gb0oyS3RXM1lyM3gxTjNrN3VZb2lzQTRuVTgyMGd3LWcyTER6VmQ0ZjFZWWRzZGtYRzlOc1BYNnQ3eEo1SzNuZ2hNcm50YUdGQXBkZWNfOWhPRGg1YlRodlg3aUxucmpuUmtNV3A4b3NmRmxP?oc=5",
-          "date": "2026-11-19T08:00:00.000Z",
-          "source": "Social News XYZ"
-        },
-        {
           "title": "CBI Arrests Three Including Bank Manager For Seeking Bribe For Sanctioning Loan In Dehradun",
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMi13SDRsVjYwZFJuZ2IxN2ItRUF2SDhHeFJNellXM2RNVzdXOUt0Y1NXbklZM0M5TXpCVWZiVF96LTE2WFU2STNTb0RTeU85eGRkQUlyNjc2bnJON2JPNTJWcXVYeVdrSV9sM2poWFZnMEFMSm5pdTQyd1VWMjgzQnFrZ2NOQlB6T1NrR0NWQk5Ca3BWTnc0WndYNVNfVGdpZkxHdy0tM2RxM2FzZUpVTWJTQnZob09obFNCa0doR3F1X0k5NWh4bzJQZ3p6MUh3S3FzOW1pY3duUnhubXNGS0M2a0l5OUph0gHuAUFVX3lxTE02REpwNWdVTEV6Sm9IVDkwc3JDOEE4NFRLcXg1S0lFdXRYSndzZ2dmaVZmV3JlUW11VVltZkhsaktfLXcwbFBqbWdmUUJsV0duU2ZRUFZ6cDVjemMzN1dWNld2UHBLNmJwR1RVc0VxMEttUVVtVm5mNWtWWXB2STFtVkh6X0hiQl9NVzB4S0RvTEY4OWRvS1VCdHlIV0FJRlVvU0d0bUczdVVrUnhMdEtBQ3VuZVdjM00taHZrT1Y3ZWVjaU9IQTJjX2pvVGpWOHU4N3NEV1RlTFpfTUNJY0pselBVX2xwWENwTnRDSXc?oc=5",
           "date": "2026-11-19T08:00:00.000Z",
           "source": "ETV Bharat"
+        },
+        {
+          "title": "CBI arrests Dehradun bank manager, two aides for bribe against loan",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNU2JsenFUNHNGaE9sTWNCMkZCVXVoaDM2ODUtdWptUFpEOTNCNGV4NV9uWFYwU29lbnhCT0ZvSjJLdFczWXIzeDFOM2s3dVlvaXNBNG5VODIwZ3ctZzJMRHpWZDRmMVlZZHNka1hHOU5zUFg2dDd4SjVLM25naE1ybnRhR0ZBcGRlY185aE9EaDViVGh2WDdpTG5yam5Sa01XcDhvc2ZGbE_SAagBQVVfeXFMTVNibHpxVDRzRmhPbE1jQjJGQlV1aGgzNjg1LXVqbVBaRDkzQjRleDVfblhWMFNvZW54Qk9Gb0oyS3RXM1lyM3gxTjNrN3VZb2lzQTRuVTgyMGd3LWcyTER6VmQ0ZjFZWWRzZGtYRzlOc1BYNnQ3eEo1SzNuZ2hNcm50YUdGQXBkZWNfOWhPRGg1YlRodlg3aUxucmpuUmtNV3A4b3NmRmxP?oc=5",
+          "date": "2026-11-19T08:00:00.000Z",
+          "source": "Social News XYZ"
         }
       ]
     },
     "279": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Indirapuram\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "280": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Niranjanpur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "281": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Turner Road\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "282": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Majra\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "76 held, Rs 1.35cr drugs seized in 2-day U’khand anti-drug raids",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSXBxdS1TM0lwS18wWjJJdlVWOTZLbjk5NHVPdlR0dHRlWkk5ODZGWFkwbWdGbHdCeGNiQ3pOVzNPYTgwclpZVFJEaEZVMHROVElqZUFfRnhEczJiNHd3Tm9DVmVKMGM4Z1lZbWUtcVR6QUlLU3R2SVdWMG51a1VtRDhXUEdmTF82cHpIQldZcXZOZnJMTHdBSVMxU3c2YmYtaEhnQVd1di1la1JubU54V3hjOFVLekNlYnU4d0RqcWtYT04xMnFKQ3NMb253UzQzZnQxRtIB2gFBVV95cUxOWWg2VzZySFNDUUZtTFE0UG1tMnZGa25sdHVnVldPeGVqZk1NTmVwdmJmRy1nN28wTE5LMG1saGZRQkdEZWFLTFNuNndDTUZhcVVPZmVhcWRDOERHODI2Vk9LWDluRk9wTHdnVHo5eEFyU2hsQXF0OEdRSmFOTmtZdEQwT2ZGZ0llcFVhTTZ2d0FHeXZRcTh2TjdySUVRSHhFYVhLY3hGVUVsM3I5LVotVFc1ZGZUeUhtLVBiRm84d0xSMGw0bUlQQ2oxazc1UlNwZHowUnNCWXJIQQ?oc=5",
+          "date": "2026-11-26T08:00:00.000Z",
+          "source": "The Times of India"
+        }
+      ]
     },
     "283": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Mohit Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "284": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Shri Dev Suman Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "285": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Yamuna Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -105,7 +112,7 @@
         {
           "title": "Uttarakhand police to question Jenny, Harak Singh Rawat in 2003 alleged rape",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdm1uZ0ZXbUEyaC1nZjRoSTlyelViSXhxQXROQjFmdEtoM2NiN2JMSGlYSmxtaEpkTGVkRGtBVHFGaFlEVFVyMDROM0N0djl3VjctZHNxNVBwbGpacDVVMGtKbXNyMGl4U2FqQVJDZUJfYVdPTTlRUE9rcFFfdUpleUFTSHBiRDNUMGhydDhTbXEtNGRUSTZKM0ZsS3JBMjE3R1g1U2l0M20?oc=5",
-          "date": "2026-11-20T08:00:00.000Z",
+          "date": "2026-11-20T16:18:18.000Z",
           "source": "Prashant News"
         },
         {
@@ -117,7 +124,7 @@
       ]
     },
     "286": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Kanwali\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -129,27 +136,27 @@
       ]
     },
     "287": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Govind Garh\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "288": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Shivaji Marg\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "289": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dronapuri\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "290": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Patelnagar West\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "291": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Indresh Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -161,7 +168,7 @@
       ]
     },
     "292": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Gandhi Gram\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -173,27 +180,27 @@
       ]
     },
     "293": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Bharmpuri\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "294": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Patelnagar East\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "295": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Lakhibagh\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "296": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Deepnagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "297": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Defence Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -211,29 +218,22 @@
       ]
     },
     "298": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Krishan Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "299": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Kaulagarh\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Doon student dies after bungee jump; syncope attack, cardiac arrest suspected",
-          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcEY2SlYzZkxmcUUwQ3BPRGlZOENLNG9MNHh1QnBNc0JXZ0NmV3BGOUVkdnhIRDV6bzRnZWg0X2FWRE5EcThXa1EzaVhMZTI0bFB0bW9lcWNWWnIxMjFxaEJlMXV0aEFIcE1GREU0RnFGWjVhNm1UOVNqb2EyVjFfS1JCSlBYa0RRQmxIT1FCTVJ6SmNFbmhNZzk0bkJrd1VPVTZuZzdqcTRiNDdtSlItalptZzM2TkswSDljVFlscmJkSTVhNW1qRFZxSFRscU11QXEwdHBKeVA2aXc1Mk9reklFbDBfQdIB6wFBVV95cUxQdHVjNTZkUWVodEZSR2hZZTA3TENpOS1MamI1WkgzWVFxcXE0aUc3M0xoY3F6QnVqeHltRXV5LVZtR3BjVkdPbFc2dDFOdVRCc3l4WXNmMXFSekVZWFRYdWlyUFhJSHZJaVc4QzI0RFlYN0s3UE5MTVQ3VjAtakF2TEVEdUJfR3lLdWNfaXIyUUVjNjlQVnlRWmZlS2FEYXBaR05qX3FCODA5M0RvZlY5b3U0NFJvMkZPNW8waTYwazFXa3VpMEh4cW1SRFhFUEZKczdwM013bzZPNUNTWHVpNzB1dVJGNzVzT3hB?oc=5",
-          "date": "2026-06-18T07:00:00.000Z",
-          "source": "The Times of India"
-        }
-      ]
+      "items": []
     },
     "300": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Ballupur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "301": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Khurbura\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -245,39 +245,45 @@
       ]
     },
     "302": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Tilak Road\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "303": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Kalika Mandir Marg\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "304": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Indira Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "305": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Vijay Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "306": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Hathi Barkala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "307": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dobhalwala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "308": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Clock Tower\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Cong holds bike rally seeking justice in Rishikesh resort murder case",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMXVIT1EzNnZ1cGZubFg3SUVHek9xNVJ1RU5JbmNob2ZieHZrbVg2LWxRZHkzWE9RSkdnQWVwaVBlSG9tSUhSeW55UjFfMmIxcWxIdUplUVYtc0I4bzhBNmc1emxBR2duUVNvaFQzNWwyakZheGFqdEE5YnhuUmMtSXJpU0x6Qi0tdUQ1WkFZMHRYM1ZHM2VxRE5SejBYMXpsOC00WkVlS1QwS0N1LWhwMVlGMllkck9EdTRqeU5HWTZ4ejJLWDM3dGVjLWwzS0RNSWpzV19aR2pTLTJmYVHSAeMBQVVfeXFMTmVxNzUzaWZmN3EzS0VUN3VjXzAyY2dZYVo3aGtrRS1RTFJkbWR5ZlQySlRLUUJhbE5udUpUcEVlTkdCMG8zanFEUzRiQmNFbzRqV2Y3WDRXemhtTXNrOUZLNnh4T010anNwOFVxUjJ4MnJuVFdWc1VtbVBqZmZodkV5RkpCUGlKOXgtc2xnMXJ5cTI3aVAxQTlGQzFiZmlxUXkxUVdCb3dic2J0cjZ1TjJ4U0MwMlltc2F0eXR5a0VnN3NLbGtjdmVtdlI3bnp3Q05xbzhZN3drRkUxSzlkdTV4NWM?oc=5",
+          "date": "2026-10-16T07:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "Congress demands arrest of CEC Kumar, holds state-wide protest",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVDJjUERhRkY1NFFTQ280eUVSZkVscFhON0paMzN3aWtocDYzMFM4b24tTlQzSjhKbUFUbEZRbUw2NU05T2Zacm0zTkEzekRWajgwdm1DS3dxU0EyOHpXc3dqNGI5emVkdVFXN0FJcVZHd3ZYaVktLVRZR2t3NFdRSktJSGItNE5UOVFPU1Vn?oc=5",
@@ -287,52 +293,52 @@
       ]
     },
     "309": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Race Course North\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "310": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"MKP\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "311": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Bakralwala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "312": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Chhukhuwala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "313": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dalanwala North\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "314": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Aryanagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "315": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Rest Camp\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "316": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dalanwala South\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "317": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dalanwala East\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "318": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Ajabpur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -344,30 +350,30 @@
       ]
     },
     "319": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Mata Mandir Road\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "320": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dharmpur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "321": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Nehru Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "15-year-old Dehradun boy found dead after Diwali visit to friend's house; family alleges murder",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0F3emZMc0Z0QU04M3doMkJqUTNkbXg1dFV3MDVpYnlQWFhreENaZUs1c2wwV21EZWVWODVMTFNhUHE0SXZ2dVYwVENxcG02MGhBVlJXd0lXTlRzZkFnalRIM1U3ZmoxU2pXWEh2b0JEb21GNlgtTzNJLThJcnhKSXo3Y3pZR0NZb0szMmpSTVZLZTU4Uk05RGJkd2hKaFJPdTBkRFp1dnBxa0FMNkFzREEyR0YxdE1xUmRyNlBlR3Z1bVducVdCSzhjaE1Jeks4WW1ld1BmTjI0X1NTQU5CTkY2ZC1TSWRPclctUUc2TzdNckJIRTY5Mld3Wk1kd9IBgwJBVV95cUxQNXJ6UUg4THkxc0JMV05GNjZ6bUJROTE3SjZjZnhOcjBGbFBDOXg5MGRnRHBlYkVkSWpCYWZjRjBjRFBodGd4VzdFWUVMWTVqMDc4S2laaGlteGp4cUdBVlZtaTZhQml3dy00R0xWTHpQM0YzcEJhUk9VX0ZkQXR2LXlQLXZWZk1XMjE2ekJOVW1IUGhFVnRsOHBMaktwTHhFMEZXejlWY3hURnM1MnFPdVZDMTVBUXNZUnREelZ3M2ctTW9GTk5yN2ItZm45X19jTndIX2doMFlOV3M2Y3dUSTZJZkdRbEJBWUZiVnpsbnZQSHIzUG9UMnZqNWpFa01kY1I4?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "The Times of India"
+        },
         {
           "title": "UK07 Rider arrested again over abduction, assault charges",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQktPY1dOTmExZnhESFJ4STA3ZTV5bDBPY3NNUjBCY3JIeHRrMkNNdEVicFJfbjRXNjhSMVFwSHpCQS02LUNRZE9BWWdwb2Rlb3hQYTJmVjRYMzlleGZTRFYxOTRRbFRKTjFRaTBNZWhwd3ZSVkhwZVpKTnVyUVdQR2dMWDZ0ZVE?oc=5",
           "date": "2026-10-08T07:00:00.000Z",
           "source": "Pioneer Edge"
-        },
-        {
-          "title": "Bigg Boss 17 fame Anurag Dobhal arrested in Dehradun with three others over alleged assault on brother-in-law",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNakF0S3lKWVZnc3NKcHduMzZlWVFvZ3JldmxnX1lzOElvZmY5Vnl2Y2pSNkJrWkZzRFI5YXJ6VmxiVDRSWXRuM0Vma3NiYjU1dVVVOUllVmNkNTV5YVlEOEc1WG9qV0FOYzItWl9KN3ZyUUVOX1N3dFJmVHlLY0x0ZTlpZ3hoaHpval8wMFp3MlktWDJKeGx6RjNyTTV5SERHYXFIdEJTcjE2NGJnNlVHMEFBR2ctRnluVFNBbHFQZmExU210T0hFRl9RN3NQU1pabmNFNEtFU3kyemNSWWZZYzUxcmItdXJ2MUxMb2JOVzh5aGFkQmpKVXpCaUFzTWdQODFj0gGIAkFVX3lxTFBtSzhUZFktMmE2T3F4WWJSY2dsOHRIYU14VGg2aGpEcXpOOHZRVXdYNW5uWHNCNEdsNURnQ2dac1dhMGxpaFVBMF9RbTRNWkVrUW53T3lCSkVkTmdRZGhXMTBhcjltVGY0Y2NBNkd5bGM0MnAwQjI0WUgyblNMM0V0YnVESnlORDB0YkNGSURCS2VpTzUyVkoydHlkb0xOR29JemRseS1OVVkwVzhKVjgyTzczdDhfWVUyTnpaUElOUmpTVVJoQ1VxYlJSTVFJUjU5cldhZUxRb0FlVWkwMjFhaGdfUEltNzUyeUZEbFFjTjNQcHAtVmI1VGdLYUNiQTI4SDZ1T0VqSg?oc=5",
-          "date": "2026-10-07T07:00:00.000Z",
-          "source": "India TV News"
         },
         {
           "title": "YouTuber Anurag Dobhal arrested in Dehradun for allegedly assaulting brother-in-law",
@@ -384,12 +390,12 @@
       ]
     },
     "322": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Adhoiwala South\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "323": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Bhagat Singh Colony\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -401,17 +407,17 @@
       ]
     },
     "324": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Rajeev Nagar\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "325": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Adhoiwala North\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "326": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Jakhan\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -423,7 +429,7 @@
       ]
     },
     "327": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Sahastradhara\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -433,27 +439,27 @@
           "source": "Garhwal Post"
         },
         {
+          "title": "Woman arrested after police raid spa centre in Dehradun over prostitution",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORFFzOWwxZ1NQODlqeUtzUllyVzRXOGVWR3dIWk8xZHA3U1E5RUVfOVFERzlablhsYUtqY2sxUWRwV1h6SnpqNlFrdnVTbHdIWVlJSjhZN1NXMFg0ay05dkVyQzZsUkZiYUxKOVBPOHluSUszam9EN25acnZPdnNwem5lSnN6ZmN3Qm5WcTlPVFRjV1oteGdXNFJTNWN1dUdvOXJ3VUJrVjhSU0Yx0gGyAUFVX3lxTFBVTFJnYl9rQnQzUnRXN0R3V0htanNnZzk0TUJmZVhXaHRBY25JbGFQY1ZZaDBITHBNek1YZWhkbk8xQllRZHhBRnRBTjZERG5JVm5lclN1YWNHRlV2RzIwOGZDS051a2NIU0RicndLQnAtRXQ3eVhRSGRWb05wX3BFU19IeTR3MVpuQXUxc2FreTNfNktjRDNwSVBXTUU3TEFKcmpUS0ZXcWV5Q2Z5cUc0bGc?oc=5",
+          "date": "2026-11-14T08:00:00.000Z",
+          "source": "ThePrint"
+        },
+        {
+          "title": "15-year-old Dehradun boy found dead after Diwali visit to friend's house; family alleges murder",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOS0F3emZMc0Z0QU04M3doMkJqUTNkbXg1dFV3MDVpYnlQWFhreENaZUs1c2wwV21EZWVWODVMTFNhUHE0SXZ2dVYwVENxcG02MGhBVlJXd0lXTlRzZkFnalRIM1U3ZmoxU2pXWEh2b0JEb21GNlgtTzNJLThJcnhKSXo3Y3pZR0NZb0szMmpSTVZLZTU4Uk05RGJkd2hKaFJPdTBkRFp1dnBxa0FMNkFzREEyR0YxdE1xUmRyNlBlR3Z1bVducVdCSzhjaE1Jeks4WW1ld1BmTjI0X1NTQU5CTkY2ZC1TSWRPclctUUc2TzdNckJIRTY5Mld3Wk1kd9IBgwJBVV95cUxQNXJ6UUg4THkxc0JMV05GNjZ6bUJROTE3SjZjZnhOcjBGbFBDOXg5MGRnRHBlYkVkSWpCYWZjRjBjRFBodGd4VzdFWUVMWTVqMDc4S2laaGlteGp4cUdBVlZtaTZhQml3dy00R0xWTHpQM0YzcEJhUk9VX0ZkQXR2LXlQLXZWZk1XMjE2ekJOVW1IUGhFVnRsOHBMaktwTHhFMEZXejlWY3hURnM1MnFPdVZDMTVBUXNZUnREelZ3M2ctTW9GTk5yN2ItZm45X19jTndIX2doMFlOV3M2Y3dUSTZJZkdRbEJBWUZiVnpsbnZQSHIzUG9UMnZqNWpFa01kY1I4?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
           "title": "Two arrested from Shamli in Dehradun land cheating case",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWjlucFlyZTFJSnQ5T1hFVW1hM1FLWXFnTXh5NWRyZHdTTnM3M2tYcUt4Y1o3ZEd2X1dDa3ZkTVFWNDFUVnI3MjUxZXJJTE42UnFvRFZoU21uZnFyR1FtRURKTEp2M3N5TENrdEttdE90QWpmR1dTcmNuRHpiaUN0MWFDQUllcE90MFVfUG1B?oc=5",
           "date": "2026-10-07T15:28:26.000Z",
           "source": "Prashant News"
-        },
-        {
-          "title": "Masked men try to abduct woman in Dehradun; police form teams to nab them",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOFAzWUhBV2YwXzFGWEJPcU1KRnJtSkdxaENtczhvMWZHTml1QzJNTjdMNndaYWktNkhMTEgxYmRGR1NQU2U1UjE2cE5nUWhveE1FNUhud3dSZGtFZFFTQkUzQUFfeEE3R1pBNndPVF83Q2VMM1JGaVAxUmtXOGtFamhQYVF5WXNqMzdMRTlIOHJfODNRcUhQczhua09feWZScFU0V04zWmlhSHY1SEZxc2ZvNm1sLXotTnQwNUh1clVCTi1yTzkxc2N0R1QwNXlqbFY1Z3E5OWlxeV9r0gHiAUFVX3lxTE1uRzBTX2FjWVE0Z0wwU3ZlRkZnM0dKVlAyYm8xTlJjZFI5UDJhM2tvTS1HWFpOaXQxYno5OW81LTkwWnppWTVyQkk0eURTcXk5X0NqY3kxREVxUjdtdEQzczFub01uaWJhSTVlN0xSNHJVaUVDYUlLVndXZHdsOGxhMHhIOGhod0p2WlEtYS1VX1c5dnpMeGJQTUhTaWZCSk9odmlSS1hDX3Y0MHpNU3d2UjFpSU1ic3VVdTNkRHNBWGR3OHU0OUxJTEtGR3ZmZ01GUmpRWFY4bXlGSHBYR29SbVE?oc=5",
-          "date": "2026-09-26T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Girl planned kidnapping in Dehradun: Rented car by giving scooter as guarantee; had money dispute with woman",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0gxT29nbW1aVGE4OFUzaUxrSjUxWmVfZS0zb1JBaGRLZ0JMS2Y0S2N0OWk1QkY0dmMzZUpKNHY0SFptY1U3VUc2a19OOVkteVB2ZElXUmZDOU5aUnQwa0QxWVQ5Wjg0c3dUMzQ3WXQ0YU5pVjlrVW9HQ0hPeUtoaFpoY3o2Xzg1bkVCdkkzM2tKcjU4ZjhBcGNaMElYYzU2OVhpSDZOb0ZtaHFJSC1kU1dKb3Y1VDBYcm9OSE1vb213Qlp1R01BOGlBVdIB0AFBVV95cUxObUJKbU0tQVNxcWJQV01qUFJZNW9saTNqMzFyTGlfcHhsREloQm1LZ09yWXhzRHhCZVdGOHJfRGZBeDludlBQZHZtVkxKRUhZNS1Vb3VMSUFTSVUtckZUQmg3RDBOb3RDYmVDV0hGeHZvTjRIZ2tvWUF4cmtJM0J3T1ROZ3EwWjMxSU9QbVZlTU1uSGMtWXFNQTY0TmxsYjRrUUdTRVczS2JJLUNaUlY5SnRCZmRJNDRFY1hwTEdqbjVyZDBZQ1dTeWFhUmxvaHZj?oc=5",
-          "date": "2026-09-23T07:00:00.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "328": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Rajpur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -463,47 +469,47 @@
           "source": "Garhwal Post"
         },
         {
+          "title": "UP STF arrests wanted cyber fraudster in Rs 7.29 crore scam; victims lured with fake stock training",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeExkV0xsTTUwVFk3R2dQcWkyY2g5c2tVbmJpZTFjaDZSbE44V3ZEVE1hc3JRS2VMcFNSckZrd29QTEp2RV92YjhZQUlOaXdkcXRFNzNNU2pYVnZ5QlRtQV9NTzBpYm1wMExwZTdfdl9laDdpTXZiWGh2QlNGWjRPdHJrWmRaUUU0dVRCa3c3OXJaZGU1RDgtNGw3NzJSNmg0b1RpcTNwNkNScWFjeGw1N2RCZ2JZRGJxaFhxME85QkdPdFNjS2MzbjdTeGhQSE0yZ0FLcE9PNDZLd2JmbHlvWXhjQkNPTDBNYzl0SjBBNktpNFM4dHJZWEdaNVYtRC1QNTYw0gGIAkFVX3lxTE8zdDBOOTZpaDgzYmQ3SG9ybkE5a1o4SVZTcjZMdUU5RXVSVjh1ZF90bzdxTTY5TUF3b1lFUWdHSm15bzJOa2pwTXFWcXBFd0JTel9TdWdhXzg0UEg4MTlaTzlEZHh2dWVYQlZTREVEX0tORlY4dElSamRBaEJFb04wNEk3YW5vZ0dNSnhyWkF2SFowLTFkR0hfZFJXd3d1bzE4Q3JIVlk4QXZMNXVYZjVyeVIwSFgxS2ZDa2c5N3FNaFZVMTJPb09uOXZMbS12ZHZqdldxbzlXNHpFWFdzdGlYeU90V29NV25jTGNmZDAyQ2l5SG1tSWZGOWczWWZMVnNEUVZrd0J0OQ?oc=5",
+          "date": "2026-09-22T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Mother among four arrested for allegedly selling minor daughter and staging abduction in UP",
+          "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQc290RmE1R3VZOTJqbFk1eGhodGRGOFNQR1JxSElKQ2JYNVZ1WnNTRG1EYzV4MFdqeTBVdnBzRW1YSkFjWjBCSmtDSWVzcjBGS2VZb2RIV2hNUVpyYnVKYmFDMFJFblRkUC1KbmpQdnhsOE5OdGR2MXloc0pCenJwZ2tRS1liQk93T2tOUFF4UV80TUVhUEN6Y1dRbEU5Nnd2ZFJkQmVkVmZpRjdJQ2tSNjljU3ZpMTFObVhVc3NXeHFJeVRPbFpsb2owT2FPUDBMUjF6Tll5UThOOElacG5jNzJfM0w5aVFYbkhpVFdn0gH7AUFVX3lxTE5hMXgtZUVGZUViRFZ4d3BhekFTNnhQQUtBSEx0Q0NJcHczaGpPVml5VlFDOUo1RHZKYkVSVzN3X2h2NFJHWjJHb2FzN0lnNjQxN0ZCcUh4SU44WXNrS0owLTFuM0lQRENtMHJzUC0wbXhEV2tYNUV6WS1YcXRJRnF3bEFZZm1hQ0lUd2stTFZwVEdXdFNEbms5ZkV3cF9KX2t1U1QzcUxYM01SekJISjdlYmdCa21ZUU9jQlVkWTI4eXB4MTlUNkFObmJwLWo5MDFlUXlrTVJ5d1M5aXNPUzdyZTUwMFVWeGtTQThXWFk2ZFowY1RreFVFX1RZ?oc=5",
+          "date": "2026-08-04T07:00:00.000Z",
+          "source": "The New Indian Express"
+        },
+        {
           "title": "Dehradun boarding school manager arrested for allegedly sexually assaulting student",
           "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa0NKYmZ5LVRyU1Y4eU5HWGNtTXJwZVR6NXlmUURVOEtmZVBTbTc5VmkydVZ3R3RXeUwyNHVEekpSNzNndjd5Sm9IVW9YU3hrS3F4RnZPNDJlNlBLVVZSNjdfR0RfSFQyOUVMR2ROQ0lGckdMenVXaGxkUHcweFQ4YVhNaHJBZ2IzU2xlWjNPRmp0aW82aUItOExTS1dHZl8zeWZkVjVYdktKSXhZMGptVUF3WU9zZVRiZW56YnItZnZMal9MME1kV3hKMkdscjTSAdwBQVVfeXFMTnk5V2l5YVljVW41TExJRFRXUXpGSlIzVmtvdnlmUE9Vb3FOeWlreVZVTXcybXp4dmFsbElBUlo5eFJFMk9rU1d4U254Ml9Ta3ZsbV9xT2ZHOXl0dzB0VE1PVVdDRXIzYXVRUFY0WS1FVXBpLU5IMEI3QUd0U2dXTDJCNU93WTNGWUlfRk0yWVhScElYdkFjZENRYmhycHAwTy1FakNwZjdlSklXQ0xjNUs2N3VJbF9lYndZQzFOUWpkOGh3U1BLeW5wc3lOWm1nR1VtN0pPVTk5Rm5XUg?oc=5",
           "date": "2026-07-23T07:00:00.000Z",
           "source": "The New Indian Express"
-        },
-        {
-          "title": "Police nab 3 for burglaries in Rajpur area",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Tm1PMS1FUHJrVnFORHRXaUFhT3VET09TemczVzREcGFrd2dwSWQtdHBRX2V6bGs0TUJ5WDdFU29td3p4RDdQV1RMUVh2TWd3LU5SclM4M2laRWJ1RTlrWk5wX1Rlb0ZMMFVBTU1jNzBFZkNn?oc=5",
-          "date": "2026-07-15T07:00:00.000Z",
-          "source": "Garhwal Post"
-        },
-        {
-          "title": "Dehradun Police Arrest Wanted Land Mafia Vishal Kumar in ₹6.75 Crore Fraud Case",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tUFJaMXkzUXRmc0NEbUtQMXFXcC1XX2kyNHVBX0dXWVdvd01aVEFTOEtGaEJKOTRoVG1saXdLRG9QLTEzQ09Lc2pDcUpoLU1lME1iOThfSS1WYTVSdnZlUldTTmpWeXh5a3dIR1dZMlROS0VyZmtudDBR?oc=5",
-          "date": "2026-06-24T07:00:00.000Z",
-          "source": "The 420.in"
         }
       ]
     },
     "329": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Reetha Mandi\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "330": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"D L Road\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "331": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Dhamawala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "332": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Jhanda Mohhala\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "333": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Kargi\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -517,16 +523,22 @@
           "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQajlLNWdFZzI2eXY3WmhVR1BSOHBhWmZNczZVc0JHWG1jYWMtRXZ1QmtFSk0xc0ZuX3BRN3BpT2oyTGQyb2psbGNnUENHWHVJbUJGVm50WmI5eTUtNV91VjVERndiSE85eWRhRkJfNm9TN3JDd3YyT0NLcUxiYVJNZkRxVHZsaDgxNEdSVVF2cmYwMlZhb2VRMDg4TlBVTFFLY0pzcklnVmp1LW0xR2xYMWo4OVRmY3VObW9NeWxjN29zVUtOWDZob3ZQWVFmTDZpOTBXWF9HNEJKdW5yWW9sakRKVUNNZkJP0gHuAUFVX3lxTFBSeE9kaUJlT2IxZlR5ZUtTWGlrM0NmOGplQktvRDM0cWUyVzV0NkQyTlpvVmFwYjRsS2FZOXlCVnl2M29JMHBIOWNTZ3otdmh1azk1dk9XdFA4ZEJQLXRFcEVTQWFNeVNaVXFnWHVQT3JIN0oyU2J4V0dJN3ZKaUhlam1tY1dBNHJxejRQcGVMZzZUWW1SSkdYWXlUNTVmZ2J2djFqSjB6S0M4VFd2TnFJQmNMeWRGYmJRaG9aX1ZrZEZ5bTZNR3ExNjU0emZfaTdhZW9MQm90bDVCTFFSYWFVTkl6cmdmTjRWMk5SRnc?oc=5",
           "date": "2026-08-19T07:00:00.000Z",
           "source": "The Times of India"
+        },
+        {
+          "title": "Court orders FIR against UPCL MD after driver loses both arms to live wire",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTVp4eUpEY3pWcU5RQW5RdUFjeHVIUUpjTWlhaHlXVVdRVW55cFJCMW16Z011YW1vaFFkSmtxTExDVzBLSnZpV19idVJmeXJDaElZd0JpeTZrZ0RuT0didTRkalhoZXdOM0RlSGZ4c0NfbEtrbFhXcjNvNVJIZHFZUVR1Wm1ZYXhJeWlMdXdkSE9DaXExa3lBb01xbDBDeXhHdzZsS2M0MFBwQThQTmxxZVVSY0NjSHExYXN0NjVDczlhOGxXOVd1V0ZHa1F0d1dDeFRGUVRhaDZyZ2Q2WC1ZWklwZWTSAeoBQVVfeXFMTnJYYnhYVHpDdlVrOXU0RmxNWDNJWmNKTnY5MVRPYkN3NTcwa2w4SGxHcG04MDZjcXNtam9qbGc2QUp6TEZ6NjNBcUgyTGtpVko0NElwdlVZNENYQXdmM1Mxb1pvM25Ral9STDNLYWtBNkdvZVNoUmd5SFV6R2tTLVU5N0lmQWhtLXFRenZ4T0FUa21wRVdfTTNVazI2ZTRfTV8weUN5MnpsemVLb2VRSkpncEs1Wi1mNjF4WndMRjhaQUVjbXJWQ3h2MnJHUE1wS2FZUjFyYndQcEM0MFM3aGNXcThlNlFLYk9R?oc=5",
+          "date": "2026-08-01T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "334": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Race Course South\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "335": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Karanpur\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -538,7 +550,7 @@
       ]
     },
     "336": {
-      "cachedAt": "2026-12-13T19:24:05.549Z",
+      "cachedAt": "2026-12-20T10:28:00.906Z",
       "query": "\"Rispana\" Dehradun (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {

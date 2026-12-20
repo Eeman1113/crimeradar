@@ -1,9 +1,9 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-13T19:28:35.854Z",
+  "scrapedAt": "2026-12-20T10:32:34.132Z",
   "wards": {
     "1966": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 2\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -11,31 +11,57 @@
           "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3lzWXE1N2dFdlg2YUN4bGN0OFBmQkQzbURIUUR6dWMtaGt2SHBYXzBJUEE1aGNaNHFWYXNJR092NFNENi1SczRnbi1tNTZfSWcwbG53ek5MOVpxV0RuMVhFRDlPUExGcnRZY0lfQ0ZjM0FtOEUzTV9Ha0xHbEZsMGtXTEdrZjFzLVFSQUExRURXYlh4VGIwR1JRRC1wRkpBTFZLNWVxOGNyemFiQTlRMS11d1NvRU45Y2lsT2tqcmFyZldKQ3JWQUd1TdIB0AFBVV95cUxOZjRIb3hZanBYMHZNQmZnMGN6TjRGNHZzdDVKcGNMYWFTbGlrVmJORVh4UERUeGJfZnJEX3JyT2xSM2YtUDFlQTIxSlFGNUQyNWR0NFBkaDFYWTNkc25xU0tyRGlrSTV6RGZzUGphYkR0YzlrUm1obkNCVG5HbUJKdG1RRmdsRW02bUdGSm1QTVBVWUxMVjNoVEtnaFBaeUV3THo1Z3BwNzlLdDlsN0RaNjBkTDh4RlFzQ3lFYS1GbXMtTkFQZUN6eUJOVTR5WDhO?oc=5",
           "date": "2026-11-05T08:00:00.000Z",
           "source": "India Today NE"
+        },
+        {
+          "title": "Mizoram man gets 20 years RI for sexually assaulting minor",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd0RsbnI4cVF1SGo3QXF5ZjVkMXZyQWFJWnpfaEhCLWZacVozcDBSdHVuSWdPWVh2MVExY0hQbF9SSkd6dVh2QlI4WFFTNFBaR3dhUzY2STBDcV9maTZYRFJLY3ltWGpBck5JTDM0OVZaekVyWHhTMVY2VjNZeVZySFoxTW84bERFSkJyeHdmY2REdnpqN0F5bkVMXzAxSWpvS1hJZW0tT3V4WHh1QkRmbklLeVRteFdZVnV0blU1Qmk5MnlOLU9ocW04THpOaWfSAdQBQVVfeXFMT0xLcmFKUjZ4XzRFelRMWThoLTBCb2xSd1p4T0RLazZiNnNWWjNsUlhNcVhlcHZyMldIUzRvM09Ub1VkY0pCd3ZrVzlvRS03Y0pvWU1ZN3BueFZpSnFVZVhEbDhoRnJxaXAxWk1JMFBILW92blVkM2ZQdHdwaVZMMlBLaFlIaER2VEdwemlUWVdrUmxJWXBrT3BmdWFmTzhDWWVFUVBWOHNId21tblFYekVDa1loSm4xTF9iTFUwcUQteDE2cGhhZ3FmZ3dCZUc3cUtFX2I?oc=5",
+          "date": "2026-08-01T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "1967": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 3\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "NIA arrests another accused in seizure of 236.33 kg methamphetamine in Mizoram",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRE1LdWFIems0VHNXMEdUQnJMSVZ4b2hnYk9jWFhLV1pZRFF0Z0ItVjAyNlpTOHl2OFB5THllODZWQ0k4bTZLbzJTbmtzT2RBNEdVSFYtNXdZaE1lejRKeTNmUldMTWFwZDZQTDlocXlpYWtpTXFLM1RiQWczYUw3WU1BSU5WVTZlTW51UkVESFFaTFVHYkFzMmhvcEdvOUhuWWdjWnJsSVpGYks3dDdibFVEaHFZajlQV09MbUhNdmlPVnFlVVpzeTRoZkhxbEZ4MnVXLU9yak9SZw?oc=5",
+          "date": "2026-11-16T08:00:00.000Z",
+          "source": "ANI News"
+        },
+        {
+          "title": "Manipur Police arrest two drug peddlers, recover weapons and explosives in Bishnupur",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHVNOHdzUHQ1RFQ3eTNzeXk2Wl95c2FodU4wM3JWMTBlMnFFREUwVm8zb1FPWDIxYTJUSmpBY015NU0zMWFobzRBUl9Dd3N3T24yclB1NXBTS0p1aFQ5bml4UU8ydG5HSDBlVFJKLXpOaXZtemIzcDllOElLZk9Uam9STlNGNV9kbm9QYzByQmRKLWh6YkpINHQ5U1h2Rk9CNkZ2aDQ1c1dNVS1CaGpjT2s2MHM4OFFwR2pmVkJlazVER19ONjRhdlhQSG5hbnlaVEd2NzhhZWVGUVNf0gHiAUFVX3lxTE84ZE11ZFFvUFNqc0JwSWk2am90ZDFPa2xPTWpQTU1sQU5VQ1pZTk9Mbl9tTUFVZ1NBdXNMdUV2SXZEeUhhVm9aN08wdlZ1NlM3M0pHcU0xc1ljd1ZpVkN0bkVDTjZ1cHN1RWFtZU5YcXhEU25nRDhBREVyYXBXWm5HTmNaQ1ZiSDRKbmJ1YVY3QzloN3lQbm1qSVhNZVdOU0lDWFFpRE1GM0lYWnQ5X2ZlQnpiMTlIakN5SU9WTV9GUDlOSVN0QmZLSDRXalpNcFhqazRTN3o0MjhhM2t0QTF0d1E?oc=5",
+          "date": "2026-08-30T07:00:00.000Z",
+          "source": "India Today NE"
+        }
+      ]
     },
     "1968": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 4\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Manipur Police arrest two drug peddlers, recover weapons and explosives in Bishnupur",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHVNOHdzUHQ1RFQ3eTNzeXk2Wl95c2FodU4wM3JWMTBlMnFFREUwVm8zb1FPWDIxYTJUSmpBY015NU0zMWFobzRBUl9Dd3N3T24yclB1NXBTS0p1aFQ5bml4UU8ydG5HSDBlVFJKLXpOaXZtemIzcDllOElLZk9Uam9STlNGNV9kbm9QYzByQmRKLWh6YkpINHQ5U1h2Rk9CNkZ2aDQ1c1dNVS1CaGpjT2s2MHM4OFFwR2pmVkJlazVER19ONjRhdlhQSG5hbnlaVEd2NzhhZWVGUVNf0gHiAUFVX3lxTE84ZE11ZFFvUFNqc0JwSWk2am90ZDFPa2xPTWpQTU1sQU5VQ1pZTk9Mbl9tTUFVZ1NBdXNMdUV2SXZEeUhhVm9aN08wdlZ1NlM3M0pHcU0xc1ljd1ZpVkN0bkVDTjZ1cHN1RWFtZU5YcXhEU25nRDhBREVyYXBXWm5HTmNaQ1ZiSDRKbmJ1YVY3QzloN3lQbm1qSVhNZVdOU0lDWFFpRE1GM0lYWnQ5X2ZlQnpiMTlIakN5SU9WTV9GUDlOSVN0QmZLSDRXalpNcFhqazRTN3o0MjhhM2t0QTF0d1E?oc=5",
+          "date": "2026-08-30T07:00:00.000Z",
+          "source": "India Today NE"
+        }
+      ]
     },
     "1969": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 8\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1970": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 9\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1971": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 17\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -47,49 +73,49 @@
       ]
     },
     "1972": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 16\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1973": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 1\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "15-year-old girl found in pool of blood at Assam home; 3 held on rape, murder charges",
-          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMl9jYVhkTXltWDhsbGJmQ281REJ4LW8yZktFMjBIazA2ejZGQ1R6MGxqUkI4SURTR0tSTmd5aGhPX3Q5d2JkMFg3ZVR6aWV2b2U3R29RWXNCMzNlUGlYVEEwdTNKT2FUMDh4M0o2Rm9NbXZ6VzNZNmJWamloTzRFTEM3dEI2eFZtUlo2ZnMzWFdvbFZuS0Z6SzVCNnRraF9rOUYtRmNEdW05SnBoUEROMHppdUowd1cycU9EdENYeF95XzdxbklQYnhMdGE5TmNpUV9ia014RllFUWtXVE1mX01oYWc5LWpGV2dmc3gxdljSAfYBQVVfeXFMTjZ5TFdLTnZmMzlXSGV4VW93dm1wR2c3TkV4SnhGeVhCVC0xSV9rSjlGTnRrMjM3QzhBYXRFM2ZSM24yRFF2ZlJmb3llZDFfSHVkY0puZWVDZ2pqZjMwNEpHTXBKbEF2c1AtLWp4b1ZUUkZBMDNXcllsZjlPekp0QkFJWE9MVDBJeExxeGJhZ2M1aGk4TG1VWU9Xd0VxWmNkbmVLanFwMEtKNk56SnpyRGpLSHBFRUc1UElDQ00wX2lOTnA2ZW45eXFPcHA1V2FBak1OajRBd045V2ZNU09HOXFhU1JaTWtwQlpJdlRUUFRfN2JYN0d3?oc=5",
-          "date": "2026-08-04T07:00:00.000Z",
+          "title": "Police recover 23 stolen LPG cylinders, arrest 1 in Naharlagun",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQX2JTclRrTk5NMHNwVlhxUWwxLUVrWXlSNXJvbHJnNUVSeVYxa1RmcGZVaFVRdkF3R2stSm1kYWlmSEhhbHQwazd6MlRBclRRQUdrZ1lEUTgzOFVwVVB5MVpFaUdxWEQxVDFWVVp3UHpEb2F5R3RrNTZheUhUemw1bWt3dVlVZGg1czFCODdCRmMtNC0waDRQaW0xZDRPN2FJY0Q3dVN0N1d3TVJuOXVYeTJfaDRWcWJhS2xIUnpJRTlnY05nLTNTQjYxaDUyTnBNZHUw0gHYAUFVX3lxTE1acG1na1FNTUNUMHpJc25TOVd3cFJWaUJvaUktb0tHNERCZVJDVjFYYVZnY3NfclJSb3hMYlV3dDUtLXhyRWRta0lyZ0E0QVZmcWpwdUdHeEtudWRPU2U4eUIxY3JkUjk3Z0t6V3g1ZmZCcDZxSFMxNEFXcFFXTVZfQkZYMk4tYmFkNmtTbHl4eVFtczNVbDc3VGRvMGZ6c3czYTFqWWF4VUNmMHppU0RGckJPUHF4cU9yWUp4RHh3dGxWUGJCVUE0MkRWcFRWYkw3dGZBRW0tNw?oc=5",
+          "date": "2026-09-04T07:00:00.000Z",
           "source": "The Times of India"
         }
       ]
     },
     "1974": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 7\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1975": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 5\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1976": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 11\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1977": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 6\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1978": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 13\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1979": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 10\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -101,27 +127,27 @@
       ]
     },
     "1980": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 12\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1981": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 18\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1982": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 14\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1983": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 15\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "1984": {
-      "cachedAt": "2026-12-13T19:28:17.748Z",
+      "cachedAt": "2026-12-20T10:32:15.994Z",
       "query": "\"No 19\" Aizawl (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

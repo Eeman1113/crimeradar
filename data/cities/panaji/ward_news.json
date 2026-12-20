@@ -1,59 +1,66 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-13T19:26:10.150Z",
+  "scrapedAt": "2026-12-20T10:30:06.257Z",
   "wards": {
     "4352": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 16\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4353": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 30\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4354": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 29\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Goa Crime Branch secures custody of two accused deported from Thailand in ₹11.67-crore drug case",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZWd3Ti14bEEzWDcwNFVMR0o0eUYzeEJiVmIyNlhxQWx2UXlNeTNnaV8wZFgydGJCMFlqY1JBNktSY2NuRElkdkdCcXljS0hvUFdfYkVQMWFER2dhLVRfajA2LXp2SW5sM25TaFh2RGsyYktRSVJiVl9CcW5oQUlxYUNQcm1mTTBrcGNzV3h2SlNYOEowOVdidHMtdXdTaklYZmRSRTdHZVZNa2ViLVRsSW1aNkFtbVA0bk9VT3d6eDVud3NZTzAtMQ?oc=5",
+          "date": "2026-12-14T10:01:19.000Z",
+          "source": "Goemkarponn"
+        }
+      ]
     },
     "4355": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 28\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4356": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 20\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4357": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 27\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4358": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 25\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4359": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 24\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4360": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 19\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4361": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 18\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4362": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 2\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -61,6 +68,12 @@
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMzRjVkI1Sm5CRGctV003UnN6WkVVRElKZDJsZmlMRC1XX0E4RUpzd0V5Q0QyM2NUOVM3a21Mb1h2UFBvaXhoUzNkdWRKN1ZLalgyQnpFLUtYcW9KTVZDeWZwX3g3MUU4OFlNLWNEODZjWFlVMTFwTG8wUGhMdXRLWG8ySm5JVTVVd1JFSElLMHNOZTNWOHR1YW1UWERTRXkwMGxTY0NkV1ZMZw?oc=5",
           "date": "2026-09-14T07:00:00.000Z",
           "source": "The Goan"
+        },
+        {
+          "title": "Arrested for stabbing, GIM student sent to 5-day police custody",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPa0hISVdaWG1rVm9RWDhPT3VDTk5XZnRES0dqdnA0YXZoTUtrNXp4dVFfbUljSzNocE9FcFdtdUMwYUV0bzFuYTNCWUthWXdwXzdxOE83eGhtNmFZMDNMbFI2aWl3YV9yZU84VXVfX0kwRFFDS01YMnNBM1ZQSndFSEp6VVR4Q3JTS1VHREJxWk9ZaTVVVWlETU9rSERQUVFwdFF4dG5zY04wNE1hb0JmZ093NmQ4UVJVd2dLZF9CaGZaRHY4dUZfZDBCbUhqQdIB0wFBVV95cUxOcmFHZTB4eXcwUlhKVEtCeTRfRmNxVWhfaFl2TVpoRUZBTG9YNXdYd1JjSVFtc1Exd3ZnRkM4OV9rN3pxOTJ0NXRkTTRZYmNGX0tmSl9TWkdmaUdpME55S2ZlR0RwREd2OEYzZ2g1T25NSUptQnk1ZnJ3YzVCdFc4Z3I1MXpjaS0tT3pUVFlMaGREd2hOZllKMWk3RmpPYnA0dldsck1DOEtPOXdwMWF5T2l0NjBic3piTjJaX0h5VFJLVGgybDd1NENvWFBzMjdfZzJv?oc=5",
+          "date": "2026-09-08T07:00:00.000Z",
+          "source": "The Times of India"
         },
         {
           "title": "Goa police arrest GIM student for stabbing hostel mate",
@@ -71,75 +84,69 @@
       ]
     },
     "4363": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 4\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Panaji Police Arrest Ajit Sankhwalkar After Lookout Notice, Wife Also Named as Accused",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSlNGWnhMQ0FyZjNqaC1FRmY2Y3JjOF9nR0NER2ItZGZTdUR1X3lxSEtYT1NNdUlnQ1JSRnAxTVNDX3FkcUVWZ2t1UG9sOVZtandBTFpLNGdPc0NIT1R5akRhMW5oX3VIV2dZOHV3M3ZweURacGRpZXc4THRxQW13clFDakJSVUtROGFNWWd4M2pKTVA1OG1qWlVGSjZ0cDFLTFdtc0VubW0yMENneXJHeUtqd1RNZ3UtaWRrSkVNOA?oc=5",
-          "date": "2026-11-24T08:00:00.000Z",
-          "source": "Oherald"
-        }
-      ]
+      "items": []
     },
     "4364": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 5\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4365": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 7\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
-    },
-    "4366": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
-      "query": "\"No 9\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Bombay High Court Quashes Second FIR in Narcotics Case as Part of Same Transaction. Second FIR Based on Accused's Disclosure During Custodial Interrogation Quashed Under Section 482 Cr.P.C.",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45MHZXNDMzVWVOZjBVVWlNLUwtaEMtdjlncVZnSl9Pd1hJbnZHcGRmZDFOUkw1YkpQZGM0U1NXeHowVm8tQUF6dzVHRjZBZThGUWdFVHhra2JEaWItdERVal9XWk1MQQ?oc=5",
-          "date": "2026-11-13T00:49:11.000Z",
-          "source": "Lawtext"
-        },
-        {
-          "title": "ED Arrests Advocate in Rs 28,000 Crore Cyber Fraud and Money Laundering Case",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWV9sNG9zNjV1T1U1eFVoUVpJWVctNFM4YUF3bDYzdkktUjNWc1J5RE9DTVFYaHVXd0t4RUVvcnhsbjlyaDlLNWpKeGZrYkNXSDVIeU5pRUo2RFVfeDlJX2JOV0xCOC1VeDZYX3ptS3JVaXVhUWpBcUlWU0d3dFppdWpnTWh3QlEtNEZqVXBBOWN2N2x3OUZuM1dNWjQ1ZElfY2JiUEk2c202MHJacWc?oc=5",
-          "date": "2026-10-26T07:00:00.000Z",
-          "source": "StudyCafe"
+          "title": "11 Goa Police personnel felicitated for assisting Punjab Police investigations",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBZMVlobzdqS0I0MjRYTDdnZEY0NzVUVkZiRXU4RUhUdENYVC1yWGtrSE51eXBJNjJoenAw?oc=5",
+          "date": "2026-12-20T05:40:15.000Z",
+          "source": "Howl.link"
         }
       ]
     },
+    "4366": {
+      "cachedAt": "2026-12-20T10:29:37.512Z",
+      "query": "\"No 9\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
+      "items": []
+    },
     "4367": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 8\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4368": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 12\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4369": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 23\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
-    },
-    "4370": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
-      "query": "\"No 17\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "ED arrests three more in Goa ‘digital arrest’ cyber fraud case",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM25XV2JMNUtlOElmaDJaa05qdE9kU0JHeWtuUHRMSWs1SmY2T1FRdngteEtHZUJVNlNxak40eVRQTFlrRWltSi0yVGhUQm1LSTZqVnJfRWJidFhPM0plNVQzbHg3SGpxWnUwTkhuXzZUSV9IcllRMmRCZGlGMFdUZFZ0b3o5R1RKUWRFVEVfT01paUVvSVVBWEdrNUgyRDZ5bS00?oc=5",
-          "date": "2026-08-30T07:00:00.000Z",
-          "source": "Prudent Media Goa"
-        },
+          "title": "Bombay High Court Allows Set-off of Pre-conviction Detention Under Section 428 Cr.P.C. in Rape Conviction Case. Court Directs Jail Authorities to Recalculate Sentence by Setting Off Period of Incarceration Prior to Conviction Against Substantive Sentence of",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UWmliZzBQYkJ1Wi12TTYxUGttR2JfWGFyQ2g0T3dLQXVqNEpnRmtvWnlULXJDVUVNdXFPWUtNSElHYVAtUGVYWjNqcTZGT0pNb0VnZHBUM09uTmhSNTZTQkdCd3UwQQ?oc=5",
+          "date": "2026-12-18T05:28:04.000Z",
+          "source": "Lawtext"
+        }
+      ]
+    },
+    "4370": {
+      "cachedAt": "2026-12-20T10:29:37.512Z",
+      "query": "\"No 17\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
+      "items": [
         {
           "title": "ED arrests 3 more, including a CA, in Goa digital arrest probe",
           "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOd2JRSm92Z1Z5ZlJsSkxMeXVWMHZYUHIzZnhVRGI1enFhbFJlWGtPLUF1dWVVNGtETm15dW5SQk5mVUlONkttRmtTakdQT1pEQmVybGY2UVM2SUxMbzFvNDlWd2hZZ0ItODBHckZTSjUyRDhFQzA3UW5lQVdOWGtOLVE3YktTNF81dWhVal9kdWxIbTNFOXfSAaMBQVVfeXFMUGRRYjlMT1RBWW8zNUxwNWFJM3Fxb2h0a3ZZejVHcnlaclprdVZFOFFjRVhuLXdoYTVlTmdrVmZSTlhIMmJjdnpJWjYyNjNVZkVHWlp0WFZRLUZ1WGJqWGRyTmtKdnE3Wlhhd25DSDlYRkpicEdnWkh0eTFoWHk2UXE3TDhIMEhCQVJwUVNnc21zS2Vfck9janA1VklJSThNZ0N3cw?oc=5",
           "date": "2026-08-30T07:00:00.000Z",
           "source": "The Pioneer"
+        },
+        {
+          "title": "ED arrests three more in Goa ‘digital arrest’ cyber fraud case",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM25XV2JMNUtlOElmaDJaa05qdE9kU0JHeWtuUHRMSWs1SmY2T1FRdngteEtHZUJVNlNxak40eVRQTFlrRWltSi0yVGhUQm1LSTZqVnJfRWJidFhPM0plNVQzbHg3SGpxWnUwTkhuXzZUSV9IcllRMmRCZGlGMFdUZFZ0b3o5R1RKUWRFVEVfT01paUVvSVVBWEdrNUgyRDZ5bS00?oc=5",
+          "date": "2026-08-30T07:00:00.000Z",
+          "source": "Prudent Media Goa"
         },
         {
           "title": "ED arrests three more in Goa ‘digital arrest’ cyber fraud case involving Rs 2.60 crore",
@@ -148,20 +155,20 @@
           "source": "Telangana Today"
         },
         {
-          "title": "Enforcement Directorate arrests two in 2025 Goa \"digital arrest\" case",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeFZvT192V2VTckZ5V0JKeUJMcmdMUmZRQzlTV0JpZXBWQnhMa2dncVIyUUhJNnF5SUNXNXFZbUlDVWtSbTYyckhZcUJxMlZ5aUF2RGYxeklPcDNNZ3c3X204M29aRmVVZkJ5Rm9DVDB3dEFvLWhvYmhFT0dwSlQ3MldiWEZ0VGdCNTBNQXhveFZtazhGZ2xoc3FsTGx3RG1scGRuQ3hZbHZpaXQtbi16SWtYRnlQUXFoZjRRTGItZFlXMDJXNU9tNEF6Y3FOUjMwbVNFctIB1AFBVV95cUxQeFZvT192V2VTckZ5V0JKeUJMcmdMUmZRQzlTV0JpZXBWQnhMa2dncVIyUUhJNnF5SUNXNXFZbUlDVWtSbTYyckhZcUJxMlZ5aUF2RGYxeklPcDNNZ3c3X204M29aRmVVZkJ5Rm9DVDB3dEFvLWhvYmhFT0dwSlQ3MldiWEZ0VGdCNTBNQXhveFZtazhGZ2xoc3FsTGx3RG1scGRuQ3hZbHZpaXQtbi16SWtYRnlQUXFoZjRRTGItZFlXMDJXNU9tNEF6Y3FOUjMwbVNFcg?oc=5",
-          "date": "2026-08-24T07:00:00.000Z",
-          "source": "ANI News"
+          "title": "ED arrests two in Rs 30,000 crore digital arrest scam",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0dDSWFWc2NvWjU2RmhhWFp1NEZmalBSclhYQU13QkVkcTdWUlJFVFRvQlAzMjVfNEk2MXplUjVfR1lMRW9wcTgwTzM2UEFLSWVSNHBSLTFsTEJVQnpzOFl3RFg3WkxudzRFdU8wNWV6WlNIWXRJaVpNbER2cXYtQzAxaXdyR05JOWtZ0gGYAUFVX3lxTFBlVXRtSlE4WDVYZmhmSWp0dExlYzNfeXVGWTA3OFNYUnkyVGJTMi1JYTBIUGNKQ3kwMTM2cXlBbEFSbUVXX09nV2Z2dXRQYk9oUm4xSFFPb1B1alpVM3JlQUNnb2FaSXpILWlMMHhrMHZNN3J3ekwzamhneTFFWGl4OHRzamRwZTBIWm5aWmNoWDVYbnc1VV9C?oc=5",
+          "date": "2026-08-25T07:00:00.000Z",
+          "source": "The Pioneer"
         }
       ]
     },
     "4371": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 21\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4372": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 26\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -173,7 +180,7 @@
       ]
     },
     "4373": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 22\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -191,58 +198,37 @@
       ]
     },
     "4374": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 14\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4375": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 13\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4376": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 11\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Bombay High Court Quashes Second FIR in Narcotics Case as Part of Same Transaction. Second FIR Based on Accused's Disclosure During Custodial Interrogation Quashed Under Section 482 Cr.P.C.",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE45MHZXNDMzVWVOZjBVVWlNLUwtaEMtdjlncVZnSl9Pd1hJbnZHcGRmZDFOUkw1YkpQZGM0U1NXeHowVm8tQUF6dzVHRjZBZThGUWdFVHhra2JEaWItdERVal9XWk1MQQ?oc=5",
-          "date": "2026-11-13T00:49:11.000Z",
-          "source": "Lawtext"
-        }
-      ]
+      "items": []
     },
     "4377": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 10\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Bombay HC Sentences Tarun Tejpal to 10 Years in 2013 Rape Case",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTW00YW04R3JxSjFPRXVzRlJIQnVZbVBHdElISFFnQ1Yzc0JXTlZoTjR3dmhDR0NpeWtfS0FUMEtKLVlsVXJPZk9odEo3Q0MzZExrZmZ4MkdGMnNGRGxLMDBnRnN5SjVrSnlUQWJWQ0IxVnhPT1prTXl6SjhRdGlKSzNBMGtuR3RvXzVpUmZZOGZjMGl1Q2RhWlFSYzNYb2xXajNuZWE0cGZIVXVwRkJTY19NZ1VNQQ?oc=5",
-          "date": "2026-08-07T07:00:00.000Z",
-          "source": "TaxGuru"
-        }
-      ]
+      "items": []
     },
     "4378": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 6\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Bombay High Court at Goa Upholds Conviction of Stepfather for Rape and Sexual Assault of Minor Stepdaughter Under IPC, Goa Children's Act, and POCSO Act — Sentence Reduced to 10 Years for Offences Under Goa Children's Act. The court found the vict",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nU096YlZBZ1AxdGlCTHctdEVzTDI0T1E2eExDaXNyOWdfYThmaHZFcENpbThWT1dnLTVyelBJbDQyb282MTl2YjI3Z0pjVjhOV0gzOERheXdqeUFxX0tDcDByLVM0QQ?oc=5",
-          "date": "2026-12-08T17:58:16.000Z",
-          "source": "Lawtext"
-        }
-      ]
+      "items": []
     },
     "4379": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 15\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4380": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 3\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -254,7 +240,7 @@
       ]
     },
     "12306": {
-      "cachedAt": "2026-12-13T19:25:41.953Z",
+      "cachedAt": "2026-12-20T10:29:37.512Z",
       "query": "\"No 1\" Panaji (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {

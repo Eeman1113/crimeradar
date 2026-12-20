@@ -1,34 +1,34 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-13T19:22:28.258Z",
+  "scrapedAt": "2026-12-20T10:26:22.954Z",
   "wards": {
     "Chandbad": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Chandbad\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Pandit Madanmohan Malviya": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Pandit Madanmohan Malviya\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Punjabi Bagh": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Punjabi Bagh\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Geetanjali": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Geetanjali\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Motilal Nehru": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Motilal Nehru\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jain Mandir": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Jain Mandir\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -40,142 +40,104 @@
       ]
     },
     "Mahavir Swami": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Mahavir Swami\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Gulmohar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Gulmohar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sankhedi": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Sankhedi\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Danish Kunj": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Danish Kunj\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Bhopal rape: ChatGPT helps cops crack case of Tanzanian woman, nab 2 foreign nationals",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQU0kwSmxDelVqbUE4MFZvMVhleEpqNkpvRkxFZEF4MG9BeEdwQ1BMV1JoLW5zV1dCRXR4c3NabmpqSnFfRnMtbzJOMDZUY05nQ2NQVXl4RThtbktCQ00tZ0QyS2JDLUlORlNDUUVuNl9FeUxyaVJjQmk0Ykt4d1lNTU9ZWDBtX2d5N1c2X0d1TGNmSThtMWpwR19yNGo1T0RDV1laa0dYM0ZhYzRreUlrTHZXNkkwMlJYMldpeUw5MmVDMzd0aUZVeTgxRXBhclNEc3UzMHRvUdIB3AFBVV95cUxPalo3UFJtd0pGb1FlU09TTmh6MG42MmJmdVZLSjBHcTJkUU1OZDZ1Y1IwREZQWURuSDVJdzB3MW9YdGFhTzJ3SUdmeWFlbU9HOFhEM2wxa19yNUpLZ040MjdsNUFLaGhEZ2FPYkk4dTVjWVZRblpsNW1tYVJDUkdXX2JmSm5xY2FrRF94cTBkQmQzaXNxSm1pWEd4QzNtQWpOQnZTRDhzdnQzYk1HQ21vQjdFRTZDU2RRNjhYV2tpb2FTbWhXTlZlRVhJVzE3UnhOMkpCODh2Z3pFOEda?oc=5",
-          "date": "2026-11-30T08:00:00.000Z",
-          "source": "Moneycontrol.com"
-        },
-        {
-          "title": "Tanzanian woman, 24, raped twice, confined by Gambian man and Ugandan friend after being lured on job pre",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQRDc1dzIxQ1dmMUVHemNaZlFoMkx5Q3hJb3RqTVdEcVg0YnVvZTdWLWJjTW8yY2o0WlZXajhuemthZEt5emYxWmJoS0FvcGR5NlE2d0VsRmxmcHBQWTAycFdZRnF6RHcySlNTUHFZZUQzY25FVTh3LVUwXzBGWEx6WHBPSWFMMFJMRWhaN1o0TUVvQ2VHM1JpazMtSEpIWWw4S0VuX0J4WFFZdkFjTE9qci1Ob2UwV3lVWE5IYThUWWh3VlI4UXVkTkVFcmtDMjd0WHFQTTRKWlhOUDc3SUtDZ1BydG5KMTBfLXFxekFobFc4dG5DLXZ6TFdTakJPZFUzYXV5STFZeGNCUWY30gGSAkFVX3lxTE8xRmpxZWhBM1Rid1piNW9LQXBPejlmRGozQVVTTnlIM0xMUzhNSEFEY2pMOHNJZWVGS2poY2xodGZ5U0x2VUZmYXFhdzZIaGhsSlllNUZaWks4RjJLVXdtWjFFcWhtajJDNEFqMHJ0SVdKRjZTUl9fRElnR2ZaemNpcE5pRWpWT290VGlrelVfX0xLbXdxUTZFYkhnUnNNZklwbjdRVHFGa0hOd0c5UV9BWTBtaGFVM21VcGNWSGdSeXNDdG5tRkZQYlctU1FxTlB4RTRqNVUwMER6aXBKREh1b0VkN1ZxQ19xa0NkLTNzWjBKSUhRbHplamtZRm1TNlQxdTBZTGxRSGRsdjNpc0VXOEE?oc=5",
-          "date": "2026-11-30T05:05:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Foreign Nationals Accused Of Rape, Confinement In Bhopal Job Scam",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUENndmRGdUhmRXZBWVc1X1k1b2FSMkpfNHprR2Noak1COTFPaWlzbjZXbzZ5VmxOR2VzYTJpMXBwa3F4NzlNNDZ5T3lFRWVrYTRkTVl0MXowYzZEeVFLVU5Ic0pHQUJlamVyZzFPUUtmTERsM01CUl80aTZ5UlZldEZ5bkZKZkh5SFd1ZW5zdDhsUmlMcHdoWEFFLTlCX2tzbGE1MlQwOGVZQUxZcHfSAbABQVVfeXFMTUZlanJuRS1MaHUyUjltRDFpUUNaa29BeTJIaHQ5RkRPTkxpZGNvMkxvMDFjR2xyNkVlS0ZuZFAyUGtXNDhlVklhQzBBbVEzZ0dhamRvOTdFcmFwSkY0dWpZdllCNDdwX3JyUklzYzN0YXQwalRraThuZHFaRVNJME9RSTQ2MjByZjhFblBMdnRRRjNSMEdfZU1QYlFndzhwX2E3VF91MTVIOFNsYXEtSjg?oc=5",
-          "date": "2026-11-29T08:00:00.000Z",
-          "source": "Rediff.com"
-        }
-      ]
+      "items": []
     },
     "Govind Pura": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Govind Pura\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Pandit Ravishankar Shukla": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Pandit Ravishankar Shukla\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rani Laxmi Bai": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Rani Laxmi Bai\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Barkatullah": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Barkatullah\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bhopal Memorial Hospital": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bhopal Memorial Hospital\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Barkheda Pathani": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Barkheda Pathani\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Chatrapati Shivaji": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Chatrapati Shivaji\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Dr. Rajendra Prasad": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Dr. Rajendra Prasad\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ravindra Nath Tagore": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Ravindra Nath Tagore\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Guru Nanak Dev": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Guru Nanak Dev\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shahapura": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Shahapura\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Cto Bairagarh": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Cto Bairagarh\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Bhopal: Murder Accused’s Illegal House Demolished",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSWljZmpMZkczTEFPVFJiSVRqSnJTTTMxeC1sbGtIVVlaUWtqSVZBTlgybFJvZ3hSTFZ2WUJtdm5LUU1mYWk2UzFxaFROSjJETVBPMnRIRGdBNkZ1SVdyV1pGeGxSYlcwRVBsdWtodENYckFxUVQ0azF3ZnlJMVkwY1k4dHBNcnc2V001Q3dHVGdmbkpObkpZcjlEbFgxUXNLd3oxNkoxSlFrMmg4Q25hSUg0Mlk1SzI3VURvd1J1ZVY5S3NlYnhlUE5odG8tOVNrMmtFOFBIYjZlMW9GTkdOVw?oc=5",
-          "date": "2026-12-01T13:39:45.000Z",
-          "source": "Dainik Jagran MP CG"
-        }
-      ]
+      "items": []
     },
     "Navi Bagh": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Navi Bagh\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bhanpur": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bhanpur\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Idgah Hills": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Idgah Hills\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ram Mandir": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Ram Mandir\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Drug Case Accused Arrested In MP Shot In Leg During Alleged Escape Bid In Gujarat; Snatches Police Revolver,",
-          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPckY0QzloUXFiQnVmVE9GVnhDOFdzaDBickVrbGplRTJfcV9kbmxVbjRfXzY0UFpIWjYtc0c2VVJYM1ZYZnc3eDZRY1NuMkktbElwdm9KN3NHTkVJX3hZaGdpZnpJUncyWjVmVlR6OG1VZ2VLYUVkRURqZ01LZFFWMllsWjJMXzh0MzBlcHFjaWxrMTJieTRIRExNVVh5WV9EclR1OTAtX3dhbnBMQ2p1ZmppWV9kVDBIMHNaSWhRT0pZVkNHRjdtVGJoQTM2THJOeFcza09OQkNnUWNnQVVKMTlkcHFuWnkzTVhZeVVheXpEOGg2RlZtMk1UR19JQdIBgwJBVV95cUxOeW1yNHhJeVpCOTN4VGRJdGE1dU5Xb0hyZnVPejc0SWxmQ3ZSZDZRd250enk0aF9WMWRfaE53ZFFrQUVfOFJ6c1FiOVFIWllOZm1oMlFUX2Z6WEQ2dmo1UWtjeVZWajEybWhITWlBQ0J2RHF1V3hjOG1QRWU0ZzlIVzVxbm9WVHdmRXNkeFJxUWljNDdWVjVkeEZBZDJaRGExZVZCS2xwOU1sSFhNMkd1TXVZWjRrcS0yaE1oRmxLcWo2WndvWEo4Skt6bmFHNnpEWlFFSERObVExamVUQkhCMXFRNUNxdFFEcHQxQjZldTdrSG4teFh0cDZfZVVzY242dzFv?oc=5",
-          "date": "2026-11-29T08:00:00.000Z",
-          "source": "Free Press Journal"
-        },
-        {
-          "title": "Bhopal Crime Branch Arrests Woman Engineer, BPharma Graduate With MD Drugs Worth ₹1.50 Lakh, UP Supply Link",
-          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORmhtT2NxcHl6UmFrMjNzbXd1TzJMUDZLdHR1NHpjWkF3MzVSV0NzbkhVQ1BudTJEbkVfQUMyZnA5aHhIWXBNUV9WZnhyZnFwTV9RWGNpdHJqSm1OdjQ3Y1dZeU0yNkduV2kxajRkQlR1cUlETFY2d0tqN3VINkoySlJaSnh0U1RWcWN1UHRLZWFzQk9KeXprdGs2OFA3anBKbTJPZld4c3VaTFlER3ZyUHh3VFVDRkY0TFYzbjlwZ0sxOXJoUHc4b0MzSnl4QUotX1gtTnVsOVNOdzhIcjZjXzVaNFDSAeoBQVVfeXFMUFUycHBIX29lYS1Eb1JZUU92LVk4Wm1vbjlTaHZhYVlET1dEbnA4SFdpWG43M21GVEFnQ040bHNaM1BLS0loUGQxZ0lvbVZZOEpQQnh2NmNhQjlzc3JvNXo2TTNXSmRQQ1VCVXVqcEZHdHE4b3c2Yzgza2VmeTNzWkVmTFoxMWlIVUVyQmtIUVYzM2UwSlctVF9zUXg3Z2JNQUhwMWVoaWtoSjdGS0dHZEt0N3ozaGczamcyS29lYkZBWmZkbUduQnFqZEFzNFZ1cS1URmJ2cnppTEFBcnNJcE93SUVBcU00YkJn?oc=5",
-          "date": "2026-11-17T08:00:00.000Z",
-          "source": "Free Press Journal"
-        },
         {
           "title": "Tribal girl, 13, found dead in abandoned building, rape suspected; man detained",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdG5Hc1JaazUyZ05yeVZSRDA2Z2Q1WW9RVGM5T256dzduT05XWFBWdUhicU5HRDduc2RQLXdGUmNXUVBuY2tYYlg1LWpycVV0QlJ5RGpaZ181Z0VWODFvTjFMNlZYeTNTZVFVR1FlTjlZYnNyXzd3X2FvUFJabk9sb2Vpc3A4Wm5NS1RzQVRLQlctTVVPUzNOanRacllGYlJHR2hycmhPTHVZbWFhd2hKMkcxdFpRNWtmVzJyVzl5VkcyM2cyWEM1dEtPNFJkclJoVEs0N2xySmo5T1RIdUd4OWZFUdIB6AFBVV95cUxPVkRMRTQ5ZUtZc2xOLWZzTFNFRzA5YTFDMk1ncDREV3NCSzk0Z0hqQm90RmFtQ1Fabi1ockFOOWZFVnhER2xONERZcFFkR2pNdUJCdjFUamVWQmxhNGlKcGhmZTJaQTZDNnkxSjFRS21ZcGk5V0NFalNaM3ByYzJmem1pempUZU94REdKZVhjN29jZ3JyaXprdEktWEJwblpSdjg2SEtCSGlaSFI5aVVwSjdIOGdZOFYzaEFTclY3V2czX3dhREhXNVhHNklZR1c0Wm9aN0NBR3pkdEU1clM2TGhyMGJ4RkFY?oc=5",
@@ -187,31 +149,43 @@
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV0xnNTlpV3NZclM3bWVIZHFxTVgwQWgzX1RySlM0M2pncy0tOE9neVJtSnZsUnAwZjlBb1Vtb3IwT01RWFNUMDY0dUVyZDRNWXBPNmJIcWxEdWMyemFPeFJ5RnJzLWp0Z3pidW5GTnI4V25PRThad3Iyc0sxR3VoZERuLUgtanJWVnNSV2V4ZWpuNm5PU0pGbXozTmhPNEhsVkJHTEU0Y3VYNjloX2h4cTI2eWNuZzBQSGZudEFEeG5Nd2JJaDhtWWFxVVEtc01wY2x2R0k1NEI0TEVY0gHiAUFVX3lxTE1DdG5HVTZNQVg5eC02aWtfdTFyYVlxM2NKY2hSZkdNQU5raGtEVzRkTGVseGJpeVpmVE5lWV8tVEp2LUVsMkI5TmhnY0VsZXZ5SVNRMlhDRjFENlJwU1pqd09RZFBaSHJ4UnpNTkZDX1ZxN3VDbTJFTmFhNWxtZ2VsZGp6V05BZ3lseUx2OFFPMmpMX2NPTm9XZG10OHY2dk56ZlZnZ0gwQllUbVp0d0JCZkNpaGpmNG43WU9UUHpRRUVTZkdxTG5vZkc2YXBxck9TTS1Ubnp5YThMVzNZUlJvaEE?oc=5",
           "date": "2026-09-24T07:00:00.000Z",
           "source": "The Times of India"
+        },
+        {
+          "title": "'Blackmailed with morphed pics': Gwalior teen raped by 17-year-old neighbour on day of Jamui horror",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQME5nNmw4UG10YWlhQjMtNXl6UXZQOWxabktuM2JEREZiZmQ5ZVFrQWZwNXA2WkFXeHczc2NaZFZva3B6bU94ZGxrMUVzcTgtZVc2c0dXYW1OR2hWQkc2MGZQRGl6UHY0Wl8tLXhkZ2NrQ0xXd1JtblFLaUkxSUxFNloxam1yMnZwVy12QUJ2ZVFVeWxRX3JJUDdKMkxJMnNWR0V3MXV6bmxKRkpBVnFGNDVfYVY5MmdnSE1VQmNQWWhMcV9BS0FZS255dzJkR1B0XzNEYXh5ZlBtSXNmTVpsdUZJdG5hT1IzRFBlVTdyMEFwVDlZeU5vaG12QVNLb3fSAYQCQVVfeXFMTk9xSE13THVHTk52SXB5RTk3Wkk4VktwQ2hrdk42TXRJWDZWNGswOENPUXNBVTZNV3VYUmJBdjVwMjVJTDlJSkRncjBUaFM5N0dqNEg1THhYWVVIS1huc25oRm55YlZYQ3l4VEItNGFVOW83ZmdVbkc4NnJGMXVYdHo4Y3ZiVEMwX3RwVjJZaG9OQ2pXUzYzQ252UG55ZDVEU2ZySWRBN2Z2NFc5cE1lN1lrbDNwbjNzXzZmcnFWQ1hMT3MzZllNaWlMZGRnMVpCSVNjekd6WXNybzZqQ0NrTThhb1dVY0Zzd2dQVHdVT1RoOW10N3Q0eFFYLXBZMHE3Q0xKblM?oc=5",
+          "date": "2026-09-23T07:00:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "EOW raids PWD engineer’s 3 premises, finds assets worth Rs 11 crore",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMGFCQjJrenNqZ1F4clE4eV9SenI4RTdoTlItN2Q5U0FUejR2clZ5NkZIbGpWT29CbnRucS1jX0tyMG5EMEczOGJhb01VLVk5cHBzY3ZJOWZ2Z1JqYVM5bktxYVk5SWhWNFo4bDlUbGZRWkdVanlLOHN4bUZYa20zRlV4ZEp1OWZzUjZyblhmSDN1NGQ1bU9jMm83anRydTRfSFlYVTcwU1UxR1NqaEdoZ2JrYmRBSjBfMXZqc3FVODczZUN2Q2NHd0p0aG9qSDExd2xqVklB0gHbAUFVX3lxTE9uVVd3WEF0SU9FMkNzOFZjMWwteVJyaE82NkZKbTZvNkxMU0FYd2pjMzNlNWJ6eEs0SG84VmxFYkJWR21meTd1N3RObVZ2YnptaHBqdjVvYkJIY1dpaXdkZFk2QlVRQ21fR3hRcXdVdnRSS29JVlA0Q25PZzRqM3ZsMlZwY1QxYlhiRFVuQk9wdmJkWThrcTVHVlBEb01XemdOa3NuOGdlMnNhU1gzSHplNHVRT1BadXcwUkFMUjJ5WE1GMG5DTUJGcU9hMG4zd2xWRXYteDRWOUROQQ?oc=5",
+          "date": "2026-09-03T07:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "Goswami Tulsidas": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Goswami Tulsidas\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bag Munshi Hussain Kha": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bag Munshi Hussain Kha\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Asha Niketan": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Asha Niketan\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Royal Market": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Royal Market\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ibrahimganj": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Ibrahimganj\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -221,44 +195,44 @@
           "source": "Dainik Jagran MP CG"
         },
         {
-          "title": "MP: Youth stabbed to death over firecracker dispute, two arrested",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUHEtOGhmd2pFbE4wUGQyVGNMemlmTjlEQ1pmV2owS3kwV3VoY1F4YjY5UEplUzI4eDNPanhFRGoxenhTbU9YRHNmTnp0M2NpQllPZU5EZ2ZUcURYSjZ3RjdSald2Znhta1UzRXoxdWRIM0EzOGZEdTQtUUV0WThTV0gtT1FOdHl4Uk16Mkl3WWppdzBXMG9vZWtLZEZjcUNHSWR1T9IBpAFBVV95cUxQUHEtOGhmd2pFbE4wUGQyVGNMemlmTjlEQ1pmV2owS3kwV3VoY1F4YjY5UEplUzI4eDNPanhFRGoxenhTbU9YRHNmTnp0M2NpQllPZU5EZ2ZUcURYSjZ3RjdSald2Znhta1UzRXoxdWRIM0EzOGZEdTQtUUV0WThTV0gtT1FOdHl4Uk16Mkl3WWppdzBXMG9vZWtLZEZjcUNHSWR1Tw?oc=5",
-          "date": "2026-11-10T01:45:56.000Z",
-          "source": "Social News XYZ"
-        },
-        {
           "title": "Man killed over drain splashes on wall in Bhopal: Mother stabbed when she tried to save him; men were burst...",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVVJ5R1pvU0lWWnhsRTNyZkJPeU1JTjB6cTIwWjZlU0ZlMzAtbXVqMUxuTVVraFNPaHB4NTJGclZWaWkxZWZUekpmOEF5aUdKQjd2SnF5Z2NyS2xCNXI2Z2pyU3JvY1RsTGlzWWpKU1BDR085S04xTjZyYWNXaGtpTEtQSjJRTlpIRjZEelQzOUZlMHZqeWVnTmZyaUtLM29udmtJSmFCMWtuREpnSDVJSHIxaVdfLXo0T2ZIdTI3QnY1emh20gHKAUFVX3lxTFBLR3drV1ZWRUFSVXJEbFhNN0h3Q0F3My1wQWl2am0tX3lieFJqa3dvWmxHVnlxNmh1dTVYQlZiX1M1NjVKUndWM1d1UV9KSURJTFk0NEJTQ3d1cFRxdFczakktdEdtYXZpdE9DVUM4MVM4bWNiZXdLRWdkV1dJTWtFVWVCZ2FDaWxGSVpCNVdRaGV5S2NXN0F0cUhPT2NYTktodXFNeEtrTlNhNVlabmR6Yl9jX25EUXJ1dzZ5YndJaWZva2laTTVEZlE?oc=5",
           "date": "2026-11-09T08:00:00.000Z",
           "source": "Bhaskar English"
         },
         {
-          "title": "Bhopal Diwali Murder: 25-Year-Old Man Stabbed To Death After Dispute Over Firecrackers",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYURBdlFHQUI1UUFFR1hzcTRpQUIyQ3lKU3R6Q2puMUJMcEplOElnQ0ZYMnpYM3lzNnpsMmRnZTU0NnVIZnZKQk42UWlmRjZ4QVByX28zYlF5VFZXUjZ4dzh3TUl6Vkl4UUozck15UHBoSGt0V2MwOG1YamFCeVZGcGt2R25wb1Bhc25PNEZzUGZKc2JoMTN4dDluOG8zRUJPc0NPOGZHTEU3UWVHZlF5dFMydkZLVzRMRkJRQ3V2b29lUdIBxwFBVV95cUxQdloxVnNjbW43aVhoaVVhN05qTmZtTE55T3BqWVBEZ2dhTTUxNjA5UGUwaXpZcGhaQjZLZjQyTm5HWFZHdDI0cEZqbWs4WDZXWjNhTy1mQXVfd19Ba01BVTI4V1VXeHZuckJDdnVuNlREZVNQMWZ1QmZhTHpCN0MxY1ZqZ0JtRS15eVJqb1N3RFpDNGJ2djg4d0M4UUZXMmt4c2RVQ3RyWUxwZnBVeVdRNWZfQnFKb2F5TW5tZzRmM2lEcXZiYmZj?oc=5",
+          "title": "Bhopal Man Stabbed To Death Over Diwali Firecracker Dispute",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMHhqUGQ2YzZQWFRNUHpxR0pTd1JZWDJTOVNYbTdIVXJUZldyQXdrOWI0SGpsMjVYZTJSSTlRQlJKNE9XTnVrTHV4VWROOGpQQnFobXU3b3hKVGZfWFdpRkdRcUNvRXNKTGJOYlVrbkRPa0lQVFQzOUJ2WEdXT2NNalZnVEFSREFhZHpOU2FuWk1Lc3ZZYkZMWHZ5TXVuWjJITzAyMmRpTXFZWmFl0gGvAUFVX3lxTFBQLWtxX2NDRHdDeE9SQjBvR2tqcFlGYTkzSDlFakNFNFIwNkZRZ3dDNGpHcWU5elpfWnpacGdqZXhKdVN5aGdZMUV3eVdDOFpZUUQ5SWg3TWl1T0RWRzlweEFxVUNVajY4NmtBU3NTRmpDTm1kQmRjMkRyMzdvOUFvVTlKSllwVWNlY2ZWUU1kSVNMMzA2MTF4VjZSOEYwdWhjbjJ3cy1FbjFGRzYwUVE?oc=5",
           "date": "2026-11-09T08:00:00.000Z",
-          "source": "Free Press Journal"
+          "source": "Rediff.com"
+        },
+        {
+          "title": "Man stabbed to death after objecting to firecrackers in Hanumanganj; mother, brother injured",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMEduSXpRTHNjUHNVUEpsNTZQQWdDS2d1eGZJeURDV05TSVpsYmFGRGF0MjktRXZzd1g5eHl4bGVGS0czS2FONkgwbXZnT2VUdHRpaWJNR25kWUdZa0ZTMWdCUXJIUGJ6TU52UW8wSUhsa0RVVW5oYVdjODE0NFFwMHRnLXdaODVxYjlLTjB3YVg5OW05ekJoTEZPVjBXRFhtMXVudDlIUllfTWszTXVaeEhmWmdrZ1RkcHJmWEJfN25Gd2hvOG00Q0FRTmFTWEF0MThXOFhlSGdSMXg3MmkyT1Q2cjJ4NUc1QVFwUHBSVEk5a1dxY0Rj0gH8AUFVX3lxTFBxM0tJYlZTdTdjUTFQVXBWbExhWjFfS3FBcndLLUZSeEhFY0t6c2FnUVlvRU5xQlp3OS0zbVZvaXRmMFlPNzBYUzhxY1NNdi1jREhKRDB6VXBNZDRXaVhobkFmUTBHcmFXRVdKMndNbXNzWkpwSUtJR3pDV21LblhFTk9LdEhYNDVoYU9KOU14LUdZY2RKOUQxVjJuT09ibFRqR2Q5UDg1SjMtWTlMNFlOR2M3SHVWZncyZ2lCUmlzYjJ6eFAxRUpacFJQcDNOenh5LU41TFBqSGM3WnVUdkpoY1BqUEhVdm5xTEpLTzFkSFozdW9FMTExY3ZxWA?oc=5",
+          "date": "2026-11-09T08:00:00.000Z",
+          "source": "The Times of India"
         }
       ]
     },
     "Nariyal Kheda": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Nariyal Kheda\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jahangirabad": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Jahangirabad\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Too Few Cops, Too Many Beats: Bhopal Battles Rising Crime As Police Stations Grapple With Acute Staff Shortage",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUNzOXBha1BVcU90NUNpLTFHaE82WDA5Y1YzUm1SVXp0NC1FU0dLVTA3SkYzd3hwcTRDWnFyNTNKZll6ZU9xZ0pYYnR2QmdKTzU2Y3Q1dE1hUElEN09HbnE0ckZCTWY5V2V0TXhtSEFxcXdVanJvakVaaDVtc2JUM2h6TGh3aEp4STN4YWtLbmxHS2szYUxHX2ZodlFmTk9ybUtSR3otSENPb1VSWmM2Qi1pbHBaakpTRDdhNGVZRncwWklqbWkyNTRGejhpUnJMTFVjcUMtcVBobWx3N1RiRtIB5gFBVV95cUxPMzFSMlp3QUZ2cHlIclQwNDEtaUVWbHoxVGtRbmxPY2d2S3lFYUJkcW53RnRUb0VGOWJQLThjUkxHVjRPVEFPbmtkMGJxbnZzVEpUaHN2WklVZ1plcVVsaWhyaUNVRktwMDhvdWJxd2ZwUVlOTnkxeVZPLWxJM2wxcS1wUHVSVWVJMGJrZjBWT0k4OWJIekJfeFhPVGlqUmR2ckVxQjlaWWRmZmd0d1ZMeWhhNldxQjdWVUl4UGoyRXRrX2JOZlFzMXI0cHBnYXpnVmFwVFFfR2VLeFg5QlJreUl3WFFpUQ?oc=5",
-          "date": "2026-12-06T05:10:59.000Z",
+          "title": "From Complainant To Accused, Bhopal Police Arrest Man Who Allegedly Helped Fake IAS Officer Dupe Government",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUjV6cHdMc3E1RXlrdFF0TEZaUldZZi1WMmdzWWZOdWdsWTl4NXJ4d0R3a3BBV0tJbjA2TWl0TzBFTzZRdVRnWVgxeDFyeG41SDRiM3gwNlRKd1RiVHRVUWU0SDVyVmJmcHdwOFU1NXFFbElJLXA1R2FhX29aUzZCYUFKX3N1UktXSEZDeFJqMTZaN0dhQVJjeElOSXNZNTZ1dUdzZlVvYU9UQ3NSSGk0VFAtdkt0TFptUWpGdWpDNVBLQ01BZ2VMWjBDU3k0aGtQRWsxVzY0WjlaalcxdHo4UUJCRHdpM0xUYjNFSTJIZ9IB9AFBVV95cUxOdFJybTYyalpfa0ZaeXU4MWZqc2NVLUsySmFCU1B3WnVrQjlfRkswNGFGZWdSUDk0YmtjdFRJU2tteERGZTJqRnBTb25SRXdod00tTHhDdGtnTXNGS3RBRkI3bjY3WG5uNjF1bDd5WDFDdlc2OGVfaTBMemVCM2VabVpLR1V1MlIzMzd3NkNGVlhxU3E2aXBPaC1HeXI1bklRdnVBVEVxVGZRQ3FsVkdNM2hjcDloakxsMGc0aVVTeGR5MWxYRHJ0RFNEV1g5MjhqYVozZzZkaUlVLTZjMlEyVXIyQ2o3LXlEOFM2YlE3NzJtTnNv?oc=5",
+          "date": "2026-12-13T19:30:00.000Z",
           "source": "Free Press Journal"
         },
         {
-          "title": "Bhopal Crime Branch Arrests 26-Year-Old With 3.10 Grams Of MD In MP Nagar",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdnlPam1tRGJ4elVkbDgwbWZadENTcEVhVU9oZWpaa3JFcWpzSktDSUw1WXJRMkYtNWRVRU0wV1c0Q1RPUzkwdm1YMGkyMkxxakw2UUhMMjNMOEFodnJvcm9BMnVDVmtLUTBjVnpwTEpsX2RVbHRWZXhPXzllOXVxb09mZjVHRGFNN0tHMWVOWjRrYjhpOTFWTDZOeVVhalYxVjU5bWc2cXNySHR1OFltTNIBtgFBVV95cUxPM1hlU2MwTTI2YW9XbW81U3dQVzFXZUtIQzlSX3h2ZHI4b05aUzNlTU85NEN2eXlDenN5VWNucURJcTNlejRSRnkyYXhyUTlHUDM1ZFE4ZXlsUjlCdGZpdlZjUEp6ajJYRXhxOEg2R3ZZdnUzdlhRSXQ1dENsX3c2SGZmUnRGUW1ZZEc5ZG1fa1BTNVdocnZzSVRlOE1DVjJoaFlCNEF0NDRmelRXN0dpNWNWcEl1UQ?oc=5",
-          "date": "2026-11-27T08:00:00.000Z",
+          "title": "Too Few Cops, Too Many Beats: Bhopal Battles Rising Crime As Police Stations Grapple With Acute Staff Shortage",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRUNzOXBha1BVcU90NUNpLTFHaE82WDA5Y1YzUm1SVXp0NC1FU0dLVTA3SkYzd3hwcTRDWnFyNTNKZll6ZU9xZ0pYYnR2QmdKTzU2Y3Q1dE1hUElEN09HbnE0ckZCTWY5V2V0TXhtSEFxcXdVanJvakVaaDVtc2JUM2h6TGh3aEp4STN4YWtLbmxHS2szYUxHX2ZodlFmTk9ybUtSR3otSENPb1VSWmM2Qi1pbHBaakpTRDdhNGVZRncwWklqbWkyNTRGejhpUnJMTFVjcUMtcVBobWx3N1RiRtIB5gFBVV95cUxPMzFSMlp3QUZ2cHlIclQwNDEtaUVWbHoxVGtRbmxPY2d2S3lFYUJkcW53RnRUb0VGOWJQLThjUkxHVjRPVEFPbmtkMGJxbnZzVEpUaHN2WklVZ1plcVVsaWhyaUNVRktwMDhvdWJxd2ZwUVlOTnkxeVZPLWxJM2wxcS1wUHVSVWVJMGJrZjBWT0k4OWJIekJfeFhPVGlqUmR2ckVxQjlaWWRmZmd0d1ZMeWhhNldxQjdWVUl4UGoyRXRrX2JOZlFzMXI0cHBnYXpnVmFwVFFfR2VLeFg5QlJreUl3WFFpUQ?oc=5",
+          "date": "2026-12-06T08:00:00.000Z",
           "source": "Free Press Journal"
         },
         {
@@ -276,17 +250,17 @@
       ]
     },
     "Sarvadharam Kolar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Sarvadharam Kolar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Khajurikala": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Khajurikala\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jawaharlal Nehru": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Jawaharlal Nehru\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -294,24 +268,24 @@
           "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQVg2NVZJempPY2UtejZrMndObUpMTnB1S3NMMWV6NXBBOHJPMVhOa0ZJWGJfamQyMXpSX2RNMWdTQnBTYURaNThlQ3RoT1BoZGxuOFJHSXh1QWlwaTNDYkhoTlhGcDhOZjJLNk1rNHI2RXFjZnJhZTdvdzlVV3E0ekxydzY2UWlOWDllVzMxVGpuU00zOFJXUVVUZmNuNXMwMVNsYk5ZTUxLamZGd2VJUE5uRG9uNDZmVERBemtMYU5CUVNENjZWMmYyMGEtR2ZvLVp1ZzZxTGh1dHo20gHiAUFVX3lxTE13b05STmY0LUllX3ZaZDBsY29rckV0Q2ZSeGliM21NTW54dU1ZS2FnVXBHR3J0bUlLRHFFNkdGWlM3NjhDZk5SemhjSEVvZ2p2Vk1kUmdrSXJfNjFLOXoteUV4Rm5CN25LYm1MX25OekZrZ1hjYnZERHA2bXdRY1dIa3VGUFB3MHRPbm1pak1BRk9pNEJaX1pESkdpOHpNUTQ1dHBDSldYSWlmaUdlSGl4TjRMeXNUN3R6alBuWWVaQUpncnVSLVdNVDdYNUpwZEUxZ2lUNVl4M04yVHg4TVpPWGc?oc=5",
           "date": "2026-10-06T07:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Class 11 student dies in Bhopal, police suspect suicide",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNUFmY0ZlaC02VXUtN2FYYkJZZ29sN1R2bzR3djRONjVxMkVZTHdFSlNHVjFJX2xMQlNIVnhrMm9RcnZYVDF1RWRXRUV1TGJ1UkdwOUpyNkZ1djhYOGVhbTZWTHk0eWlPVWJuR2FFOGpkNVZ6d0Z2Wk9BWXNmWDgtVFhVcEhDalJYOHdDM2cydHJpeUo1anlFU2xKck9BWjAwcEViTzJ0Z2JKcnNBaU1Od3RYaENrZ1BCNHRR?oc=5",
-          "date": "2026-08-22T07:00:00.000Z",
-          "source": "ANI News"
         }
       ]
     },
     "Mahavir Giri": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Mahavir Giri\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Koh-E-Fiza": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Koh-E-Fiza\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Bhopal vehicle thefts climbed to 1,736 in 2026, crime data shows",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2Z2UXdMR0VBeGc1V2pTUUFTdXR1ekFDSnVZWG1vTWEtREVsUjdwdDdTaU9lZVl0dTdfWEdlT1N5OXVvN1lPQjlzTThpel9fbzE3ckpTRVpkeUNXanFUXzNxNGZwMTE3bGtBVHJ2dE1PZU9Hck9iQUlHZjVNaGxJcjZYdmZUanV5bEl5MEJzRWdlZ29oWGlyY2R0Slc?oc=5",
+          "date": "2026-12-19T02:38:33.000Z",
+          "source": "NYOOOZ"
+        },
         {
           "title": "Rajasthan Man Arrested With MD Drugs Worth ₹3.5 Lakh In MP’s Bhopal; Crime Branch Busts Inter-State Drug",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOUDV2NTQ1ckFSR1BYR1ZCZS1sUXkyLXBWQUo5bUZCX3lfMGJMdjBaWVRHWUhzd25EVTZGWEtLQXNRb2N1R29LeEZmRXp6UkI1a3JrQ3R5bHhqWmxHeTBhYWZTOXhtcVBtWm5Zd255cWxVR0tCMFdTb0JLSURGOUZ4ZDVhcWFoVExDNFk1UFZUclBxWHc0WHNoclNjMWdDaHBsMmk1WjhTazVsQkFJNlFjSXQ1NElkamxSNUtKeTlRLXBiZ0VuWGdUNnVIeUlCU1g3VG92emswMk9uMHBENktRX2FhQ3lWNVlJNEHSAe8BQVVfeXFMT1EtSFRZSjVnX1RLd0UxNWVFRUxDd29PVUpidWY3ZnBZZ0x1eGxVUnV0R1l4TXVBRmlMUmZiRklVU3pEZzlWdC1jd3FCdnNRYm9NRlB5M3M4TnB6NElmXzVBV1R1SEtoRDB3cFdQV3h2ejNqR29fNWhLejdCaFNQS1hfNVpVaGJVaXFrUFNWU25jRm1CTGc5anRVQkRtUWRSM0d5OUoyZzFZVzByNFQ3alVSckMtdXZsVVVZcWJDWncyb1ZFdGtUcDZRTG5zbUlzakJMQWRVUVdhYm0taTNNc3dXem1feW0yX2ZCTEVUeTA?oc=5",
@@ -323,23 +297,11 @@
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPOFlhYXlmaWI0WjJ0OGR5a1V2VnZiNDd1akJtdGd4SlJETHJDV3FpT2pncU53SE9qZ2VSenNHR0g4WGxSUXJnSXNUTWdrLVZkSUZobzVocU4xekNKeDBJLXZHNnk3UnlzUjRTZzE3M0R5ZjFTVk05Ul83dlNKM1JoaFRYNjd3amM4aHlFUVNSaWFwTHNOV3RsbDVHc09PdlJuMUI5RVhwTWw0MkpjMzJvcEEwNlRSRi1fTUHSAb8BQVVfeXFMT05RQk5zOU96QkRZM1daLU9wbmhNSmVJdXNiREJ0Wnc2MHhhRmh1S2FQTU9YTGd4VnhObnJzYXdqdXFtSzNKYnEzbWl2RFRaOXoyVUlKZnVfVHBVaU5vWDgyeG53aHl6TnQ1MEN6TjlFVTJoNWdjTlZLRG1CS2NFVUhsRkRSOUFXTWJwcEJUTlJtVHNoZ2pzdkVFb2NSRFJoOEowWWIwWUp0ajRZcmZGWnFaTHY0VkVlakVnaXBvX0E?oc=5",
           "date": "2026-09-13T07:00:00.000Z",
           "source": "Free Press Journal"
-        },
-        {
-          "title": "Two get life-term until death in 2019 gangrape & murder",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV08wdjNIZ18tQ0tmTUdqaTYxR1hpM241Nl8tQ2kyQWkwOFJaRW90RGhzR1lzbnlfSW10bGZmMDRMY1k1eU5pTFl3STBWN29POU5jVDhtQ2d5WjFfQ2JTYkg0cE11WXp6a0F5YW1PblhuZk5aR1JESllocmR2WW9WUUhXNXBtcFd0OGhwdDhUNExpRUswOFRsc0d1VVlVNXNqQlNXWVVWWTRyRFVpd2pMd0Uxdk1Eb21aMVJRYkQ0bjNuUDhIanfSAcsBQVVfeXFMTllQaW5JZnNHazkzalBaRndVZXdhR2JOSW1qQlFtdUtYWDlVaHFGVmJaOFBBSFp4UHhZX0s2REhyTmlYZ0pHdHhvOHF1OGI4TS1rOXBCTEFmdktEVl9qejJudWx1YnpvX3FlSlZoMkNTN2FDUEh6RGpjdE1ZRG1LSDBkNmN4aXFGSnA3SGphRndRdEx2dHFFMmxyVjJZUktNUWJuR2ZwTng3c3c5LVk4NjRTNlBOdC1yNWItZE9xTVdTaXYta0tXSFkxc0k?oc=5",
-          "date": "2026-06-18T07:00:00.000Z",
-          "source": "The Times of India"
-        },
-        {
-          "title": "Manuabhan Tekri Rape & Murder Case: Two Convicted And Sentenced To Life Imprisonment",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR3c2VklpT3U0R0NQTlcxVEdrNlRPeTZoQTdkYzFuNGh4cERZa2loRThscmhsRlZUQmdjTFpxbVpYdkh5eE14TVItU2MxS2tXX0Z2bllzMmVDc0dtZXhpTktGVU9ERWY2MDJBUHdhSmQxZ2VYWUV5THYyUjVXMGpNYl9HMnBMWFZXdVgwM25oUUV0MmNQQmd2bHJiSUdXTFB0TlpIdkwzM25WM1YzU21mTHFNZnlhT1FnNk1CS9IBwgFBVV95cUxOSU0xMTcyZlZjc2NVYkozOW5Ja2FJTmtNbmdRck5mcXFrdlVzZG9hMU02LUZ6VVJfRkZIelNRVk95RE44U1dBZVhYZzR1QjFNT2FvVnJXUlp3STdsQnkyRWJyNlIxT0g1eG9WQkgzd0NPbWRrcTAyaXBYbm1sV2hsYzN5dU9CWVRVV3FyMWxCY0ZtUEI3NDFUbDgxSXMwekxYU1pLWWtyQ0J1amhjRk9hMlJvNlRuelNaWjZFeXFiSDgtZw?oc=5",
-          "date": "2026-06-17T07:00:00.000Z",
-          "source": "Free Press Journal"
         }
       ]
     },
     "Lal Bahadur Shastri": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Lal Bahadur Shastri\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -357,29 +319,22 @@
       ]
     },
     "Babu Jagjeevan Ram": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Babu Jagjeevan Ram\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Islampur": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Islampur\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Minor gang-raped in WB's Islampur: Four accused record assault, demand over ₹2 lakh to suppress video",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcHJueUhwREJoSU0zTXJCRUhuMGpyS0RxUzh2NEpwQk5LSkNYcVNaV3BRcEwtUFF3YmtEZWtjeXpBWGtiakt1aGtKc0tVM2VOWXUzWVljT216elBpelRWNERoWWd3dmxoT19hSFFxRS1DbHJPM3llekZzbmVWN1lLeUdtU1pXSmMwRV82OElHckJlTUEtM1k3WnJ6S2tSMEdWRXktY1R4YjRhSHdFOUVHUG5nN0NMVE0yN2dKWWE5VUJ4dnJ5ZGVzVkdVMWdyRUIxV2NUbNIB2gFBVV95cUxOeUJMM0NLTW9TTWxfYnd4SjdqTVFhQzIzclNhS0xuWjBwOGEyQnQ4UG9OZFV4WXZldy01UEVXZV9oVE5nRF9nRWgyUFE0eW5WT2Q2dGZVSGhjZHRPZFFVb3A2R0xIZl9EOWtQMC01QVZTZ2RQaTktY0YtR2VteDR6bHJlNm45RC01VnM1SXdDdnB3MThWUWcySV9nOGRRZnZaaVdxX3dZck84eWxyWHd4QmM5ZGgzSDVFRDVGYXV0djVUQnlyeEhrQ1hhLThKTXREOFBQWXRFUkpRZw?oc=5",
-          "date": "2026-12-09T08:40:56.000Z",
-          "source": "Bhaskar English"
-        }
-      ]
+      "items": []
     },
     "Moti Mazid": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Moti Mazid\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Arera Colony": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Arera Colony\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -391,20 +346,14 @@
       ]
     },
     "Aish Bagh": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Aish Bagh\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Misrod": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Misrod\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Bhopal Students’ 4-Hour Protest Ends With Science Teacher’s Transfer Over Harassment Allegations",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPYnUyODBpcktqbnp2ODd5X09OM1lpTFN0cW5ZdUNHdjhmLVl3WlhaMGRFUlhkNVBhVVNiWHJxbVFweXhQS29UOFFVV3NFY3I3THFVenZDM0FWSEhzV2lma09neHczVXJ1MkxpYy1vLWxSVnpya0xpZmdac0p6V3daM1llcE5HdU9iVmIzdV9OYURiamhIbnUwUUx2V1F1TEV5amJVZ1Buam5hbUNPaFNDN2VTRG9SWTRRSlZCREktdkZjMmhWZFNMa3JhTU9rZ9IB0wFBVV95cUxQUGpMSWFiRGVHVVphWm1BSmxZWWVDazF1LXdTY1owZTJ3YXlsQjBmbDVxTnZBMF9xYlVCZnBmUTdXczRlYnZhbk1OSEszUmhkVmRKeVJ0NjdMTVFheEtBN1hldjBxeEFmbnNVMHRERWNXUXlKMDZiSWRwaDZSNHpfRURRcFV2djhVdzFCUXpQXzlVUEcyamNQWGVwUWxwWGpvWnU1TW1UNUZBSkM3TjhtbV9uUUZ5N19KbWZRMVJnNzByc3V5bFptMHBMMUpFTWFaMG1B?oc=5",
-          "date": "2026-10-05T07:00:00.000Z",
-          "source": "Free Press Journal"
-        },
         {
           "title": "Madhya Pradesh horror: Woman raped on marriage lure by property broker",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU2ZMeWNDTzhKR1ItYkZqOWl6VG8xZHd3cUNmbnlqWFViMElaZEVQcGdxVjlCeFJVazNZOW4wQlZsc3lpbG9rdnhQeUwwVnZGc3dIQW1HTms5OUk5OGxBejMtSHJBcUtFS3dwUGRNT0t6bWowaDBqazJ4WUtjc1FVWnQ1ZVFNejM1ZEFGQXVSdlBIWHZiUTI5M3kza2F3cXRlbXV0OGZzMjJOWWU4TzdLVGNSUdIBuAFBVV95cUxOTmhOZTkwYkoyVTQ2amg4RWxYWV9tSVNUV2FxOElXbzl0ejRiS0dsSnR0OWlHOS1YZ2s5R1djRG5pZGhCQWRZYWo5MVVpbktuczlJU0RvLWtteEZScVVIR1pNU2UweWRBdmJGREpiWkNjdktmM0FkNUk5amdQYUZvcHAtMFpZa1ZZWHBVdDE2d0ViMjJhcjZtMWZ4ME9ObHpxeVBEYjRRS2xZd0hXWTcxemhBemNEWDJa?oc=5",
@@ -422,36 +371,42 @@
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPX3c4cnZDWTJRM3FsbGVxbWw0NFNUZVljemJqTVlXaDdpQ0R3SjVaS0swTnBIVjlVNlRJYnE3OTRCZ25LeHZPZlFncWVCZzhPQ3V0Y0NCdGlhajkzSTJic0ZqWkNOTDFERDB2Q1k0dUNhc0hLc285VXdDak9UTDdpZUt6akY3TTJoclhGT19TSXhGaV9uclNEWTJhVVFWZ040aDBIQW5RMzVmQ3I1d2JyTmQ4c2toeEdyQzNrUXdzc9IBxAFBVV95cUxPZkpfV2J5MXpUTFd5VFgtdFdQdm51c18zM25lMURsSUppRkVMa0Fsb1VqdG5UMWYxV1BuUXJZdTlxd2Y1NGN6bTZZVTdvMWIybmw2RGQ1eEZ0amhHWVVncHBBeExrbVdpWnhIYjg5QTlJbWQzeTAxSkluTlRpNUpNa0MxbHNtWm5CWWJyODlUTWJwNGNNUmVHNHRBbXdqMG96UHBlZ1VYdHAyVUs1aHpDaFVoa0FDU2N6MkF6UmhUNzZuczhp?oc=5",
           "date": "2026-08-04T07:00:00.000Z",
           "source": "Free Press Journal"
+        },
+        {
+          "title": "Bhopal: Police arrest a man for alleged murder over failure to establish same-sex relationship",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZ1paQjUxQXJoZjd4R3AwQlJaUGplbHdpM2dxdEt6ZFl3VF8wX01iY0lqcmlrTFRnMXJZR2tSZnE1MmYzOFM5RzBRNlhmSzctNktSc2Yxa3ExLVpvVnR3MFF2ZzhEdjRKT19mV2dYX2pTamhfNnk5VUI0SUN1MC1NU3VSU3pTQnFfMEdXVlRVcENTbGN0VHltV2hKQXlrRFJUd3FrMGZNaEtwX180Y1RmNktFLUk0eTJrZV9HMDZDZ19wbzNaU1haaHpfLW0tamlUQ0tkb3hLSHlibjZQVVpUTWludW43R0MxbHRxM05Xbw?oc=5",
+          "date": "2026-06-26T07:00:00.000Z",
+          "source": "ANI News"
         }
       ]
     },
     "Govindpura Udyogik Shetra": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Govindpura Udyogik Shetra\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Narela Sankari": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Narela Sankari\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sadhu Vaswani": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Sadhu Vaswani\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Russali": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Russali\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Hemukalani Ward": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Hemukalani Ward\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Indrapuri": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Indrapuri\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -459,46 +414,52 @@
           "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWZGa0hZWWlvbElZV01nVE40ck05LWhvNHBXSjMxN2lKX1FsRVE1S0NKTUtWbmJiYTg1b0ZNTUNNU2JrR1l2ekxBWldNbnZRWExkUko2V0o4aVpFM3Z6dndXRXZuLUNoZHRBWk9lVG5QcEItUktDYlRUV1ZjN1V6UU9MUERxMXZZRTFYUi1BeTFNYkd1U2QxODJHRHJiWFpXMTRZNGIzOF9nNGFOblZkbWdhOFZBdnM?oc=5",
           "date": "2026-09-14T07:00:00.000Z",
           "source": "Patrika News"
+        },
+        {
+          "title": "Allen Among 6 Coaching Centres Sealed For Violating Fire Safety Norms In Bhopal",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVdtUkF4clVBUEhpdXZ6X0NDV1J1ejFIdUVxQjd5bVN5ZE1kdktMNDFRTFc5b0dMTHh5aGt0eEVmNEhBOUl1a3ItV2VIY0V0TXhyeXZtbVRacHdDbFNISmhUUmMtZ1d6MldlaC1qVExkaTZCZWk0MzVSclZJNWdJNWNCc2NXUUdDMzhEMUJidE1NQ18yMVhpWUxkdXl2WnhfeEtvZG5JNFVRbnh4Xy1qd0tfQmZhTG52cUHSAb8BQVVfeXFMT0NqWHZQaUlIaVhXR1YtempVc0hHaEZ2clJOWlhtMlptdmtPM1ZLNEE2UFlkTWZrRkpYSFNDaDRHTUpzM2xvYmZEbXh5cGM0bEFHdHE0U3pldE5ORVAzRnppN0h0c2RNQkZJdUJfNGZjSmVEUUZYZVVjclJVbWdjTmdwYUNWakw4bS1rQ0tHX3ItYzJXdFVhY0lXQXFIcl9TbkRILVVuT3FQS3RCbHc3ZTl6VWxUSTQwN04xU2drLW8?oc=5",
+          "date": "2026-07-03T07:00:00.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "Semra": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Semra\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rani Kamlapat": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Rani Kamlapat\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Jatkhed": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Jatkhed\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rani Awantibai": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Rani Awantibai\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kapda Mil": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Kapda Mil\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Shahjanabad": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Shahjanabad\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "J.P.Nagar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"J.P.Nagar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Subhash Chandra Bose": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Subhash Chandra Bose\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -528,14 +489,14 @@
       ]
     },
     "Indira Gandhi": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Indira Gandhi\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
-          "title": "Man arrested for rape & Rs 44k fraud",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPc1ZUdXRzY21mblF0dnVWV3RNcE1pdHdRWm9kZE1CVFpMaFdHa3JHXzd1MDNFMUNBTzhLSk1falV4NnotTFFHQXpUdElGTEx2bUxZVkp3V1RCQTJOZzV0NGc1YUlkSVh2N2dNaTZOM0RUZzc5ZWtKTEJISXo3ZURpTXpxdXpFMkZueTZxNE9HUVdpVkd3T2ZlYU5vWl95NTVveHZ4N1ZiRXFXV3h2QkHSAbMBQVVfeXFMUHpFQ0dlMTRxbElMUXV4dEVMMThta3ZINXRneWFwRkw1RG0zYk1oTXdVYUxKNnpaTXp5R28tU2VFQmVDdk1hTHZQUlo5M3ZuRkxZM251U2g3alNHZ19kbWVRU0lMcjNzNEFWX28zbkZVU1NaaFFOWG5YLXg1a2VkRDlLeER3VjVoMVZJcC1ISW5GbVRsYXdpUG9lelQ0WTZrWnM5UWJPMXBPb0dtc1pZRTQ5OFU?oc=5",
-          "date": "2026-09-07T07:00:00.000Z",
-          "source": "The Times of India"
+          "title": "MP: 3 arrested for alleged cattle slaughter case in Bhopal; Hindu outfits stage protest",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUTJiUU00SkZuNDBZODd4bFdYR2JWMzJpWW9PcTJQaGtNdUp6T0JLb2lSMGtuLUZDZ3FOZUpnczVuSV90SXY4cXh0Y2xNaDN1cnpJOFd5OTZBdnpTNkk3c25XOW1xSl9Wek4xcEVjSWhULVduOGFGU1N0RVZISmVyc3NEVklZYm5jZzc4VlZJWDhFVFpicmk5NVJYZ2UwcTJ3SllNS2Ywc05DZi1XQnplLS13RUU1dDFKdmRsRGc2aG5ZNUIwUHJKZXc1QUtqMkdlbU5uMFZOMC1yb1Z0UTNhbXZXcms?oc=5",
+          "date": "2026-10-09T07:00:00.000Z",
+          "source": "ANI News"
         },
         {
           "title": "MP horror: 9-year-old girl raped, her brother beaten while returning from school",
@@ -550,28 +511,22 @@
           "source": "The Times of India"
         },
         {
-          "title": "Is abusing a crime?: What punishment can offenders face and how did it become new normal for Gen Z",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkVVdXZsb2lnaUFZVXJFUjR0dDVieXU1cEhMYUd0R1RMekM4UFdEVVRwZlFUQ3V6RnpZdEQxQlBiR2hrWXV4QXhjNVZydE00eVVONW5rclRGUXZmTG5RWUhoMlgtbV9ySlhMOHhEOWlsU0Q5ejVFSnRpOFJ4ay1WZFBwUURnSF9Ua04yN1J6aEtNa3JEeFE5NGRyRzRybEh4cngwVjVRZW1GRUotZXg3NFMzaWVIV3d2VXZzUXFDbmzSAcYBQVVfeXFMTUVpZjlUOWVPNHNvcHpfYUdLYnFjelVGX2J4VjJvMHAyZXF0ZlBGZWxlTC1LVmRtdXVHZUpUSXpuR3ZZSmhVNE51OWhjZGF3b0ZzRmNFQXRwLXlwY21TUURFVlBXVkJWdk5UblV0bk9iMGl2UnAzeDZYeHo5NENjZFFhVnJ1RDU4cWVzNDJCbUJiQWpBNjFjWnptMTEtSzhtdkEtRF94THB1d0NQUVVCaEhiUEo1UDgwQTJPVmdJclBFS3BMNUx3?oc=5",
-          "date": "2026-07-31T07:00:00.000Z",
-          "source": "Bhaskar English"
+          "title": "AIIMS Bhopal Conducts First Contact Programme for IGNOU Geriatric Medicine Students",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdUhITW0xR0dmV1p5YXFZOVNpdTJtVDBlSnpFeFNlTElYeTNSQ19iSmZUbWR2SG0yZVdQT3pnaGpPbC0tX2xHWGowQjVHQU9yaVcya1c0Vkkta3ZyVDNXYlFMMEh2Q0VBTnlCc0VDdjV5c2ZSekdIWVhxdnRtVm83V0wwWHNaWUhjeEZoZFB1TkZOSHBZNGlCb2pWRWJKRjVvbmZGd2NtMmxQTjI5LVBvZWZrQ2ZvSFN3alZsaU5pQdIBxAFBVV95cUxNZ1hvTlVrOFFTRTRlQ2dhbnkya0J4LU1GSGhDVGRxd2RPUmQzZktkYjA2SWRsalo5c3pFZS1NNFVQNmczQkZmTF9NRzdhNE9rQk9rTnpVMDRyZEV6cVpQOHhVT2Y4VVFmS1VRZkJTVU9IaDB5YjQ2TzlYT1p1T2tHM2wxMkdvTkJUUWl0OXIycTdmaGVjZTN5bC1ldGhMaHJraXZqemhtVVZXVUpFZzRqbGZiNjFoaGZ4UEJ0eGF0QXJOamVn?oc=5",
+          "date": "2026-08-07T07:00:00.000Z",
+          "source": "Free Press Journal"
         }
       ]
     },
     "Bagfharat Afza": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bagfharat Afza\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Kasturba": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Kasturba\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Retired Couple Found Dead in Bhopal Home, Murder Angle Probed",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNThTYlpEaXp4SVhPM1VramgxaGNLdGdXb3BCUXFMbFlGOW5ISDFJQk85S09oNFc3VmF4OHhOODU5bjVvVjF4UFdlLU9WSlA1dktlc1N3UWcwT25ieGdKVjY2VFBCb3hGc1UxU3ZIOUdNeWFZWUV1QUo0STdQUll3MXI4ZmFpcVpZVTNSOGlNcmVqVVB0aG1DMVR6ZG9FUi1MeXdiaHoyN2x3bHQzVVA5VFcyVDFkWmxVM2kteERXaG9aUE51Y2c?oc=5",
-          "date": "2026-06-27T07:00:00.000Z",
-          "source": "Dainik Jagran MP CG"
-        },
         {
           "title": "Retired couple found shot dead in Bhopal: Police probe property dispute after recovering 3 empty cartridges...",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYi0tSEJqbC11cTdHYW9kb1h4QlJQeVpSbGU5dGpvV0JSeFIyU3FRTi1ST2xnQWt4elYtX3NqTzdmMHJUT3VEN2xjSEdhQlJrZ2d2Z0FqTTZlY3JfamlzbTBaRHlpYTRyVWJ6Tl9TbWoyQnVZU2NpTjgyNUpMOGNqeWZ2Yl9JeHMyOVg3SC1IbnpUcC0yLVpGNldRbUJFQThRYTUzMENNaHY4R1NQSUl5cE9Uay1DOURBenFfNHVLZGpySFVMVnpGUENfT2NnRUJ10gHWAUFVX3lxTE4xUFJyeExaRkJmb1g3LTA0eGs4RVVweG5mT2F1N0Y5Ym84MlJLWGRHQmk0Y3JlRVEtOXk2RHQtdzhVWUhOVEZBcTJ4dDNzejd1ejRMTzBIT3J1WEdpWm5xQ0VBYUJLREtNYUZaa2t5NzNMTVVFRjJwNHhtVGpJT0dOSGlGUHBFN3EwZWRnVkZ0dWgyUlhLVFdDbWtfSlNGSV9FX3dqSzFQWm1NXzJQbUlvWTQwQVNJamFsOUdnN1JhZTV0UnJzNEpnYUlNNkcyWjhUMEl2UFE?oc=5",
@@ -581,9 +536,15 @@
       ]
     },
     "Karond": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Karond\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Bhopal Karond Firing: 3 Arrested, 3 Illegal Pistols Seized",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYzVjaUxRNVF1WFFDMExmTkVrTm4xRkRrVVN0bnluS1lJVnNiMnNsVXU2aGxUZG1kellRWk9rYTVIdW9CWlZIZTIzVUNLT2YzLXJhOHM1MnU3cG1fSk11OUo0ZDVhSGU3S211Z0ZHUGh2a3JCdEE5QUFJNGFncUJuQ1BZbDhMdHM1MjdYUWF2OA?oc=5",
+          "date": "2026-12-19T13:39:46.000Z",
+          "source": "Dainik Jagran MP CG"
+        },
         {
           "title": "Madhya Pradesh: BJP MLA’s Controversial Remarks, Says Missile Should Be Fired at Muslim-Dominated Area",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZm10VUtadEtUdDN4S0RpS1J5SkRRb3I4VS05Rk5mRU9ua1NaNFlZVzB4bWVPTXM5WlRoZE1MUkoxMVhLS3ROSk56Y1ZNeVN5cERYQU83MEdXQlNxSW5rNEpTVmcwZEFFZkdGRWJBOUZ0bVNaVXAwQkhpUkR6YjZTZk9zb1B4MGdPMmFhbFAtWkRabUJfV3hSeWd1QVpWT0tXWGg1S2pfdnktOHFwNHF3SlU0b1IzZ1hyX0NGNXAyUmlzeFU?oc=5",
@@ -605,57 +566,57 @@
       ]
     },
     "Dussehra Maidan Ashoka Garden": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Dussehra Maidan Ashoka Garden\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Swami Vivekanand": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Swami Vivekanand\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Saket Sakti": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Saket Sakti\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Barkheda Bhel": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Barkheda Bhel\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Gautam Buddha": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Gautam Buddha\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Khushabhau Thakre": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Khushabhau Thakre\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Naveen Nagar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Naveen Nagar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Maharana Pratap": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Maharana Pratap\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Hathaikheda": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Hathaikheda\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Ratanpur Road": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Ratanpur Road\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Katara": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Katara\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -671,37 +632,37 @@
           "source": "The Times of India"
         },
         {
+          "title": "Bhopal Police Solve Katara Hills Kidnap Mystery; No Abduction Attempt Took Place",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMUE2UDRLcndTZ1NlakFkX2w5eEpsa3RRMXNPSjNnTlA1aGJZUndDN29UaF9nOXlEVVhkOHZJcG91cG92dTgtUFk1dHFoMzhoN25vWEJmcWtmcVJKLXEtSkF4a1l6Zml3RElkVG5jdkV0MVFzNGdiZWxCMDhqcWlKVFN4TC04cS1YaWhZX3pzTkZiaVhhejdtUWZMakVhdmluX0F2Y2VIZEQtbm9mbWZwYW5lVG1POE1makHSAb8BQVVfeXFMUHpJcUR4M0xQT3k1Z09seGJHN0hxT2F0eXRmRnFqVjh0SVpSVmNwcHVwdzU3WnM1UXlsNG9QdmI4ekdaWUUxM3B3ZDdzRVZHN1VUSUNKd0pxajFEY3dNNnluM3NQSnIwa3pvNjEwZTNCSnFRNWVYZFgwQmpmNUJxMmN4NzBhMVIxa2l4RmR4S0ZyNG1aczlJczVuS3YzUGN2RWtkMmYyWTBIWml6ZzktNmgxcmp5cFhBS0lhMEo0Rjg?oc=5",
+          "date": "2026-08-02T07:00:00.000Z",
+          "source": "Free Press Journal"
+        },
+        {
           "title": "Gang-rape video of mentally challenged minor sent to her brother, one detained",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPM3ZMUTA3ckpEQ1g0SlFTcnlvR1c0eW9RNzVCQUFZUFlEZldMQWpwa1VLdkF3VXdLbHJWV3hhbk9YRDBsRVhmRFpKdk1nVnlURWhlUjJXa2tGRUNlT24xVWIxMUtsSWd1RzJiV0tvS3NSbmR0RjJWdXM3S21pQWJmbzNILXEwY21VckhKbzQ1RU0yY3paNmhER0JEcUZVekgweDBaMkx3SmI5Tk13VmVNZkpiZFlXQ2J2bmxRbnBGZC05aW5j?oc=5",
           "date": "2026-07-10T07:00:00.000Z",
-          "source": "thehitavada.com"
-        },
-        {
-          "title": "Minor girl with special needs gang-raped: Accused film heinous act and send video to victim's brother; one ...",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMXpTV0tNa2FSM3FBVUtKdmhBTU4xOEwwak5Yck40TDhjTVVlWFZzTFIwdFBsZWx1Q3F0SDd1cHZaZ2pnR0g1UkdyejZ1QVhxX2sxNUNONnBYRGswRmZBaUVNVWhabEpENFRsaUtyaXl1TWtmbGU5aEtSM0JieC1jWDFSWFgxYy1YOEFMZXFDNC1ydlEzQ0YxWHpmRU92QnZsOW9sbzluNjMyZy1OQUZiSC1GLUpFUXROSGNOR2pQN2N4QnhVY0F0SGRYNWRKeGtCVGxj0gHYAUFVX3lxTE43N283UnlyT0ttN3dPdU0wVlVzOWkzRHhQampialJpZUt3cnVfZG1KVTdyWVFIczNVT1JEOWhYUHBEcFMzckc5RHl4NzVqVldtbHZ4b2hERVRPb1FOVUNUMjAwODJqSFoxZ1JzQkc4NEFsSE1SeVNXbW5zRWQyOExNZDlpUDlfeGRicVI4M0xCVVlzRG4wZkFoblRGakhIMkZpcU9NczVKR1FMUWNnajV2ZHdlR2RiUXItQzhWNjQybHZmRG14Qk9mdmZoLUxKN0JrYkRXWmdoSg?oc=5",
-          "date": "2026-07-09T07:00:00.000Z",
-          "source": "Bhaskar English"
+          "source": "The Hitavada"
         }
       ]
     },
     "Ayodhya Nagar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Ayodhya Nagar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Maulana Abdul Kalaam Azad": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Maulana Abdul Kalaam Azad\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bagmugaliya": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bagmugaliya\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Bhopal Drug Trafficking Police Arrest 279 Peddlers And Seize 495 Kg Marijuana, But Pubs And Lounges Remain",
           "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQX2lRSXFqVjV1cXZ0NXB5VHJ5T0xJeW5uMjIzQjUwd0kwVUdkR2pPV3dWaldUTzVmczgyMlBZXy1aaFBGMFUyS3pTUnFRNHBxc0doamNIX0FZZHNqR0RnVGlpNmQwejdHUlVXbUptdE1vM21XeHBDdlhwWnVIR0R1bTdVcUstRzFOYWx0VDE1N0pPbzBYV0M1elZZS1hXSm9DMElyOTlTd3RTZnNHMWdCTWxISE15bkRSWENtQnVmeDRicW5hQTZQTVlGcE56d3NxdWpyVTVsQ19tZHMwUS1SNUlaTGFTMjlzY2fSAe8BQVVfeXFMUG0yRnQtVE50dXJCaThla2hvYUpzNElNR0JHajhQODc4SENSam9xQVZFTS1YUDF3R3lTRmtVdmozX2tkNzZxOXFGMjI5MXl0UzQ5ZlFQdWtob3FYQi1hTEdObHBrdkhCcW56OTdRSkFIWVQ2UWc2M2xhZ1YtMWF0OEdUQTJIVFprTjdBVDlmdFFIbnBGSXQxOHZxQmU5OVpTX0tWQmdLd2VTT0xEeHVkQ0M4ak9Pb09tYkVUSlZCNks2c1VINEhxRV9hWld2ZFpwTFdTWTk2SDUzN09uM19SRVpMcFZoLWEwU3pzV21TTXc?oc=5",
-          "date": "2026-12-10T03:42:41.000Z",
+          "date": "2026-12-10T08:00:00.000Z",
           "source": "Free Press Journal"
         },
         {
@@ -725,49 +686,61 @@
       ]
     },
     "Kanha Kunj": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Kanha Kunj\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Rajiv Gandhi": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Rajiv Gandhi\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Train Theft Crackdown: Bhopal GRP Recovers ₹62.26 Lakh Property, Traces 177 Phones",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcldyTEV4bklMaDExd2lBRXRfaVp2bW5sSGsxd0pxZHl1V3ZjdmJaZVZ4RDBkbmZubGdDRWdOMXhqb2tmV2JyRkNkbUl2U1ZoRlljTEcxTi1udVNXSnl4dkU3dG8yd25Gd3pHZTVOZ2ZuQ3g3QXJ0em1KbGRPcVI5d281LWFNTkM3T19sUUFGb1QxTGJjZmw4eVZyU2FmLUk1WlFGeWUwc0t6ZWVBQkk2NkFLajY3ZTVB0gG-AUFVX3lxTFB5dUNUaVBMVTVtalpFenV5U3FaVkRxcV9waWxIQ3hYR3FYenNIeWxSUkFIZG5UajZqNVBDUDFhM1RtbkhybmIwdzFPdTFFSDc5T2tuWnFmZERsQ2tpWi1QUXZlT29RTFBqalUxZkZQNVlNMTZPZjBGRDR3SG1kZUdtc1ljeDdOdUx1X0JPTWJRNUl0aDdxWFdMU3dVeXR4eUxReU5SeUJ2YVNKUjlMNW82X19pb3ZvdTJRUnR1ZkE?oc=5",
+          "date": "2026-09-01T07:00:00.000Z",
+          "source": "Free Press Journal"
+        },
         {
           "title": "Computer exam at Bhopal college cancelled after question paper theft, FIR registered",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON1Q4TVppN1VZMDhoSjVScVNVTTBxWGxWckNFZkgzenpXdkFNU3dRVkk3SjFEemdHNlR5ckxxb0w2dEhqVGFXUjNrVWNIQ0FJN2EwT3JTY3gyQWpXOTZFeHNKd2NwUjUwajNHWF8zNGZPQUNUSzB4VjlsZ3JHdExuSHRRSUI0SWVhdXo5Nm5kQk5NMXB0aURfbXRTVU5xbXRJR1UwejJXbGNBTTZoTl9CSENwU2UyeXlBUGIzQ2FDakY0UzRTbU9FU3JGdHBudlRfS1Y2Z1RNMHVpcXFXSWNCOFZubnTSAeoBQVVfeXFMTUFJUldpdmNIZUE4VzBmNU05ck5FRUVNTUROMUtjNm5OOVhTNjFOMWgxRmtOb2xnZGVSTFAtRk81NjNhSzNMNkNuWU5xNG4wX2Jyd1lxb3UxR0NMS3RLMWRuS3dLbFJ0SVRaUmlHM19BQXZwRTdBWEtQMWY0VVFPTlB1LXNkWjItdGJjTDduSE9TSmpyY2p5YThlSzNybDhDTVdleEl6cWRsUF9COU1YZGtCVjgxT25Ed3lGMzJ3Y3NYQ3lKUTdZejBFS2xRRmtPZE1OTWt0aWdxZVI2cnVkZnRhYWpGYlNrYXRn?oc=5",
           "date": "2026-07-04T07:00:00.000Z",
           "source": "India Today"
+        },
+        {
+          "title": "Madhya Pradesh: Semester exam question papers stolen at RGPV in Bhopal; Vice-Chancellor seeks explanation from exam controller",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPQTVMLXhhRmVUSVRBMUotaVE4UVNMS01jYTR4czNZNFFpM3BxVEUxZUlKcDdsTjlqTm9PTEJpdXJ3MWswWnlqZXFGZjlFQTJpY2tTS0JQTVp4U182d0NaVG1aS1BSLXljV3VNOGVKWWpUZFVCM2hES3ZMQTFsbWhIU2NhbzBLb2VlTDZISnQ1a3ZSZGZpNWlYV2d1SXlsMDc5ZURnZHVPazhUSVczOG1EalV4N1dtU2NmZ0lQenROVkpMcjNwbWo3cnBmVTVIUzNiQ0JaR2Y0Tnc1SGY2UGhFSVNvS25ySEhIQ2hGTFdRdEZlekV4UHREOTRCcEFwa0JLMVJ3Vi1yTWE2THNKM21tUHNud2s0SURN?oc=5",
+          "date": "2026-07-04T07:00:00.000Z",
+          "source": "ANI News"
         }
       ]
     },
     "Mahatma Gandhi Ward": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Mahatma Gandhi Ward\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Sonagiri": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Sonagiri\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Dr. Ambedkar": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Dr. Ambedkar\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Bhori": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Bhori\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Chola": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Chola\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "Badbai": {
-      "cachedAt": "2026-12-13T19:21:04.022Z",
+      "cachedAt": "2026-12-20T10:24:59.244Z",
       "query": "\"Badbai\" Bhopal (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }
