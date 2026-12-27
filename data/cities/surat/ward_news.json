@@ -1,24 +1,24 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-20T10:17:12.037Z",
+  "scrapedAt": "2026-12-27T11:19:00.270Z",
   "wards": {
     "1": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Jahangirpura-Variyav-Chhaprabhatha-Kosad\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "2": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Amroli-Mota Varachha-Kathor\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "3": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Varachha-Sarthana-Simada-Laskana\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Kapodra\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -26,6 +26,12 @@
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHptSDRTVlVib1BpcVhpRm0zeW5QMVIzYVpScWVJbWlZV2h1TUl3MTVzZERRWVc2c3dBMG1HOXlNeF9TdUx6T0JJTEp5R3R4T2VaZDBqVjFXa3pOdnlMYVdyZjdjYWs5b2dxOUtHQTc5MG1hZXBWOExTbHlqVmFPUkxKQ1d5TkppTFV3bXVLQmtjaFhLX2xKNk5VcWpoVG5DeTljRnBrRDZkYUN2SXBHWDlDVGhUajdKR1VhLUdn0gHDAUFVX3lxTE1NMlRxcHA4cU1OTjZOV05GN0k4UXdZSVoxb1JNUGhabzZsMFpVWGNSdHR5dGtKR0pqN1VhdG91cWtVZG82cU4xTmhGdXIzbGxROHUzeURiUWF2YTVPallrY09ubUdTb2JNUHlOMlVTbnNYUEFuQk9YVlZoMmlKN0MyLUYzUG5uVTNPd0pOQXhEblFOR3NDeE9ZSVJ0QnMwVjluaXlTRlVIVkZkc3otSGthWVpsdjhiZ2FyaUdjZkViX0VqMA?oc=5",
           "date": "2026-09-16T07:00:00.000Z",
           "source": "The Times of India"
+        },
+        {
+          "title": "Surat News: Rape Case Filed Against Narmada Police Constable in Kapodra",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGlmQi0zUnNsS0RmMnJEczUxTlZ0aElSd3JtOWlLcmdhQVRaTW51b2ZpXzNQeDN0bVY4ZEtIUVg2ZmczbXEtck82a0dxT0Z2T2MxS3F4OF9EZkJKQWRrYnRPMTUxeDM4R3ctNXl2cDQzSVREMERIM2VoazZ5WE5ZRF9IcUh0N0tCblBiSmV2bVB2d21EdTJOODM1bzc2aUFD?oc=5",
+          "date": "2026-09-16T04:51:17.000Z",
+          "source": "Sandesh"
         },
         {
           "title": "Surat Police arrest four accused in separate kidnapping, rape, POCSO cases in major crackdown",
@@ -36,12 +42,12 @@
       ]
     },
     "5": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Fulpada-Ashwinikumar\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "6": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Katargam\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -55,62 +61,56 @@
           "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNXY0LTQ1SDUtczFKbzVRRW5hZkZtMWtJbGRPYlFqS2pDN21LeHdZSnVhWmpQeWtVbzBNX3pBbXlQWnJ6WGNrV1ZNVnJkTU5YcTZDTmx2cDlvQWhPUlBkVWd4SGZlWXk0NDJJb043NmpYeXJtSUE4aFE0Y1Y4aDNHblV3SFh4MmI1ZVhldGM1M3lZbmcxeU05bFVqV3E1UVVFTFRsdU5kVDEteHFVa3fSAbABQVVfeXFMUG9wWVlYcl9rV1J3X2FSS0VhMFJWaG1SdXRDOFhsWGt2c0F4MmhtcllQWEc0cUpaRWVWMlNyZ01rMXh3ZnlpYVdjUUlpOG5xMlFaYk5JZ3RGTGl1dUdqQThMRktkRmtJU2RCQl9VelpYU3gzbnp2MDl1ZXRSaHF4N24tblQ2OUpUOGJZYkpIS2NEMnZYRjhsM0ZEVnNnN1BaVnpVTl9RemtJWnNpaGc1anI?oc=5",
           "date": "2026-11-05T08:00:00.000Z",
           "source": "Rediff.com"
-        },
-        {
-          "title": "31-year-old Surat man murdered",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNa0llQXdZWXY4YjhnUVZENkU4TXlYZ0FjNjBMZzNlVnBvb25jNmpPVXJwdXI4NlNxTktEM0ZQamFldnVWVzZCLTY3b1MtVUE1M1NLUVdPVXNrZnlVVVZlaXhjQTdJbnZ6YndGdDJJMms0OHZjb3I2dkc4dTluNEs3dmxB?oc=5",
-          "date": "2026-08-18T07:00:00.000Z",
-          "source": "Ahmedabad Mirror"
         }
       ]
     },
     "7": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Katargam-Vedroad\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "8": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Dabholi-Singanpor\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "9": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Rander-Jahangirabad-Palanpur\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "10": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Adajan-Pal-Ichchhapor\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "11": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Adajan-Gorat\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Nanavat-Saiyadpura-Kubernagar-Mahidharpura\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "13": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Wadi Falia-Navapura-Begumpura-Salabatpura\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "14": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Umarwada-Matawadi\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "15": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Karanj-Magob\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "16": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Puna\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -126,21 +126,21 @@
           "source": "The New Indian Express"
         },
         {
+          "title": "Surat: AHTU Raids Illegal Sex Racket in Puna Area; Operator & Customer Arrested | Gujarati News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDJ0dVloYXlMbHNvY3YxeThHQklMdHF5ajJmMnBFUWdTT1R3ZmhEOVlwY0E4Z2tMTGVPX3o1bUxSTy0zcEVsUUNFQWtDZE95N0E0aVlrRWU4TWp6ekNuT2NFcHh5eUdVY3hHSllseXdBSzBrRVEwZ0FqMDFVTE00OE05SVNwV0tNU3ZOMF85bnBjRTJKaHVVQzRPNzRIbnJVZHc3ZjJzN1IyWFRWcW1pcFhDRWVnWEtFeE1EdzFUQWU3cnBK?oc=5",
+          "date": "2026-09-23T11:38:25.000Z",
+          "source": "Sandesh"
+        },
+        {
           "title": "History-sheeter Kirti Patel held in extortion case",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZzU2aUJzbE16QXY2U0RGM3BONE1MRk1XcGhidVlOZFdCZGJMdWRVNnRUd0R3TDJWdXhwQUNQVVpTSlBXZi1NTlpmZTZqa2J3aWl2MXBHRmJTVUZVaVJVelhYSFh5dTI5MUxMTlA3QURBVjE1Q1dvbGt4QWpEOWxJRnNfVEtUNmVLSTdZUGsyM2I0dmFnREljZElfOFV3WWNMamx3bmI4ZWRxaVJmOU84amhYNnpNUVpxbTVIZzFlQjjSAcYBQVVfeXFMUDVzU2RpalB2dlQ4S3Q3VXBPd1VXUjhMWDNucU1fZWlZRU1UaTBRTHZpX0V1N2ctQjdqckZZM2ZGYW41OHg4Q25HaWo0Wk5VMzhIblY2OGZaMEswTy0tMG9DSVIxUi16RGpET0J5RFNZZkRKNlB0ODNPeUVYek84d1YxR3ZqWHZYVnl2YmFBWTZQdExrVlJFS3FfOW9XcE8wc3VRX0wzNGdaQUxSLXF2cGNmS2xuNmVGQVV4Vmtya1BWRlNhTVV3?oc=5",
           "date": "2026-07-31T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Kirti Patel arrested in Surendranagar in defamation, threat case: Asks police, 'Were you paid to file the c...",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOREMwTXM1RFRKRmdMaGlldlpudUNMeEpWZVdudlBEUEUyd1ZfeEI1M2tjUnVxQ05lcEI4cnFCV3FtamRaVVlqSzBLTDluMzMwN2p2V2J6OGYybV9oalF6QVFnX25BNVpfZV9qdGotcFNDbW9ScWF0ejRRM203Z1dObHlOMFF3YTJPdS1tMElwUXRfbU9WUVFsZkZnNWhUQy1jSXN2eWtIYWszQ1BPcDZEZ1FKb1lrTDIwU0FmSU9JLW1kMHFIbTl6Tm05YljSAdIBQVVfeXFMUGZuOEVlc0FQM3BNaU1wd2h4ODE0Z09mZGdOX3NRdC03QjZ4M1ZmbWtIQmU1ZElHU2lZTFJmaE9CS0kyTFQ0NmtDMEoxNi1fYmE5UXhIN3JNaFVsWDNHRGF2NXJWNDR1QzRnSldmRjFXMXFwZlhaZmlKb2w2M29zS09iaHVKZ2ZIeUpKY0x0V3JfcG5aY010TV8zTXBzZjZLSmFHUHpCV3RuZUV6eTZRWXdYQXdGMXpNM19rOE1FQ29nWjVyUUpSbkhXYjFSaTB5a2V3?oc=5",
-          "date": "2026-07-30T07:00:00.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "17": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Puna\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -156,79 +156,91 @@
           "source": "The New Indian Express"
         },
         {
+          "title": "Surat: AHTU Raids Illegal Sex Racket in Puna Area; Operator & Customer Arrested | Gujarati News",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUDJ0dVloYXlMbHNvY3YxeThHQklMdHF5ajJmMnBFUWdTT1R3ZmhEOVlwY0E4Z2tMTGVPX3o1bUxSTy0zcEVsUUNFQWtDZE95N0E0aVlrRWU4TWp6ekNuT2NFcHh5eUdVY3hHSllseXdBSzBrRVEwZ0FqMDFVTE00OE05SVNwV0tNU3ZOMF85bnBjRTJKaHVVQzRPNzRIbnJVZHc3ZjJzN1IyWFRWcW1pcFhDRWVnWEtFeE1EdzFUQWU3cnBK?oc=5",
+          "date": "2026-09-23T11:38:25.000Z",
+          "source": "Sandesh"
+        },
+        {
           "title": "History-sheeter Kirti Patel held in extortion case",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZzU2aUJzbE16QXY2U0RGM3BONE1MRk1XcGhidVlOZFdCZGJMdWRVNnRUd0R3TDJWdXhwQUNQVVpTSlBXZi1NTlpmZTZqa2J3aWl2MXBHRmJTVUZVaVJVelhYSFh5dTI5MUxMTlA3QURBVjE1Q1dvbGt4QWpEOWxJRnNfVEtUNmVLSTdZUGsyM2I0dmFnREljZElfOFV3WWNMamx3bmI4ZWRxaVJmOU84amhYNnpNUVpxbTVIZzFlQjjSAcYBQVVfeXFMUDVzU2RpalB2dlQ4S3Q3VXBPd1VXUjhMWDNucU1fZWlZRU1UaTBRTHZpX0V1N2ctQjdqckZZM2ZGYW41OHg4Q25HaWo0Wk5VMzhIblY2OGZaMEswTy0tMG9DSVIxUi16RGpET0J5RFNZZkRKNlB0ODNPeUVYek84d1YxR3ZqWHZYVnl2YmFBWTZQdExrVlJFS3FfOW9XcE8wc3VRX0wzNGdaQUxSLXF2cGNmS2xuNmVGQVV4Vmtya1BWRlNhTVV3?oc=5",
           "date": "2026-07-31T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Kirti Patel arrested in Surendranagar in defamation, threat case: Asks police, 'Were you paid to file the c...",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOREMwTXM1RFRKRmdMaGlldlpudUNMeEpWZVdudlBEUEUyd1ZfeEI1M2tjUnVxQ05lcEI4cnFCV3FtamRaVVlqSzBLTDluMzMwN2p2V2J6OGYybV9oalF6QVFnX25BNVpfZV9qdGotcFNDbW9ScWF0ejRRM203Z1dObHlOMFF3YTJPdS1tMElwUXRfbU9WUVFsZkZnNWhUQy1jSXN2eWtIYWszQ1BPcDZEZ1FKb1lrTDIwU0FmSU9JLW1kMHFIbTl6Tm05YljSAdIBQVVfeXFMUGZuOEVlc0FQM3BNaU1wd2h4ODE0Z09mZGdOX3NRdC03QjZ4M1ZmbWtIQmU1ZElHU2lZTFJmaE9CS0kyTFQ0NmtDMEoxNi1fYmE5UXhIN3JNaFVsWDNHRGF2NXJWNDR1QzRnSldmRjFXMXFwZlhaZmlKb2w2M29zS09iaHVKZ2ZIeUpKY0x0V3JfcG5aY010TV8zTXBzZjZLSmFHUHpCV3RuZUV6eTZRWXdYQXdGMXpNM19rOE1FQ29nWjVyUUpSbkhXYjFSaTB5a2V3?oc=5",
-          "date": "2026-07-30T07:00:00.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "18": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Limbayat-Parvat-Kumbhariya\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "19": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Aanjana-Dumbhal\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "20": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Khatodara-Majura-Sagrampura\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "21": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Soni Falia-Nanpura-Athwa-Piplod\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "22": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Bhatar-Vesu-Dumas\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "23": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Bamroli-Udhna\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "24": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Udhna\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
+        {
+          "title": "Molestation, robbery spark public fury in Udhna",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXdadEtHMHFwWng3YmNhVWc3UmxFOUVyd0RURXZnVmZscF9xZWNSdk1HZmNFQnRTdFU0TGZtaFBWNWZNa2NTNUNsZ0l6VHFRMGRXM2FZTlJYQmVtQ3pNUzZfQ05teUhuZl83SWtnZzlwclQ3UXpiZXczLXYyWUs4aTVKZEVkRUtYWTNZSHRLcDZOOUNDbGdkWTdzMDZ6cGlwN0tJMTVXY2lWNXQwVUZTMHIwTndRX0hVWDdF0gHAAUFVX3lxTE9vbjhjTHh3WVJMOVl3LWtjdmk5dmV5eDBvbk95S0dVcVp1ek9Vdm5JbFFudEIwRGlMdUtmNXpiTzRNUDlVaUhnWnFYNGRYcEhfRFlPU25rOFhPcGZJYWpwamxIZEhsV1VwODQ4SjRoaVZjNlNPMURfc0RiUTdjb0lkbmh3ejBTLWpoNzJ5M1ZoZTZ6NUVBY24wc1VIclo3bWNoTmRjNFpReVp2X1M3WWFwTE9qcnFrR3dQSkx1XzJUSA?oc=5",
+          "date": "2026-12-23T00:22:00.000Z",
+          "source": "The Times of India"
+        },
+        {
+          "title": "Fraudsters cheat two Udhna traders of ₹5.73 crore: Caretaker flees with valuables worth ₹7.90 lakh on first...",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUzY2RGszczZfTXd3Vy1STU1XYU5LYlYxRWhseDZRc09fYkpnZXgxV3ptYi1ielhQOUUtVlpDRURkT0dpUDZFbEdTbVlSRzhYUTRRMXF1WGlmaDJOVDZDOWRWVG5Pd2g5THNlVlJrNjQ0ZlBEV2N5cjhOMGl6TG0zal9kUVlqRkx4c3NGNERxNHpxSzBPekFhOENoWmFjaDNueWRXaUg4RG1uX2VhMjZsVzdfRVY5cmpOS1JxMWpWSlE3S0Z60gHKAUFVX3lxTFBma1RwMmJScGRkYThzRkY0ZkJIQzBvc0hpVU5qb195UVZEZmZyNW5HREZHbmNCOFlfZWt3dERNTXdZLTEweHF0SW41TXVONkJZYjZoc1BjTldSaW5NRzNSMzdZbF9GNDFFRWRBb3JmamZrOHZvTzJtc0RWT1hjMVRGYUdJQlhDdXZOaDlEVGQ2cktCa3ljblpaQTJublFqUnVnZmRicS01dDFfeFZ0UWtMNnFpVThVMktNV281ZmxXY3FwMVczdlpCUFE?oc=5",
+          "date": "2026-12-22T16:05:46.000Z",
+          "source": "Bhaskar English"
+        },
+        {
+          "title": "Surat Viral Video: Four Arrested After Woman Is Allegedly Harassed and Bystanders Attacked in Udhna",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRTIwTnlpWWpNeDJDekdVWXlNa0dDQWdiTzF3dmE4RFVfNElUN2xNX0IxSThKRkk4LS1lV0ZKS0VDYkdHSmFFRkY2TWtjaDBVMXRGaDgzNlVNWE16VFRrVTVPY2QwaFZoUDB6bjhJVXVOQWpVZEZLdFUzWGhaOWdZZENiU3JYdUNLN1YxNXB4dw?oc=5",
+          "date": "2026-12-21T07:54:00.000Z",
+          "source": "theopenpress.in"
+        },
         {
           "title": "Gujarat horror: How 'good touch-bad touch lesson' uncovered rape of sisters",
           "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX2RGMWRpVTJic1QtbUdkZUJjV3BuZXRxNU1veS0tRW1xdkluTklVWmFRTnNHWXJISnAzeWlIX0MwVGNwN0wtZGlvdWJMbDMzOC1GOGE3X2d6SG5xeVJ0UU5TcjhuR1JWLVVNOURUTEdrMm1fNXNyRFo0Y2tiV2dNTnJGUlhocmlaN1JmdDl4NU1DU01wdFNWR2xQU1ljSzlGQ1l1SkZ6TmZyeWdkVEgtaXNBNnp2Q3FseUNONDBkbWwtS25DSHVmZzFmelZqbTNNZjRWQ3d5RE5INEZ1Sy15TGh2ZlDSAeoBQVVfeXFMTTloc0pWRnprTHdGdmEtYkNpdldsUjRyblZXZ3hKekh2elh6blViTm5USW4zclZvNXUxQVc4bmZueXlnNWZmMmRGTFVWZExYZ0xQY183VGhTVE1DLVZDa0pJOFVScUE5SGZ1QmplVUQwY09jMHVaUk13eWdIVXV0am1RYVFqLU56WTQyOURtaC1BWUI4QUdkcXctd2w5SjhhTVNMb1lTYVhQNF95RlB3UHlJX3VCUFB0VWVwSHdONjh4TXVLM29UUkpua2xRSnpUdUdteFhxXzVmSkVxZmlBLVVnaUFCN0dGMkVB?oc=5",
           "date": "2026-08-29T07:00:00.000Z",
           "source": "The Times of India"
-        },
-        {
-          "title": "Youth killed months after father’s murder",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajJCZUY2X0pybkh6OF91N0hNWi1samZ6YXVOQmw5VTQyamxnbmgwNGo5UU5fUEFsUllEdWdZdlRodmZkb2ZrT0tzTExEYUJhMmtXSXpmU3lLeDVWZktnYm9lajNNVUI1SGREZzg0VlZxc2NjY2VrYk5BcXlhVDFLWXVtTDhwRG4wRjZRUkhtTGpQdGNvMXRjRlJlQThGYVFyd2d6UC1NM1YxZ2txcUlPVEx4RdIBuAFBVV95cUxPeW9MTzFSV2U3azJNdGpTd3RYOHJTQ09WZk4wMXUtY3R2ZXBSV0h1bU5sT3R1bFJvZXZpeUhGZFZoZ2k3NUhfV09EUl9RZVZJaUVBdVNDYU1SWGcxelFVaTU4ZTR2MXluYzFTVWkyejdNRFNYUWluSXhVVUVpazgxcFpCUGpSOHZQaHJHWXFzdl9xaEZRenpGLW5OQTZIaGktdTE2MjRxbE1uRWlZcWQ0Z0FsU3BsSThi?oc=5",
-          "date": "2026-07-13T07:00:00.000Z",
-          "source": "The Times of India"
         }
       ]
     },
     "25": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Limbayat-Udhna Yard\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "26": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Godadara-Dindoli\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "27": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Dindoli\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
@@ -238,37 +250,37 @@
           "source": "The New Indian Express"
         },
         {
+          "title": "Joint raid by SOG and Health Department in Dindoli Surat 9 bogus doctors without degrees arrested",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdWpJWlI4NWcyeTU4WkpMWU9FTXVub09pS1RodUlCS3hzSUpiME9OZXpsVE9IdmF2eVVsbG5fZUlnVXo2YW1vQUFObWRKU29BelV6N1dYSEFHWXdwQkd1aTc1ejNORnhpWjM5RDRVMkE3Y3U5clBiUk9oaExRcmFDQ2hKckRZMjFubGVCb1RHZUJsRF9vWnVTMVQ0VzFhY1lo?oc=5",
+          "date": "2026-10-29T13:30:36.000Z",
+          "source": "Sandesh"
+        },
+        {
+          "title": "Police arrest 3 accused with 8 kg of ganja worth Rs 8 lakh from Dindoli Surat",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JZnJ1R2dBdERLbkdUTVRYQm83Qm9sVDhXTFJmZ0hndnpoY29STlFHUHljU182UnVTc0RnRXk4NndOVTFYdDZ2anJKY1ZBMFM0cWFQTEluN2o5U2N6LVQ3Yi1qbWY4aVItWkV3eHVPWEpkYmE5cXBPWjR3?oc=5",
+          "date": "2026-10-17T07:35:49.000Z",
+          "source": "Sandesh"
+        },
+        {
           "title": "Surat gangster arrested for BJP worker’s murder in May",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWXlvazh3NTZaTHVTbXdTcEN0Tm5BMS16dzRrY2gzZU5xdHFtdERpeXFxdUg4T0hwTEZseW9qQnRjdDF6V05UZGlSSGFTWmUyVDFrcFlXSmkxLUR0Zl9WZFBaWWlfeUludUhkRVU4YVFUZlZBazFtcnZiWkdZNzFWUHVYWG9nZHlFUko5ZW9JVDl1VHVjVVNrRklhZi1qQXBBNXdMWWc3Q2k4eTlsakNTTVVBakHSAbsBQVVfeXFMT3FkYVY3SW5tN2JZaXFQY1NZRW5oR0t1dXdORzlSa3RadGl1enVsUW1xaXR0WmJKQ29JZHdHNzNfMVIxRF85bkdMM2Y3bHc5RmVtMUI0TVA0cXQ5WHVLaDlWbjlXRVlLSkpZN3hiVUR4Qlc0YklUeldOdDBWamp5cDBCMVhEWWJYVzBGNjREMlczUFg0ZmtXOGZNZkJqNW42WlFlYy0yNTdkY2RTOC1Cb2ZjYVpOa29URTZySQ?oc=5",
           "date": "2026-09-03T07:00:00.000Z",
           "source": "The Indian Express"
-        },
-        {
-          "title": "Man goes to hotel with female friend, dies: Collapses at reception; suspected cardiac arrest | Incident cau...",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbVQ4SnNjVjEyZ3ZVTFJGX0J2S3puSFMtck5MOXZOdHhmeTJXbUFoU2hNbVB6czFDODZUc25jYkVpeXI1dlA3dmJSMzVKNktPT3k2ZDdsYnBpU3lNWW1xSUx0Yk1VN2RxRjdEVWF3MDAyYUtHT2lBZk1IcVRLTXZybEJRMVA0S29XSXlfZmtGV255MHBZd3VUSmZ5ZU9NSF93WDZtdzJKamZMbGZ5d0JFU1U0TjFKZ05BMlZmMjZrX2pVM0xGZG5BbTNGdEliRzBBS0VJ0gHYAUFVX3lxTE5MLXYxVlM2UEVRczRJZGduNEc1TmNHZzZRMGdRejNkTkhlNzFjYXpGZUJ4MlpLQWdjVlQwalB1XzFQczRURVRRUFVkT2Jna3k5aHVNOFc0Rk00TlNTVDdKekNqR1RFY3RNalVORnB4VkJTYldvQ0dXS0t1ajZHY0VQbzNqT2x5b2hqWDVwX1FGb3VGRlZSZDVQSlVKcWpGTW1CM21ENUxLUVdGa25rWWl4M1JXSkNXb1loVUNkaldOQ29ObWVfWGhlS2ZTeGhSOFVnZFlLcFdQbA?oc=5",
-          "date": "2026-08-17T07:00:00.000Z",
-          "source": "Bhaskar English"
-        },
-        {
-          "title": "GujCTOC accused 'Amba' brutally murdered: Notorious Bhushan Patil and 4 aides on the run; old gang rivalry ...",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTWRMZktLSnhZeEtxOUdMTGJGNTVfV2dDeDJNUi14Tkw5MDhxdXI4Z0lobWxsdE1pM2hrSHNOWVdUUkc2ZGEzZXo0ckVXUG1HTVFtdTlfS055bHJTcWYxV25uMjBGWk5RUGs5SWxjbVM2V3QxX1lxdnd3X2lJUE04U1NRc0J2cWdlM1hMVWhCdm0tSlgzMEprNXdZZ1hGM1RZNWVscEQzaXVDRGh5eGVuLXVZaTI2UWR3ZDJjaDFsMHBtWi1B0gHKAUFVX3lxTE1iQjRfUXhTOVpvcXJweU9kdnNQMl9Ld1ZDZHVhOG8ycFNLLXRzY1JqSGlnUWlJSjItSmVrM09XVWNVRzUyNlZ3bkhZWnFiS0t2X3g1VjU5Yl9HN2ZtNDFlczVGUkkyNWx6UXppX0hTTFEtMVV4TnhsTE1zajY3cENEZ0UtZEZYeFB5MXh3QlZzNUtFNlBZbnhmSUU3cEpXZ040VUx3aTZNdkxRZUttUUVJbVV5OENTekhYR0k5TkxmbGQzaC13dk5wU3c?oc=5",
-          "date": "2026-07-30T06:34:14.000Z",
-          "source": "Bhaskar English"
         }
       ]
     },
     "28": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Pandesara-Bhestan\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "29": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Althan-Bamroli-Vadod\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "30": {
-      "cachedAt": "2026-12-20T10:16:43.184Z",
+      "cachedAt": "2026-12-27T11:18:31.058Z",
       "query": "\"Kansad-Sachin-Unn-Aabhva\" Surat (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }

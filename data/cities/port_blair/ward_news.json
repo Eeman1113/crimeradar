@@ -1,17 +1,11 @@
 {
   "source": "https://news.google.com/rss/search",
-  "scrapedAt": "2026-12-20T10:37:43.933Z",
+  "scrapedAt": "2026-12-27T11:39:55.775Z",
   "wards": {
     "4646": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 1\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
-        {
-          "title": "Selma Blair Apologizes in First Video Since Flight Arrest: ‘I Am So Sorry'",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWthSkFnZmk4WXhTVmFvSl9PbVd4d0swM19xTUN1cU14dlQ2ZENZbUFuM2tJN201amR5OFpYSFR0akpvS2xJbm95cm4tbDM3Z1JEMjJKMGlpLUJQMWNONk0tOWtmLVVtVUFvOWxDMVpyMHRHZkNldFV2anAzbXZwQjBIU3U0UWZEYk14NDN1Z0lycUlqZU8w?oc=5",
-          "date": "2026-11-01T07:00:00.000Z",
-          "source": "Complex"
-        },
         {
           "title": "Selma Blair's Representatives Say She Didn't Intend to Hurt Anyone on Flight That Led to Her Arrest",
           "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVFFPTm1SdUxycTBSMGRUaDhDcThZN2EySkU5QVltRTcwRDM3SFlHbFpySnlRUlp6S2tTM3Q5ZS1xTi1VcG5FSmE2UUFGSkRSYVFHeld6dndLb1R5aFNYa2ZSNkQ4bkdDMFFTOHlHQVNDb2x3Y1hmMUNDZDBBVnk3MllYOS1WRmJxeWl1RkxYS2I0OGhrbmhQRXAzd2hDbVZiaFRwWVlXM2txbnMyTWk1NnRiSklHS2k3Z2dTYjZ2X1d3YS0wNlBTdzdhdXZtQnVGYzluQkk1OVVPQnBCM2hKSUgwcDZvNW1iLWl5VElXWVh2d0lwMk1FZkdR?oc=5",
@@ -19,165 +13,157 @@
           "source": "U.S. News & World Report"
         },
         {
-          "title": "Selma Blair Rep Breaks Silence After Flight Incident and Arrest: ‘Did Not Intend to Harm Anyone’",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVjJIMXBSZ3J4TFBITXlWcERSZ1VvaDVxSVloOFUzT2lkX0txTkp5STdLRkRvRnlmUUpydjhTSjFCNzZOZVRpNkZFaUxSUVlXVXR5SGVodkpkdXZvWjRTbU9PZDJVU1RMS3A2VF81MC1OTXVQUHcwWHZiMms1X1oyZ2ZBMU1TMEtYSDRtUFdYMnRIa2tzQzZSd09sc0pUNkhoY093Wk9aR25zZw?oc=5",
-          "date": "2026-10-16T07:00:00.000Z",
-          "source": "Us Weekly"
-        },
-        {
-          "title": "Selma Blair charged with assault of police officer and nurse after allegedly attacking flight attendants",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWlFQ3V6Y1pTTU40N3dwWE9CX29FNEE5ZGxLQnd2SEVldXpPQzVjTnZwNW5sNWFSeHp2aWpSSi1mV0RzbjRYSmhsRzFqUDh3VC1aMHpyaWw1d3pxbVNMR1JGRnBHUGRaaVM4S2ozUDB0Y2dxR3dSZzdEd01JbWtLX3o5eXA2Q0s3ajE0LQ?oc=5",
-          "date": "2026-10-12T07:00:00.000Z",
-          "source": "The Guardian"
+          "title": "What we know about Selma Blair’s flight disturbance, arrest and assault charges",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOV2Y3bVdDV2xUN3lXYXpiQ0w4WEpyNzQxSm93NG0xUk1kdmx2UTBQZ1hyalZhSmpwMk9VdTNncHBqUGZabXBncXdRanhRRzJtSnREWlQ1SHRLbTdnMmRJS2wtSUswbXd0aTluQkFxcXQ2RHEyZ0tVY0NfTE5paGR0SzhRbFRhcXROLTFmSVBkQ3FkZWRKM2c4cHl1VkNQVnNSTmdzZnNBc2ZSTmFrQU5iN19iY0xEYlJtbnJBWjlWN0Vkcm1mNW1PUjNxNjBzcWpsRVpEVWxfM2ZDbVVOMndScmI2T0ZCbkhXSVMzQU1LalVkeTdraktjd0hR0gH_AUFVX3lxTE1UZnlXS0VOeUVhQ1BPZGNQNWpXUmhJNkZkeC1uMFNmb1dIb0p3WEdLdkV1ajhxT1hCOGtrY2hNazR3UkgxWnU0RHlIWGdrZ2c0djJ5U2VfQ1cxeUp5WFQxekhlU0gtNlBDX3JTbFZvOGpyWGZ1dnoxMnNBUVYxTXQ5VmxCVW9UXzN0SjdwMWVnYWQzNHdvUTk4eHFkRlQ5VzZYSHhRcmhPeVllQm4wVkI3WkU3SXpZSFlFb2ROQWwtdWNiWWR0Xzl6Nk5QZllVWGxQeEh6a3h5aWZBVE9ZakRlZ2MtV0VFU1JCUzd2NlNCZTM5eWF6ZU1JX2E3T3lGMA?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "KOMU 8"
         }
       ]
     },
     "4647": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 3\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": []
+      "items": [
+        {
+          "title": "Selma Blair’s former “DWTS” partner Sasha Farber says she’s ‘doing great’ after arrest",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNXlEVmZOZ0xhMEliQjE2NFZFaEFUV1NtcHNpMTlJbkNRcG1lSnZpV09ha0pkTVZxX3hFNmhNSnlXUVVfRmpEQTAwZWdrRlBUWWszRWltVGJ4SUppXzV1SkhGdEthSVBlT3gzN1pTZWRXVlJIM1Izei10LVV1ZEIwcXAxa0pEUlVqbEFfVmdSX3Y0ZDNVNWltVWYtdDlWbzBDVm5F?oc=5",
+          "date": "2026-10-23T07:00:00.000Z",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Selma Blair poses with fans during nerve-racking public appearance days after arrest",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2hWWlFPSGk2dXpQSmhMN0R5VHdvWEJ0ancyLTBXalJVXzRmOTNmY0NoN1o3WGl3c19McUYyX0gtaUswUFVIY0hZRjNSY2ZjMlRIRTZYakxfRVRlUUlmZ3ZuX0NlT3drZ1c3OUROdlI3WkEwMUZuMEFkM0p0dFBqNGwyc1o1MzZhdTNOendxTEFYbzU4bFdtbV9iZ0Jhb3Ro?oc=5",
+          "date": "2026-10-18T07:00:00.000Z",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Selma Blair ‘did not intend to harm anyone’ in airplane incident, rep says in first statement since arrest",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDdLUEx4WEZQd1ZYQzk5RU9rVmRCUW5rcllZU2diS3hLMThIUlprRmhHZkZZdm02V2pIX1hfZW5wYm5SemxlRFgxYlJ2eWsxTTYyNFVWRXlRN3dTclp6UUh0a3dybVA0YVNtMlhLZ2pBTmVZYllRSUJKanZMSDAyTW8xUDhES1Q5VTg3TWdRSHV6X2p3NTBwd1V0SnQ?oc=5",
+          "date": "2026-10-16T07:00:00.000Z",
+          "source": "Yahoo"
+        },
+        {
+          "title": "Selma Blair will still attend 90s Con days after arrest in connection with alleged airplane assault",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNzhGTXJMeFBMUjlXb2lLWjdyQnMzVlA5Qkl6aU5sRXhVRFM4TW1Yd1VOYlpKVkZSOWJIYmtKc250ay00QTJjNnU3eXBPWERzSUNURXdtaVFKeWJfamY2Y2RndnpzMjVZZzdmd1JoZlRPVjhsMXpDUmpFU1ZKX3k5aFlQUm1pN1RYVmJyREhtUU5JY2trR09saWNtb0NvNE0?oc=5",
+          "date": "2026-10-13T07:00:00.000Z",
+          "source": "Yahoo"
+        }
+      ]
     },
     "4648": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 4\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Selma Blair arrested after biting flight attendant, kicking cop in head during violent plane incident",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSFJhaGQzQTN4bFpydks4bV9mdTRJWFo5Z0lEREVxU25XQldUM3ZjSkJKcFBBVDkxRU41RTZZSXFuYW4yejFJcTFybU9TSEFJWUxRT3JXRzhhYjRmVU5qMm9DaGlkbVdTT3EzUTJkV3F3S2c1clMwLXFic3ZXN21DWFBZY19EYVZKY2tmQ1VLMmYzUHh1b2hEaU11eWtrLVN6c1JCUDB5VkJBbFZaMi02dGhqeGl1dGp0Z0doM1ZR?oc=5",
-          "date": "2026-10-12T07:00:00.000Z",
-          "source": "Page Six"
-        }
-      ]
+      "items": []
     },
     "4649": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 5\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Rangat Police Raid Seizes Major IMFL Consignment",
-          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1fMmV5ck5JM0pIZVFCYnN4TU1LYUF6d1BqNUhTUlZTZTFQUk9EVFJSdzl0TnMtMzFuOHk2RlNmbzRjdGxzdk5aXzBB?oc=5",
-          "date": "2026-11-13T18:49:10.000Z",
-          "source": "ANDAMAN SHEEKHA"
-        }
-      ]
+      "items": []
     },
     "4650": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 6\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4651": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 7\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4652": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 8\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4653": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 9\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4654": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 10\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": [
         {
           "title": "Israel PM could have faced UK arrest if he accepted Tony Blair invite, newly-released files show",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQd29aUFJuekIwb0NLaGMyeHUxMF9OdHA4NGYxdU9sbFo3WEUwRTNQczlIRVUxUmZfbW1KM2V6YkE3S3NHS1I2ZXFuaks2cDZQY3NCcUMwM2JSS1UxZGlPOXhWZUM4Ui0yX0NNQ1B3N0NJbWhJQ0VCNWFoSW5xZnZKemFsWFR2cF9xdUhsWkNzbVNlV2ZSbHdmVjlsM05Rb3lWNk9LVVJOelFOMG00clhmX2Y2Z3lzWF9aUmMyVzdQbGxmcldGWlBFZTlxRHN2TG5fMTA0NzBoaDEwX2JnUmNnd2VmREhfRG5vdVJRR1huYw?oc=5",
-          "date": "2026-12-17T00:30:58.000Z",
-          "source": "NewsBreak: Local News & Alerts"
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rbU56b253bVlzZkJXeWwwRmhENDFGcUNfNDlYemJZZHZoTXlRc2FDVlU4a2t2NElydHJiOTVuZHpqdmI0cFY4emxoYS1qUWU0S2NUVnRxWWQ3amdMSHMzSEVqMFpvaE10bGtOOEpaWnNqejA?oc=5",
+          "date": "2026-12-16T08:00:00.000Z",
+          "source": "Yahoo News UK"
         }
       ]
     },
     "4655": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 11\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4656": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 13\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4657": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 14\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4658": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 15\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4659": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 16\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4660": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 17\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4661": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 18\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4662": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 19\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4663": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 20\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4664": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 21\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4665": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 22\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4666": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 24\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "4667": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 23\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     },
     "12291": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 2\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
-      "items": [
-        {
-          "title": "Famous actor, another in-flight disturbance leads to arrest: \"Crew member's nosebleed and bite marks\" [Star Issue]",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fd21BNW1LSWFTVEZRdExORG81UkpvM1doU3FLNDhpZDlveC1wZmhFUWpxa3BIVWQydVNCd21jSUtBNEdIZUVsMlZaaExFYU1vUVF5Yk41M29FYmQ2UnA3Q3YxNDZpcUhfcVBnOVUwUWdsekpIcWxJMA?oc=5",
-          "date": "2026-10-13T07:00:00.000Z",
-          "source": "스타뉴스"
-        },
-        {
-          "title": "Selma Blair charged with assault of police officer and nurse after allegedly attacking flight attendants",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVWlFQ3V6Y1pTTU40N3dwWE9CX29FNEE5ZGxLQnd2SEVldXpPQzVjTnZwNW5sNWFSeHp2aWpSSi1mV0RzbjRYSmhsRzFqUDh3VC1aMHpyaWw1d3pxbVNMR1JGRnBHUGRaaVM4S2ozUDB0Y2dxR3dSZzdEd01JbWtLX3o5eXA2Q0s3ajE0LQ?oc=5",
-          "date": "2026-10-12T07:00:00.000Z",
-          "source": "The Guardian"
-        }
-      ]
+      "items": []
     },
     "12292": {
-      "cachedAt": "2026-12-20T10:37:20.739Z",
+      "cachedAt": "2026-12-27T11:39:31.496Z",
       "query": "\"No 12\" Port Blair (crime OR arrest OR snatch OR rape OR molest OR raid)",
       "items": []
     }
